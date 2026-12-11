@@ -49,8 +49,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
   - Que haya un bien objetivo encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Ninguna hipótesis encaja mejor que otra con todo lo que podría pasar (Hume 1779; Draper 1989).
   - Que lo bueno sea mejor no hace bueno lo mejor ni garantiza un bien supremo (Brogan 1919; Chisholm y Sosa 1966; Leibniz 1710).
   - «Lo mejor es bueno» hace buena la verdad, pero borra el mal menor; «bueno es mejor que malo» lo respeta. Si lo mejor en términos absolutos es aquello frente a lo cual todo lo conocido comparable es malo o peor, siempre existe entre opciones finitas sin empates. Pero exigir que sea bueno sólo añade algo donde no se conoce nada bueno comparable, y ahí hace bueno lo malo (Hansson y Grüne-Yanoff 2022).
+  - Si lo mejor en términos objetivos es el mejor bien conocido, siempre es bueno y ningún mal pasa por bueno, pero puede faltar. Lo mejor conocido, lo que nada de lo conocido supera, puede ser el menos malo hasta que se conozca algo mejor. Es objetivo si el juicio es igual para todos, aunque cada uno conozca cosas distintas.
 
-  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md))
+  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
 
 ## Qué no se afirma
 
@@ -61,9 +62,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 468 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 61 resultados principales.
-- **Python.** Hay 28 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 66 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v31.txt).
+- **Lean.** Hay 471 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 64 resultados principales.
+- **Python.** Hay 29 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 68 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v32.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -76,7 +77,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.31, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.32, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 

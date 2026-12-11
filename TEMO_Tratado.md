@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Teoría Existencial de la Moral Objetiva. Estado tras la v0.31, 11 de diciembre de 2026.**
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.32, 11 de diciembre de 2026.**
 
 Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
@@ -163,6 +163,8 @@ Ninguna se comprueba sólo con intuiciones. ([v0.26](versiones/TEMO_Tratado_v26.
 
 **Lo mejor y lo bueno.** «Lo mejor es bueno», leído como «todo lo que es mejor que algo es bueno», hace buena la verdad, pero borra el mal menor. «Bueno es mejor que malo» deja sitio al mal menor y a lo neutro, y con un punto neutro se sigue de las definiciones, pero no hace buena la verdad. Si lo mejor en términos absolutos es aquello frente a lo cual todo lo conocido comparable es malo o peor, siempre hay algo así entre opciones finitas sin empates. Pero entonces «lo mejor es bueno» sólo añade algo donde no se conoce nada bueno comparable, y ahí hace bueno lo malo. ([v0.31](versiones/TEMO_Tratado_v31.md))
 
+**Lo mejor en términos objetivos.** Si lo mejor en términos objetivos es el mejor bien conocido, es bueno por definición y ningún mal pasa por bueno, pero puede faltar entre bienes que empatan o que no se pueden comparar. Lo mejor conocido, lo que nada de lo conocido supera, puede ser el menos malo, y deja de serlo en cuanto se conoce algo mejor. Con «bueno es mejor», si se conoce algún bien y los bienes se pueden ordenar, los dos coinciden. Lo mejor es objetivo si el juicio es igual para todos, aunque cada uno conozca cosas distintas. ([v0.32](versiones/TEMO_Tratado_v32.md))
+
 La TEMO no afirma ni niega a Dios.
 
 ## 11. Lo que queda abierto
@@ -173,6 +175,7 @@ La TEMO no afirma ni niega a Dios.
 - Un criterio de prudencia para actuar sin saber, y dónde poner los límites de clase del deber.
 - Una vía hacia la verdad moral distinta de la intuición.
 - Lo creíble que sea de entrada cada hipótesis sobre Dios, cómo leer «bueno» y qué axioma lo une con «mejor».
+- Qué cuenta como conocido al hablar de lo mejor, y cómo elegir entre varias cosas que nada supera.
 
 ## 12. Cómo leer el detalle
 
