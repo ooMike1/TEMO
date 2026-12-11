@@ -1,0 +1,88 @@
+name = "temo"
+version = "0.30.0"
+srcDir = "lean"
+defaultTargets = ["TEMO_v06", "TEMO_v07", "TEMO_v08", "TEMO_v09", "TEMO_v10", "TEMO_v11", "TEMO_v12", "TEMO_v13", "TEMO_v14", "TEMO_v15", "TEMO_v16", "TEMO_v17", "TEMO_v18", "TEMO_v19", "TEMO_v20", "TEMO_v21", "TEMO_v22", "TEMO_v23", "TEMO_v24", "TEMO_v25", "TEMO_v26", "TEMO_v27", "TEMO_v28", "TEMO_v29", "TEMO_v30", "TEMO"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
+
+[[lean_lib]]
+name = "TEMO_v06"
+roots = ["TEMO_v04", "TEMO_v05", "TEMO_v06"]
+
+[[lean_lib]]
+name = "TEMO_v07"
+
+[[lean_lib]]
+name = "TEMO_v08"
+
+[[lean_lib]]
+name = "TEMO_v09"
+
+[[lean_lib]]
+name = "TEMO_v10"
+
+[[lean_lib]]
+name = "TEMO_v11"
+
+[[lean_lib]]
+name = "TEMO_v12"
+
+[[lean_lib]]
+name = "TEMO_v13"
+
+[[lean_lib]]
+name = "TEMO_v14"
+
+[[lean_lib]]
+name = "TEMO_v15"
+
+[[lean_lib]]
+name = "TEMO_v16"
+
+[[lean_lib]]
+name = "TEMO_v17"
+
+[[lean_lib]]
+name = "TEMO_v18"
+
+[[lean_lib]]
+name = "TEMO_v19"
+
+[[lean_lib]]
+name = "TEMO_v20"
+
+[[lean_lib]]
+name = "TEMO_v21"
+
+[[lean_lib]]
+name = "TEMO_v22"
+
+[[lean_lib]]
+name = "TEMO_v23"
+
+[[lean_lib]]
+name = "TEMO_v24"
+
+[[lean_lib]]
+name = "TEMO_v25"
+
+[[lean_lib]]
+name = "TEMO_v26"
+
+[[lean_lib]]
+name = "TEMO_v27"
+
+[[lean_lib]]
+name = "TEMO_v28"
+
+[[lean_lib]]
+name = "TEMO_v29"
+
+[[lean_lib]]
+name = "TEMO_v30"
+
+[[lean_lib]]
+name = "TEMO"

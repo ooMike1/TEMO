@@ -1,0 +1,115 @@
+# TEMO · Teoría Existencial de la Moral Objetiva
+
+Esta investigación filosófica examina qué puede sostenerse de una moral objetiva y con qué premisas. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
+
+## La teoría
+
+La TEMO parte de la experiencia consciente. El bien incluye la continuidad de esa experiencia, el bienestar, la autonomía y la integridad. No hay una medida única que los reduzca a un número ni que compare a unas personas con otras. La justicia limita los medios: el beneficio de la mayoría, la necesidad o el conocimiento no dan por sí solos autoridad sobre nadie. Cinco normas, N1 a N5, proponen:
+
+- tener en cuenta el sufrimiento;
+- la imparcialidad;
+- no someter a nadie sin justificación;
+- el consentimiento válido;
+- y la defensa limitada.
+
+Son propuestas, no verdades demostradas.
+
+El método no busca demostrar la teoría a cualquier precio, sino averiguar en qué condiciones vale y dónde falla. Cada enunciado se clasifica como definición, premisa, teorema, contramodelo o pregunta abierta. Además, se comprueba qué ocurre al retirar cada premisa.
+
+## Hallazgos
+
+- **De mis razones a las tuyas.** Quien reconoce que otro sufre puede seguir sin ninguna razón para evitarlo, aunque razone con lógica, persiga sus propios fines y no le importen los nombres. Cada argumento para pasar de las razones propias a las ajenas añade una premisa: la identidad personal de Parfit, el fundamento de la razón, la interpelación o la exigencia. Y que un resultado sea mejor para el conjunto no dice quién puede decidir por quién. ([v0.6](versiones/TEMO_Tratado_v06.md), [v0.7](versiones/TEMO_Tratado_v07.md), [v0.9](versiones/TEMO_Tratado_v09.md))
+- **Daños de distinta gravedad.** Sin premisas que cambien un daño por otro, sólo se sigue la dominancia: es peor lo que no es mejor en nada y es peor en algo. Sostener que ninguna cantidad de molestias pesa más que una muerte tiene un precio, y hay que pagar uno de tres:
+  - aceptar que bastantes daños leves superan a uno grave;
+  - admitir un salto entre gravedades;
+  - o renunciar a la transitividad (Norcross 1997; Temkin 1996; Scanlon 1998).
+
+  Si una muerte pesa por el futuro que quita, una clase de daños que no se suman contiene todas las muertes o ninguna; sólo se salva midiendo la voluntad de vivir (Harris 1985). Si qué daños cuentan depende de la distancia entre ellos, siempre hay algún menú en el que lo elegido depende de qué otras opciones se ofrecen (Voorhoeve 2014). ([v0.10](versiones/TEMO_Tratado_v10.md), [v0.14](versiones/TEMO_Tratado_v14.md), [v0.16](versiones/TEMO_Tratado_v16.md))
+- **Pactos y terceros.** Si el consentimiento es el único criterio, un cártel sin fuerza ni engaño es lícito. Para condenarlo hay que admitir que un pacto puede ser injusto aunque cada uno de sus actos sea lícito por separado, y cada criterio que lo admite tiene un coste. ([v0.17](versiones/TEMO_Tratado_v17.md))
+- **Saber y no saber.**
+  - Cuando la experiencia no decide, dar por cierto lo que nadie ha refutado lleva a aceptar a la vez una afirmación y su contraria.
+  - Una señal sólo es indicio si es más frecuente donde la afirmación es verdadera.
+  - Ningún experimento decide si otro siente, y tratar como alguien que siente a quien la experiencia no descarta es la regla segura más estrecha (Birch 2024).
+  - Para quien la oye, toda la verdad nunca es peor que una mentira, pero una verdad suelta entre creencias falsas puede empeorar una elección.
+  - Para quien decide bien, saber algo gratis nunca empeora lo que cabe esperar (Good 1967), aunque puede empeorar un caso concreto.
+
+  ([v0.18](versiones/TEMO_Tratado_v18.md), [v0.20](versiones/TEMO_Tratado_v20.md), [v0.29](versiones/TEMO_Tratado_v29.md))
+- **Más vidas.** Más vidas mejoran el mundo, sin sumar el bien de unos con el de otros, cuando la cooperación voluntaria mejora a quienes ya existen sin empeorar a nadie. Esa vía se detiene cuando más gente deja menos para cada uno. Desde ahí sólo la suma pide más vidas, hasta la conclusión repugnante de Parfit (1984). Añadir a alguien que no cambia la vida de nadie no es mejor ni peor, y esa neutralidad no puede ser igualdad (Broome 2004). ([v0.19](versiones/TEMO_Tratado_v19.md))
+- **Lo mejor y lo debido.**
+  - Lo objetivamente mejor no obliga sin otra premisa. Con diez mineros atrapados en uno de dos pozos, lo debido es un acto que se sabe que no es el mejor (Kolodny y MacFarlane 2010).
+  - La regla de no desperdiciar no obliga a sacar al niño del estanque si mojarse cuesta algo (Singer 1972). La de sumar obliga también a lanzarse sobre una granada y no deja nada por encima del deber (Urmson 1958).
+  - Si lo debido es coherente al quitar y añadir opciones, de él sale un único «mejor», y ese «mejor» devuelve el mismo deber. Los dos se definen el uno por el otro (Arrow 1959; Sen 1971).
+
+  ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.23](versiones/TEMO_Tratado_v23.md))
+- **Confianza y deberes aceptados.** Confiar en alguien no basta para exigirle nada si no se ve lo que gana. Sí puede crear un deber callado de cuidar a quien confió (Løgstrup 1956), y la aceptación lo vuelve exigible. Aceptar que hay deberes sólo descarta el nihilismo y no resuelve ningún caso. Y lo que uno acepta sólo ante sí mismo puede soltarlo (Hobbes 1651). ([v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md))
+- **Intuiciones.** Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple. Si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no lo es, por muchos que coincidan (Street 2006). Las coincidencias sólo suman si vienen de fuentes independientes (Sidgwick 1907). ([v0.26](versiones/TEMO_Tratado_v26.md))
+- **Dios, la verdad y el bien.**
+  - Ni la existencia de Dios ni su imposibilidad están demostradas. El mal no contradice a un Dios bueno si Dios no puede hacer que criaturas libres elijan siempre el bien (Plantinga frente a Mackie). Pensar en un ser que no puede faltar tampoco decide nada, porque puede pensarse que existe y que falta.
+  - Negar que haya alguna verdad se refuta a sí mismo. Negar todo bien no se refuta, salvo que conocer la verdad se tenga por un bien. Y no poder negar a Dios no prueba que exista.
+  - Que haya un bien objetivo encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Ninguna hipótesis encaja mejor que otra con todo lo que podría pasar (Hume 1779; Draper 1989).
+  - Que lo bueno sea mejor no hace bueno lo mejor ni garantiza un bien supremo (Brogan 1919; Chisholm y Sosa 1966; Leibniz 1710).
+
+  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md))
+
+## Qué no se afirma
+
+- **La TEMO no queda demostrada.** Los teoremas valen bajo sus premisas. Cada auditoría dice cuáles son y qué pasa al retirarlas.
+- **Muchos resultados son casi inmediatos** una vez fijado el modelo. Lo sustantivo son los contramodelos, que muestran qué premisa hace falta, y los resultados generales.
+- **No se reclama originalidad para cada resultado.** Casi todas las ideas son de autores conocidos. La aportación es comprobarlas juntas, con las premisas a la vista.
+- **Los modelos son pequeños y finitos**, salvo en los teoremas generales.
+
+## Comprobación
+
+- **Lean.** Hay 464 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 57 resultados principales.
+- **Python.** Hay 27 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 60 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_publicacion.txt).
+
+Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
+
+```bash
+lake exe cache get Mathlib.Logic.Equiv.Basic Mathlib.Order.Bounds.Basic Mathlib.Data.Finset.Card
+lake build
+./verificar.sh
+```
+
+## Estructura
+
+- [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.30, y el historial.
+- [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
+- [`verificar.sh`](verificar.sh): compila y ejecuta todo.
+
+## Licencia y autoría
+
+Los textos están bajo [CC BY 4.0](LICENSE-CC-BY-4.0.txt). El código (Lean, Python y scripts) está bajo [Apache 2.0](LICENSE). Las citas de otros autores no quedan cubiertas por estas licencias.
+
+Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean comprueba las demostraciones; las premisas y la lectura de los autores quedan a juicio del lector.
+
+## Fuentes principales
+
+- Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nueva serie, 26: 121–127.
+- Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Acceso abierto](https://researchonline.lse.ac.uk/id/eprint/126246)
+- Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
+- Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Chisholm, R. M. y Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
+- Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
+- Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
+- Hobbes, T. (1651). *Leviathan*, cap. 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kolodny, N. y MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
+- Leibniz, G. W. (1710). *Theodicy*, parte I, § 8. Trad. de E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
+- Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg y R. Stern. Oxford University Press.
+- Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
+- Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
+- Plantinga y Mackie, según la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
+- Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
+- Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
+- Sidgwick, H. (1907). *The Methods of Ethics*, 7.ª ed., libro III, cap. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
+- Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
+- Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
+- Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
+- Urmson, J. O. (1958). «Saints and Heroes». En A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
+
+Cada tratado de [`versiones/`](versiones/README.md) cita el resto de sus fuentes, con las citas literales cotejadas.

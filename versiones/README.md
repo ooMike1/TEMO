@@ -1,0 +1,310 @@
+# Historial de versiones de la TEMO
+
+Resumen de cada entrega, de la más reciente a la más antigua. La [síntesis](../TEMO_Tratado.md) reúne el estado actual, y el [README](../README.md) explica cómo comprobarlo todo.
+
+El [tratado v0.30](TEMO_Tratado_v30.md) examina qué se obtiene al añadir a los dos axiomas de la v0.29 que «bueno es mejor». Leído como «lo bueno es mejor que lo que no es bueno», el axioma hace esa comparación tan objetiva como lo sea lo bueno y, si «mejor» no va en los dos sentidos, impide que algo que no es bueno supere a algo bueno. Pero no hace bueno lo mejor, porque un mal menor es mejor sin ser bueno, y por eso no se sigue que la verdad sea buena: los tres axiomas pueden cumplirse sin que nada lo sea. La haría buena el axioma inverso, la definición de Brogan, a costa de que lo bueno deje de ser siempre mejor que lo que no lo es. Con la definición de Chisholm y Sosa y una medida común, el axioma se sigue de lo que significa «bueno»; sin medida común, no. Tampoco da un bien supremo: entre infinitas opciones puede no haber ninguna que nada supere, y entre bienes sin medida común puede haber varias y ninguna mejor que todas, así que el mejor de los mundos posibles de Leibniz necesita algo más que el axioma. Ni da deberes. La [auditoría](TEMO_auditoria_v30.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v30.txt) conserva las ejecuciones en Lean y Python. La entrega añade 4 teoremas a los 460 anteriores.
+
+La v0.29 conserva el [tratado v0.29](TEMO_Tratado_v29.md), la [auditoría](TEMO_auditoria_v29.md) y el [registro](TEMO_resultados_v29.txt). El tratado examina qué se sigue de tomar como axiomas que la verdad existe de forma objetiva y que la verdad objetiva es mejor, y si Dios encaja mejor como explicación del bien y del mal objetivos. El primer axioma ya era un teorema; el segundo no se sigue de él, y con los dos hay un bien objetivo: conocer la verdad. Ese bien vale en sí, no en cada resultado: saber algo verdadero puede empeorar un caso concreto, aunque nunca empeora lo que cabe esperar para quien decide bien, como probó Good. No da derecho a imponer la verdad, porque sin una medida común entre el saber y la autonomía imponerla no es mejor que respetar a quien no quiere saber. Que haya un bien y un mal objetivos encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Con el mal que se observa, depende de lo que se atribuya a Dios, y ninguna hipótesis encaja mejor que otra con todo lo que podría pasar. Aquella entrega añadió 5 teoremas a los 455 anteriores.
+
+La v0.28 conserva el [tratado v0.28](TEMO_Tratado_v28.md), la [auditoría](TEMO_auditoria_v28.md) y el [registro](TEMO_resultados_v28.txt). El tratado examina qué conocimiento da deducir. La deducción es lógica por definición y da conocimiento si las premisas son verdaderas y se saben y si se deduce bien; «válido» se dice del razonamiento, no de la conclusión. Si saber es descartar todas las alternativas, quien sabe las premisas sabe lo que deduce, pero sabe muy poco; con el saber sensible de Nozick y Dretske, quien ve una cebra no sabe, aunque lo deduzca, que no es una mula disfrazada. Deducir no da información nueva sobre el mundo, pero sí saber nuevo sobre lo que se sigue, como mostró el último teorema de Fermat. Las primeras premisas no se deducen, como vio Aristóteles, y la regla de deducir no puede ser una premisa más, como mostró Carroll. Por eso no poder negar a Dios no prueba que exista: la reducción al absurdo propuesta en la revisión necesita que toda verdad pueda demostrarse, y esa premisa se contradice si tampoco puede afirmarse a Dios. Y del bien objetivo sólo sale una moral objetiva con un puente entre el bien y el deber que también sea objetivo; en la TEMO, ese puente son las normas N1 a N5. Aquella entrega añadió 8 teoremas a los 447 anteriores.
+
+La v0.27 conserva el [tratado v0.27](TEMO_Tratado_v27.md), la [auditoría](TEMO_auditoria_v27.md) y el [registro](TEMO_resultados_v27.txt). El tratado examina si puede afirmarse o negarse a Dios sin contradicción. Las dos cosas pueden afirmarse sin contradicción: ni la existencia de Dios ni su imposibilidad están demostradas. El mal no contradice a un Dios bueno si Dios no puede hacer que criaturas libres elijan siempre el bien, como sostuvo Plantinga frente a Mackie, y saberlo todo no exige reunir las verdades en un conjunto, frente a Grim. Pensar a Dios tampoco decide: un ser que no puede faltar existe si es posible y falta si es posible que falte, y las dos cosas pueden pensarse. En cambio, negar que haya alguna verdad, o que alguna sea objetiva, se refuta a sí mismo; lo demuestra la lógica, y la ciencia lo presupone. Pero de que haya verdad no se sigue una Verdad primera, como advirtió Tomás de Aquino, ni que haya algo objetivamente bueno: negar todo bien sólo se refuta si conocer la verdad se tiene por un bien. La TEMO no afirma ni niega a Dios; su objetividad sólo chocaría con un bien que dependiera de lo que Dios aprueba. Aquella entrega añadió 9 teoremas a los 438 anteriores.
+
+La v0.26 conserva el [tratado v0.26](TEMO_Tratado_v26.md), la [auditoría](TEMO_auditoria_v26.md) y el [registro](TEMO_resultados_v26.txt). El tratado examina si la intuición humana puede ser indicio de algo más grande que el individuo y de la objetividad de la conciencia y la moral. Es posible, pero la intuición sola no lo muestra. Es indicio de la propia conciencia, y una intuición que se impone contra el deseo muestra que no sale del deseo, aunque no de dónde sale. Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple: si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no lo es, por muchos que coincidan, como en el dilema de Sharon Street. Hay tres salidas: que el origen siga a la verdad, que la intuición responda a la verdad además de a su origen, o que coincidan fuentes independientes, y entonces el acuerdo de k personas eleva a k las frecuencias de una. Ninguna se comprueba sólo con intuiciones, porque medir esas frecuencias exige saber por otra vía dónde está la verdad. El relato de una intuición no vale para los demás más que la intuición para quien la tiene, como sostuvo William James. Aquella entrega añadió 7 teoremas a los 431 anteriores.
+
+La v0.25 conserva el [tratado v0.25](TEMO_Tratado_v25.md), la [auditoría](TEMO_auditoria_v25.md) y el [registro](TEMO_resultados_v25.txt). El tratado examina si aceptar que uno tiene deberes morales es un principio ético. No es una norma con contenido: aceptar que hay algún deber sólo descarta el nihilismo y no decide ningún caso, igual que el primer principio de Tomás de Aquino, hacer el bien y evitar el mal, que cumple cualquier ética con su propio reparto entre bien y mal. Tampoco es lo que hace que los deberes obliguen: lo que uno sólo acepta ante sí mismo puede soltarlo, como vieron Hobbes y Kant, y atan los deberes aceptados ante otro, que sólo el otro suelta, y los que no suelta nadie. Es un punto de partida, porque un deber justificado por aceptarlo se justifica a sí mismo, y esa forma justifica cualquier cosa. Y es una condición para deliberar: quien duda puede dejar fuera el nihilismo si cuenta como Ross, pero no si lo mete en un valor esperado, como objetó MacAskill. Aceptar las normas de la TEMO es deliberar con ellas como premisas; no las hace verdaderas ni objetivas. Aquella entrega añadió 10 teoremas a los 421 anteriores.
+
+La v0.24 conserva el [tratado v0.24](TEMO_Tratado_v24.md), la [auditoría](TEMO_auditoria_v24.md) y el [registro](TEMO_resultados_v24.txt). El tratado examina si un acto de confianza inicial puede justificar un deber moral. Por sí solo, no basta para que quien confía pueda exigir nada si no se ve lo que gana quien recibe: toda exigencia nacida sólo de haber confiado o no pide nada o puede dejar peor a quien recibe. Sí puede fundar un deber callado de cuidar de quien confió, porque el deber se mide con lo que sabe quien debe y la exigencia, con lo que ven los demás, como en la exigencia callada de Løgstrup. La aceptación lo vuelve exigible, y usar lo recibido sólo vale como aceptar si se sabía el precio. La suma y la regla de no desperdiciar no distinguen entre devolver y quedárselo. Entre quienes sólo cumplen lo exigible, sin una promesa previa nadie confía, como en los granjeros de Hume. Y quien con su acto lleva a otro a depender de él debe cumplir o avisar a tiempo, también cuando es quien confía. Aquella entrega añadió 9 teoremas a los 412 anteriores.
+
+La v0.23 conserva el [tratado v0.23](TEMO_Tratado_v23.md), la [auditoría](TEMO_auditoria_v23.md) y el [registro](TEMO_resultados_v23.txt). El tratado examina si lo mejor puede leerse en lo que se debe, de modo que el deber vaya primero. Si lo que se debe es coherente al quitar y al añadir opciones, de él sale un único «mejor», y ese «mejor» devuelve el mismo deber: los dos se definen el uno por el otro, y la lógica no dice cuál va primero. En la suma y en lo que se garantiza se lee la valoración de la que partían; en la regla de no desperdiciar, sólo un «mejor» a medias. Sin saber, se lee lo mejor según lo que se sabe, no lo mejor de hecho. Hay deberes sin ningún «mejor» detrás, como la cortesía de no tomar la última fruta, pero cambian al quitar o al juntar opciones, y si cada opción se describe junto con su menú, todo deber tiene un «mejor» que puede no decir nada nuevo. Aquella entrega añadió 13 teoremas a los 399 anteriores.
+
+La v0.22 conserva el [tratado v0.22](TEMO_Tratado_v22.md), la [auditoría](TEMO_auditoria_v22.md) y el [registro](TEMO_resultados_v22.txt). El tratado examina si lo objetivamente mejor obliga cuando se actúa conforme a una ética coherente con lo que se sabe. No sin una premisa más. Lo mejor de verdad puede no saberse: con diez mineros atrapados en uno de dos pozos, lo debido es un acto que se sabe que no es el mejor, y hace falta un criterio para actuar sin saber. No elegir lo que es peor para alguien y mejor para nadie siempre puede cumplirse y obliga a ayudar cuando no cuesta nada, pero no a sacar a un niño de un estanque si mojarse cuesta algo. Hacer lo que más suma obliga también a lanzarse sobre una granada para salvar a otros, y no deja nada por encima del deber. Una regla de clases obliga en el estanque y no en la granada, a costa de un escalón. Ante la decisión de ayudar, las tres son la misma regla con más o menos clases. Aquella entrega añadió 9 teoremas a los 390 anteriores.
+
+La v0.21 conserva el [tratado v0.21](TEMO_Tratado_v21.md), la [auditoría](TEMO_auditoria_v21.md) y el [registro](TEMO_resultados_v21.txt). El tratado examina si va contra la razón mantener una preferencia cuando una información nueva indica que otra opción es mejor. Sólo en un caso: cuando se sabe toda la verdad, la otra opción es mejor para el propio fin y ningún compromiso la excluye. Una opción mejor en algo no obliga a quien pesa otras cosas: a todos los fines sólo los obliga la que no es peor en nada. Un dato suelto sólo lleva a algo peor si queda en pie un error sobre la opción nueva o la vieja, y si el error descubierto es común a todas las creencias, mantener la preferencia es lo que se sigue de él. Si lo que se siente no separa los cambios reales de las tentaciones, ninguna regla basada en ello domina a mantener una resolución, y reconsiderarla con calma es mejor. Romper una promesa sólo lo aprueba la vía personal si se paga todo el daño a quien confió; la suma no ve si se paga. Aquella entrega añadió 7 teoremas a los 383 anteriores.
+
+La v0.20 conserva el [tratado v0.20](TEMO_Tratado_v20.md), la [auditoría](TEMO_auditoria_v20.md) y el [registro](TEMO_resultados_v20.txt). El tratado examina si transmitir lo que se sabe hace más probable el bien que el mal. El saber sirve al fin de quien lo tiene: acerca al bien a quien lo quiere y al daño a quien quiere dañar. Un saber que no sirve para dañar mejora las cosas en cuanto lo recibe alguien que quiere el bien. Uno de doble uso sólo lo aprueba la vía personal si no lo recibe nadie que quiera dañar, y si la voluntad no se ve, ninguna regla basada en lo que se ve lo consigue; la suma lo aprueba según la proporción entre buenos y malos usos. Para quien la oye, toda la verdad nunca es peor que una mentira ni que el silencio, porque mentir es decidir por él. Pero una verdad suelta, entre creencias falsas, puede empeorar una elección, y la verdad dicha a un agresor puede dañar a su víctima. Aquella entrega añadió 7 teoremas a los 376 anteriores.
+
+La v0.19 conserva el [tratado v0.19](TEMO_Tratado_v19.md), la [auditoría](TEMO_auditoria_v19.md) y el [registro](TEMO_resultados_v19.txt). El tratado examina si más conciencia hace mejor el universo. Por sí misma, no. Más vidas lo hacen mejor cuando la cooperación voluntaria mejora la vida de quienes ya existen sin empeorar la de nadie, y las vidas nuevas merecen vivirse. Para eso no hace falta sumar el bien de unos con el de otros, y la suma, si se admite, dice lo mismo; la media, en cambio, puede condenarlo. La vía tiene un límite: cuando más gente deja menos para cada uno, deja de aprobar que se crezca, y desde ahí sólo la suma pide más vidas, hasta la conclusión de Parfit, a la que lleva el resultado de la v0.10. La vía valora a quien coopera, no a quien siente, y añadir a alguien que no cambia la vida de nadie no es mejor ni peor: esa neutralidad no puede ser igualdad sin contradecirse. Aquella entrega añadió 9 teoremas a los 367 anteriores.
+
+La v0.18 conserva el [tratado v0.18](TEMO_Tratado_v18.md), la [auditoría](TEMO_auditoria_v18.md) y el [registro](TEMO_resultados_v18.txt). El tratado examina qué puede saberse con la experiencia que cualquiera puede repetir y cómo actuar con lo que no se sabe. Dar por cierto lo que nadie ha refutado acepta a la vez una afirmación y su contraria cuando la experiencia no decide, y superar una prueba tampoco lo impide. Una señal sólo es indicio si es más frecuente donde la afirmación es verdadera, y la de quien imita no lo es. La experiencia decide la propia conciencia si creer que se siente exige sentir, pero no la ajena: atribuirla exige un puente que ningún experimento comprueba. En siete casos, del adulto al programa que conversa, cada indicio tomado como frontera deja fuera a alguien que otro incluye. Tratar como alguien que puede sentir a quien la experiencia no descarta es la regla de precaución, la más estrecha de las reglas seguras. Aquella entrega añadió 7 teoremas a los 360 anteriores.
+
+La v0.17 conserva el [tratado v0.17](TEMO_Tratado_v17.md), la [auditoría](TEMO_auditoria_v17.md) y el [registro](TEMO_resultados_v17.txt). El tratado examina qué hace justo un intercambio cuando un pacto perjudica a terceros sin forzarlos, como un cártel. Con el consentimiento como único criterio, un cártel sin fuerza ni engaño es lícito. Para condenarlo hay que admitir que un pacto puede ser injusto aunque cada uno de sus actos, por separado, sea lícito. Los cuatro criterios que lo admiten tienen cada uno su coste. No dañar a terceros condena también la competencia. El precio justo condena al vendedor único y, medido por el precio que daría la competencia, impide inventar lo que cuesta inventar. El juego limpio depende de la regla, y con la de un gremio condena a quien baja el precio. Pactar fuera del margen del mercado condena igual al sindicato ante empresas que compiten. Aquella entrega añadió 5 teoremas a los 355 anteriores.
+
+La v0.16 conserva el [tratado v0.16](TEMO_Tratado_v16.md), la [auditoría](TEMO_auditoria_v16.md) y el [registro](TEMO_resultados_v16.txt). El tratado examina si una muerte puede quedar fuera de la suma de daños menores renunciando a la transitividad, de modo que la elección dependa del menú. Renunciar a ella no basta: los costes de la clase de la v0.14 no dependían de la transitividad. Una relevancia que dependa de la distancia entre los daños sí deja fuera de la suma a las muertes largas sin ir contra el juicio de quien sufre, pero entonces siempre hay un menú del que no puede elegirse nada sin que la elección dependa del menú. El tratado examina también la muerte como aumento de la probabilidad de que el universo deje de contener conciencia: ese aumento es la probabilidad de ser el último consciente, ínfima en un universo poblado, y con un valor sin límite obliga a seguir a cualquiera que pueda ser el último. Aquella entrega añadió 6 teoremas a los 349 anteriores.
+
+La v0.15 conserva el [tratado v0.15](TEMO_Tratado_v15.md), la [auditoría](TEMO_auditoria_v15.md) y el [registro](TEMO_resultados_v15.txt). El tratado examina si vale algo que el universo contenga conciencia. Por sí mismo, no: que haya conciencia sólo vale a través de quienes la tienen. Darle un valor propio sin límite hace que lo que se debe a alguien dependa de seres a los que ninguna opción afecta, y puede ir contra el juicio del último ser consciente. También examina la tesis de que el valor de la conciencia tiende a infinito: si sólo tiende a infinito, no impide sumar; si es infinito, ningún dolor puede ser más grave que la muerte más corta. Aquella entrega añadió 10 teoremas a los 339 anteriores.
+
+La v0.14 conserva el [tratado v0.14](TEMO_Tratado_v14.md), la [auditoría](TEMO_auditoria_v14.md) y el [registro](TEMO_resultados_v14.txt). El tratado examina si una muerte pesa por el futuro que quita. Si pesa así, entre dos muertes que quitan casi lo mismo sólo hay un pequeño paso, y con transitividad una clase que impide sumar contiene todas las muertes o ninguna. Si las contiene, contiene también los daños pasajeros más graves que la muerte más corta, y bastantes de ellos superan a cualquier muerte. La clase y la compensación de las versiones anteriores sólo se conservan si la pretensión de seguir vivo se mide por la voluntad de vivir y no por el futuro que se pierde. Aquella entrega añadió 8 teoremas a los 331 anteriores.
+
+La v0.13 conserva el [tratado v0.13](TEMO_Tratado_v13.md), la [auditoría](TEMO_auditoria_v13.md) y el [registro](TEMO_resultados_v13.txt). El tratado examina quién paga la compensación que, según la v0.12, justifica que una clase impida sumar daños. Sólo sirve que pague quien consiente de verdad: si no, la premisa de clase se desplaza a los pagadores, y lo que todos aceptarían antes del daño choca con la clase salvo que alguien rechace siempre el riesgo de morir. Aquella entrega añadió 4 teoremas a los 327 anteriores.
+
+La v0.12 conserva el [tratado v0.12](TEMO_Tratado_v12.md), la [auditoría](TEMO_auditoria_v12.md) y el [registro](TEMO_resultados_v12.txt). El tratado examina si la reparación justifica que una diferencia de clase impida sumar daños. Entendida como compensación, la justifica sin comparar a unas personas con otras, pero necesita que un daño más grave nunca sea más fácil de compensar y sólo llega hasta donde llegan los medios. Aquella entrega añadió 7 teoremas a los 320 anteriores.
+
+La v0.11 conserva el [tratado v0.11](TEMO_Tratado_v11.md), la [auditoría](TEMO_auditoria_v11.md) y el [registro](TEMO_resultados_v11.txt). El tratado examina si el escalón entre daños de distinta gravedad puede justificarse como una diferencia de clase. Muestra que hace falta una condición, que ningún daño de la clase baja sea más grave que uno de la alta, y una premisa, que la clase impida sumar. Con ellas, el escalón queda fijado y todo el peso recae en un solo par de daños. Aquella entrega añadió 8 teoremas a los 312 anteriores.
+
+La v0.10 conserva el [tratado v0.10](TEMO_Tratado_v10.md), la [auditoría](TEMO_auditoria_v10.md) y el [registro](TEMO_resultados_v10.txt). El tratado estudia cómo comparar daños de distinta gravedad sin sumar daños de personas distintas, y muestra tres salidas con su coste: dejar que bastantes daños leves superen a uno grave, admitir un escalón o renunciar a la transitividad. Aquella entrega añadió 11 teoremas a los 301 anteriores.
+
+La v0.9 conserva el [tratado v0.9](TEMO_Tratado_v09.md), la [auditoría](TEMO_auditoria_v09.md) y el [registro](TEMO_resultados_v09.txt). El tratado examina cuatro argumentos que intentan pasar de la razón de cada cual ante su propio sufrimiento a razones ante el sufrimiento de los demás: la identidad personal, el fundamento de la razón, la interpelación y la exigencia. Muestra que cada uno añade una premisa y fija hasta dónde llega. Además reúne en una [lista única](TEMO_Tratado_v09.md#7-registro-de-supuestos) los supuestos de la TEMO, con su clase, su origen y lo que ocurre al retirarlos o variarlos. Aquella entrega añadió 9 teoremas a los 292 anteriores.
+
+La v0.8 conserva el [tratado v0.8](TEMO_Tratado_v08.md), la [auditoría](TEMO_auditoria_v08.md) y el [registro](TEMO_resultados_v08.txt). El tratado muestra que la prudencia y el altruismo exigen pasos formales del mismo tipo. También fija cuándo cuenta el número de personas rescatadas y propone un consentimiento presunto para socorrer a quien no puede responder. Además unifica los resultados de alcance exacto, precisa cuándo el silencio vale como aceptación y cuándo prever un conflicto obliga a actuar a tiempo, también si sólo es posible que esperar empeore las cosas. Por último, comprueba qué cambia al contemplar el eco de un acto en el imaginario colectivo. Aquella entrega añadió 53 teoremas a los 239 anteriores: 97 hasta la v0.6 y 142 de la v0.7.
+
+La v0.7 conserva el [tratado sobre voluntades, invariancia, experiencia y aprendizaje](TEMO_Tratado_v07.md), la [auditoría](TEMO_auditoria_v07.md) y el [registro](TEMO_resultados_v07.txt).
+
+La v0.6 conserva el [tratado sobre integridad, justicia y derecho natural](TEMO_Tratado_v06.md), la [auditoría](TEMO_auditoria_v06.md) y el [registro histórico](TEMO_resultados_v06.txt).
+
+## Dependencias entre versiones
+
+La v0.7 usa las permutaciones de identidades, el orden parcial puntual y el cardinal de conjuntos finitos de Mathlib. La v0.8 usa además el intercambio de dos personas. Las versiones v0.4 a v0.6 sólo importan bibliotecas distribuidas con Lean y módulos propios. La v0.9 y la v0.10 sólo importan sus propios módulos; la v0.11 importa además el módulo `Gravedad` de la v0.10, la v0.12 y la v0.13, los módulos `Clase` y `Ejemplo` de la v0.11, la v0.14, el módulo `Gravedad` de la v0.10, el `Clase` de la v0.11 y el `Reparacion` de la v0.12, la v0.15, el módulo `Ejemplo` de la v0.14, y la v0.16, el módulo `Muerte` de la v0.14 y el `Ejemplo` de la v0.15. La v0.17 no importa nada, la v0.18 importa el módulo `Silencio` de la v0.8, la v0.19, el módulo `Gravedad` de la v0.10, la v0.20, el módulo `Poblacion` de la v0.19, la v0.21, los módulos `Saber` y `Difusion` de la v0.20 y el `Poblacion` de la v0.19, la v0.22 sólo importa sus propios módulos, la v0.23, los módulos `Suma` y `Mineros` de la v0.22 y el `Menu` de la v0.16, la v0.24, el módulo `Compromiso` de la v0.21 y los módulos `Suma` y `Mineros` de la v0.22, la v0.25, el módulo `Revelado` de la v0.23, la v0.26 sólo importa sus propios módulos, la v0.27 no importa ninguno, la v0.28 sólo importa sus propios módulos, y la v0.29 y la v0.30 importan además el módulo `Gravedad` de la v0.10. Cada consulta `lake env lean lean/TEMO_vX.lean` imprime las dependencias transitivas de los teoremas de esa versión, incluso cuando Lake reutiliza compilaciones anteriores. [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) · [Mathlib fijada](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b).
+
+Python sólo necesita la biblioteca estándar. La v0.6 busca modelos entre tablas de juicios, señales, perfiles afectivos y pagos, y comprueba qué sucede al retirar premisas. Un resultado universal sobre tipos arbitrarios o tiempos ilimitados necesita un argumento aparte.
+
+## Registros
+
+Cada registro `TEMO_resultados_vX.txt` conserva las órdenes tal como se ejecutaron, con las rutas de entonces, cuando todos los archivos estaban en la carpeta principal. En ellos, la carpeta personal se abrevia como `~`. La verificación hecha después de ordenar los archivos en carpetas está en el [registro de publicación](TEMO_resultados_publicacion.txt).
+
+## Fuentes formales de v0.30
+
+| Archivo | Pregunta |
+|---|---|
+| [Bueno](../lean/TEMO_v30/Bueno.lean) | ¿Qué da «bueno es mejor» junto a los axiomas de la v0.29? |
+| [Ausencia](../lean/TEMO_v30/Ausencia.lean) | ¿Hace buena la verdad la definición de Brogan? |
+| [Indiferente](../lean/TEMO_v30/Indiferente.lean) | ¿Se sigue «bueno es mejor» de la definición de Chisholm y Sosa? |
+| [Supremo](../lean/TEMO_v30/Supremo.lean) | ¿Da el axioma un bien supremo? |
+| [Raíz de v0.30](../lean/TEMO_v30.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.29
+
+| Archivo | Pregunta |
+|---|---|
+| [Axiomas](../lean/TEMO_v29/Axiomas.lean) | ¿Qué se sigue de que la verdad exista de forma objetiva y sea mejor? |
+| [Promedio](../lean/TEMO_v29/Promedio.lean) | ¿Empeora saber lo que cabe esperar? ¿Puede una hipótesis encajar mejor con todo? |
+| [Imponer](../lean/TEMO_v29/Imponer.lean) | ¿Da derecho a imponer la verdad que conocerla sea mejor? |
+| [Explicar](../lean/TEMO_v29/Explicar.lean) | ¿Encaja Dios mejor con el bien y el mal objetivos? |
+| [Raíz de v0.29](../lean/TEMO_v29.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.28
+
+| Archivo | Pregunta |
+|---|---|
+| [Validez](../lean/TEMO_v28/Validez.lean) | ¿Hace verdadera su conclusión un razonamiento válido? |
+| [Cierre](../lean/TEMO_v28/Cierre.lean) | ¿Sabe la conclusión quien sabe las premisas y deduce bien? |
+| [Nuevo](../lean/TEMO_v28/Nuevo.lean) | ¿Da conocimiento nuevo deducir? |
+| [Premisas](../lean/TEMO_v28/Premisas.lean) | ¿De dónde salen las primeras premisas y la regla de deducir? |
+| [Ignorancia](../lean/TEMO_v28/Ignorancia.lean) | ¿Demuestra algo no poder negarlo? |
+| [Moral](../lean/TEMO_v28/Moral.lean) | ¿Se desprende una moral objetiva de un bien objetivo? |
+| [Raíz de v0.28](../lean/TEMO_v28.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.27
+
+| Archivo | Pregunta |
+|---|---|
+| [Mal](../lean/TEMO_v27/Mal.lean) | ¿Contradice el mal a un Dios todopoderoso y bueno? |
+| [Omnisciencia](../lean/TEMO_v27/Omnisciencia.lean) | ¿Impide el teorema de Cantor saberlo todo? |
+| [Pensar](../lean/TEMO_v27/Pensar.lean) | ¿Basta pensar a Dios para que exista? |
+| [Bien](../lean/TEMO_v27/Bien.lean) | ¿Exige la verdad, o el bien, un ser que sea su medida? ¿Depende el bien de lo que Dios aprueba? |
+| [Negar](../lean/TEMO_v27/Negar.lean) | ¿Qué negaciones se refutan a sí mismas? |
+| [Raíz de v0.27](../lean/TEMO_v27.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.26
+
+| Archivo | Pregunta |
+|---|---|
+| [Origen](../lean/TEMO_v26/Origen.lean) | ¿Es indicio de la verdad una intuición que sale de un origen que no la sigue? |
+| [Acuerdo](../lean/TEMO_v26/Acuerdo.lean) | ¿Cuánto añade que muchas personas coincidan? |
+| [Imponerse](../lean/TEMO_v26/Imponerse.lean) | ¿Qué muestra una intuición que va contra el deseo? |
+| [Relato](../lean/TEMO_v26/Relato.lean) | ¿Cuánto vale para los demás el relato de una experiencia? |
+| [Raíz de v0.26](../lean/TEMO_v26.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.25
+
+| Archivo | Pregunta |
+|---|---|
+| [Neutral](../lean/TEMO_v25/Neutral.lean) | ¿Decide algún caso aceptar que hay deberes? |
+| [Principio](../lean/TEMO_v25/Principio.lean) | ¿Qué contenido tiene el primer principio, hacer el bien y evitar el mal? |
+| [Atarse](../lean/TEMO_v25/Atarse.lean) | ¿Ata un deber que uno mismo puede soltar? ¿Y uno que suelta otro o nadie? |
+| [Primero](../lean/TEMO_v25/Primero.lean) | ¿Puede el primer deber justificarse con otro? |
+| [Nihilismo](../lean/TEMO_v25/Nihilismo.lean) | ¿Puede dejarse fuera el nihilismo al deliberar sin saber? |
+| [Raíz de v0.25](../lean/TEMO_v25.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.24
+
+| Archivo | Pregunta |
+|---|---|
+| [Reglas](../lean/TEMO_v24/Reglas.lean) | ¿Distinguen la suma, no desperdiciar y la vía personal entre devolver y quedárselo? |
+| [Exigir](../lean/TEMO_v24/Exigir.lean) | ¿Qué puede exigirse a quien recibe? ¿Qué cambia al aceptar o al usar lo recibido? |
+| [Dependencia](../lean/TEMO_v24/Dependencia.lean) | ¿Hace falta un deber previo para confiar? ¿Quién debe cumplir o avisar? ¿Y en la urgencia? |
+| [Raíz de v0.24](../lean/TEMO_v24.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.23
+
+| Archivo | Pregunta |
+|---|---|
+| [Revelado](../lean/TEMO_v23/Revelado.lean) | ¿Cuándo hay un «mejor» detrás de un deber? ¿Es único? ¿Devuelve el mismo deber? |
+| [Reglas](../lean/TEMO_v23/Reglas.lean) | ¿Qué «mejor» se lee en la suma, en lo que se garantiza y en no desperdiciar? ¿Y sin saber? |
+| [SinMejor](../lean/TEMO_v23/SinMejor.lean) | ¿Hay deberes sin ningún «mejor» detrás? ¿Qué cuestan? |
+| [Raíz de v0.23](../lean/TEMO_v23.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.22
+
+| Archivo | Pregunta |
+|---|---|
+| [Mineros](../lean/TEMO_v22/Mineros.lean) | ¿Puede ser debido un acto que se sabe que no es el mejor? ¿Decide sin saber la regla de no desperdiciar? |
+| [Desperdicio](../lean/TEMO_v22/Desperdicio.lean) | ¿Puede cumplirse siempre la regla de no elegir lo que es peor para alguien y mejor para nadie? |
+| [Suma](../lean/TEMO_v22/Suma.lean) | ¿Cuándo obligan a ayudar esa regla y la suma? ¿Deja la suma algo por encima del deber? |
+| [Estanque](../lean/TEMO_v22/Estanque.lean) | ¿Qué regla obliga en el estanque y no en la granada? ¿Qué tienen en común las tres reglas? |
+| [Raíz de v0.22](../lean/TEMO_v22.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.21
+
+| Archivo | Pregunta |
+|---|---|
+| [Juicio](../lean/TEMO_v21/Juicio.lean) | ¿Qué pierde quien mantiene su preferencia sabiendo toda la verdad? ¿Cuándo obliga a todos los fines saber que otra opción es mejor? |
+| [Revision](../lean/TEMO_v21/Revision.lean) | ¿Qué error exige pasar a una opción peor? ¿Qué se sigue de descubrir un error común? |
+| [Resolucion](../lean/TEMO_v21/Resolucion.lean) | ¿Puede una regla basada en lo que se siente distinguir la tentación de un cambio real? |
+| [Compromiso](../lean/TEMO_v21/Compromiso.lean) | ¿Cuándo aprueban la vía personal y la suma romper una promesa por una opción mejor? |
+| [Raíz de v0.21](../lean/TEMO_v21.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.20
+
+| Archivo | Pregunta |
+|---|---|
+| [Saber](../lean/TEMO_v20/Saber.lean) | ¿Acerca saber más al bien? ¿Puede empeorar una verdad suelta? |
+| [Mentira](../lean/TEMO_v20/Mentira.lean) | ¿Decide la mentira por el otro? ¿Qué hacen la verdad, la mentira y el silencio ante un agresor? |
+| [Difusion](../lean/TEMO_v20/Difusion.lean) | ¿Cuándo aprueban la vía personal y la suma transmitir un saber? ¿Y si la voluntad no se ve? |
+| [Raíz de v0.20](../lean/TEMO_v20.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.19
+
+| Archivo | Pregunta |
+|---|---|
+| [Poblacion](../lean/TEMO_v19/Poblacion.lean) | ¿Basta la cooperación sin sumar? ¿Qué no ve? |
+| [Limite](../lean/TEMO_v19/Limite.lean) | ¿Hasta dónde aprueba crecer cada criterio? ¿Lleva la suma a la conclusión de Parfit? |
+| [Neutralidad](../lean/TEMO_v19/Neutralidad.lean) | ¿Puede ser igualdad la neutralidad de añadir a alguien? |
+| [Raíz de v0.19](../lean/TEMO_v19.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.18
+
+| Archivo | Pregunta |
+|---|---|
+| [Saber](../lean/TEMO_v18/Saber.lean) | ¿Qué acepta dar por cierto lo no refutado? ¿Basta superar una prueba? ¿Cuándo es una señal un indicio? |
+| [Mentes](../lean/TEMO_v18/Mentes.lean) | ¿Decide la experiencia la propia conciencia y la ajena? |
+| [Precaucion](../lean/TEMO_v18/Precaucion.lean) | ¿Qué regla protege a quien quizá siente? ¿Qué dicen cinco puentes en siete casos? |
+| [Raíz de v0.18](../lean/TEMO_v18.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.17
+
+| Archivo | Pregunta |
+|---|---|
+| [Mercado](../lean/TEMO_v17/Mercado.lean) | ¿Qué precio vende más? ¿Se distingue un cártel de un vendedor único por sus efectos? ¿Qué precios permiten inventar? |
+| [Pacto](../lean/TEMO_v17/Pacto.lean) | ¿Qué prohíbe el juego limpio? ¿Qué condenan cinco lecturas de la cláusula de la N4 sobre terceros en nueve casos? |
+| [Raíz de v0.17](../lean/TEMO_v17.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.16
+
+| Archivo | Pregunta |
+|---|---|
+| [Menu](../lean/TEMO_v16/Menu.lean) | ¿Cambia algo la clase sin transitividad? ¿Qué cuesta que una muerte larga pase delante de cualquier número de daños menores? |
+| [Ejemplo](../lean/TEMO_v16/Ejemplo.lean) | ¿Puede una muerte larga quedar fuera de la suma respetando el juicio de quien sufre? |
+| [Probabilidad](../lean/TEMO_v16/Probabilidad.lean) | ¿Qué cuesta valorar la muerte por lo que aumenta el riesgo de que no quede conciencia? |
+| [Raíz de v0.16](../lean/TEMO_v16.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.15
+
+| Archivo | Pregunta |
+|---|---|
+| [Conciencia](../lean/TEMO_v15/Conciencia.lean) | ¿Qué cuesta dar valor propio a que haya conciencia? ¿Se sigue de la conciencia presente que haya existido siempre? |
+| [Ejemplo](../lean/TEMO_v15/Ejemplo.lean) | ¿Impide sumar un valor de la muerte que tiende a infinito? ¿Y uno infinito? |
+| [Raíz de v0.15](../lean/TEMO_v15.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.14
+
+| Archivo | Pregunta |
+|---|---|
+| [Muerte](../lean/TEMO_v14/Muerte.lean) | ¿Puede la muerte formar una clase aparte si pesa por el futuro que quita? |
+| [Ejemplo](../lean/TEMO_v14/Ejemplo.lean) | ¿Qué cambia si toda muerte pesa más que cualquier daño pasajero? |
+| [Raíz de v0.14](../lean/TEMO_v14.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.13
+
+| Archivo | Pregunta |
+|---|---|
+| [Riesgo](../lean/TEMO_v13/Riesgo.lean) | ¿Cuándo es compatible con la clase el juicio unánime antes del daño? |
+| [Ejemplo](../lean/TEMO_v13/Ejemplo.lean) | ¿Qué cambia si se sabe quién morirá? |
+| [Raíz de v0.13](../lean/TEMO_v13.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.12
+
+| Archivo | Pregunta |
+|---|---|
+| [Reparación](../lean/TEMO_v12/Reparacion.lean) | ¿Qué exige la compensación y hasta dónde impide sumar? |
+| [Ejemplo](../lean/TEMO_v12/Ejemplo.lean) | ¿Cuánto alcanza con medios limitados y qué pasa si la autonomía no se compensa? |
+| [Raíz de v0.12](../lean/TEMO_v12.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.11
+
+| Archivo | Pregunta |
+|---|---|
+| [Clase](../lean/TEMO_v11/Clase.lean) | ¿Qué exige que una clase impida sumar daños y qué clase alta es la mayor coherente? |
+| [Ejemplo](../lean/TEMO_v11/Ejemplo.lean) | ¿Basta clasificar por el bien afectado y qué juicios da la clase sin ciclos? |
+| [Raíz de v0.11](../lean/TEMO_v11.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.10
+
+| Archivo | Pregunta |
+|---|---|
+| [Gravedad](../lean/TEMO_v10/Gravedad.lean) | ¿Qué se sigue sin intercambios entre gravedades, adónde llevan los pequeños pasos y dónde puede estar un escalón? |
+| [Regímenes](../lean/TEMO_v10/Regimenes.lean) | ¿Hace falta cada premisa del trilema? |
+| [Menú](../lean/TEMO_v10/Menu.lean) | ¿Qué ocurre al elegir cuando la comparación forma un ciclo? |
+| [Raíz de v0.10](../lean/TEMO_v10.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.9
+
+| Archivo | Pregunta |
+|---|---|
+| [Identidad](../lean/TEMO_v09/Identidad.lean) | ¿Lleva a los demás que sólo importe la conexión psicológica (Parfit)? |
+| [Publicidad](../lean/TEMO_v09/Publicidad.lean) | ¿Hasta dónde llegan la publicidad normativa, el fundamento de la razón y la interpelación (Nagel, Korsgaard)? |
+| [Exigencia](../lean/TEMO_v09/Exigencia.lean) | ¿A qué compromete exigir algo a otro (Darwall)? |
+| [Rutas](../lean/TEMO_v09/Rutas.lean) | ¿Pueden cumplirse a la vez varias rutas sin alcanzar a un animal que sufre? |
+| [Raíz de v0.9](../lean/TEMO_v09.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.8
+
+| Archivo | Pregunta |
+|---|---|
+| [Método](../lean/TEMO_v08/Metodo.lean) | ¿Qué forma comparten los resultados de alcance exacto y dónde dejan de aplicarse? |
+| [Instancias](../lean/TEMO_v08/Instancias.lean) | ¿Se reobtienen doce teoremas de v0.7 con esa forma común? |
+| [Paridad](../lean/TEMO_v08/Paridad.lean) | ¿Tiene la prudencia alguna ventaja formal sobre el altruismo? |
+| [Número](../lean/TEMO_v08/Numero.lean) | ¿Qué premisas hacen que cuente el número de personas rescatadas? |
+| [Urgencia](../lean/TEMO_v08/Urgencia.lean) | ¿Cuándo puede socorrerse a quien no puede consentir? |
+| [Silencio](../lean/TEMO_v08/Silencio.lean) | ¿Cuándo vale callar como aceptar? |
+| [Previsión](../lean/TEMO_v08/Prevision.lean) | ¿Cuándo obliga prever un conflicto a actuar a tiempo? |
+| [Mal menor](../lean/TEMO_v08/MalMenor.lean) | ¿Basta la posibilidad de empeorar y qué riesgo de error queda? |
+| [Imaginario](../lean/TEMO_v08/Imaginario.lean) | ¿Cambia algo contemplar lo que un acto enseña a los demás? |
+| [Raíz de v0.8](../lean/TEMO_v08.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.7
+
+| Archivo | Pregunta |
+|---|---|
+| [Fundamentos](../lean/TEMO_v07/Fundamentos.lean) | ¿Qué permite inferir un hecho descriptivo? |
+| [Simetría](../lean/TEMO_v07/Simetria.lean) | ¿Qué razones alcanzan a otras personas bajo permutación de identidades? |
+| [Aprendizaje](../lean/TEMO_v07/Aprendizaje.lean) | ¿Cuándo una señal basta para juzgar y cuándo converge la revisión? |
+| [Juegos](../lean/TEMO_v07/Juegos.lean) | ¿Quién gana y quién soporta las cargas de un equilibrio por etapas? |
+| [Ideales](../lean/TEMO_v07/Ideales.lean) | ¿Cuándo existe o se alcanza un perfil superior en todos los criterios? |
+| [Auxilio](../lean/TEMO_v07/Auxilio.lean) | ¿Cuándo debe el testigo prestar o procurar ayuda y cómo se resuelven dos rescates incompatibles? |
+| [Derecho](../lean/TEMO_v07/Derecho.lean) | ¿Qué se sigue del derecho a la vida, de una promesa y de un título de autoridad? |
+| [No agresión](../lean/TEMO_v07/NoAgresion.lean) | ¿Cuándo puede acreditarse una mejora y qué poder de decisión excluye la imposición unilateral? [Análisis de P1–P14 y C1–C7](TEMO_Tratado_v07.md#el-principio-de-no-agresión-y-la-autonomía-racional-finita) |
+| [Raíz de v0.7](../lean/TEMO_v07.lean) | Importaciones y consultas de axiomas |
+
+## Fuentes formales de v0.6
+
+| Archivo | Contenido |
+|---|---|
+| [Razon](../lean/TEMO_v06/Razon.lean) | Coherencia, preferencias, renuncia voluntaria al bienestar propio y fundamento de una pretensión |
+| [Anticipacion](../lean/TEMO_v06/Anticipacion.lean) | Miedo presente, autoría y anticipación empática de las consecuencias de omitir el socorro |
+| [Prudencia](../lean/TEMO_v06/Prudencia.lean) | Dominancia bajo incertidumbre, política por señal, coste y corrección |
+| [Juegos](../lean/TEMO_v06/Juegos.lean) | Desviaciones, juegos condicionados, dinámica y daños por persona y periodo |
+| [Justicia](../lean/TEMO_v06/Justicia.lean) | Frontera admisible, consentimiento, deberes dirigidos, no agresión, auxilio restaurador, solidaridad y límites de la potestad sancionadora |
+| [Acuerdos](../lean/TEMO_v06/Acuerdos.lean) | Consentimiento bilateral, incentivos antes y después de contratar, deuda, salida con preaviso y juicio anticipado |
+| [Autoridad moral](../lean/TEMO_v06/AutoridadMoral.lean) | Integridad acreditada, confianza revisable y límites de la potestad |
+| [Raíz de la biblioteca](../lean/TEMO_v06.lean) | Importaciones y consultas de axiomas |

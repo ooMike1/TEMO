@@ -1,0 +1,42 @@
+# Auditoría filosófica y formal · TEMO v0.29
+
+El 11 de diciembre de 2026 se ejecutaron en el proyecto Lean 4.19.0, Lake 5.0.0 y elan 4.5.0. Mathlib sigue fijada al commit `c44e0c8ee63ca166450922a373c7409c5d26b00b`. Las fuentes de v0.4 a v0.28 se conservan. Se compilaron con Lake las veinticuatro raíces y cada fuente nueva por separado. Los veintiséis programas Python terminaron correctamente. [Registro de la verificación](TEMO_resultados_v29.txt)
+
+## Inventario lógico
+
+Se cotejó el nombre de cada teorema nuevo con la salida efectiva de `#print axioms`. Hay 5 teoremas nuevos, con lo que el total asciende a 460. Cuatro no dependen de ningún axioma: `axiomas_de_la_verdad`, `saber_no_empeora_en_promedio`, `ninguna_explica_todo_mejor` y `el_bien_y_el_mal_como_indicios`. `imponer_la_verdad` depende de `propext`, `Classical.choice` y `Quot.sound`. Los hereda de `sin_intercambios_solo_dominancia`, de la v0.10, que usa esos mismos axiomas lógicos estándar. Ninguno es una premisa filosófica.
+
+La segunda parte de `ninguna_explica_todo_mejor` encuentra el resultado que favorece a la otra hipótesis por reducción al absurdo. No usa la lógica clásica: la lista de resultados es finita y la comparación entre números naturales es decidible. Los lemas auxiliares de `Promedio` son privados, y evitan `omega` y los lemas de Lean que dependen de `propext`, como `Nat.add_mul`.
+
+`Explicar` importa `Promedio`, que define la suma, lo que se espera y el indicio. `Imponer` importa el módulo `Gravedad` de la v0.10. Los demás no importan nada. El tratado cita resultados de la v0.10, la v0.18, la v0.20, la v0.27 y la v0.28.
+
+Una hipótesis filosófica pasada como argumento de un teorema no aparece en la lista de axiomas. Por eso, antes de citar un resultado, hay que leer junto a su enunciado las condiciones de la tabla siguiente.
+
+| Resultado y clase | Premisas o elecciones de representación | Qué muestra retirar o variar una condición |
+|---|---|---|
+| `axiomas_de_la_verdad`, teorema en (1) y modelos en (2) y (3) | Verdad para cada perspectiva; objetividad como verdad para todos; «mejor» como relación entre estados para cada perspectiva; conocer e ignorar como estados | Sin el segundo axioma, hay verdad para todos y ningún bien; si vale para alguien y no para todos, puede no haber bien objetivo. Python: de 65.536 modelos, en 6.400 valen los dos axiomas y en todos hay un bien objetivo; en 5.103 hay verdad para todos sin bien objetivo, y en 3.564 de ellos conocerla es mejor para alguien. |
+| `saber_no_empeora_en_promedio`, teorema en (1) y modelo en (2) | Pesos como frecuencias verdaderas; valores naturales; lo que puede saberse como celdas; elegir en cada celda lo que más se espera; saber gratis | Sin elegir bien en cada celda, el teorema no se aplica. Aun con todo, saber puede empeorar el resultado en un mundo concreto. Python: en 98.415 problemas, saber nunca baja lo que se espera y saber más nunca espera menos; en 978, saber empeora el resultado en algún mundo posible. |
+| `imponer_la_verdad`, teorema en (1) y (2) y modelos en (3) | Dos bienes, autonomía y saber, con niveles positivos; las premisas de la v0.10 leídas para bienes; callar, imponer y ofrecer como pares de niveles | Con un orden que pone el saber antes, imponer es mejor que callar; con la autonomía antes, peor. Python: lo que se sigue es la dominancia, 27 pares en 9 situaciones; con 16 regímenes de pesos, imponer es mejor en 6, peor en 6 e igual en 4. |
+| `ninguna_explica_todo_mejor`, teorema | Hipótesis como frecuencias sobre una lista finita de resultados; el indicio de la v0.18 como comparación de proporciones | Es aritmética general. Python: en 4.096 pares de hipótesis sobre tres resultados no hay excepción, y en los 3.864 en que algún resultado favorece a una, otro favorece a la otra. |
+| `el_bien_y_el_mal_como_indicios`, teorema en (1) y modelos en (2) y (3) | Dios y el realismo sin Dios hacen esperar siempre valores, y la teoría sin valores nunca; tres mundos posibles; pesos ilustrativos para la indiferencia, un Dios bueno y un Dios con razones | Si una hipótesis hiciera esperar menos valores, el bien objetivo la desfavorecería. Con otros pesos, el veredicto sobre el mundo mezclado cambia. Python: en 216 repartos, los valores favorecen a Dios frente a la teoría sin valores exactamente cuando hay casos de los dos, y nunca frente al realismo; de 63 repartos de Dios, el mundo mezclado lo favorece en 10 y lo desfavorece en 44. |
+
+## Circularidad, redundancia y alcance
+
+1. **Definiciones.** Varias partes son casi inmediatas una vez fijada la representación. Así ocurre con la primera parte de `axiomas_de_la_verdad` y con la primera de `saber_no_empeora_en_promedio`: quien sabe puede elegir en cada celda lo mismo que sin saber, y por eso no espera menos. Lo sustantivo está en los contramodelos: el segundo axioma no sale del primero, la objetividad del bien sale de que el axioma valga para todos y saber puede empeorar un caso concreto sin creencias falsas. También en dos resultados generales: lo único que se sigue sin una medida común y que ninguna hipótesis encaja mejor con todo. El tratado lo dice.
+2. **Representación.** Los modelos son finitos, salvo los generales. Las frecuencias y los valores son números naturales, y lo que se espera es una suma. La decisión informada sólo depende de la celda. La situación de una persona se reduce a dos niveles, autonomía y saber; la oferta que se rechaza se iguala a callar, y no se representa que la oferta misma revele algo. Los tres mundos posibles resumen el bien y el mal del mundo en tres clases, y los pesos de cada hipótesis sólo ilustran.
+3. **Premisas.** La versión no cambia las normas N1 a N5. El segundo axioma de la revisión entra como hipótesis de un teorema. Conocer la verdad entra en la TEMO como un bien hipotético, sin medida común con los demás. Las premisas de la v0.10 se reutilizan para bienes; el tratado lo advierte.
+4. **Lecturas de los autores.** El teorema de Good se describe según Kadane, Schervish y Seidenfeld, que lo atribuyen a Good 1967 y a Raiffa y Schlaifer, y señalan sus excepciones. La hipótesis de la indiferencia y el argumento de Draper se toman de la entrada «The Problem of Evil» de la *Stanford Encyclopedia of Philosophy*, y el teísmo escéptico, de la entrada «The Evidential Problem of Evil» de la *Internet Encyclopedia of Philosophy*. El esquema del argumento moral, el apoyo de Mackie y Nietzsche y el realismo de Wielenberg se toman de la entrada «Moral Arguments for the Existence of God» de la primera. En el pasaje de Hume habla Filón.
+5. **Versiones anteriores.** La v0.29 responde, con condiciones, a la pregunta que la v0.27 dejó abierta: si el mal hace a Dios improbable. Es coherente con la v0.20 y añade que saber puede empeorar un caso concreto aun sin creencias falsas. Reutiliza la dominancia de la v0.10 y el indicio de la v0.18, y aplica a la verdad el puente de la v0.28 entre el bien y el deber.
+6. **Registro.** La sección 10 del tratado añade 6 supuestos a los de la v0.9 a la v0.28, y todos enlazan un resultado formal. Se comprobó que cada teorema enlazado existe en el archivo indicado y que existen las anclas de los tratados anteriores.
+7. **Enumeraciones.** Python recorrió 65.536 modelos de los axiomas, 98.415 problemas de decisión, 9 situaciones con 16 regímenes de pesos, 4.096 pares de hipótesis, 216 repartos de valores y 63 repartos de los mundos de Dios. Son comprobaciones finitas y no sustituyen a las pruebas.
+8. **Citas.** Se cotejaron las citas literales así:
+    - la de Hume, con los *Dialogues Concerning Natural Religion* en Project Gutenberg, libro 4583;
+    - las de Agustín, con la traducción de J. F. Shaw del *Enchiridion* en New Advent;
+    - la de Clifford, con «The Ethics of Belief» en Wikisource;
+    - las de James, con *The Will to Believe, and Other Essays in Popular Philosophy* en Project Gutenberg, libro 26659; la raya de «Shun error!—these» transcribe el doble guion de esa edición;
+    - las de Kadane, Schervish y Seidenfeld, con su artículo de 2008;
+    - la del Convenio de Oviedo, con el texto del Consejo de Europa, ETS n.º 164;
+    - las del argumento moral, Wielenberg, la hipótesis de la indiferencia y el teísmo escéptico, con las entradas citadas de la *Stanford Encyclopedia of Philosophy* y la *Internet Encyclopedia of Philosophy*;
+    - la de la v0.27, con su tratado.
+
+    Los datos de Good 1967 y Draper 1989 se cotejaron con Crossref, y las páginas de Draper, con la bibliografía de «The Problem of Evil».

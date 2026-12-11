@@ -1,0 +1,27 @@
+OK | 01. Voluntad activa implica autodirección (definición) [16 casos]
+OK | 02. Voluntad sin ejecución y sin derecho modelado [1 casos]
+OK | 03. Deseo sin voluntad activa [1 casos]
+OK | 04. Factividad: conocer el mal y la autoría implica ambos hechos [256 casos]
+OK | 05. Anticipación e integración sin experiencia directa de la acción [1 casos]
+OK | 06. Factividad e integración compatibles con ausencia de malestar y preferencia inmoral [1 casos]
+OK | 07. Dominancia estricta irreflexiva [81 casos]
+OK | 08. Dominancia estricta asimétrica [6,561 casos]
+OK | 09. Dominancia débil transitiva [531,441 casos]
+OK | 10. Dominancia estricta transitiva [531,441 casos]
+OK | 11. Dominancia conocida y alternativa factible excluyen elección inferior bajo la regla [26,244 casos]
+OK | 12. Beneficio material frente a integridad: alternativas incomparables [2 casos]
+OK | 13. Maximizar beneficio material puede respetar dominancia y elegir menor integridad [2 casos]
+OK | 14. Coherencia + puente normativo excluyen elección mala [8 casos]
+OK | 15. Sin puente, coherencia admite elección mala [1 casos]
+OK | 16. Óptimo restringido legítimo y factible [144 casos]
+OK | 17. En conjunto admisible finito no vacío existe óptimo; vacío no tiene óptimo [144 casos]
+OK | 18. Puede ser óptimo aceptar daño residual positivo [1 casos]
+OK | 19. Menor daño no convierte en legítimo lo excluido por justicia [1 casos]
+OK | 20. Mal menor no implica existencia de elección legítima [1 casos]
+OK | 21. No sometimiento: sin fundamento independiente no hay permiso según la regla [32 casos]
+OK | 22. Necesidad y beneficio no fijan permiso sin puente normativo [2 casos]
+OK | 23. Adversidad compatible con interpretaciones normativas opuestas sin puente [2 casos]
+
+23/23 comprobaciones completadas.
+1,096,384 casos enumerados o testigos (con repeticiones entre pruebas).
+No equivale a compilación ni certificación de Lean.

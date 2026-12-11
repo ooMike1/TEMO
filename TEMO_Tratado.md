@@ -1,0 +1,183 @@
+# TEMO · Síntesis
+
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.30, 11 de diciembre de 2026.**
+
+Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
+
+## 1. La teoría
+
+**Conceptos.**
+- La conciencia es la capacidad de experimentar. La autopercepción es su dimensión reflexiva.
+- No todo ser sintiente es agente moral.
+- La voluntad requiere autodirección, no plena autonomía material.
+- Una capacidad no equivale a un derecho.
+- Imaginar algo no equivale a desearlo, aprobarlo ni hacerlo. Conocer el mal no exige experimentarlo ni cometerlo.
+
+**El bien.** Incluye la continuidad de la experiencia consciente, el bienestar, la autonomía y la integridad. La TEMO no acepta una medida única que valga para todo, ni la comparación numérica del bien de unas personas con el de otras.
+
+**La justicia.** Exige consideración imparcial y limita los medios. El beneficio agregado, la necesidad o el conocimiento no dan por sí solos autoridad sobre otros. La teoría distingue nociones que suelen confundirse:
+- defenderse y someter a otro;
+- el consentimiento;
+- los derechos negativos y los positivos;
+- el deber y la exigibilidad;
+- y el permiso para usar la fuerza.
+
+Asumir un mal menor no da derecho a imponerlo.
+
+**Las normas.** La [v0.4](versiones/TEMO_Tratado_v04.md#22-núcleo-normativo-mínimo-propuesto) propuso cinco, como candidatas revisables:
+
+- **N1. Consideración experiencial.** El sufrimiento cuenta como razón para reducirlo, salvo razones en contra. El bienestar y la continuidad deseada cuentan a favor.
+- **N2. Imparcialidad.** Experiencias igual de adversas reciben igual consideración. Nadie tiene privilegios sólo por ser quien es.
+- **N3. No sometimiento arbitrario.** Nadie puede sustituir por sus propios fines la dirección que otro da a su existencia sin una justificación independiente. El beneficio agregado no basta para justificarlo.
+- **N4. Consentimiento válido.** Un acuerdo exige competencia, información, aceptación libre y posibilidad de rechazarlo, y debe respetar los derechos de terceros.
+- **N5. Defensa limitada.** Se admite defender a uno mismo o a otro, con condiciones.
+
+Son propuestas normativas, no verdades demostradas. Las voluntades reales saben poco y pueden poco. El ideal orienta, pero no garantiza que todos lleguen a coincidir.
+
+## 2. El método
+
+La investigación no busca demostrar la TEMO a cualquier precio, sino averiguar en qué condiciones vale y dónde falla.
+
+- **Clasificar.** Cada enunciado es una definición, un supuesto descriptivo, una premisa normativa, un teorema, un contramodelo, una comprobación finita o una conjetura abierta. Se separa lo que es casi definicional de lo sustantivo.
+- **Buscar contramodelos.** Un contramodelo cumple las premisas que conserva y aun así la conclusión falla. Así se ve qué premisa hace falta.
+- **Comprobar.** Lean 4 comprueba las demostraciones, y Python repite los modelos finitos caso por caso. Cada versión tiene una auditoría con las premisas de cada resultado y un registro de lo que se ejecutó.
+- **Registrar los supuestos.** La [v0.9](versiones/TEMO_Tratado_v09.md#7-registro-de-supuestos) reunió los supuestos en una lista única, y cada versión posterior añade los suyos.
+
+## 3. De mis razones a las tuyas
+
+Conocer un perjuicio no basta para evitarlo. Un agente puede reconocerlo, tenerlo en cuenta y aun así preferir la acción que lo causa. Y que un resultado sea mejor para el conjunto no establece quién está autorizado a decidir por quién. ([v0.6](versiones/TEMO_Tratado_v06.md))
+
+Supongamos que al principio sólo se reconocen las razones de cada uno ante su propio sufrimiento. Entonces la lógica, perseguir los propios fines y tratar igual los casos que sólo cambian de nombre no añaden ninguna otra razón, sea cual sea la población. Una razón para un tercero exige algo más. ([v0.7](versiones/TEMO_Tratado_v07.md))
+
+Hay cuatro argumentos que intentan dar ese paso: la identidad personal, el fundamento de la razón, la interpelación y la exigencia. Cada uno añade una premisa, y la v0.9 fija hasta dónde llega cada cual. ([v0.9](versiones/TEMO_Tratado_v09.md))
+
+La v0.8 mostró que la prudencia y el altruismo exigen pasos formales del mismo tipo. Precisó además cuatro cosas:
+- cuándo cuenta el número de personas rescatadas;
+- cuándo puede presumirse el consentimiento para socorrer a quien no puede responder;
+- cuándo el silencio vale como aceptación;
+- cuándo prever un conflicto obliga a actuar a tiempo.
+
+([v0.8](versiones/TEMO_Tratado_v08.md))
+
+## 4. Daños de distinta gravedad
+
+¿Cómo comparar daños de distinta gravedad sin sumar los de personas distintas? Lo que la TEMO ya aceptaba sólo decide la dominancia. Para ir más allá hay tres salidas, y cada una tiene un coste:
+- dejar que bastantes daños leves superen a uno grave;
+- admitir un salto entre gravedades;
+- o renunciar a la transitividad.
+
+([v0.10](versiones/TEMO_Tratado_v10.md))
+
+El salto puede justificarse como una diferencia de clase, pero eso exige dos cosas. Ningún daño de la clase baja puede ser más grave que uno de la alta, y hace falta la premisa de que la clase impide sumar. Con ellas, todo el peso recae en un solo par de daños. ([v0.11](versiones/TEMO_Tratado_v11.md))
+
+La reparación, entendida como compensación, justifica esa clase sin comparar a unas personas con otras. Pero necesita que un daño más grave nunca sea más fácil de compensar, y sólo llega hasta donde llegan los medios. ([v0.12](versiones/TEMO_Tratado_v12.md)) Y sólo sirve que pague quien consiente de verdad. ([v0.13](versiones/TEMO_Tratado_v13.md))
+
+Si una muerte pesa por el futuro que quita, entre dos muertes que quitan casi lo mismo sólo hay un pequeño paso. Con transitividad, una clase que impide sumar contiene entonces todas las muertes o ninguna. La clase sólo se conserva si la pretensión de seguir vivo se mide por la voluntad de vivir. ([v0.14](versiones/TEMO_Tratado_v14.md))
+
+Que el universo contenga conciencia sólo vale a través de quienes la tienen. Darle un valor propio sin límite hace que lo que se debe a alguien dependa de seres a los que ninguna opción afecta. ([v0.15](versiones/TEMO_Tratado_v15.md))
+
+Hay otra salida: que qué daños cuentan dependa de la distancia entre ellos. Así se dejan fuera de la suma las muertes largas, pero siempre hay algún menú en el que lo elegido depende de qué otras opciones se ofrecen. ([v0.16](versiones/TEMO_Tratado_v16.md))
+
+## 5. Pactos y terceros
+
+Si el consentimiento es el único criterio, un cártel sin fuerza ni engaño es lícito. Para condenarlo hay que admitir que un pacto puede ser injusto aunque cada uno de sus actos sea lícito por separado. Hay cuatro criterios que lo admiten, y cada uno tiene su coste:
+- **No dañar a terceros** condena también la competencia.
+- **El precio justo,** medido por el que daría la competencia, impide inventar lo que cuesta inventar.
+- **El juego limpio** depende de la regla que se tome.
+- **Pactar fuera del margen del mercado** condena igual al sindicato.
+
+([v0.17](versiones/TEMO_Tratado_v17.md))
+
+## 6. Saber, decir y cambiar de opinión
+
+**Qué puede saberse.**
+- Cuando la experiencia no decide, dar por cierto lo que nadie ha refutado lleva a aceptar a la vez una afirmación y su contraria.
+- Una señal sólo es indicio si es más frecuente donde la afirmación es verdadera.
+- La experiencia decide la propia conciencia, si creer que se siente exige sentir. La conciencia ajena no la decide: atribuirla exige un puente que ningún experimento comprueba.
+- Tratar como alguien que puede sentir a quien la experiencia no descarta es la regla de precaución, la más estrecha de las reglas seguras.
+
+([v0.18](versiones/TEMO_Tratado_v18.md))
+
+**Transmitir lo sabido.**
+- El saber sirve al fin de quien lo tiene: acerca al bien a quien lo quiere y al daño a quien quiere dañar.
+- Para quien la oye, toda la verdad nunca es peor que una mentira, porque mentir es decidir por él.
+- Una verdad suelta, entre creencias falsas, puede empeorar una elección. Y la verdad dicha a un agresor puede dañar a su víctima.
+
+([v0.20](versiones/TEMO_Tratado_v20.md))
+
+**Saber gratis.** Para quien decide bien, saber algo gratis nunca empeora lo que cabe esperar, como probó Good. Pero puede empeorar el resultado en un caso concreto. ([v0.29](versiones/TEMO_Tratado_v29.md))
+
+**Cambiar de opinión.** Mantener una preferencia sólo va contra la razón en un caso: cuando se sabe toda la verdad, la otra opción es mejor para el propio fin y ningún compromiso la excluye. ([v0.21](versiones/TEMO_Tratado_v21.md))
+
+## 7. Más vidas
+
+Más conciencia, por sí misma, no hace mejor el universo. Más vidas lo hacen mejor cuando se cumplen tres cosas:
+- la cooperación voluntaria mejora la vida de quienes ya existen;
+- no empeora la de nadie;
+- y las vidas nuevas merecen vivirse.
+
+Para eso no hace falta sumar el bien de unos con el de otros. La media, en cambio, puede condenarlo.
+
+La vía tiene un límite. Cuando más gente deja menos para cada uno, deja de aprobar que se crezca. Desde ahí sólo la suma pide más vidas, hasta la conclusión de Parfit. Añadir a alguien que no cambia la vida de nadie no es mejor ni peor, y esa neutralidad no puede ser igualdad sin contradecirse. ([v0.19](versiones/TEMO_Tratado_v19.md))
+
+## 8. Lo mejor y lo debido
+
+**¿Obliga lo mejor?** No sin otra premisa. Lo mejor de verdad puede no saberse. Con diez mineros atrapados en uno de dos pozos, lo debido es un acto que se sabe que no es el mejor. Tres reglas para decidir si hay que ayudar dan resultados distintos:
+- **No desperdiciar** siempre puede cumplirse y obliga a ayudar cuando no cuesta nada. Pero no obliga a sacar a un niño de un estanque si mojarse cuesta algo.
+- **Hacer lo que más suma** obliga también a lanzarse sobre una granada para salvar a otros, y no deja nada por encima del deber.
+- **Una regla de clases** obliga en el estanque y no en la granada, a costa de un salto.
+
+Ante la decisión de ayudar, las tres son la misma regla con más o menos clases. ([v0.22](versiones/TEMO_Tratado_v22.md))
+
+**¿Qué va primero?** Si lo que se debe es coherente al quitar y al añadir opciones, de él sale un único «mejor», y ese «mejor» devuelve el mismo deber. Los dos se definen el uno por el otro, y la lógica no dice cuál va primero. ([v0.23](versiones/TEMO_Tratado_v23.md))
+
+**¿Obliga la confianza?** Por sí sola, no basta para exigir nada si no se ve lo que gana quien recibe. Puede fundar un deber callado de cuidar de quien confió, y la aceptación lo vuelve exigible. Quien con su acto lleva a otro a depender de él debe cumplir o avisar a tiempo. ([v0.24](versiones/TEMO_Tratado_v24.md))
+
+**¿Es un principio aceptar que hay deberes?** Aceptar que hay algún deber sólo descarta el nihilismo y no resuelve ningún caso. Lo que uno sólo acepta ante sí mismo puede soltarlo. Atan los deberes aceptados ante otro, que sólo el otro puede soltar, y los que no suelta nadie. Aceptar las normas de la TEMO es deliberar con ellas como premisas, y eso no las hace verdaderas. ([v0.25](versiones/TEMO_Tratado_v25.md))
+
+## 9. La intuición como indicio
+
+Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple. Si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no es indicio, por muchos que coincidan. Hay tres salidas:
+- que el origen siga a la verdad;
+- que la intuición responda a la verdad además de a su origen;
+- o que coincidan fuentes independientes.
+
+Ninguna se comprueba sólo con intuiciones. ([v0.26](versiones/TEMO_Tratado_v26.md))
+
+## 10. Dios, la verdad y el bien
+
+**Afirmar o negar a Dios.** Las dos cosas pueden afirmarse sin contradicción.
+- El mal no contradice a un Dios bueno si Dios no puede hacer que criaturas libres elijan siempre el bien.
+- Saber todo no exige reunir todas las verdades en un conjunto.
+- Pensar a Dios no decide: un ser que no puede faltar existe si es posible y falta si es posible que falte, y las dos cosas pueden pensarse.
+
+**Verdad y bien.** Negar que haya alguna verdad se refuta a sí mismo. Negar todo bien sólo se refuta si conocer la verdad se tiene por un bien. ([v0.27](versiones/TEMO_Tratado_v27.md))
+
+**Deducir.** Deducir no da información nueva sobre el mundo, pero sí saber nuevo sobre lo que se sigue. Las primeras premisas no se deducen. No poder negar a Dios no prueba que exista: la reducción al absurdo que lo intenta necesita que toda verdad pueda demostrarse. Del bien objetivo sólo sale una moral objetiva si hay un puente entre el bien y el deber que también sea objetivo. En la TEMO, ese puente son N1 a N5. ([v0.28](versiones/TEMO_Tratado_v28.md))
+
+**La verdad como bien.** Con los axiomas «la verdad existe de forma objetiva» y «la verdad objetiva es mejor», conocer la verdad es mejor que ignorarla para cualquiera. Eso no da derecho a imponerla.
+
+**Dios como explicación.** Que haya un bien y un mal objetivos encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Ninguna hipótesis encaja mejor que otra con todo lo que podría pasar. ([v0.29](versiones/TEMO_Tratado_v29.md))
+
+**Bueno y mejor.** Que lo bueno sea mejor que lo que no lo es no hace bueno lo mejor. Un mal menor es mejor sin ser bueno, y no garantiza un bien supremo. ([v0.30](versiones/TEMO_Tratado_v30.md))
+
+La TEMO no afirma ni niega a Dios.
+
+## 11. Lo que queda abierto
+
+- Elegir entre el salto, la dependencia del menú y la agregación para comparar daños.
+- Justificar el paso de las razones propias a las ajenas, que cada argumento conocido hace con una premisa más.
+- El valor de quien no puede cooperar y de los seres posibles.
+- Un criterio de prudencia para actuar sin saber, y dónde poner los límites de clase del deber.
+- Una vía hacia la verdad moral distinta de la intuición.
+- Lo creíble que sea de entrada cada hipótesis sobre Dios, y cómo leer «bueno».
+
+## 12. Cómo leer el detalle
+
+Cada versión, en [`versiones/`](versiones/README.md), tiene cuatro piezas:
+- un **tratado**, con la pregunta, los modelos, los resultados y sus fuentes;
+- una **auditoría**, con las premisas de cada resultado y lo que pasa al retirarlas;
+- unas **pruebas** en Python;
+- y un **registro** de lo ejecutado.
+
+Los módulos de Lean están en [`lean/`](lean/TEMO.lean). El [README](README.md) recoge las fuentes principales.
