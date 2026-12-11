@@ -48,8 +48,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
   - Negar que haya alguna verdad se refuta a sí mismo. Negar todo bien no se refuta, salvo que conocer la verdad se tenga por un bien. Y no poder negar a Dios no prueba que exista.
   - Que haya un bien objetivo encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Ninguna hipótesis encaja mejor que otra con todo lo que podría pasar (Hume 1779; Draper 1989).
   - Que lo bueno sea mejor no hace bueno lo mejor ni garantiza un bien supremo (Brogan 1919; Chisholm y Sosa 1966; Leibniz 1710).
+  - «Lo mejor es bueno» hace buena la verdad, pero borra el mal menor; «bueno es mejor que malo» lo respeta. Si lo mejor en términos absolutos es aquello frente a lo cual todo lo conocido comparable es malo o peor, siempre existe entre opciones finitas sin empates. Pero exigir que sea bueno sólo añade algo donde no se conoce nada bueno comparable, y ahí hace bueno lo malo (Hansson y Grüne-Yanoff 2022).
 
-  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md))
+  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md))
 
 ## Qué no se afirma
 
@@ -60,9 +61,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 464 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 57 resultados principales.
-- **Python.** Hay 27 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 60 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_publicacion.txt).
+- **Lean.** Hay 468 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 61 resultados principales.
+- **Python.** Hay 28 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 66 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v31.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -75,7 +76,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.30, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.31, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -94,6 +95,7 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Chisholm, R. M. y Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
+- Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
 - Hobbes, T. (1651). *Leviathan*, cap. 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)

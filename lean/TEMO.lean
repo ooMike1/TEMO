@@ -23,6 +23,7 @@ import TEMO_v27
 import TEMO_v28
 import TEMO_v29
 import TEMO_v30
+import TEMO_v31
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -83,7 +84,7 @@ import TEMO_v30
 #print axioms TEMO26.el_dilema_del_origen
 #print axioms TEMO26.el_acuerdo_segun_el_origen
 
--- Dios, la verdad y el bien (v0.27 a v0.30)
+-- Dios, la verdad y el bien (v0.27 a v0.31)
 #print axioms TEMO27.el_problema_del_mal
 #print axioms TEMO27.basta_pensarlo
 #print axioms TEMO27.la_isla_de_gaunilo
@@ -101,3 +102,7 @@ import TEMO_v30
 #print axioms TEMO30.mejor_que_su_ausencia
 #print axioms TEMO30.mejor_que_lo_indiferente
 #print axioms TEMO30.sin_bien_supremo
+#print axioms TEMO31.lo_mejor_es_bueno
+#print axioms TEMO31.bueno_mejor_que_malo
+#print axioms TEMO31.lo_mejor_absoluto
+#print axioms TEMO31.limites_de_lo_mejor_absoluto
