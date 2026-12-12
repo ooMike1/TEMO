@@ -1,6 +1,6 @@
 # TEMO · The Boundary Between Objectivity and Subjectivity in Morality
 
-**v0.38** · [Español](README.md) · [Català](README.ca.md) · **English**
+**v0.39** · [Español](README.md) · [Català](README.ca.md) · **English**
 
 This philosophical investigation seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, examining what can be sustained objectively and what depends on proposals or personal choices. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality.)* Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 
@@ -17,8 +17,8 @@ TEMO starts from conscious experience. The good includes the continuity of that 
 They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself, and [v0.34](versiones/TEMO_Tratado_v34.md) determines its real reach by crossing it with anonymity and "ought implies can."
 
 Taken as a whole, the project maps three zones:
-- **Objective:** logic, the limits that rule out contradictory commands, tyrannies, or jointly impossible duties ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the structural consequences of cooperating, caring, decentralizing, or assigning responsibility ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.38](versiones/TEMO_Tratado_v38.md)).
-- **Overlapping:** suffering and well-being (experienced by subjects, yet real independently of any observer's approval), consent and trust accepted before another (free choices that become objectively binding), prudence under what each person knows, and responsibility for harm linking actual damage, recognition, foreseeability, and intention ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)).
+- **Objective:** logic, the limits that rule out contradictory commands, tyrannies, or jointly impossible duties ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the structural consequences of cooperating, caring, decentralizing, or sharing responsibility and risk ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.39](versiones/TEMO_Tratado_v39.md)).
+- **Overlapping:** suffering and well-being (experienced by subjects, yet real independently of any observer's approval), consent and trust accepted before another (free choices that become objectively binding), prudence under what each person knows, and responsibility for harm and shared risk linking actual damage, recognition, foreseeability, intention, and activity-based funds ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md), [v0.39](versiones/TEMO_Tratado_v39.md)).
 - **Subjective:** personal life projects, particular affective bonds, generosity beyond duty, and the initial commitment of the will to substantive proposals ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
@@ -64,6 +64,7 @@ The method does not seek to prove the theory at any cost, but to find out under 
 - **Love as a value proposal.** TEMO adopts practical universal love (voluntary care for every conscious being) as an explicit proposal subordinated to justice (N3–N4), not deduced from logic. Mutual care stabilizes the optimal agreement of v0.35 without force and motivates helping beyond duty (Frankfurt 1999), whereas unilateral care exposes the caregiver to exploitation. Selective love can harm third parties and violates anonymity (Williams 1981); universal love is anonymous yet ties in symmetric clashes. No form of love authorizes forcing someone "for their own good" (Mill 1859), and under "ought implies can" only voluntary care—not involuntary affection—can be required (Kant 1785). ([v0.36](versiones/TEMO_Tratado_v36.md))
 - **Group decisions and decentralization.** Without unanimity, veto power turns the status quo into a hidden privilege, while majority rule cycles so that agenda order decides the winner (Condorcet 1785) and can harm minorities. Decentralization wins on separable issues, local knowledge (Hayek 1945), and voluntary exit (N4), yet fails alone when facing third-party harms, shared goods, and trapped minorities without exit. Subsidiarity—local decision on separable matters plus a minimal common floor—strictly outperforms both extremes as long as the common floor stays uncorrupted. ([v0.37](versiones/TEMO_Tratado_v37.md))
 - **Harm, repair, foreseeability, and responsibility.** Measuring harm by repair cost at market prices offers objectivity for replaceable material goods, yet fails when it omits **moral harm**—which money alone without recognition cannot repair—when it prices bodily injury by income (against N2), or when it assigns a finite price to death (outweighed by enough minor harms, v0.15). Under "ought implies can" (v0.34), irreparable death requires mitigation and recognition, not the impossible. Merging the control principle and actual harm into a single scale is inconsistent (moral luck: Williams 1976; Nagel 1979); splitting *blame* and *duty of repair* resolves the conflict. Moreover, causal structure distinguishes using harm as a means (N3) from causing it as a foreseen side effect—which still requires necessity, proportionality, and repair (McIntyre 2023)—and foreseeable-abuse liability resolves causal chains with a free third party without ever excusing that third party (Hart and Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
+- **Social repair, no-fault accidents, and shared risk.** In a large unforeseeable accident, no bilateral split between the two blameless parties avoids ruining at least one, whereas a shared fund among participants in the common activity repairs the harm without ruining or worsening anyone (Calabresi 1965; Ripstein 2026). That burden rests on shared activity or prior agreement (N4) without charging unrelated outsiders (N3) or attributing collective guilt (Smiley 2022); for pure misfortunes unrelated to any shared activity or pact, solidarity requires an added proposal (N1 or v0.36). A blind pool that also absorbs avoidable recklessness makes recklessness dominant and worsens everyone, whereas filtering by foreseeability—covering only brute luck (Dworkin 2000)—restores prudence as the unique equilibrium. And when a culprit cannot pay, backstop repair with recovery protects the victim immediately without erasing the debt or replacing personal moral recognition (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
 
 ## What is not claimed
 
@@ -74,9 +75,9 @@ The method does not seek to prove the theory at any cost, but to find out under 
 
 ## Verification
 
-- **Lean.** There are 500 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 91 main results.
-- **Python.** There are 35 programs using only the standard library that repeat the finite models case by case.
-- **Log.** The latest full verification ran 76 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v38.txt).
+- **Lean.** There are 504 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 95 main results.
+- **Python.** There are 36 programs using only the standard library that repeat the finite models case by case.
+- **Log.** The latest full verification ran 78 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v39.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -89,7 +90,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): the synthesis.
-- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.38, and the history.
+- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.39, and the history.
 - [`lean/`](lean/TEMO.lean): one module folder and one root file per version, and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and runs everything.
 
@@ -105,9 +106,12 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Open access](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Calabresi, G. (1965). "The Decision for Accidents: An Approach to Nonfault Allocation of Costs." *Harvard Law Review* 78 (4): 713–745. Cited via Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
 - Chisholm, R. M., and Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
+- Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Cited via Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. Cited via List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-choice/)
 - Draper, P. (1989). "Pain and Pleasure: An Evidential Problem for Theists." *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. Cited via Lippert-Rasmussen (2023), "Justice and Bad Luck," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). "Federalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). "Autonomy, Necessity, and Love." In *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Cited via Helm (2021), "Love," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/love/)
 - Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
@@ -123,6 +127,7 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N., and MacFarlane, J. (2010). "Ifs and Oughts." *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
+- Lippert-Rasmussen, K. (2023). "Justice and Bad Luck." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
 - Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). "Doctrine of Double Effect." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/double-effect/)
@@ -135,11 +140,13 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).
+- Ripstein, A. (2026 [2022]). "Theories of the Common Law of Torts." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. Cited via List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7th ed., Book III, ch. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
+- Smiley, M. (2022). "Collective Responsibility." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/collective-responsibility/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.

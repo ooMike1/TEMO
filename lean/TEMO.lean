@@ -31,6 +31,7 @@ import TEMO_v35
 import TEMO_v36
 import TEMO_v37
 import TEMO_v38
+import TEMO_v39
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -155,3 +156,9 @@ import TEMO_v38
 #print axioms TEMO38.culpa_y_reparacion
 #print axioms TEMO38.medio_y_colateral
 #print axioms TEMO38.responsabilidad_en_cadena
+
+-- Reparación social, accidentes sin culpa y riesgo compartido (v0.39)
+#print axioms TEMO39.empate_entre_inocentes
+#print axioms TEMO39.quien_responde_por_el_dano
+#print axioms TEMO39.limite_del_fondo_ante_imprudencia
+#print axioms TEMO39.respaldo_sin_perdon

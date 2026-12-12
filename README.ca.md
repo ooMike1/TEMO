@@ -1,6 +1,6 @@
 # TEMO · La frontera entre l'objectiu i el subjectiu en la moral
 
-**v0.38** · [Español](README.md) · **Català** · [English](README.en.md)
+**v0.39** · [Español](README.md) · **Català** · [English](README.en.md)
 
 Aquesta recerca filosòfica busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, examinant què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva.)* Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
 
@@ -17,8 +17,8 @@ La TEMO parteix de l'experiència conscient. El bé inclou la continuïtat d'aqu
 Són propostes, no veritats demostrades. La [v0.33](versiones/TEMO_Tratado_v33.md) en separa un nucli sobre els límits de l'autoritat, que una moral objectiva no pot negar sense contradir-se, i la [v0.34](versiones/TEMO_Tratado_v34.md) en fixa l'abast real en creuar-lo amb l'anonimat i «deure implica poder».
 
 Vist en conjunt, el projecte traça tres zones:
-- **Objectiva:** la lògica, els límits que impedeixen mandats contradictoris, tiranies o deures incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències estructurals de cooperar, tenir cura, descentralitzar o repartir responsabilitat ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.38](versiones/TEMO_Tratado_v38.md)).
-- **De solapament:** el sofriment i el benestar (viscuts per subjectes, però reals amb independència de qui els jutja), el consentiment i la confiança acceptats davant un altre (decisions lliures que passen a lligar objectivament), la prudència segons allò que cadascú coneix i la responsabilitat per dany entre el perjudici efectiu, el reconeixement, la previsibilitat i la intenció ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)).
+- **Objectiva:** la lògica, els límits que impedeixen mandats contradictoris, tiranies o deures incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències estructurals de cooperar, tenir cura, descentralitzar o repartir responsabilitat i risc ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.39](versiones/TEMO_Tratado_v39.md)).
+- **De solapament:** el sofriment i el benestar (viscuts per subjectes, però reals amb independència de qui els jutja), el consentiment i la confiança acceptats davant un altre (decisions lliures que passen a lligar objectivament), la prudència segons allò que cadascú coneix i la responsabilitat per dany i risc compartit entre el perjudici efectiu, el reconeixement, la previsibilitat, la intenció i els fons d'activitat ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md), [v0.39](versiones/TEMO_Tratado_v39.md)).
 - **Subjectiva:** els projectes de vida propis, els vincles afectius particulars, el lliurament per sobre del deure i el compromís inicial amb les propostes amb contingut ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quines condicions val i on falla. Cada enunciat es classifica com a definició, premissa, teorema, contramodel o pregunta oberta. A més, es comprova què passa en retirar cada premissa.
@@ -64,6 +64,7 @@ El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quin
 - **L'amor com a proposta de valor.** La TEMO adopta l'amor universal pràctic (cura voluntària de tota consciència) com a proposta explícita subordinada a la justícia (N3–N4), no deduïble per lògica. La cura mútua estabilitza sense força l'acord de la v0.35 i mou a ajudar més enllà del deure (Frankfurt 1999), però la cura unilateral exposa a l'explotació. L'amor selectiu pot perjudicar tercers i trenca l'anonimat (Williams 1981); l'universal és anònim però empata en xocs simètrics. Cap amor no autoritza a imposar «el bé» per la força (Mill 1859), i sota «deure implica poder» només es pot exigir la cura voluntària, mai un sentiment involuntari (Kant 1785). ([v0.36](versiones/TEMO_Tratado_v36.md))
 - **Decisions en grup i descentralització.** Sense unanimitat, el vet converteix el punt de partida en un privilegi ocult, mentre que la majoria entra en cicles on decideix qui fixa l'ordre de votació (Condorcet 1785) i pot perjudicar minories. La descentralització guanya en assumptes separables, coneixement local (Hayek 1945) i sortida voluntària (N4), però falla sola davant danys a tercers, béns compartits i minories atrapades sense sortida. La subsidiarietat —decisió local en allò separable més un sòl comú mínim— supera tots dos extrems mentre el sòl comú no es corrompi. ([v0.37](versiones/TEMO_Tratado_v37.md))
 - **Dany, reparació, previsibilitat i responsabilitat.** Mesurar el dany pel seu cost de reparació a preu de mercat aporta objectivitat en béns materials substituïbles, però falla si omet el **dany moral** —que a més no es repara només amb diners, sense reconeixement—, si taxa danys corporals per ingressos (contra N2) o si posa un preu finit a la mort (superat per prou danys lleus, v0.15). Sota «deure implica poder» (v0.34), una mort irreparable exigeix mitigació i reconeixement, no allò impossible. Barrejar el principi de control amb el dany efectiu en una sola mesura és contradictori (sort moral: Williams 1976; Nagel 1979), i desdoblar *culpa* i *deure de reparar* ho resol. A més, l'estructura causal separa fer servir el dany com a mitjà (N3) de causar-lo com a efecte col·lateral previst —que encara exigeix necessitat, proporcionalitat i reparació (McIntyre 2023)—, i la responsabilitat per abús previsible resol la cadena davant un tercer lliure sense eximir-lo mai (Hart i Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
+- **Reparació social, accidents sense culpa i risc compartit.** Davant un accident imprevisible gran, cap repartiment entre els dos innocents no evita arruïnar-ne almenys un, mentre que un fons compartit entre participants de l'activitat comuna repara el dany sense arruïnar ni empitjorar ningú (Calabresi 1965; Ripstein 2026). Aquesta càrrega es fonamenta a compartir l'activitat o un acord previ (N4) sense tocar tercers aliens (N3) ni atribuir culpa col·lectiva (Smiley 2022); en infortunis totalment aliens a tota activitat o pacte, la solidaritat exigeix una proposta addicional (N1 o v0.36). Un fons cec que cobreixi també imprudències evitables fa dominant ser imprudent i empitjora tothom, mentre que filtrar-lo per previsibilitat —només mala sort bruta (Dworkin 2000)— torna la prudència com a únic equilibri. I si un culpable no pot pagar, el suport amb dret de recobrament repara la víctima sense esborrar el deute ni suplir el reconeixement moral (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
 
 ## Què no s'afirma
 
@@ -74,9 +75,9 @@ El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quin
 
 ## Comprovació
 
-- **Lean.** Hi ha 500 teoremes en Lean 4.19.0, amb Mathlib fixada en una versió concreta. Cap no fa servir `sorry` ni declara axiomes propis. Com a molt, depenen dels tres axiomes lògics estàndard de Lean: `propext`, `Classical.choice` i `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 91 resultats principals.
-- **Python.** Hi ha 35 programes que només fan servir la biblioteca estàndard i repeteixen els models finits cas per cas.
-- **Registre.** L'última verificació completa va executar 76 ordres, totes sense error, i és al [registre](versiones/TEMO_resultados_v38.txt).
+- **Lean.** Hi ha 504 teoremes en Lean 4.19.0, amb Mathlib fixada en una versió concreta. Cap no fa servir `sorry` ni declara axiomes propis. Com a molt, depenen dels tres axiomes lògics estàndard de Lean: `propext`, `Classical.choice` i `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 95 resultats principals.
+- **Python.** Hi ha 36 programes que només fan servir la biblioteca estàndard i repeteixen els models finits cas per cas.
+- **Registre.** L'última verificació completa va executar 78 ordres, totes sense error, i és al [registre](versiones/TEMO_resultados_v39.txt).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -89,7 +90,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesi.
-- [`versiones/`](versiones/README.md): tractat, auditoria, proves i registre de cada lliurament, de la v0.4 a la v0.38, i l'historial.
+- [`versiones/`](versiones/README.md): tractat, auditoria, proves i registre de cada lliurament, de la v0.4 a la v0.39, i l'historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de mòduls i una arrel per versió, i l'entrada comuna `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila i executa tot.
 
@@ -105,9 +106,12 @@ Recerca d'ooMike1, desenvolupada en diàleg amb assistents d'IA. Lean comprova l
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Accés obert](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Calabresi, G. (1965). «The Decision for Accidents: An Approach to Nonfault Allocation of Costs». *Harvard Law Review* 78 (4): 713–745. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Chisholm, R. M. i Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
+- Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. París. Citat segons List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. Citat segons Lippert-Rasmussen (2023), «Justice and Bad Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». A *Necessity, Volition, and Love*, p. 129–141. Cambridge University Press. Citat segons Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
@@ -123,6 +127,7 @@ Recerca d'ooMike1, desenvolupada en diàleg amb assistents d'IA. Lean comprova l
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N. i MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, part I, § 8. Trad. d'E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
+- Lippert-Rasmussen, K. (2023). «Justice and Bad Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg i R. Stern. Oxford University Press.
 - Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). «Doctrine of Double Effect». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/double-effect/)
@@ -135,11 +140,13 @@ Recerca d'ooMike1, desenvolupada en diàleg amb assistents d'IA. Lean comprova l
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nova York: Basic Books. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga i Mackie, segons la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
+- Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. Citat segons List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7a ed., llibre III, cap. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
+- Smiley, M. (2022). «Collective Responsibility». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/collective-responsibility/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
