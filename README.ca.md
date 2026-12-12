@@ -1,8 +1,8 @@
-# TEMO · Teoria Existencial de la Moral Objectiva
+# TEMO · La frontera entre l'objectiu i el subjectiu en la moral
 
 **v0.37** · [Español](README.md) · **Català** · [English](README.en.md)
 
-Aquesta recerca filosòfica busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, examinant què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
+Aquesta recerca filosòfica busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, examinant què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva.)* Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
 
 ## La teoria
 

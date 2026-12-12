@@ -1,8 +1,8 @@
-# TEMO · Existential Theory of Objective Morality
+# TEMO · The Boundary Between Objectivity and Subjectivity in Morality
 
 **v0.37** · [Español](README.md) · [Català](README.ca.md) · **English**
 
-This philosophical investigation seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, examining what can be sustained objectively and what depends on proposals or personal choices. Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
+This philosophical investigation seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, examining what can be sustained objectively and what depends on proposals or personal choices. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality.)* Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 
 ## The theory
 

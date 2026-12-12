@@ -1,8 +1,8 @@
-# TEMO · Teoría Existencial de la Moral Objetiva
+# TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
 
 **v0.37** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
-Esta investigación filosófica busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, examinando qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
+Esta investigación filosófica busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, examinando qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
 ## La teoría
 
