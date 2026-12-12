@@ -1,6 +1,6 @@
 # TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
 
-**v0.37** · **Español** · [Català](README.ca.md) · [English](README.en.md)
+**v0.38** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
 Esta investigación filosófica busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, examinando qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
@@ -17,8 +17,8 @@ La TEMO parte de la experiencia consciente. El bien incluye la continuidad de es
 Son propuestas, no verdades demostradas. La [v0.33](versiones/TEMO_Tratado_v33.md) separa de ellas un núcleo sobre los límites de la autoridad, que una moral objetiva no puede negar sin contradecirse, y la [v0.34](versiones/TEMO_Tratado_v34.md) fija su alcance real al cruzarlo con el anonimato y «deber implica poder».
 
 Visto en conjunto, el proyecto traza tres zonas:
-- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar o descentralizar ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.37](versiones/TEMO_Tratado_v37.md)).
-- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento y la confianza aceptados ante otro (decisiones libres que pasan a atar objetivamente) y la prudencia según lo que cada uno conoce ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md)).
+- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar o repartir responsabilidad ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.38](versiones/TEMO_Tratado_v38.md)).
+- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento y la confianza aceptados ante otro (decisiones libres que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño entre el perjuicio efectivo, el reconocimiento, la previsibilidad y la intención ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)).
 - **Subjetiva:** los proyectos de vida propios, los vínculos afectivos particulares, la entrega por encima del deber y el compromiso inicial con las propuestas con contenido ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 El método no busca demostrar la teoría a cualquier precio, sino averiguar en qué condiciones vale y dónde falla. Cada enunciado se clasifica como definición, premisa, teorema, contramodelo o pregunta abierta. Además, se comprueba qué ocurre al retirar cada premisa.
@@ -63,6 +63,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 - **Libertad propia y «no desperdiciar».** Proteger una esfera personal (N3) y no elegir algo peor para todos que otra opción chocan si al menos dos personas se entrometen en lo ajeno (Sen 1970). Basta que una sea tolerante para que coincidan sin ciclos. Leer N3 como juego de decisiones libres evita el ciclo con preferencias separables pero desperdicia (Nozick 1974); un pacto voluntario (N4) recupera «no desperdiciar» sin imponer nada, aunque se deshace sin compromiso vinculante. Y si las preferencias se invierten según lo que haga el otro, N3 forma un ciclo por sí sola sin usar «no desperdiciar», sin equilibrio puro ni pacto que mejore a ambos (Gibbard 1974). ([v0.35](versiones/TEMO_Tratado_v35.md))
 - **El amor como propuesta de valor.** La TEMO adopta el amor universal práctico (cuidado voluntario de toda conciencia) como propuesta explícita subordinada a la justicia (N3–N4), no deducible por lógica. El cuidado mutuo estabiliza sin fuerza el acuerdo de la v0.35 y mueve a ayudar más allá del deber (Frankfurt 1999), pero el cuidado unilateral expone a la explotación. El amor selectivo puede perjudicar a terceros y rompe el anonimato (Williams 1981); el universal es anónimo pero empata en choques simétricos. Ningún amor autoriza a imponer «el bien» por la fuerza (Mill 1859), y bajo «deber implica poder» sólo puede exigirse el cuidado voluntario, nunca un sentimiento involuntario (Kant 1785). ([v0.36](versiones/TEMO_Tratado_v36.md))
 - **Decisiones en grupo y descentralización.** Sin unanimidad, el veto convierte el punto de partida en privilegio oculto, mientras que la mayoría entra en ciclos donde decide quien fija el orden de votación (Condorcet 1785) y puede perjudicar a minorías. La descentralización gana en asuntos separables, información local (Hayek 1945) y salida voluntaria (N4), pero falla sola ante daños a terceros, bienes compartidos y minorías atrapadas sin salida. La subsidiariedad —decisión local en lo separable más suelo común mínimo— supera a ambos extremos mientras el suelo común no se corrompa. ([v0.37](versiones/TEMO_Tratado_v37.md))
+- **Daño, reparación, previsibilidad y responsabilidad.** Medir el daño por su coste de reparación a precio de mercado da objetividad en bienes materiales sustituibles, pero falla si omite el **daño moral** —que además no se repara sólo con dinero, sin reconocimiento—, si tasa daños corporales por ingresos (contra N2) o si fija un precio finito a la muerte (superado por bastantes daños leves, v0.15). Bajo «deber implica poder» (v0.34), una muerte irreparable exige mitigación y reconocimiento, no lo imposible. Mezclar el principio de control con el daño efectivo en una sola vara es contradictorio (suerte moral: Williams 1976; Nagel 1979), y desdoblar *culpa* y *deber de reparar* lo resuelve. Además, la estructura causal separa usar el daño como medio (N3) de causarlo como efecto colateral previsto —que aún exige necesidad, proporcionalidad y reparación (McIntyre 2023)—, y la responsabilidad por abuso previsible resuelve la cadena ante un tercero libre sin eximirlo nunca (Hart y Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
 
 ## Qué no se afirma
 
@@ -73,9 +74,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 496 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 87 resultados principales.
-- **Python.** Hay 34 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 74 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v37.txt).
+- **Lean.** Hay 500 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 91 resultados principales.
+- **Python.** Hay 35 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 76 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v38.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -88,7 +89,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.37, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.38, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -113,6 +114,7 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
+- Hart, H. L. A. y Honoré, T. (1985 [1959]). *Causation in the Law*, 2.ª ed. Oxford University Press. Citado según Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citado según Schmidtz y Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
@@ -123,8 +125,12 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Leibniz, G. W. (1710). *Theodicy*, parte I, § 8. Trad. de E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg y R. Stern. Oxford University Press.
 - Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
+- McIntyre, A. (2023). «Doctrine of Double Effect». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/double-effect/)
 - Mill, J. S. (1859). *On Liberty*, cap. 3. Citado según Dworkin (2020), «Paternalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, cap. 1. 7.ª ed., Londres, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
+- Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
+- Nagel, T. (1979). «Moral Luck». En *Mortal Questions*. Cambridge University Press. Citado según Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
+- Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nueva York: Basic Books. Citado según Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
@@ -140,6 +146,7 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Urmson, J. O. (1958). «Saints and Heroes». En A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, vol. supl. 39: 103–124. Citado según McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-dilemmas/)
+- Williams, B. (1976). «Moral Luck». *Proceedings of the Aristotelian Society*, vol. supl. 50: 115–135. Citado según Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Williams, B. (1981). «Persons, Character and Morality». En *Moral Luck*. Cambridge University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 
 Cada tratado de [`versiones/`](versiones/README.md) cita el resto de sus fuentes, con las citas literales cotejadas.

@@ -30,6 +30,7 @@ import TEMO_v34
 import TEMO_v35
 import TEMO_v36
 import TEMO_v37
+import TEMO_v38
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -148,3 +149,9 @@ import TEMO_v37
 #print axioms TEMO37.ventaja_descentralizada
 #print axioms TEMO37.limites_descentralizacion
 #print axioms TEMO37.subsidiariedad_supera_extremos
+
+-- Daño, reparación, previsibilidad y responsabilidad (v0.38)
+#print axioms TEMO38.alcance_de_la_reparacion
+#print axioms TEMO38.culpa_y_reparacion
+#print axioms TEMO38.medio_y_colateral
+#print axioms TEMO38.responsabilidad_en_cadena

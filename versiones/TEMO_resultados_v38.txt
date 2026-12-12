@@ -1,0 +1,1848 @@
+Verificación TEMO 2026-12-12T06:47:18+01:00
+
+$ elan --version
+elan 4.5.0 (36ddaff58 2026-11-30)
+
+salida = 0
+
+$ lean --version
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+
+salida = 0
+
+$ lake --version
+Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
+
+salida = 0
+
+$ lake build
+ℹ [2/723] Replayed TEMO_v04
+info: ././././TEMO_v04.lean:199:0: 'TEMO.grounded_iff_invariant' does not depend on any axioms
+info: ././././TEMO_v04.lean:200:0: 'TEMO.desire_not_complete' does not depend on any axioms
+info: ././././TEMO_v04.lean:201:0: 'TEMO.improves_transitive' does not depend on any axioms
+info: ././././TEMO_v04.lean:202:0: 'TEMO.contract_requires_refusal' does not depend on any axioms
+info: ././././TEMO_v04.lean:203:0: 'TEMO.no_contract_if_forced' does not depend on any axioms
+info: ././././TEMO_v04.lean:204:0: 'TEMO.claim_not_force' does not depend on any axioms
+info: ././././TEMO_v04.lean:205:0: 'TEMO.voluntary_is_constrained_optimum' depends on axioms: [propext]
+info: ././././TEMO_v04.lean:206:0: 'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+info: ././././TEMO_v04.lean:207:0: 'TEMO.knowledge_not_motivation' does not depend on any axioms
+ℹ [3/723] Replayed TEMO_v05
+info: ././././TEMO_v05.lean:189:0: 'TEMO05.will_requires_volitional_autonomy' does not depend on any axioms
+info: ././././TEMO_v05.lean:190:0: 'TEMO05.anticipation_consistent' does not depend on any axioms
+info: ././././TEMO_v05.lean:191:0: 'TEMO05.integration_not_necessarily_distress_or_motivation' does not depend on any axioms
+info: ././././TEMO_v05.lean:192:0: 'TEMO05.better_trans' does not depend on any axioms
+info: ././././TEMO_v05.lean:193:0: 'TEMO05.dominance_allows_moral_tradeoff' does not depend on any axioms
+info: ././././TEMO_v05.lean:194:0: 'TEMO05.moral_choice_conditional' does not depend on any axioms
+info: ././././TEMO_v05.lean:195:0: 'TEMO05.empty_admissible_no_optimum' does not depend on any axioms
+info: ././././TEMO_v05.lean:196:0: 'TEMO05.unavoidable_loss_compatible_with_optimum' does not depend on any axioms
+info: ././././TEMO_v05.lean:197:0: 'TEMO05.no_imposition_without_ground' does not depend on any axioms
+info: ././././TEMO_v05.lean:198:0: 'TEMO05.adversity_not_sufficient_in_bare_model' does not depend on any axioms
+ℹ [11/723] Replayed TEMO_v06
+info: ././././TEMO_v06.lean:12:0: 'TEMO.grounded_iff_invariant' does not depend on any axioms
+info: ././././TEMO_v06.lean:13:0: 'TEMO.different_judgment_requires_different_profile' does not depend on any axioms
+info: ././././TEMO_v06.lean:14:0: 'TEMO.desire_not_complete' does not depend on any axioms
+info: ././././TEMO_v06.lean:15:0: 'TEMO.equal_profile_equal_weight' does not depend on any axioms
+info: ././././TEMO_v06.lean:16:0: 'TEMO.improves_irreflexive' does not depend on any axioms
+info: ././././TEMO_v06.lean:17:0: 'TEMO.improves_transitive' does not depend on any axioms
+info: ././././TEMO_v06.lean:18:0: 'TEMO.autonomous_application_needs_autonomy' does not depend on any axioms
+info: ././././TEMO_v06.lean:19:0: 'TEMO.contract_requires_refusal' does not depend on any axioms
+info: ././././TEMO_v06.lean:20:0: 'TEMO.no_contract_if_forced' does not depend on any axioms
+info: ././././TEMO_v06.lean:21:0: 'TEMO.no_contract_if_third_party_violation' does not depend on any axioms
+info: ././././TEMO_v06.lean:22:0: 'TEMO.defense_without_threat_forbidden_by_rule' does not depend on any axioms
+info: ././././TEMO_v06.lean:23:0: 'TEMO.disproportionate_defense_forbidden_by_rule' does not depend on any axioms
+info: ././././TEMO_v06.lean:24:0: 'TEMO.permission_not_claim' does not depend on any axioms
+info: ././././TEMO_v06.lean:25:0: 'TEMO.moral_duty_not_claim' does not depend on any axioms
+info: ././././TEMO_v06.lean:26:0: 'TEMO.claim_not_force' does not depend on any axioms
+info: ././././TEMO_v06.lean:27:0: 'TEMO.lower_suffering_not_necessarily_just' depends on axioms: [propext]
+info: ././././TEMO_v06.lean:28:0: 'TEMO.voluntary_is_constrained_optimum' depends on axioms: [propext]
+info: ././././TEMO_v06.lean:29:0: 'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+info: ././././TEMO_v06.lean:30:0: 'TEMO.egoism_symmetric' depends on axioms: [propext]
+info: ././././TEMO_v06.lean:31:0: 'TEMO.egoism_not_impartial' depends on axioms: [propext]
+info: ././././TEMO_v06.lean:32:0: 'TEMO.knowledge_not_motivation' does not depend on any axioms
+info: ././././TEMO_v06.lean:34:0: 'TEMO05.will_requires_volitional_autonomy' does not depend on any axioms
+info: ././././TEMO_v06.lean:35:0: 'TEMO05.will_without_execution_or_right' does not depend on any axioms
+info: ././././TEMO_v06.lean:36:0: 'TEMO05.anticipation_consistent' does not depend on any axioms
+info: ././././TEMO_v06.lean:37:0: 'TEMO05.self_knowledge_fixes_authorship' does not depend on any axioms
+info: ././././TEMO_v06.lean:38:0: 'TEMO05.integration_not_necessarily_distress_or_motivation' does not depend on any axioms
+info: ././././TEMO_v06.lean:39:0: 'TEMO05.weak_trans' does not depend on any axioms
+info: ././././TEMO_v06.lean:40:0: 'TEMO05.better_irrefl' does not depend on any axioms
+info: ././././TEMO_v06.lean:41:0: 'TEMO05.better_trans' does not depend on any axioms
+info: ././././TEMO_v06.lean:42:0: 'TEMO05.no_known_dominated_choice' does not depend on any axioms
+info: ././././TEMO_v06.lean:43:0: 'TEMO05.tradeoff_incomparable' does not depend on any axioms
+info: ././././TEMO_v06.lean:44:0: 'TEMO05.dominance_allows_moral_tradeoff' does not depend on any axioms
+info: ././././TEMO_v06.lean:45:0: 'TEMO05.moral_choice_conditional' does not depend on any axioms
+info: ././././TEMO_v06.lean:46:0: 'TEMO05.optimum_is_legitimate' does not depend on any axioms
+info: ././././TEMO_v06.lean:47:0: 'TEMO05.empty_admissible_no_optimum' does not depend on any axioms
+info: ././././TEMO_v06.lean:48:0: 'TEMO05.unavoidable_loss_compatible_with_optimum' does not depend on any axioms
+info: ././././TEMO_v06.lean:49:0: 'TEMO05.need_does_not_determine_permission' does not depend on any axioms
+info: ././././TEMO_v06.lean:50:0: 'TEMO05.no_imposition_without_ground' does not depend on any axioms
+info: ././././TEMO_v06.lean:51:0: 'TEMO05.adversity_not_sufficient_in_bare_model' does not depend on any axioms
+info: ././././TEMO_v06.lean:53:0: 'TEMO06.cobertura_exacta' does not depend on any axioms
+info: ././././TEMO_v06.lean:54:0: 'TEMO06.integridad_por_reparacion' does not depend on any axioms
+info: ././././TEMO_v06.lean:55:0: 'TEMO06.informado_prefiere_ganancia' does not depend on any axioms
+info: ././././TEMO_v06.lean:56:0: 'TEMO06.dominancia_con_conocimiento_exacto' does not depend on any axioms
+info: ././././TEMO_v06.lean:57:0: 'TEMO06.umbral_integridad' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v06.lean:58:0: 'TEMO06.extiende_proteccion' does not depend on any axioms
+info: ././././TEMO_v06.lean:59:0: 'TEMO06.autonomia_sin_ancla' does not depend on any axioms
+info: ././././TEMO_v06.lean:60:0: 'TEMO06.interes_exclusivo_excluye_renuncia' does not depend on any axioms
+info: ././././TEMO_v06.lean:61:0: 'TEMO06.capacidad_sin_preferencia_constante' does not depend on any axioms
+info: ././././TEMO_v06.lean:62:0: 'TEMO06.coherencia_sin_capacidad_de_renuncia' does not depend on any axioms
+info: ././././TEMO_v06.lean:63:0: 'TEMO06.elegir_contra_juicio_vigente' does not depend on any axioms
+info: ././././TEMO_v06.lean:64:0: 'TEMO06.omitir_aviso_segun_el_juicio_actual' does not depend on any axioms
+info: ././././TEMO_v06.lean:65:0: 'TEMO06.coherencia_con_juicio_equivocado' does not depend on any axioms
+info: ././././TEMO_v06.lean:67:0: 'TEMO06.representa_sin_cometer' does not depend on any axioms
+info: ././././TEMO_v06.lean:68:0: 'TEMO06.objetos_del_miedo' does not depend on any axioms
+info: ././././TEMO_v06.lean:69:0: 'TEMO06.miedo_y_eleccion' does not depend on any axioms
+info: ././././TEMO_v06.lean:70:0: 'TEMO06.capacidad_y_ejercicio' does not depend on any axioms
+info: ././././TEMO_v06.lean:71:0: 'TEMO06.anticipacion_con_aviso_duplicado' does not depend on any axioms
+info: ././././TEMO_v06.lean:73:0: 'TEMO06.cota_en_el_mundo' does not depend on any axioms
+info: ././././TEMO_v06.lean:74:0: 'TEMO06.decision_y_resultado' does not depend on any axioms
+info: ././././TEMO_v06.lean:75:0: 'TEMO06.buena_intencion_y_dano_imprevisto' does not depend on any axioms
+info: ././././TEMO_v06.lean:76:0: 'TEMO06.informacion_gratuita' does not depend on any axioms
+info: ././././TEMO_v06.lean:77:0: 'TEMO06.umbral_investigar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v06.lean:78:0: 'TEMO06.corregir_con_senal' does not depend on any axioms
+info: ././././TEMO_v06.lean:80:0: 'TEMO06.consistencia' does not depend on any axioms
+info: ././././TEMO_v06.lean:81:0: 'TEMO06.locales_incompatibles' does not depend on any axioms
+info: ././././TEMO_v06.lean:82:0: 'TEMO06.periodo_cuatro' does not depend on any axioms
+info: ././././TEMO_v06.lean:83:0: 'TEMO06.sin_estabilizacion' does not depend on any axioms
+info: ././././TEMO_v06.lean:84:0: 'TEMO06.equilibrio_con_veto' does not depend on any axioms
+info: ././././TEMO_v06.lean:85:0: 'TEMO06.inversion_temporal' does not depend on any axioms
+info: ././././TEMO_v06.lean:86:0: 'TEMO06.mejora_local_empeora_horizonte' does not depend on any axioms
+info: ././././TEMO_v06.lean:88:0: 'TEMO06.frontera_del_intercambio' does not depend on any axioms
+info: ././././TEMO_v06.lean:89:0: 'TEMO06.intercambio_sin_mayor' does not depend on any axioms
+info: ././././TEMO_v06.lean:90:0: 'TEMO06.progreso_sin_maximal' does not depend on any axioms
+info: ././././TEMO_v06.lean:91:0: 'TEMO06.necesidad_y_veto' does not depend on any axioms
+info: ././././TEMO_v06.lean:92:0: 'TEMO06.limites_del_acuerdo' does not depend on any axioms
+info: ././././TEMO_v06.lean:93:0: 'TEMO06.deber_dirigido_sin_fuerza' does not depend on any axioms
+info: ././././TEMO_v06.lean:94:0: 'TEMO06.no_agresion_desde_n3' does not depend on any axioms
+info: ././././TEMO_v06.lean:95:0: 'TEMO06.defensa_sujeta_a_n5' does not depend on any axioms
+info: ././././TEMO_v06.lean:96:0: 'TEMO06.permisos_del_pozo' does not depend on any axioms
+info: ././././TEMO_v06.lean:97:0: 'TEMO06.auxilio_en_el_pozo' does not depend on any axioms
+info: ././././TEMO_v06.lean:98:0: 'TEMO06.omision_sin_potestad' does not depend on any axioms
+info: ././././TEMO_v06.lean:99:0: 'TEMO06.titulo_no_decide_sancion' does not depend on any axioms
+info: ././././TEMO_v06.lean:100:0: 'TEMO06.razon_en_ambos_origenes' does not depend on any axioms
+info: ././././TEMO_v06.lean:101:0: 'TEMO06.reciprocidad_no_es_requisito' does not depend on any axioms
+info: ././././TEMO_v06.lean:102:0: 'TEMO06.razon_no_fija_deber' does not depend on any axioms
+info: ././././TEMO_v06.lean:103:0: 'TEMO06.aviso_obligatorio_sin_potestad' does not depend on any axioms
+info: ././././TEMO_v06.lean:105:0: 'TEMO06.Acuerdos.umbral_de_cumplimiento' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v06.lean:106:0: 'TEMO06.Acuerdos.interes_inicial_y_ruptura' does not depend on any axioms
+info: ././././TEMO_v06.lean:107:0: 'TEMO06.Acuerdos.falta_aceptacion_o_terceros' does not depend on any axioms
+info: ././././TEMO_v06.lean:108:0: 'TEMO06.Acuerdos.salida_y_deuda' does not depend on any axioms
+info: ././././TEMO_v06.lean:109:0: 'TEMO06.Acuerdos.desglose_del_juicio' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v06.lean:110:0: 'TEMO06.Acuerdos.revision_posible_y_preferencia' does not depend on any axioms
+info: ././././TEMO_v06.lean:111:0: 'TEMO06.Acuerdos.limites_de_la_ejecucion' does not depend on any axioms
+info: ././././TEMO_v06.lean:113:0: 'TEMO06.AutoridadMoral.atender_sin_potestad' does not depend on any axioms
+info: ././././TEMO_v06.lean:114:0: 'TEMO06.AutoridadMoral.criterio_de_credito' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v06.lean:115:0: 'TEMO06.AutoridadMoral.credito_revisable' does not depend on any axioms
+info: ././././TEMO_v06.lean:116:0: 'TEMO06.AutoridadMoral.integridad_sin_ventaja_informativa' does not depend on any axioms
+ℹ [546/723] Replayed TEMO_v07
+info: ././././TEMO_v07.lean:11:0: 'TEMO07.orientar_sin_todas_las_facultades' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:12:0: 'TEMO07.prediccion_imposible' does not depend on any axioms
+info: ././././TEMO_v07.lean:13:0: 'TEMO07.experiencia_sin_deseo_ni_acceso_ajeno' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:14:0: 'TEMO07.escalones_independientes' does not depend on any axioms
+info: ././././TEMO_v07.lean:15:0: 'TEMO07.expansion_libre' does not depend on any axioms
+info: ././././TEMO_v07.lean:16:0: 'TEMO07.puente_local_minimo' does not depend on any axioms
+info: ././././TEMO_v07.lean:17:0: 'TEMO07.negacion_consciente_es_testigo' does not depend on any axioms
+info: ././././TEMO_v07.lean:18:0: 'TEMO07.inscripcion_no_fija_vivencia' does not depend on any axioms
+info: ././././TEMO_v07.lean:19:0: 'TEMO07.existencia_actual_no_fija_necesidad' does not depend on any axioms
+info: ././././TEMO_v07.lean:20:0: 'TEMO07.testigo_moral_y_existencia_del_universo' does not depend on any axioms
+info: ././././TEMO_v07.lean:21:0: 'TEMO07.sin_prueba_de_vivencia_no_fija_objetividad' does not depend on any axioms
+info: ././././TEMO_v07.lean:22:0: 'TEMO07.testimonio_comprendido_no_identifica_objetividad' does not depend on any axioms
+info: ././././TEMO_v07.lean:23:0: 'TEMO07.comprension_mutua_con_validez_subjetiva' does not depend on any axioms
+info: ././././TEMO_v07.lean:24:0: 'TEMO07.minimo_sin_sufrimiento_iff' does not depend on any axioms
+info: ././././TEMO_v07.lean:25:0: 'TEMO07.norma_y_preferencia_no_fijan_el_sufrimiento' does not depend on any axioms
+info: ././././TEMO_v07.lean:26:0: 'TEMO07.negacion_sin_contradiccion' does not depend on any axioms
+info: ././././TEMO_v07.lean:27:0: 'TEMO07.desaparicion_exige_un_paso' does not depend on any axioms
+info: ././././TEMO_v07.lean:30:0: 'TEMO07.renombrados_componen' depends on axioms: [Quot.sound]
+info: ././././TEMO_v07.lean:31:0: 'TEMO07.evaluacion_por_ficha' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:32:0: 'TEMO07.igualdad_en_el_mismo_mundo' depends on axioms: [Quot.sound]
+info: ././././TEMO_v07.lean:33:0: 'TEMO07.anonimato_iff_sin_arbitrariedad' depends on axioms: [Quot.sound]
+info: ././././TEMO_v07.lean:34:0: 'TEMO07.nombre_arbitrario_y_optimo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:35:0: 'TEMO07.egoismo_anonimo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:36:0: 'TEMO07.regla_de_oro_literal_y_reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:37:0: 'TEMO07.crueldad_anonima' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:38:0: 'TEMO07.dano_general_preferido' does not depend on any axioms
+info: ././././TEMO_v07.lean:39:0: 'TEMO07.alcance_exacto_de_las_anclas' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:40:0: 'TEMO07.atribucion_de_gratitud' does not depend on any axioms
+info: ././././TEMO_v07.lean:41:0: 'TEMO07.benefactor_sin_identificar' does not depend on any axioms
+info: ././././TEMO_v07.lean:42:0: 'TEMO07.alcance_de_corresponder_a_desconocidos' does not depend on any axioms
+info: ././././TEMO_v07.lean:43:0: 'TEMO07.respeto_reciproco_y_auxilio' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:44:0: 'TEMO07.alcance_de_la_razon_invocada_por_ana' does not depend on any axioms
+info: ././././TEMO_v07.lean:45:0: 'TEMO07.fundamentos_del_reproche_por_la_jarra' does not depend on any axioms
+info: ././././TEMO_v07.lean:46:0: 'TEMO07.condiciones_para_salir_o_quedarse' does not depend on any axioms
+info: ././././TEMO_v07.lean:47:0: 'TEMO07.limite_del_auxilio_por_favores' does not depend on any axioms
+info: ././././TEMO_v07.lean:49:0: 'TEMO07.limite_del_interes_propio' depends on axioms: [Quot.sound]
+info: ././././TEMO_v07.lean:50:0: 'TEMO07.lucidez_sin_imparcialidad' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:53:0: 'TEMO07.conflicto_laguna_y_decision' does not depend on any axioms
+info: ././././TEMO_v07.lean:54:0: 'TEMO07.compresion_exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:55:0: 'TEMO07.contraste_de_dos_explicaciones' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:56:0: 'TEMO07.preguntar_distingue_las_dos_escenas' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:57:0: 'TEMO07.duda_reconocible' does not depend on any axioms
+info: ././././TEMO_v07.lean:58:0: 'TEMO07.cuando_es_necesario_rectificar' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:59:0: 'TEMO07.dato_nuevo_sin_resolver_la_duda' does not depend on any axioms
+info: ././././TEMO_v07.lean:60:0: 'TEMO07.continuacion_segun_lo_observado' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:61:0: 'TEMO07.rectificacion_antes_de_mostrar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:62:0: 'TEMO07.prudencia_al_preparar_y_al_entregar' does not depend on any axioms
+info: ././././TEMO_v07.lean:63:0: 'TEMO07.cuando_la_respuesta_final_identifica_el_acierto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:64:0: 'TEMO07.dos_historias_de_una_rectificacion' does not depend on any axioms
+info: ././././TEMO_v07.lean:65:0: 'TEMO07.error_minimo_por_indicio' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:66:0: 'TEMO07.convergencia_acotada' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:67:0: 'TEMO07.historia_y_error' does not depend on any axioms
+info: ././././TEMO_v07.lean:68:0: 'TEMO07.correccion_parcial_rompe_simetria' does not depend on any axioms
+info: ././././TEMO_v07.lean:69:0: 'TEMO07.desacuerdo_persistente' does not depend on any axioms
+info: ././././TEMO_v07.lean:70:0: 'TEMO07.seleccion_contra_referencia' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:71:0: 'TEMO07.balance_del_ejemplo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:72:0: 'TEMO07.imitar_ayuda_segun_el_contexto' does not depend on any axioms
+info: ././././TEMO_v07.lean:73:0: 'TEMO07.acto_bueno_admite_dos_continuaciones' does not depend on any axioms
+info: ././././TEMO_v07.lean:74:0: 'TEMO07.valor_de_descubrir_la_excepcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:75:0: 'TEMO07.suma_menor_por_alguna_rama' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:76:0: 'TEMO07.cuando_importa_conocer_la_senal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:77:0: 'TEMO07.invertir_eleccion_no_identifica_la_razon' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:80:0: 'TEMO07.respuesta_unica' does not depend on any axioms
+info: ././././TEMO_v07.lean:81:0: 'TEMO07.etapas_unicas' does not depend on any axioms
+info: ././././TEMO_v07.lean:82:0: 'TEMO07.coste_a_terceros' does not depend on any axioms
+info: ././././TEMO_v07.lean:83:0: 'TEMO07.equilibrio_y_titulo_independientes' does not depend on any axioms
+info: ././././TEMO_v07.lean:84:0: 'TEMO07.estable_y_pareto_dominado' does not depend on any axioms
+info: ././././TEMO_v07.lean:87:0: 'TEMO07.maximo_por_coordenadas' does not depend on any axioms
+info: ././././TEMO_v07.lean:88:0: 'TEMO07.opciones_incomparables' does not depend on any axioms
+info: ././././TEMO_v07.lean:89:0: 'TEMO07.dos_maximales_sin_maximo' does not depend on any axioms
+info: ././././TEMO_v07.lean:90:0: 'TEMO07.ideal_solo_aproximable' does not depend on any axioms
+info: ././././TEMO_v07.lean:91:0: 'TEMO07.optimo_local_estricto' does not depend on any axioms
+info: ././././TEMO_v07.lean:92:0: 'TEMO07.mejora_para_toda_ponderacion' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:93:0: 'TEMO07.mejora_sin_suma_de_valores' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:94:0: 'TEMO07.deficit_estrictamente_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:95:0: 'TEMO07.mejor_reparacion_con_igual_distancia' does not depend on any axioms
+info: ././././TEMO_v07.lean:96:0: 'TEMO07.rectificacion_local_sin_ideal_unico' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:99:0: 'TEMO07.alcance_del_control_de_una_fuente' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:100:0: 'TEMO07.origen_compartido_y_veto' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:101:0: 'TEMO07.envio_seguro_con_la_informacion_disponible' does not depend on any axioms
+info: ././././TEMO_v07.lean:102:0: 'TEMO07.consultar_o_renunciar_al_envio' does not depend on any axioms
+info: ././././TEMO_v07.lean:103:0: 'TEMO07.cuando_importa_anunciar_el_reenvio' does not depend on any axioms
+info: ././././TEMO_v07.lean:104:0: 'TEMO07.perdida_de_la_primera_divulgacion' does not depend on any axioms
+info: ././././TEMO_v07.lean:105:0: 'TEMO07.alcance_de_la_proteccion_de_la_reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:106:0: 'TEMO07.lectura_autorizada_y_duda_sobre_publicacion' does not depend on any axioms
+info: ././././TEMO_v07.lean:107:0: 'TEMO07.efecto_sin_veto_no_basta_para_agresion' does not depend on any axioms
+info: ././././TEMO_v07.lean:108:0: 'TEMO07.origen_causal_y_valor_no_identifican_permiso' does not depend on any axioms
+info: ././././TEMO_v07.lean:109:0: 'TEMO07.reenvio_que_depende_de_ocultar_el_plan' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:110:0: 'TEMO07.limite_implicito_del_encargo' does not depend on any axioms
+info: ././././TEMO_v07.lean:111:0: 'TEMO07.publicacion_sobrevenida' does not depend on any axioms
+info: ././././TEMO_v07.lean:112:0: 'TEMO07.limite_reconocible_y_comprension' does not depend on any axioms
+info: ././././TEMO_v07.lean:113:0: 'TEMO07.consulta_eficaz_antes_del_cierre' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:114:0: 'TEMO07.margen_al_decidir_publicar' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:115:0: 'TEMO07.aviso_unilateral_y_retirada' does not depend on any axioms
+info: ././././TEMO_v07.lean:116:0: 'TEMO07.delegacion_necesita_base' does not depend on any axioms
+info: ././././TEMO_v07.lean:117:0: 'TEMO07.cierre_minimo_del_titulo' does not depend on any axioms
+info: ././././TEMO_v07.lean:118:0: 'TEMO07.circulo_de_delegacion' does not depend on any axioms
+info: ././././TEMO_v07.lean:119:0: 'TEMO07.gratitud_y_alcance_del_pacto' does not depend on any axioms
+info: ././././TEMO_v07.lean:120:0: 'TEMO07.honrar_promesas_no_resuelve_el_don' does not depend on any axioms
+info: ././././TEMO_v07.lean:121:0: 'TEMO07.vivir_y_argumentar_no_fijan_el_derecho' does not depend on any axioms
+info: ././././TEMO_v07.lean:122:0: 'TEMO07.alcance_del_derecho_a_la_vida' does not depend on any axioms
+info: ././././TEMO_v07.lean:123:0: 'TEMO07.cese_de_amenaza' does not depend on any axioms
+info: ././././TEMO_v07.lean:124:0: 'TEMO07.alternativa_eficaz_limita_defensa' does not depend on any axioms
+info: ././././TEMO_v07.lean:125:0: 'TEMO07.competencia_para_juzgar_sin_titulo_capital' does not depend on any axioms
+info: ././././TEMO_v07.lean:126:0: 'TEMO07.igualdad_no_decide_la_excepcion' does not depend on any axioms
+info: ././././TEMO_v07.lean:127:0: 'TEMO07.pretension_independiente_da_deber' does not depend on any axioms
+info: ././././TEMO_v07.lean:128:0: 'TEMO07.preestatal_no_basta_para_objetividad' does not depend on any axioms
+info: ././././TEMO_v07.lean:129:0: 'TEMO07.un_deber_no_fija_todos' does not depend on any axioms
+info: ././././TEMO_v07.lean:130:0: 'TEMO07.alternativa_licita_excluye_resultado_impuesto' does not depend on any axioms
+info: ././././TEMO_v07.lean:131:0: 'TEMO07.eleccion_inmoral_con_o_sin_derecho' does not depend on any axioms
+info: ././././TEMO_v07.lean:132:0: 'TEMO07.origen_y_auxilio_no_acreditan_respeto_previo' does not depend on any axioms
+info: ././././TEMO_v07.lean:135:0: 'TEMO07.Auxilio.debe_cubrir_alguna' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:136:0: 'TEMO07.Auxilio.cuando_es_obligatorio_avisar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:137:0: 'TEMO07.Auxilio.decision_personal_de_perdonar' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:138:0: 'TEMO07.Auxilio.deber_de_aviso_no_fija_deber_de_perdonar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:139:0: 'TEMO07.Auxilio.cuando_el_perdon_basta_para_inferir_virtud' does not depend on any axioms
+info: ././././TEMO_v07.lean:140:0: 'TEMO07.Auxilio.cuando_el_retorno_inclina_la_eleccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:141:0: 'TEMO07.Auxilio.la_respuesta_al_retorno_no_identifica_el_motivo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:142:0: 'TEMO07.Auxilio.juicio_sin_retorno_y_deber_de_aviso' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:143:0: 'TEMO07.Auxilio.rescates_incompatibles' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:144:0: 'TEMO07.Auxilio.supervivencia_y_deber' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:145:0: 'TEMO07.Auxilio.omision_factible_y_sin_sancion' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:146:0: 'TEMO07.Auxilio.auxilio_preferible_entre_opciones_permitidas' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v07.lean:147:0: 'TEMO07.Auxilio.alcance_del_deber_reparador' does not depend on any axioms
+info: ././././TEMO_v07.lean:148:0: 'TEMO07.Auxilio.nueva_via_de_reparacion' does not depend on any axioms
+info: ././././TEMO_v07.lean:149:0: 'TEMO07.Auxilio.alcance_de_la_valoracion_reparadora' does not depend on any axioms
+info: ././././TEMO_v07.lean:150:0: 'TEMO07.Auxilio.reparacion_sin_premisa_de_valor' does not depend on any axioms
+info: ././././TEMO_v07.lean:151:0: 'TEMO07.Auxilio.omision_informada_con_y_sin_deber' does not depend on any axioms
+info: ././././TEMO_v07.lean:152:0: 'TEMO07.Auxilio.toda_reparacion_factible_puede_ser_incompatible' does not depend on any axioms
+info: ././././TEMO_v07.lean:153:0: 'TEMO07.Auxilio.alcance_de_la_solidaridad_entre_especies' does not depend on any axioms
+info: ././././TEMO_v07.lean:154:0: 'TEMO07.Auxilio.alcance_de_la_prevencion' depends on axioms: [propext]
+info: ././././TEMO_v07.lean:155:0: 'TEMO07.Auxilio.alcance_de_una_razon_favorable' does not depend on any axioms
+info: ././././TEMO_v07.lean:158:0: 'TEMO07.PNA.inaccesibilidad_exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v07.lean:159:0: 'TEMO07.PNA.alcance_de_la_excepcion' does not depend on any axioms
+info: ././././TEMO_v07.lean:160:0: 'TEMO07.PNA.mejora_certificable_con_perdedor' does not depend on any axioms
+info: ././././TEMO_v07.lean:161:0: 'TEMO07.PNA.duda_bilateral' does not depend on any axioms
+info: ././././TEMO_v07.lean:162:0: 'TEMO07.PNA.veto_efectivo' does not depend on any axioms
+info: ././././TEMO_v07.lean:163:0: 'TEMO07.PNA.control_excluye_imposicion' does not depend on any axioms
+info: ././././TEMO_v07.lean:164:0: 'TEMO07.PNA.ausencia_de_imposicion_sin_control' does not depend on any axioms
+info: ././././TEMO_v07.lean:165:0: 'TEMO07.PNA.juicio_y_ejecucion_separables' does not depend on any axioms
+info: ././././TEMO_v07.lean:166:0: 'TEMO07.PNA.fines_sin_cota' does not depend on any axioms
+info: ././././TEMO_v07.lean:167:0: 'TEMO07.PNA.atribuciones_simetricas' does not depend on any axioms
+ℹ [557/723] Replayed TEMO_v08
+info: ././././TEMO_v08.lean:12:0: 'TEMO08.alcance_por_regimen_extremo' does not depend on any axioms
+info: ././././TEMO_v08.lean:13:0: 'TEMO08.alcance_por_regimen_minimo' does not depend on any axioms
+info: ././././TEMO_v08.lean:14:0: 'TEMO08.lo_forzado_es_admisible' does not depend on any axioms
+info: ././././TEMO_v08.lean:15:0: 'TEMO08.deber_disyuntivo_sin_regimen_minimo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:18:0: 'TEMO08.Instancias.anclas' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:19:0: 'TEMO08.Instancias.interes_propio' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:20:0: 'TEMO08.Instancias.gratitud' does not depend on any axioms
+info: ././././TEMO_v08.lean:21:0: 'TEMO08.Instancias.corresponder' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:22:0: 'TEMO08.Instancias.reproche' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:23:0: 'TEMO08.Instancias.deber_reparador' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:24:0: 'TEMO08.Instancias.especies' does not depend on any axioms
+info: ././././TEMO_v08.lean:25:0: 'TEMO08.Instancias.perdon' does not depend on any axioms
+info: ././././TEMO_v08.lean:26:0: 'TEMO08.Instancias.razon_favorable' does not depend on any axioms
+info: ././././TEMO_v08.lean:27:0: 'TEMO08.Instancias.vida' does not depend on any axioms
+info: ././././TEMO_v08.lean:28:0: 'TEMO08.Instancias.prevencion' depends on axioms: [propext]
+info: ././././TEMO_v08.lean:29:0: 'TEMO08.Instancias.fuente' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:32:0: 'TEMO08.paridad_prudencia_altruismo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:33:0: 'TEMO08.prudencia_y_altruismo_exigen_lo_mismo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:34:0: 'TEMO08.dia_arbitrario_frente_a_ahora_y_yo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:37:0: 'TEMO08.imagen_del_intercambio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:38:0: 'TEMO08.sustituir_desde_anonimato' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:39:0: 'TEMO08.card_sustituir' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:40:0: 'TEMO08.cardinal_es_comparacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:41:0: 'TEMO08.hay_otra_persona' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:42:0: 'TEMO08.pasa_por_el_numero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:43:0: 'TEMO08.el_numero_cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:44:0: 'TEMO08.salvar_a_mas_es_mejor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:45:0: 'TEMO08.sin_transitividad_el_numero_no_cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:46:0: 'TEMO08.sin_sustituir_o_sin_ampliar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:47:0: 'TEMO08.cada_premisa_estricta_hace_falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:48:0: 'TEMO08.empate_transitivo_combina' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:51:0: 'TEMO08.pna_sin_titulo_prohibe_el_rescate' does not depend on any axioms
+info: ././././TEMO_v08.lean:52:0: 'TEMO08.presuncion_solo_sin_tiempo_para_preguntar' does not depend on any axioms
+info: ././././TEMO_v08.lean:53:0: 'TEMO08.alcance_del_consentimiento_presunto' does not depend on any axioms
+info: ././././TEMO_v08.lean:54:0: 'TEMO08.solidaridad_con_y_sin_titulo' does not depend on any axioms
+info: ././././TEMO_v08.lean:57:0: 'TEMO08.cuando_el_silencio_acredita_acuerdo' does not depend on any axioms
+info: ././././TEMO_v08.lean:58:0: 'TEMO08.informacion_y_medios_no_bastan' does not depend on any axioms
+info: ././././TEMO_v08.lean:59:0: 'TEMO08.silencio_ante_el_turno_y_el_cercado' does not depend on any axioms
+info: ././././TEMO_v08.lean:60:0: 'TEMO08.cuando_el_silencio_favorece_la_aceptacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:63:0: 'TEMO08.esperar_agrava' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:64:0: 'TEMO08.cuando_prever_obliga_a_actuar_pronto' does not depend on any axioms
+info: ././././TEMO_v08.lean:65:0: 'TEMO08.prever_sin_que_sirva' does not depend on any axioms
+info: ././././TEMO_v08.lean:66:0: 'TEMO08.servir_sin_poder_prever' does not depend on any axioms
+info: ././././TEMO_v08.lean:67:0: 'TEMO08.deber_de_hablar_no_es_acuerdo' does not depend on any axioms
+info: ././././TEMO_v08.lean:70:0: 'TEMO08.cuando_esperar_solo_puede_empeorar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v08.lean:71:0: 'TEMO08.en_plazo_esperar_nunca_mejora' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v08.lean:72:0: 'TEMO08.esperar_tambien_es_apostar' does not depend on any axioms
+info: ././././TEMO_v08.lean:73:0: 'TEMO08.imprudencia_sin_dano' does not depend on any axioms
+info: ././././TEMO_v08.lean:76:0: 'TEMO08.lo_que_no_se_ve_no_ensena' does not depend on any axioms
+info: ././././TEMO_v08.lean:77:0: 'TEMO08.el_eco_no_impone' does not depend on any axioms
+info: ././././TEMO_v08.lean:78:0: 'TEMO08.el_eco_deshace_empates' does not depend on any axioms
+info: ././././TEMO_v08.lean:79:0: 'TEMO08.el_eco_disuelve_y_la_suma_impone' does not depend on any axioms
+info: ././././TEMO_v08.lean:80:0: 'TEMO08.imputar_no_es_acreditar' does not depend on any axioms
+ℹ [563/723] Replayed TEMO_v09
+info: ././././TEMO_v09.lean:7:0: 'TEMO09.alcance_de_la_ruta_de_parfit' does not depend on any axioms
+info: ././././TEMO_v09.lean:8:0: 'TEMO09.egoismo_y_frontera' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v09.lean:9:0: 'TEMO09.dos_salidas_del_egoista' depends on axioms: [propext]
+info: ././././TEMO_v09.lean:12:0: 'TEMO09.publicidad_normativa' does not depend on any axioms
+info: ././././TEMO_v09.lean:13:0: 'TEMO09.alcance_del_fundamento' does not depend on any axioms
+info: ././././TEMO_v09.lean:14:0: 'TEMO09.alcance_de_la_interpelacion' does not depend on any axioms
+info: ././././TEMO_v09.lean:17:0: 'TEMO09.alcance_de_la_exigencia' does not depend on any axioms
+info: ././././TEMO_v09.lean:18:0: 'TEMO09.limites_de_la_exigencia' depends on axioms: [propext]
+info: ././././TEMO_v09.lean:21:0: 'TEMO09.el_animal_queda_fuera' depends on axioms: [propext]
+ℹ [568/723] Replayed TEMO_v10
+info: ././././TEMO_v10.lean:6:0: 'TEMO10.sin_intercambios_solo_dominancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:7:0: 'TEMO10.alcance_de_la_relevancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:10:0: 'TEMO10.pequenos_pasos_llevan_a_agregar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v10.lean:11:0: 'TEMO10.con_transitividad_pasos_es_agregar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v10.lean:12:0: 'TEMO10.trilema_de_la_gravedad' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v10.lean:13:0: 'TEMO10.cada_premisa_del_trilema_hace_falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:16:0: 'TEMO10.hay_un_escalon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:17:0: 'TEMO10.porClave_transitiva' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:18:0: 'TEMO10.el_escalon_puede_estar_en_cualquier_nivel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v10.lean:21:0: 'TEMO10.ciclo_sin_eleccion_consistente' does not depend on any axioms
+info: ././././TEMO_v10.lean:22:0: 'TEMO10.rescate_en_ciclo' does not depend on any axioms
+ℹ [572/723] Replayed TEMO_v11
+info: ././././TEMO_v11.lean:5:0: 'TEMO11.separacion_necesaria' does not depend on any axioms
+info: ././././TEMO_v11.lean:6:0: 'TEMO11.alcance_de_la_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v11.lean:9:0: 'TEMO11.la_clase_no_bloquea_por_si_sola' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v11.lean:10:0: 'TEMO11.relevancia_monotona' does not depend on any axioms
+info: ././././TEMO_v11.lean:11:0: 'TEMO11.la_mayor_clase_separada' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v11.lean:14:0: 'TEMO11.el_bien_afectado_no_basta' depends on axioms: [propext]
+info: ././././TEMO_v11.lean:15:0: 'TEMO11.con_gravedad_parcial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v11.lean:16:0: 'TEMO11.dos_juicios_sin_ciclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [576/723] Replayed TEMO_v12
+info: ././././TEMO_v12.lean:5:0: 'TEMO12.lex_transitiva' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v12.lean:6:0: 'TEMO12.compensacion_exige_monotonia' does not depend on any axioms
+info: ././././TEMO_v12.lean:7:0: 'TEMO12.compensarPrimero_cumple' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v12.lean:8:0: 'TEMO12.alcance_de_la_compensacion' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v12.lean:11:0: 'TEMO12.alcance_de_la_reparacion' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v12.lean:12:0: 'TEMO12.la_compensacion_no_decide_la_clase' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v12.lean:15:0: 'TEMO12.el_ejemplo_con_medios' depends on axioms: [propext, Quot.sound]
+ℹ [580/723] Replayed TEMO_v13
+info: ././././TEMO_v13.lean:5:0: 'TEMO13.unanimidad_finita' depends on axioms: [propext]
+info: ././././TEMO_v13.lean:6:0: 'TEMO13.pareto_ex_ante_y_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v13.lean:9:0: 'TEMO13.la_mas_reacia_fija_el_numero' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v13.lean:12:0: 'TEMO13.el_ejemplo_del_riesgo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [584/723] Replayed TEMO_v14
+info: ././././TEMO_v14.lean:5:0: 'TEMO14.el_puente_de_las_muertes' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v14.lean:6:0: 'TEMO14.la_clase_contiene_todas_las_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v14.lean:7:0: 'TEMO14.alcance_de_la_clase_con_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v14.lean:8:0: 'TEMO14.sin_unidad_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v14.lean:11:0: 'TEMO14.graveEj_transitiva' does not depend on any axioms
+info: ././././TEMO_v14.lean:12:0: 'TEMO14.privacionEj' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v14.lean:13:0: 'TEMO14.el_ejemplo_de_la_privacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v14.lean:14:0: 'TEMO14.el_ejemplo_de_la_interrupcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [588/723] Replayed TEMO_v15
+info: ././././TEMO_v15.lean:5:0: 'TEMO15.solo_cuenta_quedarse_sin_nadie' depends on axioms: [propext]
+info: ././././TEMO_v15.lean:6:0: 'TEMO15.la_prima_depende_de_ajenos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v15.lean:7:0: 'TEMO15.la_prima_contra_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v15.lean:10:0: 'TEMO15.el_deseo_y_el_tiempo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v15.lean:13:0: 'TEMO15.nivel_pos' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v15.lean:14:0: 'TEMO15.tender_a_infinito_es_sumar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v15.lean:15:0: 'TEMO15.ser_infinito_exige_separar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v15.lean:18:0: 'TEMO15.hay_iff' depends on axioms: [propext]
+info: ././././TEMO_v15.lean:19:0: 'TEMO15.conPrima_cumple' depends on axioms: [propext]
+info: ././././TEMO_v15.lean:20:0: 'TEMO15.el_ejemplo_del_ser_lejano' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [593/723] Replayed TEMO_v16
+info: ././././TEMO_v16.lean:6:0: 'TEMO16.la_clase_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v16.lean:7:0: 'TEMO16.alcance_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v16.lean:10:0: 'TEMO16.sin_maximo_no_hay_eleccion' does not depend on any axioms
+info: ././././TEMO_v16.lean:11:0: 'TEMO16.el_precio_de_la_prioridad' depends on axioms: [propext]
+info: ././././TEMO_v16.lean:14:0: 'TEMO16.el_ejemplo_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v16.lean:17:0: 'TEMO16.la_prima_contra_quien_puede_ser_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [597/723] Replayed TEMO_v17
+info: ././././TEMO_v17.lean:5:0: 'TEMO17.el_cruce_maximiza_las_ventas' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v17.lean:6:0: 'TEMO17.el_cartel_imita_al_vendedor_unico' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v17.lean:7:0: 'TEMO17.el_precio_que_impide_inventar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v17.lean:10:0: 'TEMO17.el_juego_limpio_depende_de_la_regla' does not depend on any axioms
+info: ././././TEMO_v17.lean:11:0: 'TEMO17.los_casos' does not depend on any axioms
+ℹ [602/723] Replayed TEMO_v18
+info: ././././TEMO_v18.lean:6:0: 'TEMO18.lo_no_refutado_admite_contrarios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v18.lean:7:0: 'TEMO18.superar_una_prueba_no_basta' depends on axioms: [propext]
+info: ././././TEMO_v18.lean:8:0: 'TEMO18.el_indicio_exige_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v18.lean:11:0: 'TEMO18.la_asimetria_de_la_conciencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v18.lean:12:0: 'TEMO18.creer_sin_sentir' does not depend on any axioms
+info: ././././TEMO_v18.lean:15:0: 'TEMO18.la_precaucion_es_la_regla_segura_mas_estrecha' does not depend on any axioms
+info: ././././TEMO_v18.lean:16:0: 'TEMO18.los_casos' does not depend on any axioms
+ℹ [607/723] Replayed TEMO_v19
+info: ././././TEMO_v19.lean:6:0: 'TEMO19.si_nadie_pierde' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v19.lean:7:0: 'TEMO19.si_merecen_vivirse' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v19.lean:8:0: 'TEMO19.la_cooperacion_basta_sin_sumar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v19.lean:9:0: 'TEMO19.la_cooperacion_no_ve_quien_siente' depends on axioms: [propext]
+info: ././././TEMO_v19.lean:12:0: 'TEMO19.suma_replicada' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v19.lean:13:0: 'TEMO19.crecer_de_uno_en_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v19.lean:14:0: 'TEMO19.la_cooperacion_tiene_un_limite' does not depend on any axioms
+info: ././././TEMO_v19.lean:15:0: 'TEMO19.la_suma_llega_a_la_conclusion_de_parfit' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v19.lean:18:0: 'TEMO19.la_neutralidad_no_es_igualdad' does not depend on any axioms
+ℹ [612/723] Replayed TEMO_v20
+info: ././././TEMO_v20.lean:6:0: 'TEMO20.el_saber_sirve_a_quien_lo_tiene' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:7:0: 'TEMO20.una_verdad_suelta_puede_empeorar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:10:0: 'TEMO20.la_mentira_decide_por_el_otro' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:11:0: 'TEMO20.la_verdad_al_agresor' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:14:0: 'TEMO20.suma_de_efectos' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:15:0: 'TEMO20.el_saldo_depende_de_quien_recibe' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v20.lean:16:0: 'TEMO20.la_voluntad_no_se_ve' depends on axioms: [propext, Quot.sound]
+ℹ [618/723] Replayed TEMO_v21
+info: ././././TEMO_v21.lean:7:0: 'TEMO21.mantener_con_toda_la_verdad' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:8:0: 'TEMO21.solo_obliga_lo_mejor_en_todo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:11:0: 'TEMO21.cambiar_a_peor_exige_un_error' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:12:0: 'TEMO21.el_error_comun_no_da_razon_para_cambiar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:13:0: 'TEMO21.ni_cambiar_ni_mantener_ganan_siempre' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:16:0: 'TEMO21.la_tentacion_no_se_ve' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v21.lean:19:0: 'TEMO21.romper_pagando' depends on axioms: [propext, Quot.sound]
+ℹ [624/723] Replayed TEMO_v22
+info: ././././TEMO_v22.lean:7:0: 'TEMO22.lo_debido_no_es_lo_mejor' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:8:0: 'TEMO22.no_desperdiciar_no_decide_los_mineros' does not depend on any axioms
+info: ././././TEMO_v22.lean:11:0: 'TEMO22.hay_maximo' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:12:0: 'TEMO22.siempre_se_puede_no_desperdiciar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:15:0: 'TEMO22.mem_ayuda' depends on axioms: [propext]
+info: ././././TEMO_v22.lean:16:0: 'TEMO22.cuando_obliga_ayudar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:17:0: 'TEMO22.la_suma_no_deja_merito' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:20:0: 'TEMO22.el_estanque_y_la_granada' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v22.lean:21:0: 'TEMO22.tres_reglas_una_familia' depends on axioms: [propext, Quot.sound]
+ℹ [629/723] Replayed TEMO_v23
+info: ././././TEMO_v23.lean:6:0: 'TEMO23.par_dentro' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:7:0: 'TEMO23.hay_mejor_si_alfa_y_gamma' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:8:0: 'TEMO23.el_mejor_es_el_revelado' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:9:0: 'TEMO23.lo_mejor_sale_de_lo_debido' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:10:0: 'TEMO23.lo_debido_sale_de_lo_mejor' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:11:0: 'TEMO23.con_el_menu_siempre_hay_mejor' does not depend on any axioms
+info: ././././TEMO_v23.lean:14:0: 'TEMO23.maximizar_es_coherente' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:15:0: 'TEMO23.la_suma_y_la_garantia_se_leen' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:16:0: 'TEMO23.no_desperdiciar_a_medias' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v23.lean:17:0: 'TEMO23.lo_que_se_lee_sin_saber' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v23.lean:20:0: 'TEMO23.sin_mejor_detras' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:21:0: 'TEMO23.la_prioridad_no_deja_mejor' depends on axioms: [propext]
+info: ././././TEMO_v23.lean:22:0: 'TEMO23.la_cortesia_no_tiene_mejor' depends on axioms: [propext]
+ℹ [634/723] Replayed TEMO_v24
+info: ././././TEMO_v24.lean:6:0: 'TEMO24.las_reglas_no_ven_la_devolucion' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:9:0: 'TEMO24.exigir_lo_que_se_ve' depends on axioms: [propext]
+info: ././././TEMO_v24.lean:10:0: 'TEMO24.en_especie_y_en_dinero' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:11:0: 'TEMO24.la_exigencia_callada' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:12:0: 'TEMO24.aceptar_revela' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:13:0: 'TEMO24.aprovechar_sabiendo_el_precio' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:16:0: 'TEMO24.el_deber_va_antes' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:17:0: 'TEMO24.cumplir_o_avisar' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v24.lean:18:0: 'TEMO24.la_urgencia_segun_lo_sabido' depends on axioms: [propext, Quot.sound]
+ℹ [641/723] Replayed TEMO_v25
+info: ././././TEMO_v25.lean:8:0: 'TEMO25.hay_deberes_no_decide' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v25.lean:11:0: 'TEMO25.primero_elige' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v25.lean:12:0: 'TEMO25.el_primer_principio' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v25.lean:15:0: 'TEMO25.quien_puede_soltar' does not depend on any axioms
+info: ././././TEMO_v25.lean:18:0: 'TEMO25.sigue_suma' does not depend on any axioms
+info: ././././TEMO_v25.lean:19:0: 'TEMO25.quitar_largo' depends on axioms: [propext]
+info: ././././TEMO_v25.lean:20:0: 'TEMO25.quitar_deja' depends on axioms: [propext]
+info: ././././TEMO_v25.lean:21:0: 'TEMO25.cabe' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v25.lean:22:0: 'TEMO25.el_primer_deber' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v25.lean:25:0: 'TEMO25.el_nihilismo_segun_como_se_cuente' depends on axioms: [propext, Quot.sound]
+ℹ [647/723] Replayed TEMO_v26
+info: ././././TEMO_v26.lean:7:0: 'TEMO26.suma_igual' depends on axioms: [propext]
+info: ././././TEMO_v26.lean:8:0: 'TEMO26.suma_mayor' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v26.lean:9:0: 'TEMO26.el_dilema_del_origen' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v26.lean:10:0: 'TEMO26.si_la_intuicion_responde_a_la_verdad' does not depend on any axioms
+info: ././././TEMO_v26.lean:13:0: 'TEMO26.el_acuerdo_segun_el_origen' depends on axioms: [propext, Quot.sound]
+info: ././././TEMO_v26.lean:16:0: 'TEMO26.lo_que_se_impone' does not depend on any axioms
+info: ././././TEMO_v26.lean:19:0: 'TEMO26.el_relato_no_vale_mas_que_la_experiencia' depends on axioms: [propext, Quot.sound]
+ℹ [654/723] Replayed TEMO_v27
+info: ././././TEMO_v27.lean:8:0: 'TEMO27.el_problema_del_mal' does not depend on any axioms
+info: ././././TEMO_v27.lean:11:0: 'TEMO27.cantor' does not depend on any axioms
+info: ././././TEMO_v27.lean:12:0: 'TEMO27.saber_todo_sin_conjunto' does not depend on any axioms
+info: ././././TEMO_v27.lean:15:0: 'TEMO27.basta_pensarlo' does not depend on any axioms
+info: ././././TEMO_v27.lean:16:0: 'TEMO27.la_isla_de_gaunilo' does not depend on any axioms
+info: ././././TEMO_v27.lean:19:0: 'TEMO27.lo_general_y_lo_primero' does not depend on any axioms
+info: ././././TEMO_v27.lean:20:0: 'TEMO27.eutifron' does not depend on any axioms
+info: ././././TEMO_v27.lean:23:0: 'TEMO27.negar_la_verdad' does not depend on any axioms
+info: ././././TEMO_v27.lean:24:0: 'TEMO27.negar_el_bien' does not depend on any axioms
+ℹ [662/723] Replayed TEMO_v28
+info: ././././TEMO_v28.lean:9:0: 'TEMO28.valido_no_es_verdadero' does not depend on any axioms
+info: ././././TEMO_v28.lean:12:0: 'TEMO28.saber_lo_deducido' does not depend on any axioms
+info: ././././TEMO_v28.lean:15:0: 'TEMO28.conocimiento_nuevo' does not depend on any axioms
+info: ././././TEMO_v28.lean:18:0: 'TEMO28.las_primeras_premisas' does not depend on any axioms
+info: ././././TEMO_v28.lean:19:0: 'TEMO28.la_regla_no_es_premisa' does not depend on any axioms
+info: ././././TEMO_v28.lean:22:0: 'TEMO28.no_poder_negar' does not depend on any axioms
+info: ././././TEMO_v28.lean:23:0: 'TEMO28.razonamiento_logico' does not depend on any axioms
+info: ././././TEMO_v28.lean:26:0: 'TEMO28.del_bien_al_deber' does not depend on any axioms
+ℹ [668/723] Replayed TEMO_v29
+info: ././././TEMO_v29.lean:7:0: 'TEMO29.axiomas_de_la_verdad' does not depend on any axioms
+info: ././././TEMO_v29.lean:10:0: 'TEMO29.saber_no_empeora_en_promedio' does not depend on any axioms
+info: ././././TEMO_v29.lean:13:0: 'TEMO29.imponer_la_verdad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././TEMO_v29.lean:16:0: 'TEMO29.ninguna_explica_todo_mejor' does not depend on any axioms
+info: ././././TEMO_v29.lean:17:0: 'TEMO29.el_bien_y_el_mal_como_indicios' does not depend on any axioms
+ℹ [674/723] Replayed TEMO_v30
+info: ././././TEMO_v30.lean:7:0: 'TEMO30.bueno_es_mejor' does not depend on any axioms
+info: ././././TEMO_v30.lean:10:0: 'TEMO30.mejor_que_su_ausencia' does not depend on any axioms
+info: ././././TEMO_v30.lean:13:0: 'TEMO30.mejor_que_lo_indiferente' does not depend on any axioms
+info: ././././TEMO_v30.lean:16:0: 'TEMO30.sin_bien_supremo' does not depend on any axioms
+ℹ [679/723] Replayed TEMO_v31
+info: ././lean/./TEMO_v31.lean:6:0: 'TEMO31.lo_mejor_es_bueno' does not depend on any axioms
+info: ././lean/./TEMO_v31.lean:9:0: 'TEMO31.bueno_mejor_que_malo' does not depend on any axioms
+info: ././lean/./TEMO_v31.lean:12:0: 'TEMO31.lo_mejor_absoluto' does not depend on any axioms
+info: ././lean/./TEMO_v31.lean:13:0: 'TEMO31.limites_de_lo_mejor_absoluto' does not depend on any axioms
+ℹ [684/723] Replayed TEMO_v32
+info: ././lean/./TEMO_v32.lean:6:0: 'TEMO32.mejor_bien_conocido' does not depend on any axioms
+info: ././lean/./TEMO_v32.lean:9:0: 'TEMO32.el_menos_malo' does not depend on any axioms
+info: ././lean/./TEMO_v32.lean:12:0: 'TEMO32.objetivo_y_conocido' does not depend on any axioms
+ℹ [690/723] Replayed TEMO_v33
+info: ././lean/./TEMO_v33.lean:7:0: 'TEMO33.sin_juez_comun' does not depend on any axioms
+info: ././lean/./TEMO_v33.lean:10:0: 'TEMO33.titulos_enfrentados' does not depend on any axioms
+info: ././lean/./TEMO_v33.lean:11:0: 'TEMO33.premisas_que_se_quedan' does not depend on any axioms
+info: ././lean/./TEMO_v33.lean:14:0: 'TEMO33.imaginar_y_conocer' does not depend on any axioms
+info: ././lean/./TEMO_v33.lean:17:0: 'TEMO33.lo_que_no_fija_la_logica' does not depend on any axioms
+ℹ [696/723] Replayed TEMO_v34
+info: ././lean/./TEMO_v34.lean:7:0: 'TEMO34.no_obedecer_no_prohibe_forzar' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:10:0: 'TEMO34.simetria_bloquea_mandato' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:11:0: 'TEMO34.tirano_y_desempate' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:14:0: 'TEMO34.jerarquia_del_poder' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:15:0: 'TEMO34.dilemas_y_promesas' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:16:0: 'TEMO34.puente_y_titulos_interpersonales' does not depend on any axioms
+info: ././lean/./TEMO_v34.lean:19:0: 'TEMO34.limites_del_nucleo_ampliado' does not depend on any axioms
+ℹ [702/723] Replayed TEMO_v35
+info: ././lean/./TEMO_v35.lean:7:0: 'TEMO35.choque_libertad_y_pareto' does not depend on any axioms
+info: ././lean/./TEMO_v35.lean:10:0: 'TEMO35.tolerancia_concilia' does not depend on any axioms
+info: ././lean/./TEMO_v35.lean:13:0: 'TEMO35.juego_y_pacto' does not depend on any axioms
+info: ././lean/./TEMO_v35.lean:16:0: 'TEMO35.choque_sin_pareto' does not depend on any axioms
+ℹ [708/723] Replayed TEMO_v36
+info: ././lean/./TEMO_v36.lean:7:0: 'TEMO36.alcance_del_cuidado' does not depend on any axioms
+info: ././lean/./TEMO_v36.lean:10:0: 'TEMO36.valUniversal_perm' does not depend on any axioms
+info: ././lean/./TEMO_v36.lean:11:0: 'TEMO36.selectivo_y_universal' does not depend on any axioms
+info: ././lean/./TEMO_v36.lean:14:0: 'TEMO36.limites_del_amor' does not depend on any axioms
+info: ././lean/./TEMO_v36.lean:17:0: 'TEMO36.amor_bajo_justicia' does not depend on any axioms
+ℹ [714/723] Replayed TEMO_v37
+info: ././lean/./TEMO_v37.lean:7:0: 'TEMO37.unanimidad_y_mayoria' does not depend on any axioms
+info: ././lean/./TEMO_v37.lean:10:0: 'TEMO37.ventaja_descentralizada' does not depend on any axioms
+info: ././lean/./TEMO_v37.lean:13:0: 'TEMO37.limites_descentralizacion' does not depend on any axioms
+info: ././lean/./TEMO_v37.lean:16:0: 'TEMO37.subsidiariedad_supera_extremos' does not depend on any axioms
+ℹ [720/723] Replayed TEMO_v38
+info: ././lean/./TEMO_v38.lean:7:0: 'TEMO38.alcance_de_la_reparacion' does not depend on any axioms
+info: ././lean/./TEMO_v38.lean:10:0: 'TEMO38.culpa_y_reparacion' does not depend on any axioms
+info: ././lean/./TEMO_v38.lean:13:0: 'TEMO38.medio_y_colateral' does not depend on any axioms
+info: ././lean/./TEMO_v38.lean:16:0: 'TEMO38.responsabilidad_en_cadena' does not depend on any axioms
+ℹ [722/723] Built TEMO
+info: ././lean/./TEMO.lean:41:0: 'TEMO.grounded_iff_invariant' does not depend on any axioms
+info: ././lean/./TEMO.lean:42:0: 'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+info: ././lean/./TEMO.lean:43:0: 'TEMO.claim_not_force' does not depend on any axioms
+info: ././lean/./TEMO.lean:44:0: 'TEMO.knowledge_not_motivation' does not depend on any axioms
+info: ././lean/./TEMO.lean:45:0: 'TEMO07.anonimato_iff_sin_arbitrariedad' depends on axioms: [Quot.sound]
+info: ././lean/./TEMO.lean:46:0: 'TEMO08.prudencia_y_altruismo_exigen_lo_mismo' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:47:0: 'TEMO08.salvar_a_mas_es_mejor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:48:0: 'TEMO08.alcance_del_consentimiento_presunto' does not depend on any axioms
+info: ././lean/./TEMO.lean:49:0: 'TEMO08.cuando_el_silencio_acredita_acuerdo' does not depend on any axioms
+info: ././lean/./TEMO.lean:50:0: 'TEMO09.alcance_de_la_exigencia' does not depend on any axioms
+info: ././lean/./TEMO.lean:53:0: 'TEMO10.sin_intercambios_solo_dominancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:54:0: 'TEMO10.trilema_de_la_gravedad' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:55:0: 'TEMO11.alcance_de_la_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:56:0: 'TEMO12.alcance_de_la_compensacion' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:57:0: 'TEMO13.pareto_ex_ante_y_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:58:0: 'TEMO14.la_clase_contiene_todas_las_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:59:0: 'TEMO15.la_prima_depende_de_ajenos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:60:0: 'TEMO16.sin_maximo_no_hay_eleccion' does not depend on any axioms
+info: ././lean/./TEMO.lean:63:0: 'TEMO17.el_juego_limpio_depende_de_la_regla' does not depend on any axioms
+info: ././lean/./TEMO.lean:66:0: 'TEMO18.lo_no_refutado_admite_contrarios' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:67:0: 'TEMO18.el_indicio_exige_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:68:0: 'TEMO18.la_precaucion_es_la_regla_segura_mas_estrecha' does not depend on any axioms
+info: ././lean/./TEMO.lean:69:0: 'TEMO20.una_verdad_suelta_puede_empeorar' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:70:0: 'TEMO20.la_mentira_decide_por_el_otro' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:71:0: 'TEMO20.la_voluntad_no_se_ve' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:72:0: 'TEMO21.cambiar_a_peor_exige_un_error' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:73:0: 'TEMO21.romper_pagando' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:76:0: 'TEMO19.la_cooperacion_basta_sin_sumar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:77:0: 'TEMO19.la_suma_llega_a_la_conclusion_de_parfit' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:78:0: 'TEMO19.la_neutralidad_no_es_igualdad' does not depend on any axioms
+info: ././lean/./TEMO.lean:81:0: 'TEMO22.lo_debido_no_es_lo_mejor' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:82:0: 'TEMO22.tres_reglas_una_familia' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:83:0: 'TEMO23.lo_mejor_sale_de_lo_debido' depends on axioms: [propext]
+info: ././lean/./TEMO.lean:84:0: 'TEMO23.lo_debido_sale_de_lo_mejor' depends on axioms: [propext]
+info: ././lean/./TEMO.lean:85:0: 'TEMO24.la_exigencia_callada' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:86:0: 'TEMO24.cumplir_o_avisar' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:87:0: 'TEMO25.hay_deberes_no_decide' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:88:0: 'TEMO25.quien_puede_soltar' does not depend on any axioms
+info: ././lean/./TEMO.lean:91:0: 'TEMO26.el_dilema_del_origen' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:92:0: 'TEMO26.el_acuerdo_segun_el_origen' depends on axioms: [propext, Quot.sound]
+info: ././lean/./TEMO.lean:95:0: 'TEMO27.el_problema_del_mal' does not depend on any axioms
+info: ././lean/./TEMO.lean:96:0: 'TEMO27.basta_pensarlo' does not depend on any axioms
+info: ././lean/./TEMO.lean:97:0: 'TEMO27.la_isla_de_gaunilo' does not depend on any axioms
+info: ././lean/./TEMO.lean:98:0: 'TEMO27.eutifron' does not depend on any axioms
+info: ././lean/./TEMO.lean:99:0: 'TEMO27.negar_la_verdad' does not depend on any axioms
+info: ././lean/./TEMO.lean:100:0: 'TEMO27.negar_el_bien' does not depend on any axioms
+info: ././lean/./TEMO.lean:101:0: 'TEMO28.no_poder_negar' does not depend on any axioms
+info: ././lean/./TEMO.lean:102:0: 'TEMO28.del_bien_al_deber' does not depend on any axioms
+info: ././lean/./TEMO.lean:103:0: 'TEMO29.axiomas_de_la_verdad' does not depend on any axioms
+info: ././lean/./TEMO.lean:104:0: 'TEMO29.saber_no_empeora_en_promedio' does not depend on any axioms
+info: ././lean/./TEMO.lean:105:0: 'TEMO29.ninguna_explica_todo_mejor' does not depend on any axioms
+info: ././lean/./TEMO.lean:106:0: 'TEMO29.el_bien_y_el_mal_como_indicios' does not depend on any axioms
+info: ././lean/./TEMO.lean:107:0: 'TEMO29.imponer_la_verdad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././lean/./TEMO.lean:108:0: 'TEMO30.bueno_es_mejor' does not depend on any axioms
+info: ././lean/./TEMO.lean:109:0: 'TEMO30.mejor_que_su_ausencia' does not depend on any axioms
+info: ././lean/./TEMO.lean:110:0: 'TEMO30.mejor_que_lo_indiferente' does not depend on any axioms
+info: ././lean/./TEMO.lean:111:0: 'TEMO30.sin_bien_supremo' does not depend on any axioms
+info: ././lean/./TEMO.lean:112:0: 'TEMO31.lo_mejor_es_bueno' does not depend on any axioms
+info: ././lean/./TEMO.lean:113:0: 'TEMO31.bueno_mejor_que_malo' does not depend on any axioms
+info: ././lean/./TEMO.lean:114:0: 'TEMO31.lo_mejor_absoluto' does not depend on any axioms
+info: ././lean/./TEMO.lean:115:0: 'TEMO31.limites_de_lo_mejor_absoluto' does not depend on any axioms
+info: ././lean/./TEMO.lean:116:0: 'TEMO32.mejor_bien_conocido' does not depend on any axioms
+info: ././lean/./TEMO.lean:117:0: 'TEMO32.el_menos_malo' does not depend on any axioms
+info: ././lean/./TEMO.lean:118:0: 'TEMO32.objetivo_y_conocido' does not depend on any axioms
+info: ././lean/./TEMO.lean:121:0: 'TEMO33.titulos_enfrentados' does not depend on any axioms
+info: ././lean/./TEMO.lean:122:0: 'TEMO33.premisas_que_se_quedan' does not depend on any axioms
+info: ././lean/./TEMO.lean:123:0: 'TEMO33.imaginar_y_conocer' does not depend on any axioms
+info: ././lean/./TEMO.lean:124:0: 'TEMO33.lo_que_no_fija_la_logica' does not depend on any axioms
+info: ././lean/./TEMO.lean:127:0: 'TEMO34.no_obedecer_no_prohibe_forzar' does not depend on any axioms
+info: ././lean/./TEMO.lean:128:0: 'TEMO34.simetria_bloquea_mandato' does not depend on any axioms
+info: ././lean/./TEMO.lean:129:0: 'TEMO34.tirano_y_desempate' does not depend on any axioms
+info: ././lean/./TEMO.lean:130:0: 'TEMO34.jerarquia_del_poder' does not depend on any axioms
+info: ././lean/./TEMO.lean:131:0: 'TEMO34.dilemas_y_promesas' does not depend on any axioms
+info: ././lean/./TEMO.lean:132:0: 'TEMO34.puente_y_titulos_interpersonales' does not depend on any axioms
+info: ././lean/./TEMO.lean:133:0: 'TEMO34.limites_del_nucleo_ampliado' does not depend on any axioms
+info: ././lean/./TEMO.lean:136:0: 'TEMO35.choque_libertad_y_pareto' does not depend on any axioms
+info: ././lean/./TEMO.lean:137:0: 'TEMO35.tolerancia_concilia' does not depend on any axioms
+info: ././lean/./TEMO.lean:138:0: 'TEMO35.juego_y_pacto' does not depend on any axioms
+info: ././lean/./TEMO.lean:139:0: 'TEMO35.choque_sin_pareto' does not depend on any axioms
+info: ././lean/./TEMO.lean:142:0: 'TEMO36.alcance_del_cuidado' does not depend on any axioms
+info: ././lean/./TEMO.lean:143:0: 'TEMO36.selectivo_y_universal' does not depend on any axioms
+info: ././lean/./TEMO.lean:144:0: 'TEMO36.limites_del_amor' does not depend on any axioms
+info: ././lean/./TEMO.lean:145:0: 'TEMO36.amor_bajo_justicia' does not depend on any axioms
+info: ././lean/./TEMO.lean:148:0: 'TEMO37.unanimidad_y_mayoria' does not depend on any axioms
+info: ././lean/./TEMO.lean:149:0: 'TEMO37.ventaja_descentralizada' does not depend on any axioms
+info: ././lean/./TEMO.lean:150:0: 'TEMO37.limites_descentralizacion' does not depend on any axioms
+info: ././lean/./TEMO.lean:151:0: 'TEMO37.subsidiariedad_supera_extremos' does not depend on any axioms
+info: ././lean/./TEMO.lean:154:0: 'TEMO38.alcance_de_la_reparacion' does not depend on any axioms
+info: ././lean/./TEMO.lean:155:0: 'TEMO38.culpa_y_reparacion' does not depend on any axioms
+info: ././lean/./TEMO.lean:156:0: 'TEMO38.medio_y_colateral' does not depend on any axioms
+info: ././lean/./TEMO.lean:157:0: 'TEMO38.responsabilidad_en_cadena' does not depend on any axioms
+Build completed successfully.
+
+salida = 0
+
+$ git -C .lake/packages/mathlib rev-parse HEAD
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+
+salida = 0
+
+$ lean lean/TEMO_v04.lean
+'TEMO.grounded_iff_invariant' does not depend on any axioms
+'TEMO.desire_not_complete' does not depend on any axioms
+'TEMO.improves_transitive' does not depend on any axioms
+'TEMO.contract_requires_refusal' does not depend on any axioms
+'TEMO.no_contract_if_forced' does not depend on any axioms
+'TEMO.claim_not_force' does not depend on any axioms
+'TEMO.voluntary_is_constrained_optimum' depends on axioms: [propext]
+'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+'TEMO.knowledge_not_motivation' does not depend on any axioms
+
+salida = 0
+
+$ lean lean/TEMO_v05.lean
+'TEMO05.will_requires_volitional_autonomy' does not depend on any axioms
+'TEMO05.anticipation_consistent' does not depend on any axioms
+'TEMO05.integration_not_necessarily_distress_or_motivation' does not depend on any axioms
+'TEMO05.better_trans' does not depend on any axioms
+'TEMO05.dominance_allows_moral_tradeoff' does not depend on any axioms
+'TEMO05.moral_choice_conditional' does not depend on any axioms
+'TEMO05.empty_admissible_no_optimum' does not depend on any axioms
+'TEMO05.unavoidable_loss_compatible_with_optimum' does not depend on any axioms
+'TEMO05.no_imposition_without_ground' does not depend on any axioms
+'TEMO05.adversity_not_sufficient_in_bare_model' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v06.lean
+'TEMO.grounded_iff_invariant' does not depend on any axioms
+'TEMO.different_judgment_requires_different_profile' does not depend on any axioms
+'TEMO.desire_not_complete' does not depend on any axioms
+'TEMO.equal_profile_equal_weight' does not depend on any axioms
+'TEMO.improves_irreflexive' does not depend on any axioms
+'TEMO.improves_transitive' does not depend on any axioms
+'TEMO.autonomous_application_needs_autonomy' does not depend on any axioms
+'TEMO.contract_requires_refusal' does not depend on any axioms
+'TEMO.no_contract_if_forced' does not depend on any axioms
+'TEMO.no_contract_if_third_party_violation' does not depend on any axioms
+'TEMO.defense_without_threat_forbidden_by_rule' does not depend on any axioms
+'TEMO.disproportionate_defense_forbidden_by_rule' does not depend on any axioms
+'TEMO.permission_not_claim' does not depend on any axioms
+'TEMO.moral_duty_not_claim' does not depend on any axioms
+'TEMO.claim_not_force' does not depend on any axioms
+'TEMO.lower_suffering_not_necessarily_just' depends on axioms: [propext]
+'TEMO.voluntary_is_constrained_optimum' depends on axioms: [propext]
+'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+'TEMO.egoism_symmetric' depends on axioms: [propext]
+'TEMO.egoism_not_impartial' depends on axioms: [propext]
+'TEMO.knowledge_not_motivation' does not depend on any axioms
+'TEMO05.will_requires_volitional_autonomy' does not depend on any axioms
+'TEMO05.will_without_execution_or_right' does not depend on any axioms
+'TEMO05.anticipation_consistent' does not depend on any axioms
+'TEMO05.self_knowledge_fixes_authorship' does not depend on any axioms
+'TEMO05.integration_not_necessarily_distress_or_motivation' does not depend on any axioms
+'TEMO05.weak_trans' does not depend on any axioms
+'TEMO05.better_irrefl' does not depend on any axioms
+'TEMO05.better_trans' does not depend on any axioms
+'TEMO05.no_known_dominated_choice' does not depend on any axioms
+'TEMO05.tradeoff_incomparable' does not depend on any axioms
+'TEMO05.dominance_allows_moral_tradeoff' does not depend on any axioms
+'TEMO05.moral_choice_conditional' does not depend on any axioms
+'TEMO05.optimum_is_legitimate' does not depend on any axioms
+'TEMO05.empty_admissible_no_optimum' does not depend on any axioms
+'TEMO05.unavoidable_loss_compatible_with_optimum' does not depend on any axioms
+'TEMO05.need_does_not_determine_permission' does not depend on any axioms
+'TEMO05.no_imposition_without_ground' does not depend on any axioms
+'TEMO05.adversity_not_sufficient_in_bare_model' does not depend on any axioms
+'TEMO06.cobertura_exacta' does not depend on any axioms
+'TEMO06.integridad_por_reparacion' does not depend on any axioms
+'TEMO06.informado_prefiere_ganancia' does not depend on any axioms
+'TEMO06.dominancia_con_conocimiento_exacto' does not depend on any axioms
+'TEMO06.umbral_integridad' depends on axioms: [propext, Quot.sound]
+'TEMO06.extiende_proteccion' does not depend on any axioms
+'TEMO06.autonomia_sin_ancla' does not depend on any axioms
+'TEMO06.interes_exclusivo_excluye_renuncia' does not depend on any axioms
+'TEMO06.capacidad_sin_preferencia_constante' does not depend on any axioms
+'TEMO06.coherencia_sin_capacidad_de_renuncia' does not depend on any axioms
+'TEMO06.elegir_contra_juicio_vigente' does not depend on any axioms
+'TEMO06.omitir_aviso_segun_el_juicio_actual' does not depend on any axioms
+'TEMO06.coherencia_con_juicio_equivocado' does not depend on any axioms
+'TEMO06.representa_sin_cometer' does not depend on any axioms
+'TEMO06.objetos_del_miedo' does not depend on any axioms
+'TEMO06.miedo_y_eleccion' does not depend on any axioms
+'TEMO06.capacidad_y_ejercicio' does not depend on any axioms
+'TEMO06.anticipacion_con_aviso_duplicado' does not depend on any axioms
+'TEMO06.cota_en_el_mundo' does not depend on any axioms
+'TEMO06.decision_y_resultado' does not depend on any axioms
+'TEMO06.buena_intencion_y_dano_imprevisto' does not depend on any axioms
+'TEMO06.informacion_gratuita' does not depend on any axioms
+'TEMO06.umbral_investigar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO06.corregir_con_senal' does not depend on any axioms
+'TEMO06.consistencia' does not depend on any axioms
+'TEMO06.locales_incompatibles' does not depend on any axioms
+'TEMO06.periodo_cuatro' does not depend on any axioms
+'TEMO06.sin_estabilizacion' does not depend on any axioms
+'TEMO06.equilibrio_con_veto' does not depend on any axioms
+'TEMO06.inversion_temporal' does not depend on any axioms
+'TEMO06.mejora_local_empeora_horizonte' does not depend on any axioms
+'TEMO06.frontera_del_intercambio' does not depend on any axioms
+'TEMO06.intercambio_sin_mayor' does not depend on any axioms
+'TEMO06.progreso_sin_maximal' does not depend on any axioms
+'TEMO06.necesidad_y_veto' does not depend on any axioms
+'TEMO06.limites_del_acuerdo' does not depend on any axioms
+'TEMO06.deber_dirigido_sin_fuerza' does not depend on any axioms
+'TEMO06.no_agresion_desde_n3' does not depend on any axioms
+'TEMO06.defensa_sujeta_a_n5' does not depend on any axioms
+'TEMO06.permisos_del_pozo' does not depend on any axioms
+'TEMO06.auxilio_en_el_pozo' does not depend on any axioms
+'TEMO06.omision_sin_potestad' does not depend on any axioms
+'TEMO06.titulo_no_decide_sancion' does not depend on any axioms
+'TEMO06.razon_en_ambos_origenes' does not depend on any axioms
+'TEMO06.reciprocidad_no_es_requisito' does not depend on any axioms
+'TEMO06.razon_no_fija_deber' does not depend on any axioms
+'TEMO06.aviso_obligatorio_sin_potestad' does not depend on any axioms
+'TEMO06.Acuerdos.umbral_de_cumplimiento' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO06.Acuerdos.interes_inicial_y_ruptura' does not depend on any axioms
+'TEMO06.Acuerdos.falta_aceptacion_o_terceros' does not depend on any axioms
+'TEMO06.Acuerdos.salida_y_deuda' does not depend on any axioms
+'TEMO06.Acuerdos.desglose_del_juicio' depends on axioms: [propext, Quot.sound]
+'TEMO06.Acuerdos.revision_posible_y_preferencia' does not depend on any axioms
+'TEMO06.Acuerdos.limites_de_la_ejecucion' does not depend on any axioms
+'TEMO06.AutoridadMoral.atender_sin_potestad' does not depend on any axioms
+'TEMO06.AutoridadMoral.criterio_de_credito' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO06.AutoridadMoral.credito_revisable' does not depend on any axioms
+'TEMO06.AutoridadMoral.integridad_sin_ventaja_informativa' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v07.lean
+'TEMO07.orientar_sin_todas_las_facultades' depends on axioms: [propext]
+'TEMO07.prediccion_imposible' does not depend on any axioms
+'TEMO07.experiencia_sin_deseo_ni_acceso_ajeno' depends on axioms: [propext]
+'TEMO07.escalones_independientes' does not depend on any axioms
+'TEMO07.expansion_libre' does not depend on any axioms
+'TEMO07.puente_local_minimo' does not depend on any axioms
+'TEMO07.negacion_consciente_es_testigo' does not depend on any axioms
+'TEMO07.inscripcion_no_fija_vivencia' does not depend on any axioms
+'TEMO07.existencia_actual_no_fija_necesidad' does not depend on any axioms
+'TEMO07.testigo_moral_y_existencia_del_universo' does not depend on any axioms
+'TEMO07.sin_prueba_de_vivencia_no_fija_objetividad' does not depend on any axioms
+'TEMO07.testimonio_comprendido_no_identifica_objetividad' does not depend on any axioms
+'TEMO07.comprension_mutua_con_validez_subjetiva' does not depend on any axioms
+'TEMO07.minimo_sin_sufrimiento_iff' does not depend on any axioms
+'TEMO07.norma_y_preferencia_no_fijan_el_sufrimiento' does not depend on any axioms
+'TEMO07.negacion_sin_contradiccion' does not depend on any axioms
+'TEMO07.desaparicion_exige_un_paso' does not depend on any axioms
+'TEMO07.renombrados_componen' depends on axioms: [Quot.sound]
+'TEMO07.evaluacion_por_ficha' depends on axioms: [propext, Quot.sound]
+'TEMO07.igualdad_en_el_mismo_mundo' depends on axioms: [Quot.sound]
+'TEMO07.anonimato_iff_sin_arbitrariedad' depends on axioms: [Quot.sound]
+'TEMO07.nombre_arbitrario_y_optimo' depends on axioms: [propext, Quot.sound]
+'TEMO07.egoismo_anonimo' depends on axioms: [propext, Quot.sound]
+'TEMO07.regla_de_oro_literal_y_reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.crueldad_anonima' depends on axioms: [propext, Quot.sound]
+'TEMO07.dano_general_preferido' does not depend on any axioms
+'TEMO07.alcance_exacto_de_las_anclas' depends on axioms: [propext, Quot.sound]
+'TEMO07.atribucion_de_gratitud' does not depend on any axioms
+'TEMO07.benefactor_sin_identificar' does not depend on any axioms
+'TEMO07.alcance_de_corresponder_a_desconocidos' does not depend on any axioms
+'TEMO07.respeto_reciproco_y_auxilio' depends on axioms: [propext, Quot.sound]
+'TEMO07.alcance_de_la_razon_invocada_por_ana' does not depend on any axioms
+'TEMO07.fundamentos_del_reproche_por_la_jarra' does not depend on any axioms
+'TEMO07.condiciones_para_salir_o_quedarse' does not depend on any axioms
+'TEMO07.limite_del_auxilio_por_favores' does not depend on any axioms
+'TEMO07.limite_del_interes_propio' depends on axioms: [Quot.sound]
+'TEMO07.lucidez_sin_imparcialidad' depends on axioms: [propext, Quot.sound]
+'TEMO07.conflicto_laguna_y_decision' does not depend on any axioms
+'TEMO07.compresion_exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.contraste_de_dos_explicaciones' depends on axioms: [propext]
+'TEMO07.preguntar_distingue_las_dos_escenas' depends on axioms: [propext]
+'TEMO07.duda_reconocible' does not depend on any axioms
+'TEMO07.cuando_es_necesario_rectificar' depends on axioms: [propext]
+'TEMO07.dato_nuevo_sin_resolver_la_duda' does not depend on any axioms
+'TEMO07.continuacion_segun_lo_observado' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.rectificacion_antes_de_mostrar' depends on axioms: [propext, Quot.sound]
+'TEMO07.prudencia_al_preparar_y_al_entregar' does not depend on any axioms
+'TEMO07.cuando_la_respuesta_final_identifica_el_acierto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.dos_historias_de_una_rectificacion' does not depend on any axioms
+'TEMO07.error_minimo_por_indicio' depends on axioms: [propext]
+'TEMO07.convergencia_acotada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.historia_y_error' does not depend on any axioms
+'TEMO07.correccion_parcial_rompe_simetria' does not depend on any axioms
+'TEMO07.desacuerdo_persistente' does not depend on any axioms
+'TEMO07.seleccion_contra_referencia' depends on axioms: [propext, Quot.sound]
+'TEMO07.balance_del_ejemplo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.imitar_ayuda_segun_el_contexto' does not depend on any axioms
+'TEMO07.acto_bueno_admite_dos_continuaciones' does not depend on any axioms
+'TEMO07.valor_de_descubrir_la_excepcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.suma_menor_por_alguna_rama' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.cuando_importa_conocer_la_senal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.invertir_eleccion_no_identifica_la_razon' depends on axioms: [propext]
+'TEMO07.respuesta_unica' does not depend on any axioms
+'TEMO07.etapas_unicas' does not depend on any axioms
+'TEMO07.coste_a_terceros' does not depend on any axioms
+'TEMO07.equilibrio_y_titulo_independientes' does not depend on any axioms
+'TEMO07.estable_y_pareto_dominado' does not depend on any axioms
+'TEMO07.maximo_por_coordenadas' does not depend on any axioms
+'TEMO07.opciones_incomparables' does not depend on any axioms
+'TEMO07.dos_maximales_sin_maximo' does not depend on any axioms
+'TEMO07.ideal_solo_aproximable' does not depend on any axioms
+'TEMO07.optimo_local_estricto' does not depend on any axioms
+'TEMO07.mejora_para_toda_ponderacion' depends on axioms: [propext, Quot.sound]
+'TEMO07.mejora_sin_suma_de_valores' depends on axioms: [propext, Quot.sound]
+'TEMO07.deficit_estrictamente_menor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.mejor_reparacion_con_igual_distancia' does not depend on any axioms
+'TEMO07.rectificacion_local_sin_ideal_unico' depends on axioms: [propext, Quot.sound]
+'TEMO07.alcance_del_control_de_una_fuente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.origen_compartido_y_veto' depends on axioms: [propext]
+'TEMO07.envio_seguro_con_la_informacion_disponible' does not depend on any axioms
+'TEMO07.consultar_o_renunciar_al_envio' does not depend on any axioms
+'TEMO07.cuando_importa_anunciar_el_reenvio' does not depend on any axioms
+'TEMO07.perdida_de_la_primera_divulgacion' does not depend on any axioms
+'TEMO07.alcance_de_la_proteccion_de_la_reserva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.lectura_autorizada_y_duda_sobre_publicacion' does not depend on any axioms
+'TEMO07.efecto_sin_veto_no_basta_para_agresion' does not depend on any axioms
+'TEMO07.origen_causal_y_valor_no_identifican_permiso' does not depend on any axioms
+'TEMO07.reenvio_que_depende_de_ocultar_el_plan' depends on axioms: [propext]
+'TEMO07.limite_implicito_del_encargo' does not depend on any axioms
+'TEMO07.publicacion_sobrevenida' does not depend on any axioms
+'TEMO07.limite_reconocible_y_comprension' does not depend on any axioms
+'TEMO07.consulta_eficaz_antes_del_cierre' depends on axioms: [propext]
+'TEMO07.margen_al_decidir_publicar' depends on axioms: [propext]
+'TEMO07.aviso_unilateral_y_retirada' does not depend on any axioms
+'TEMO07.delegacion_necesita_base' does not depend on any axioms
+'TEMO07.cierre_minimo_del_titulo' does not depend on any axioms
+'TEMO07.circulo_de_delegacion' does not depend on any axioms
+'TEMO07.gratitud_y_alcance_del_pacto' does not depend on any axioms
+'TEMO07.honrar_promesas_no_resuelve_el_don' does not depend on any axioms
+'TEMO07.vivir_y_argumentar_no_fijan_el_derecho' does not depend on any axioms
+'TEMO07.alcance_del_derecho_a_la_vida' does not depend on any axioms
+'TEMO07.cese_de_amenaza' does not depend on any axioms
+'TEMO07.alternativa_eficaz_limita_defensa' does not depend on any axioms
+'TEMO07.competencia_para_juzgar_sin_titulo_capital' does not depend on any axioms
+'TEMO07.igualdad_no_decide_la_excepcion' does not depend on any axioms
+'TEMO07.pretension_independiente_da_deber' does not depend on any axioms
+'TEMO07.preestatal_no_basta_para_objetividad' does not depend on any axioms
+'TEMO07.un_deber_no_fija_todos' does not depend on any axioms
+'TEMO07.alternativa_licita_excluye_resultado_impuesto' does not depend on any axioms
+'TEMO07.eleccion_inmoral_con_o_sin_derecho' does not depend on any axioms
+'TEMO07.origen_y_auxilio_no_acreditan_respeto_previo' does not depend on any axioms
+'TEMO07.Auxilio.debe_cubrir_alguna' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.Auxilio.cuando_es_obligatorio_avisar' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.decision_personal_de_perdonar' depends on axioms: [propext]
+'TEMO07.Auxilio.deber_de_aviso_no_fija_deber_de_perdonar' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.cuando_el_perdon_basta_para_inferir_virtud' does not depend on any axioms
+'TEMO07.Auxilio.cuando_el_retorno_inclina_la_eleccion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.Auxilio.la_respuesta_al_retorno_no_identifica_el_motivo' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.juicio_sin_retorno_y_deber_de_aviso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.Auxilio.rescates_incompatibles' depends on axioms: [propext]
+'TEMO07.Auxilio.supervivencia_y_deber' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.omision_factible_y_sin_sancion' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.auxilio_preferible_entre_opciones_permitidas' depends on axioms: [propext, Quot.sound]
+'TEMO07.Auxilio.alcance_del_deber_reparador' does not depend on any axioms
+'TEMO07.Auxilio.nueva_via_de_reparacion' does not depend on any axioms
+'TEMO07.Auxilio.alcance_de_la_valoracion_reparadora' does not depend on any axioms
+'TEMO07.Auxilio.reparacion_sin_premisa_de_valor' does not depend on any axioms
+'TEMO07.Auxilio.omision_informada_con_y_sin_deber' does not depend on any axioms
+'TEMO07.Auxilio.toda_reparacion_factible_puede_ser_incompatible' does not depend on any axioms
+'TEMO07.Auxilio.alcance_de_la_solidaridad_entre_especies' does not depend on any axioms
+'TEMO07.Auxilio.alcance_de_la_prevencion' depends on axioms: [propext]
+'TEMO07.Auxilio.alcance_de_una_razon_favorable' does not depend on any axioms
+'TEMO07.PNA.inaccesibilidad_exacta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO07.PNA.alcance_de_la_excepcion' does not depend on any axioms
+'TEMO07.PNA.mejora_certificable_con_perdedor' does not depend on any axioms
+'TEMO07.PNA.duda_bilateral' does not depend on any axioms
+'TEMO07.PNA.veto_efectivo' does not depend on any axioms
+'TEMO07.PNA.control_excluye_imposicion' does not depend on any axioms
+'TEMO07.PNA.ausencia_de_imposicion_sin_control' does not depend on any axioms
+'TEMO07.PNA.juicio_y_ejecucion_separables' does not depend on any axioms
+'TEMO07.PNA.fines_sin_cota' does not depend on any axioms
+'TEMO07.PNA.atribuciones_simetricas' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v08.lean
+'TEMO08.alcance_por_regimen_extremo' does not depend on any axioms
+'TEMO08.alcance_por_regimen_minimo' does not depend on any axioms
+'TEMO08.lo_forzado_es_admisible' does not depend on any axioms
+'TEMO08.deber_disyuntivo_sin_regimen_minimo' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.anclas' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.interes_propio' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.gratitud' does not depend on any axioms
+'TEMO08.Instancias.corresponder' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.reproche' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.deber_reparador' depends on axioms: [propext, Quot.sound]
+'TEMO08.Instancias.especies' does not depend on any axioms
+'TEMO08.Instancias.perdon' does not depend on any axioms
+'TEMO08.Instancias.razon_favorable' does not depend on any axioms
+'TEMO08.Instancias.vida' does not depend on any axioms
+'TEMO08.Instancias.prevencion' depends on axioms: [propext]
+'TEMO08.Instancias.fuente' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.paridad_prudencia_altruismo' depends on axioms: [propext, Quot.sound]
+'TEMO08.prudencia_y_altruismo_exigen_lo_mismo' depends on axioms: [propext, Quot.sound]
+'TEMO08.dia_arbitrario_frente_a_ahora_y_yo' depends on axioms: [propext, Quot.sound]
+'TEMO08.imagen_del_intercambio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.sustituir_desde_anonimato' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.card_sustituir' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.cardinal_es_comparacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.hay_otra_persona' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.pasa_por_el_numero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.el_numero_cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.salvar_a_mas_es_mejor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.sin_transitividad_el_numero_no_cuenta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.sin_sustituir_o_sin_ampliar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.cada_premisa_estricta_hace_falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.empate_transitivo_combina' depends on axioms: [propext, Quot.sound]
+'TEMO08.pna_sin_titulo_prohibe_el_rescate' does not depend on any axioms
+'TEMO08.presuncion_solo_sin_tiempo_para_preguntar' does not depend on any axioms
+'TEMO08.alcance_del_consentimiento_presunto' does not depend on any axioms
+'TEMO08.solidaridad_con_y_sin_titulo' does not depend on any axioms
+'TEMO08.cuando_el_silencio_acredita_acuerdo' does not depend on any axioms
+'TEMO08.informacion_y_medios_no_bastan' does not depend on any axioms
+'TEMO08.silencio_ante_el_turno_y_el_cercado' does not depend on any axioms
+'TEMO08.cuando_el_silencio_favorece_la_aceptacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.esperar_agrava' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.cuando_prever_obliga_a_actuar_pronto' does not depend on any axioms
+'TEMO08.prever_sin_que_sirva' does not depend on any axioms
+'TEMO08.servir_sin_poder_prever' does not depend on any axioms
+'TEMO08.deber_de_hablar_no_es_acuerdo' does not depend on any axioms
+'TEMO08.cuando_esperar_solo_puede_empeorar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.en_plazo_esperar_nunca_mejora' depends on axioms: [propext, Quot.sound]
+'TEMO08.esperar_tambien_es_apostar' does not depend on any axioms
+'TEMO08.imprudencia_sin_dano' does not depend on any axioms
+'TEMO08.lo_que_no_se_ve_no_ensena' does not depend on any axioms
+'TEMO08.el_eco_no_impone' does not depend on any axioms
+'TEMO08.el_eco_deshace_empates' does not depend on any axioms
+'TEMO08.el_eco_disuelve_y_la_suma_impone' does not depend on any axioms
+'TEMO08.imputar_no_es_acreditar' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v09.lean
+'TEMO09.alcance_de_la_ruta_de_parfit' does not depend on any axioms
+'TEMO09.egoismo_y_frontera' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO09.dos_salidas_del_egoista' depends on axioms: [propext]
+'TEMO09.publicidad_normativa' does not depend on any axioms
+'TEMO09.alcance_del_fundamento' does not depend on any axioms
+'TEMO09.alcance_de_la_interpelacion' does not depend on any axioms
+'TEMO09.alcance_de_la_exigencia' does not depend on any axioms
+'TEMO09.limites_de_la_exigencia' depends on axioms: [propext]
+'TEMO09.el_animal_queda_fuera' depends on axioms: [propext]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v10.lean
+'TEMO10.sin_intercambios_solo_dominancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.alcance_de_la_relevancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.pequenos_pasos_llevan_a_agregar' depends on axioms: [propext, Quot.sound]
+'TEMO10.con_transitividad_pasos_es_agregar' depends on axioms: [propext, Quot.sound]
+'TEMO10.trilema_de_la_gravedad' depends on axioms: [propext, Quot.sound]
+'TEMO10.cada_premisa_del_trilema_hace_falta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.hay_un_escalon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.porClave_transitiva' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.el_escalon_puede_estar_en_cualquier_nivel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.ciclo_sin_eleccion_consistente' does not depend on any axioms
+'TEMO10.rescate_en_ciclo' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v11.lean
+'TEMO11.separacion_necesaria' does not depend on any axioms
+'TEMO11.alcance_de_la_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO11.la_clase_no_bloquea_por_si_sola' depends on axioms: [propext, Quot.sound]
+'TEMO11.relevancia_monotona' does not depend on any axioms
+'TEMO11.la_mayor_clase_separada' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO11.el_bien_afectado_no_basta' depends on axioms: [propext]
+'TEMO11.con_gravedad_parcial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO11.dos_juicios_sin_ciclo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v12.lean
+'TEMO12.lex_transitiva' depends on axioms: [propext, Quot.sound]
+'TEMO12.compensacion_exige_monotonia' does not depend on any axioms
+'TEMO12.compensarPrimero_cumple' depends on axioms: [propext, Quot.sound]
+'TEMO12.alcance_de_la_compensacion' depends on axioms: [propext, Quot.sound]
+'TEMO12.alcance_de_la_reparacion' depends on axioms: [propext, Quot.sound]
+'TEMO12.la_compensacion_no_decide_la_clase' depends on axioms: [propext, Quot.sound]
+'TEMO12.el_ejemplo_con_medios' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v13.lean
+'TEMO13.unanimidad_finita' depends on axioms: [propext]
+'TEMO13.pareto_ex_ante_y_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO13.la_mas_reacia_fija_el_numero' depends on axioms: [propext, Quot.sound]
+'TEMO13.el_ejemplo_del_riesgo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v14.lean
+'TEMO14.el_puente_de_las_muertes' depends on axioms: [propext, Quot.sound]
+'TEMO14.la_clase_contiene_todas_las_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO14.alcance_de_la_clase_con_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO14.sin_unidad_minima' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO14.graveEj_transitiva' does not depend on any axioms
+'TEMO14.privacionEj' depends on axioms: [propext, Quot.sound]
+'TEMO14.el_ejemplo_de_la_privacion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO14.el_ejemplo_de_la_interrupcion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v15.lean
+'TEMO15.solo_cuenta_quedarse_sin_nadie' depends on axioms: [propext]
+'TEMO15.la_prima_depende_de_ajenos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO15.la_prima_contra_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO15.el_deseo_y_el_tiempo' depends on axioms: [propext, Quot.sound]
+'TEMO15.nivel_pos' depends on axioms: [propext, Quot.sound]
+'TEMO15.tender_a_infinito_es_sumar' depends on axioms: [propext, Quot.sound]
+'TEMO15.ser_infinito_exige_separar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO15.hay_iff' depends on axioms: [propext]
+'TEMO15.conPrima_cumple' depends on axioms: [propext]
+'TEMO15.el_ejemplo_del_ser_lejano' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v16.lean
+'TEMO16.la_clase_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO16.alcance_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO16.sin_maximo_no_hay_eleccion' does not depend on any axioms
+'TEMO16.el_precio_de_la_prioridad' depends on axioms: [propext]
+'TEMO16.el_ejemplo_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO16.la_prima_contra_quien_puede_ser_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v17.lean
+'TEMO17.el_cruce_maximiza_las_ventas' depends on axioms: [propext, Quot.sound]
+'TEMO17.el_cartel_imita_al_vendedor_unico' depends on axioms: [propext, Quot.sound]
+'TEMO17.el_precio_que_impide_inventar' depends on axioms: [propext, Quot.sound]
+'TEMO17.el_juego_limpio_depende_de_la_regla' does not depend on any axioms
+'TEMO17.los_casos' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v18.lean
+'TEMO18.lo_no_refutado_admite_contrarios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO18.superar_una_prueba_no_basta' depends on axioms: [propext]
+'TEMO18.el_indicio_exige_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO18.la_asimetria_de_la_conciencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO18.creer_sin_sentir' does not depend on any axioms
+'TEMO18.la_precaucion_es_la_regla_segura_mas_estrecha' does not depend on any axioms
+'TEMO18.los_casos' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v19.lean
+'TEMO19.si_nadie_pierde' depends on axioms: [propext, Quot.sound]
+'TEMO19.si_merecen_vivirse' depends on axioms: [propext, Quot.sound]
+'TEMO19.la_cooperacion_basta_sin_sumar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO19.la_cooperacion_no_ve_quien_siente' depends on axioms: [propext]
+'TEMO19.suma_replicada' depends on axioms: [propext, Quot.sound]
+'TEMO19.crecer_de_uno_en_uno' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO19.la_cooperacion_tiene_un_limite' does not depend on any axioms
+'TEMO19.la_suma_llega_a_la_conclusion_de_parfit' depends on axioms: [propext, Quot.sound]
+'TEMO19.la_neutralidad_no_es_igualdad' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v20.lean
+'TEMO20.el_saber_sirve_a_quien_lo_tiene' depends on axioms: [propext, Quot.sound]
+'TEMO20.una_verdad_suelta_puede_empeorar' depends on axioms: [propext, Quot.sound]
+'TEMO20.la_mentira_decide_por_el_otro' depends on axioms: [propext, Quot.sound]
+'TEMO20.la_verdad_al_agresor' depends on axioms: [propext, Quot.sound]
+'TEMO20.suma_de_efectos' depends on axioms: [propext, Quot.sound]
+'TEMO20.el_saldo_depende_de_quien_recibe' depends on axioms: [propext, Quot.sound]
+'TEMO20.la_voluntad_no_se_ve' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v21.lean
+'TEMO21.mantener_con_toda_la_verdad' depends on axioms: [propext, Quot.sound]
+'TEMO21.solo_obliga_lo_mejor_en_todo' depends on axioms: [propext, Quot.sound]
+'TEMO21.cambiar_a_peor_exige_un_error' depends on axioms: [propext, Quot.sound]
+'TEMO21.el_error_comun_no_da_razon_para_cambiar' depends on axioms: [propext, Quot.sound]
+'TEMO21.ni_cambiar_ni_mantener_ganan_siempre' depends on axioms: [propext, Quot.sound]
+'TEMO21.la_tentacion_no_se_ve' depends on axioms: [propext, Quot.sound]
+'TEMO21.romper_pagando' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v22.lean
+'TEMO22.lo_debido_no_es_lo_mejor' depends on axioms: [propext, Quot.sound]
+'TEMO22.no_desperdiciar_no_decide_los_mineros' does not depend on any axioms
+'TEMO22.hay_maximo' depends on axioms: [propext, Quot.sound]
+'TEMO22.siempre_se_puede_no_desperdiciar' depends on axioms: [propext, Quot.sound]
+'TEMO22.mem_ayuda' depends on axioms: [propext]
+'TEMO22.cuando_obliga_ayudar' depends on axioms: [propext, Quot.sound]
+'TEMO22.la_suma_no_deja_merito' depends on axioms: [propext, Quot.sound]
+'TEMO22.el_estanque_y_la_granada' depends on axioms: [propext, Quot.sound]
+'TEMO22.tres_reglas_una_familia' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v23.lean
+'TEMO23.par_dentro' depends on axioms: [propext]
+'TEMO23.hay_mejor_si_alfa_y_gamma' depends on axioms: [propext]
+'TEMO23.el_mejor_es_el_revelado' depends on axioms: [propext]
+'TEMO23.lo_mejor_sale_de_lo_debido' depends on axioms: [propext]
+'TEMO23.lo_debido_sale_de_lo_mejor' depends on axioms: [propext]
+'TEMO23.con_el_menu_siempre_hay_mejor' does not depend on any axioms
+'TEMO23.maximizar_es_coherente' depends on axioms: [propext]
+'TEMO23.la_suma_y_la_garantia_se_leen' depends on axioms: [propext]
+'TEMO23.no_desperdiciar_a_medias' depends on axioms: [propext, Quot.sound]
+'TEMO23.lo_que_se_lee_sin_saber' depends on axioms: [propext, Quot.sound]
+'TEMO23.sin_mejor_detras' depends on axioms: [propext]
+'TEMO23.la_prioridad_no_deja_mejor' depends on axioms: [propext]
+'TEMO23.la_cortesia_no_tiene_mejor' depends on axioms: [propext]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v24.lean
+'TEMO24.las_reglas_no_ven_la_devolucion' depends on axioms: [propext, Quot.sound]
+'TEMO24.exigir_lo_que_se_ve' depends on axioms: [propext]
+'TEMO24.en_especie_y_en_dinero' depends on axioms: [propext, Quot.sound]
+'TEMO24.la_exigencia_callada' depends on axioms: [propext, Quot.sound]
+'TEMO24.aceptar_revela' depends on axioms: [propext, Quot.sound]
+'TEMO24.aprovechar_sabiendo_el_precio' depends on axioms: [propext, Quot.sound]
+'TEMO24.el_deber_va_antes' depends on axioms: [propext, Quot.sound]
+'TEMO24.cumplir_o_avisar' depends on axioms: [propext, Quot.sound]
+'TEMO24.la_urgencia_segun_lo_sabido' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v25.lean
+'TEMO25.hay_deberes_no_decide' depends on axioms: [propext, Quot.sound]
+'TEMO25.primero_elige' depends on axioms: [propext, Quot.sound]
+'TEMO25.el_primer_principio' depends on axioms: [propext, Quot.sound]
+'TEMO25.quien_puede_soltar' does not depend on any axioms
+'TEMO25.sigue_suma' does not depend on any axioms
+'TEMO25.quitar_largo' depends on axioms: [propext]
+'TEMO25.quitar_deja' depends on axioms: [propext]
+'TEMO25.cabe' depends on axioms: [propext, Quot.sound]
+'TEMO25.el_primer_deber' depends on axioms: [propext, Quot.sound]
+'TEMO25.el_nihilismo_segun_como_se_cuente' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v26.lean
+'TEMO26.suma_igual' depends on axioms: [propext]
+'TEMO26.suma_mayor' depends on axioms: [propext, Quot.sound]
+'TEMO26.el_dilema_del_origen' depends on axioms: [propext, Quot.sound]
+'TEMO26.si_la_intuicion_responde_a_la_verdad' does not depend on any axioms
+'TEMO26.el_acuerdo_segun_el_origen' depends on axioms: [propext, Quot.sound]
+'TEMO26.lo_que_se_impone' does not depend on any axioms
+'TEMO26.el_relato_no_vale_mas_que_la_experiencia' depends on axioms: [propext, Quot.sound]
+
+salida = 0
+
+$ lake env lean lean/TEMO_v27.lean
+'TEMO27.el_problema_del_mal' does not depend on any axioms
+'TEMO27.cantor' does not depend on any axioms
+'TEMO27.saber_todo_sin_conjunto' does not depend on any axioms
+'TEMO27.basta_pensarlo' does not depend on any axioms
+'TEMO27.la_isla_de_gaunilo' does not depend on any axioms
+'TEMO27.lo_general_y_lo_primero' does not depend on any axioms
+'TEMO27.eutifron' does not depend on any axioms
+'TEMO27.negar_la_verdad' does not depend on any axioms
+'TEMO27.negar_el_bien' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v28.lean
+'TEMO28.valido_no_es_verdadero' does not depend on any axioms
+'TEMO28.saber_lo_deducido' does not depend on any axioms
+'TEMO28.conocimiento_nuevo' does not depend on any axioms
+'TEMO28.las_primeras_premisas' does not depend on any axioms
+'TEMO28.la_regla_no_es_premisa' does not depend on any axioms
+'TEMO28.no_poder_negar' does not depend on any axioms
+'TEMO28.razonamiento_logico' does not depend on any axioms
+'TEMO28.del_bien_al_deber' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v29.lean
+'TEMO29.axiomas_de_la_verdad' does not depend on any axioms
+'TEMO29.saber_no_empeora_en_promedio' does not depend on any axioms
+'TEMO29.imponer_la_verdad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO29.ninguna_explica_todo_mejor' does not depend on any axioms
+'TEMO29.el_bien_y_el_mal_como_indicios' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v30.lean
+'TEMO30.bueno_es_mejor' does not depend on any axioms
+'TEMO30.mejor_que_su_ausencia' does not depend on any axioms
+'TEMO30.mejor_que_lo_indiferente' does not depend on any axioms
+'TEMO30.sin_bien_supremo' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v31.lean
+'TEMO31.lo_mejor_es_bueno' does not depend on any axioms
+'TEMO31.bueno_mejor_que_malo' does not depend on any axioms
+'TEMO31.lo_mejor_absoluto' does not depend on any axioms
+'TEMO31.limites_de_lo_mejor_absoluto' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v32.lean
+'TEMO32.mejor_bien_conocido' does not depend on any axioms
+'TEMO32.el_menos_malo' does not depend on any axioms
+'TEMO32.objetivo_y_conocido' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v33.lean
+'TEMO33.sin_juez_comun' does not depend on any axioms
+'TEMO33.titulos_enfrentados' does not depend on any axioms
+'TEMO33.premisas_que_se_quedan' does not depend on any axioms
+'TEMO33.imaginar_y_conocer' does not depend on any axioms
+'TEMO33.lo_que_no_fija_la_logica' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v34.lean
+'TEMO34.no_obedecer_no_prohibe_forzar' does not depend on any axioms
+'TEMO34.simetria_bloquea_mandato' does not depend on any axioms
+'TEMO34.tirano_y_desempate' does not depend on any axioms
+'TEMO34.jerarquia_del_poder' does not depend on any axioms
+'TEMO34.dilemas_y_promesas' does not depend on any axioms
+'TEMO34.puente_y_titulos_interpersonales' does not depend on any axioms
+'TEMO34.limites_del_nucleo_ampliado' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v35.lean
+'TEMO35.choque_libertad_y_pareto' does not depend on any axioms
+'TEMO35.tolerancia_concilia' does not depend on any axioms
+'TEMO35.juego_y_pacto' does not depend on any axioms
+'TEMO35.choque_sin_pareto' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v36.lean
+'TEMO36.alcance_del_cuidado' does not depend on any axioms
+'TEMO36.valUniversal_perm' does not depend on any axioms
+'TEMO36.selectivo_y_universal' does not depend on any axioms
+'TEMO36.limites_del_amor' does not depend on any axioms
+'TEMO36.amor_bajo_justicia' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v37.lean
+'TEMO37.unanimidad_y_mayoria' does not depend on any axioms
+'TEMO37.ventaja_descentralizada' does not depend on any axioms
+'TEMO37.limites_descentralizacion' does not depend on any axioms
+'TEMO37.subsidiariedad_supera_extremos' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO_v38.lean
+'TEMO38.alcance_de_la_reparacion' does not depend on any axioms
+'TEMO38.culpa_y_reparacion' does not depend on any axioms
+'TEMO38.medio_y_colateral' does not depend on any axioms
+'TEMO38.responsabilidad_en_cadena' does not depend on any axioms
+
+salida = 0
+
+$ lake env lean lean/TEMO.lean
+'TEMO.grounded_iff_invariant' does not depend on any axioms
+'TEMO.facts_do_not_fix_duties' does not depend on any axioms
+'TEMO.claim_not_force' does not depend on any axioms
+'TEMO.knowledge_not_motivation' does not depend on any axioms
+'TEMO07.anonimato_iff_sin_arbitrariedad' depends on axioms: [Quot.sound]
+'TEMO08.prudencia_y_altruismo_exigen_lo_mismo' depends on axioms: [propext, Quot.sound]
+'TEMO08.salvar_a_mas_es_mejor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO08.alcance_del_consentimiento_presunto' does not depend on any axioms
+'TEMO08.cuando_el_silencio_acredita_acuerdo' does not depend on any axioms
+'TEMO09.alcance_de_la_exigencia' does not depend on any axioms
+'TEMO10.sin_intercambios_solo_dominancia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO10.trilema_de_la_gravedad' depends on axioms: [propext, Quot.sound]
+'TEMO11.alcance_de_la_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO12.alcance_de_la_compensacion' depends on axioms: [propext, Quot.sound]
+'TEMO13.pareto_ex_ante_y_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO14.la_clase_contiene_todas_las_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO15.la_prima_depende_de_ajenos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO16.sin_maximo_no_hay_eleccion' does not depend on any axioms
+'TEMO17.el_juego_limpio_depende_de_la_regla' does not depend on any axioms
+'TEMO18.lo_no_refutado_admite_contrarios' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO18.el_indicio_exige_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO18.la_precaucion_es_la_regla_segura_mas_estrecha' does not depend on any axioms
+'TEMO20.una_verdad_suelta_puede_empeorar' depends on axioms: [propext, Quot.sound]
+'TEMO20.la_mentira_decide_por_el_otro' depends on axioms: [propext, Quot.sound]
+'TEMO20.la_voluntad_no_se_ve' depends on axioms: [propext, Quot.sound]
+'TEMO21.cambiar_a_peor_exige_un_error' depends on axioms: [propext, Quot.sound]
+'TEMO21.romper_pagando' depends on axioms: [propext, Quot.sound]
+'TEMO19.la_cooperacion_basta_sin_sumar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO19.la_suma_llega_a_la_conclusion_de_parfit' depends on axioms: [propext, Quot.sound]
+'TEMO19.la_neutralidad_no_es_igualdad' does not depend on any axioms
+'TEMO22.lo_debido_no_es_lo_mejor' depends on axioms: [propext, Quot.sound]
+'TEMO22.tres_reglas_una_familia' depends on axioms: [propext, Quot.sound]
+'TEMO23.lo_mejor_sale_de_lo_debido' depends on axioms: [propext]
+'TEMO23.lo_debido_sale_de_lo_mejor' depends on axioms: [propext]
+'TEMO24.la_exigencia_callada' depends on axioms: [propext, Quot.sound]
+'TEMO24.cumplir_o_avisar' depends on axioms: [propext, Quot.sound]
+'TEMO25.hay_deberes_no_decide' depends on axioms: [propext, Quot.sound]
+'TEMO25.quien_puede_soltar' does not depend on any axioms
+'TEMO26.el_dilema_del_origen' depends on axioms: [propext, Quot.sound]
+'TEMO26.el_acuerdo_segun_el_origen' depends on axioms: [propext, Quot.sound]
+'TEMO27.el_problema_del_mal' does not depend on any axioms
+'TEMO27.basta_pensarlo' does not depend on any axioms
+'TEMO27.la_isla_de_gaunilo' does not depend on any axioms
+'TEMO27.eutifron' does not depend on any axioms
+'TEMO27.negar_la_verdad' does not depend on any axioms
+'TEMO27.negar_el_bien' does not depend on any axioms
+'TEMO28.no_poder_negar' does not depend on any axioms
+'TEMO28.del_bien_al_deber' does not depend on any axioms
+'TEMO29.axiomas_de_la_verdad' does not depend on any axioms
+'TEMO29.saber_no_empeora_en_promedio' does not depend on any axioms
+'TEMO29.ninguna_explica_todo_mejor' does not depend on any axioms
+'TEMO29.el_bien_y_el_mal_como_indicios' does not depend on any axioms
+'TEMO29.imponer_la_verdad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TEMO30.bueno_es_mejor' does not depend on any axioms
+'TEMO30.mejor_que_su_ausencia' does not depend on any axioms
+'TEMO30.mejor_que_lo_indiferente' does not depend on any axioms
+'TEMO30.sin_bien_supremo' does not depend on any axioms
+'TEMO31.lo_mejor_es_bueno' does not depend on any axioms
+'TEMO31.bueno_mejor_que_malo' does not depend on any axioms
+'TEMO31.lo_mejor_absoluto' does not depend on any axioms
+'TEMO31.limites_de_lo_mejor_absoluto' does not depend on any axioms
+'TEMO32.mejor_bien_conocido' does not depend on any axioms
+'TEMO32.el_menos_malo' does not depend on any axioms
+'TEMO32.objetivo_y_conocido' does not depend on any axioms
+'TEMO33.titulos_enfrentados' does not depend on any axioms
+'TEMO33.premisas_que_se_quedan' does not depend on any axioms
+'TEMO33.imaginar_y_conocer' does not depend on any axioms
+'TEMO33.lo_que_no_fija_la_logica' does not depend on any axioms
+'TEMO34.no_obedecer_no_prohibe_forzar' does not depend on any axioms
+'TEMO34.simetria_bloquea_mandato' does not depend on any axioms
+'TEMO34.tirano_y_desempate' does not depend on any axioms
+'TEMO34.jerarquia_del_poder' does not depend on any axioms
+'TEMO34.dilemas_y_promesas' does not depend on any axioms
+'TEMO34.puente_y_titulos_interpersonales' does not depend on any axioms
+'TEMO34.limites_del_nucleo_ampliado' does not depend on any axioms
+'TEMO35.choque_libertad_y_pareto' does not depend on any axioms
+'TEMO35.tolerancia_concilia' does not depend on any axioms
+'TEMO35.juego_y_pacto' does not depend on any axioms
+'TEMO35.choque_sin_pareto' does not depend on any axioms
+'TEMO36.alcance_del_cuidado' does not depend on any axioms
+'TEMO36.selectivo_y_universal' does not depend on any axioms
+'TEMO36.limites_del_amor' does not depend on any axioms
+'TEMO36.amor_bajo_justicia' does not depend on any axioms
+'TEMO37.unanimidad_y_mayoria' does not depend on any axioms
+'TEMO37.ventaja_descentralizada' does not depend on any axioms
+'TEMO37.limites_descentralizacion' does not depend on any axioms
+'TEMO37.subsidiariedad_supera_extremos' does not depend on any axioms
+'TEMO38.alcance_de_la_reparacion' does not depend on any axioms
+'TEMO38.culpa_y_reparacion' does not depend on any axioms
+'TEMO38.medio_y_colateral' does not depend on any axioms
+'TEMO38.responsabilidad_en_cadena' does not depend on any axioms
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v04.py
+OK | 01. Invariancia equivale a factorización: 64 perfiles/juicios
+OK | 02. Deseo distinto, perfil igual: no puede ser criterio invariante completo
+OK | 03. Mejora de Pareto irreflexiva (25 estados)
+OK | 04. Mejora de Pareto transitiva (15.625 ternas)
+OK | 05. Criterios imparciales pueden discrepar
+OK | 06. Egoísmo universal: simetría global sin imparcialidad entre pacientes
+OK | 07. Consentimiento contractual: 1.024 combinaciones
+OK | 08. Defensa: 64 combinaciones; sin amenaza o proporcionalidad, prohibida por la regla
+OK | 09. Permiso, deber moral, pretensión y coacción no son equivalentes
+OK | 10. Dilema: no cooperar domina individualmente; cooperación minimiza suma
+OK | 11. Juego repetido: umbral exacto 1/3 (100 descuentos racionales)
+OK | 12. Óptimo sujeto a justicia difiere del óptimo agregado
+OK | 13. Hechos idénticos, deberes distintos (sin puente normativo)
+OK | 14. Conocimiento sin motivación es un modelo lógico posible
+OK | 15. Minimizar sufrimiento por sí solo empata ausencia de conciencia y bienestar sin sufrimiento
+15/15 comprobaciones completadas.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v05.py
+OK | 01. Voluntad activa implica autodirección (definición) [16 casos]
+OK | 02. Voluntad sin ejecución y sin derecho modelado [1 casos]
+OK | 03. Deseo sin voluntad activa [1 casos]
+OK | 04. Factividad: conocer el mal y la autoría implica ambos hechos [256 casos]
+OK | 05. Anticipación e integración sin experiencia directa de la acción [1 casos]
+OK | 06. Factividad e integración compatibles con ausencia de malestar y preferencia inmoral [1 casos]
+OK | 07. Dominancia estricta irreflexiva [81 casos]
+OK | 08. Dominancia estricta asimétrica [6,561 casos]
+OK | 09. Dominancia débil transitiva [531,441 casos]
+OK | 10. Dominancia estricta transitiva [531,441 casos]
+OK | 11. Dominancia conocida y alternativa factible excluyen elección inferior bajo la regla [26,244 casos]
+OK | 12. Beneficio material frente a integridad: alternativas incomparables [2 casos]
+OK | 13. Maximizar beneficio material puede respetar dominancia y elegir menor integridad [2 casos]
+OK | 14. Coherencia + puente normativo excluyen elección mala [8 casos]
+OK | 15. Sin puente, coherencia admite elección mala [1 casos]
+OK | 16. Óptimo restringido legítimo y factible [144 casos]
+OK | 17. En conjunto admisible finito no vacío existe óptimo; vacío no tiene óptimo [144 casos]
+OK | 18. Puede ser óptimo aceptar daño residual positivo [1 casos]
+OK | 19. Menor daño no convierte en legítimo lo excluido por justicia [1 casos]
+OK | 20. Mal menor no implica existencia de elección legítima [1 casos]
+OK | 21. No sometimiento: sin fundamento independiente no hay permiso según la regla [32 casos]
+OK | 22. Necesidad y beneficio no fijan permiso sin puente normativo [2 casos]
+OK | 23. Adversidad compatible con interpretaciones normativas opuestas sin puente [2 casos]
+
+23/23 comprobaciones completadas.
+1,096,384 casos enumerados o testigos (con repeticiones entre pruebas).
+No equivale a compilación ni certificación de Lean.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v06.py
+OK | Cobertura exacta en 256 menús, clasificaciones y relaciones
+OK | Retirar sólo la premisa coherencia permite elegir 1
+OK | Retirar sólo la premisa reparabilidad permite elegir 1
+OK | Retirar sólo la premisa prioridad permite elegir 1
+OK | 49 pares de pesos, incluidos empate y ambos pesos positivos
+OK | La capacidad de renunciar depende de las deliberaciones accesibles del mismo agente
+OK | Búsqueda en 4096 asignaciones afectivas con filtros de factividad
+OK | Perspectiva de la víctima: un aviso previo ignorado elimina la mejora anticipada
+OK | Acción e inacción: la frontera prospectiva cambia al conocer el estado
+OK | Políticas ciegas e informadas y coste de señal entre 0 y 7
+OK | Corrección voluntaria tras la señal sólo si es alcanzable
+OK | 256 matrices de pérdidas: observar gratis y poder ignorar la señal
+OK | Mejores respuestas condicionadas en cada frontera
+OK | Nash puros: ninguno en oposición, dos en coordinación
+OK | Mejor respuesta simultánea, órbita completa desde cada perfil
+   Juegos por número de Nash puros (0 a 4): [2, 44, 114, 80, 16]
+OK | Enumeración de los 256 juegos binarios con pagos en {0,1}
+OK | Tres personas por dos periodos: la ventaja inicial se invierte
+OK | Una desviación rentable perjudica el resultado del horizonte
+OK | 64 acuerdos: consentimiento completo, revocación y derechos de terceros
+OK | Con capacidad idéntica, la invariancia admite dos extensiones
+OK | Beneficio agregado, rechazo y menú vacío
+OK | Pozo: dos de ocho regímenes respetan N3 y discrepan sólo sobre omitir el aviso
+OK | Auxilio practicable sin conflicto: agresión o accidente, con o sin título para sancionar
+OK | Dos maximales, ningún mayor
+OK | 256 reglas: exigir reciprocidad excluye cuatro perfiles cubiertos por solidaridad
+OK | El aviso sólo cierra la opción de omitir al aplicar el umbral sin conflicto
+OK | 49 escenarios de cumplimiento, indiferencia y ruptura
+OK | Aceptar con riesgo conocido: A gana en esperanza si la probabilidad de cumplimiento supera 1/3
+OK | 729 escenarios de interés futuro, motivación moral y juicio anticipado
+OK | Crédito revisable: 1/2 inicial, 2/3 tras el reproche y 0 al verificar la cobertura
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v07.py
+4 de 16 reglas de dos roles son anónimas
+referencias con mínimo de 0, 1 y 2 errores: [4, 8, 4]
+1 solución por etapas entre 32 planes completos
+512 menús de auxilio con dos víctimas y tres planes
+84 mejoras comunes en 256 comparaciones de auxilio con 16 ponderaciones
+729 tablas de tres señales contrastadas con las dos decisiones fijas
+140 de 256 pares de señal y valoración impiden todo certificado
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v08.py
+Deber disyuntivo: 3 de 4 regímenes admisibles, ningún rescate forzado y lo común incumple el deber
+262144 relaciones sobre 16 pares de etapas: 13 admisibles y lo forzado coincide con la paridad
+16 grupos de 4 personas: las tres premisas fijan las 163 comparaciones por número; sin encadenar faltan 34 y sin sustituir o sin ampliar también faltan; para «mejor» encadenar sobra y las otras cuatro premisas hacen falta
+512 urgencias: el rescate es admisible en 44 y en ninguna con respuesta a tiempo
+Silencio: con dos personas acredita sólo si ambas son fiables; con las condiciones de Simmons, en 1 de 16 combinaciones; el turno lo acredita y el cercado no; es indicio favorable en 1880 de 4096 muestras
+Previsión: esperar agrava sólo si el plazo sigue abierto y luego se cierra; 48000 modelos de dos estados confirman el alcance exacto
+Mal menor: en 5184 modelos con dos estados y dos personas la regla prudente descarta esperar sólo si es posible agravar; en el cercado incierto las dos opciones son prudentes y ambas pueden fallar
+Imaginario: en 13122 modelos lo que no se ve no cambia nada y el eco nunca impone; el eco cambia las opciones prudentes en 2916 y sumarlo invierte una preferencia directa en 372; H1 depende sólo de la lectura común y de la confianza
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v09.py
+Identidad: en 3645 modelos lo forzado coincide con la caracterización; la ruta alcanza a otra persona en 2744 y el egoísmo es coherente en 901 (172 con más de una persona), exactamente cuando la frontera es un salto
+Publicidad: de 512 relaciones, 8 son públicas y son las neutrales; con el punto de partida sólo se fuerza la razón respecto de los agentes; el fundamento alcanza exactamente a quien comparte el rasgo con algún agente; la interpelación coincide en 32768 combinaciones
+Exigencia: en 1024 combinaciones de exigencias y competencias lo forzado coincide con la caracterización
+Rutas: desde Ana, el sufrimiento alcanza a 4, la humanidad a 3, la interpelación a 2 y la exigencia a 3; sólo el sufrimiento alcanza al animal
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v10.py
+Regímenes: en 39 cargas, los seis regímenes cumplen exactamente las premisas previstas; ninguno reúne pequeños pasos, transitividad y relevancia, y la dominancia cumple la relevancia sin dar prioridad al daño grave
+Alcance: en 18 cargas, el cierre transitivo del número y la gravedad coincide con la dominancia (108 pares)
+Tasas: de 81 regímenes por tasas, 9 son transitivos en 180 cargas: la tasa entre 1 y 3 es el producto de las contiguas o, si falta un paso, el nivel 3 pasa siempre delante; ninguno tiene pasos y relevancia
+Menús: con 3 opciones, 6 de 8 torneos admiten elección consistente; con 4 opciones, 24 de 64 torneos admiten elección consistente, exactamente los que no tienen ciclos; con 3 opciones lo confirma la búsqueda entre las 189 funciones de elección de cada torneo
+Pretensiones relevantes: de los tres grupos se salva al de tres y, de este y el de siete, al de siete; entre dos grupos coincide con el régimen de Lean en 741 pares
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v11.py
+Separación: con 3 tipos, 19 gravedades y 152 pares de gravedad y clase, 98 separados; con 4 tipos, 219 gravedades y 3504 pares de gravedad y clase, 1678 separados; en todos, primero la clase y luego la dominancia cumple las cuatro premisas exactamente cuando las clases están separadas; sin separación, la gravedad fuerza una comparación que la relevancia prohíbe; primero el número rompe la relevancia si hay dos clases
+Mayor clase: en 3656 pares de gravedad y clasificación, la mayor clase separada dentro de lo básico es única y coincide con la fórmula; coincide con todo lo básico en 1776
+Ejemplo: con la gravedad completa, clasificar por el bien afectado no separa y la mayor clase separada es la muerte; sin comparar el dolor intenso con la restricción breve, separa
+Voorhoeve: con la clase alta desde el nivel 4, tres postraciones son peores que una muerte y la muerte es peor que cualquier número de daños leves; es transitivo en 60 cargas y la elección cumple alfa en 10660 menús
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v12.py
+Monotonía: con 3 tipos, 19 gravedades y 513 pares de gravedad y capacidad, 279 monótonos; con 4 tipos, 219 gravedades y 17739 pares de gravedad y capacidad, 6357 monótonos; en todos, primero compensar cumple las cuatro premisas exactamente cuando la compensación es monótona; sin monotonía, la gravedad fuerza una comparación que la compensación prohíbe
+Alcance: en 138964 casos de un daño sin compensación posible frente a 2 a 5 daños de otro tipo, la compensación impide sumar exactamente cuando todos pueden compensarse; la clase de lo que no admite compensación queda separada; primero lo irreparable cumple las premisas y la relevancia, y primero compensar las cumple y la rompe
+Ejemplo: con 12 unidades de medios y costes 1, 2 y 4, frente a una muerte la compensación impide sumar hasta 12 molestias, 6 restricciones breves y 3 dolores intensos; si la restricción breve no admite compensación, la monotonía falla con la gravedad completa y se cumple sin comparar el dolor intenso con la restricción
+Medios: con 56 vectores de costes crecientes con la gravedad y medios de 0 a 20, la capacidad es monótona y el daño compensable más grave es el de menor alcance; sin medios, la compensación no impide sumar nada
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v13.py
+Umbrales: en 39780 combinaciones de población, número y umbral, quien valora así los riesgos prefiere salvar a los m exactamente cuando m supera su umbral, sea cual sea el tamaño de la población; sin umbral, nunca
+Poblaciones: en 119 poblaciones con hasta tres actitudes, todas prefieren salvar a los m exactamente cuando nadie carece de umbral y m supera el mayor; primero la clase cumple el Pareto antes del daño exactamente cuando alguna actitud no tiene umbral
+Ejemplo: con umbrales 10 y 1000, todos prefieren salvar a los m exactamente desde 1001; si se sabe quién morirá, esa persona no lo prefiere nunca y no hay unanimidad
+Pagadores: con un número fijo de pagadores, lo que pierde cada uno crece con el número compensado
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v14.py
+Alcance: en las 128 clases posibles sobre 7 daños y 35 cargas, primero la clase y después el número cumple las cinco premisas exactamente cuando las clases están separadas y la alta contiene todas las muertes o ninguna; privación: 2 clases válidas con muertes, 2 con el dolor intenso; interrupción: 3 clases válidas con muertes, 2 con el dolor intenso
+Límite inferior: en los 4 límites posibles entre las muertes, la clase queda separada y primero la clase y después el número cumple todas las premisas salvo los pasos entre muertes
+Puente: con la suma de niveles, los dolores intensos necesarios para superar una muerte crecen con el futuro que quita: 1, 2, 3, 4, 4, 5, 6, 7, 7, 8 para muertes de 1 a 10 unidades; en el régimen por clases con el dolor dentro bastan 2; si toda muerte pesa más, ninguno hasta 999
+Compensación: en 182 repartos de medios, la monotonía falla con privación en cuanto el dolor intenso puede compensarse; con interrupción basta que no sea más fácil de compensar que la molestia
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v15.py
+Que haya conciencia: 64 opciones y 4096 pares. Cuando queda alguien en las dos, la prima no cambia ningún veredicto. Sin prima, cambiar el destino de z, igual en las dos opciones, cambia el veredicto en 0 casos; con prima, en 384. Sin prima, ninguna opción sale mejor contra el juicio del único afectado (0 casos); con prima, 24.
+El deseo y el tiempo: 81 historias de 4 instantes en las que todo deseo sentido es una experiencia; 65 tienen algún deseo, y en todas hay experiencia cuando ocurre. En 19 no la había en el instante 0, y en 13 no la hay después del último deseo.
+Tender a infinito: la suma de niveles cumple transitividad, número, gravedad, pasos en la ventana. Para superar a una muerte de 1 a 10 unidades hacen falta [4, 7, 10, 13, 16, 19, 22, 25, 28, 31] molestias o [1, 2, 3, 4, 4, 5, 6, 7, 7, 8] dolores intensos; ningún número fijo de molestias, hasta 100, supera a todas las muertes.
+Ser infinito con el dolor intenso en el nivel 4: las muertes no están separadas de lo demás. El régimen que decide primero si hay una muerte cumple la relevancia y incumple: gravedad.
+Ser infinito con el dolor intenso en el nivel 2: las muertes están separadas de lo demás. El régimen que decide primero si hay una muerte cumple la relevancia y las demás premisas.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v16.py
+Clase sin transitividad: de 128 clases, 3 admiten un régimen; son las mismas que da el criterio de la v0.14. Con alguna muerte: 2.
+Si la molestia es más grave que la muerte más corta, la única clase con alguna muerte que admite un régimen es la de todos los daños.
+Ejemplo local: con hasta 10 personas y 7 muertes se cumplen el número, la gravedad y los pasos entre muertes. Las muertes de 3 unidades o más pasan delante de hasta 999 dolores intensos, y todas las muertes, de hasta 999 molestias. Hay 899 fallos de transitividad y 259 ciclos de tres cargas, ninguno con molestias.
+Si la molestia es más grave que la muerte más corta, el mismo régimen cumple esas premisas, y las muertes de 3 unidades o más pasan delante de hasta 999 molestias; 99 ciclos de tres cargas pasan por la molestia.
+Menús con 36 cargas: la regla de Voorhoeve coincide con el ejemplo local en los 630 de 630 pares. Rompe alfa en 23 de 7140 menús de tres. Elegir sólo lo no superado deja 16 menús sin elección.
+Con cuatro en dolor intenso, dos ante una muerte de dos unidades y uno ante una de tres, la regla salva a los dos; si falta el último, salva a los cuatro.
+Riesgo: en los 512 modelos de tres seres y tres escenarios, morir aumenta los escenarios sin nadie exactamente en aquellos en que el ser sería el único. La prima sin límite impone seguir en 169; en los 64 en que otro ser sigue siempre, en ninguno.
+  Con 2 seres que siguen cada uno con probabilidad 1/2, la de ser el último es 1 entre 4.
+  Con 10 seres que siguen cada uno con probabilidad 1/2, la de ser el último es 1 entre 1024.
+  Con 100 seres que siguen cada uno con probabilidad 1/2, la de ser el último es 1 entre unos 10^30.
+  Con 8.000.000.000 seres que siguen cada uno con probabilidad 1/2, la de ser el último es 1 entre unos 10^2.408.239.965.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v17.py
+Mercados: de 44.100 pares de oferta y demanda con 6 precios, 43.190 tienen cruce. En todos ellos, ningún precio vende más que el cruce y, por encima de él, subir el precio nunca vende más.
+  Sin una demanda decreciente falla: con oferta 0, 1, 2, 3 y demanda 3, 1, 3, 0, el cruce está entre 0 y 1, y a precio 2 se vende más.
+Cártel: en 23.310 repartos entre dos miembros, el beneficio conjunto es a cada precio el de un vendedor único, y les convienen los mismos precios.
+  Con demanda 10 − p y coste 2, el cártel y el vendedor único fijan 6 y venden 4. Con competencia el precio baja a 2 y se venden 8. Si entra un competidor, el vendedor que estaba pasa de ganar 16 a ganar 0.
+Invento: en 10.560 modelos, ningún precio que no pase del coste de fabricar permite inventar. En los 6.106 en que algún precio lo permite, cualquiera de esos precios da más acceso.
+  Con demanda 10 − p, coste 2 e inventar a coste 12, permiten inventar los precios de 4 a 8. El de más acceso es 4, con 6 ventas; a precio 2 se venderían 8 si el medicamento existiera, pero nadie lo inventaría.
+Casos: ✗ injusto, · lícito; columnas: consentimiento, no dañar, precio justo, juego limpio, pacto fuera del margen.
+  competidor                     · ✗ · · ·
+  bar único                      · ✗ ✗ · ·
+  cártel sin ley                 · ✗ ✗ · ✗
+  cártel con ley                 · ✗ ✗ ✗ ✗
+  gremio                         · ✗ · ✗ ·
+  sindicato                      · ✗ ✗ · ✗
+  sindicato ante empleador único · ✗ · · ·
+  invento                        · · ✗ · ·
+  garantía                       ✗ ✗ ✗ ✗ ✗
+  Sólo el consentimiento cumple la composición. Sólo el pacto fuera del margen distingue el cártel sin ley del bar único. Condenan los dos cárteles sin condenar al competidor el precio justo y el pacto fuera del margen; de ellos, sólo el segundo deja libres al bar único y al invento. El sindicato ante empresas que compiten tiene los mismos rasgos que el cártel sin ley.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v18.py
+Saber: en 44.790 casos (mundo, observación y afirmación, hasta 5 mundos y 3 resultados), «cierto mientras no se refute» acepta una afirmación y su contraria exactamente cuando lo que se ve no decide ninguna; ocurre en 22.524. Lo decidido es siempre verdadero y nunca se decide una afirmación junto con su contraria.
+  En 3.888 casos, una afirmación y su contraria superan la misma prueba, que podía refutar a las dos. Con una observación que no distingue mundos, como la de la tetera, no se refuta ni que exista ni que no.
+Indicio: en 6.561 muestras con hasta 8 seres de cada clase, la señal eleva la proporción de los que sienten exactamente cuando es más frecuente entre ellos; lo hace en 3.056. En las 6.336 en que las proporciones existen, Python lo comprueba con fracciones exactas.
+  La señal de quien la muestra siempre no eleva nada: si 3 de 10 sienten y los 10 la muestran, la proporción sigue en 3 de 10.
+Mentes: en 2.656 modelos con hasta 4 mundos que cumplen el acceso a la propia creencia y la simetría, quien cree que siente lo sabe exactamente si ningún mundo igual lo hace creer sin sentir. Lo que se ve no decide si el otro siente, todo criterio falla en algún mundo igual y ningún puente vale en todos los mundos.
+Precaución: en 1.554 modelos con hasta 4 mundos y 3 resultados, proteger mientras no se refute que siente es seguro y toda regla segura lo incluye. Hay una regla segura y exacta en los 624 modelos en que lo que se ve decide si siente, y sólo en ellos.
+Casos: ✓ siente según el puente, · no; columnas: testimonio, cuerpo humano, corteza, nervios, conducta, precaución.
+  adulto                 ✓ ✓ ✓ ✓ ✓ ✓
+  bebé                   · ✓ ✓ ✓ ✓ ✓
+  paciente sin respuesta · ✓ ✓ ✓ · ✓
+  perro                  · · ✓ ✓ ✓ ✓
+  pulpo                  · · · ✓ ✓ ✓
+  robot que aprende      · · · · ✓ ✓
+  programa que conversa  ✓ · · · · ·
+  Cada indicio es lo único que separa dos casos: el habla, al adulto del bebé; la conducta, al bebé del paciente; el cuerpo humano, al bebé del perro; la corteza, al perro del pulpo; los nervios, al pulpo del robot. Sólo la corteza, los nervios y la conducta incluyen al adulto, al bebé y al perro. Cada puente deja fuera a alguien que la precaución protege, y ésta sólo deja fuera al programa, que sólo el testimonio incluye.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v19.py
+Cooperación: en 209.281 cambios con hasta 2 seres que ya existen y 2 que llegan, niveles de -2 a 3, la vía personal aprueba 38.220 y la suma aprueba todos ellos. La media condena 127 de esos cambios. La suma aprueba otros 65.373 en los que alguien pierde o nadie gana.
+  En los 57.319 cambios en que los que llegan no sienten, la vía personal sólo mira a los que ya existen. Si alguien pierde, no aprueba nada. En los 576 cambios en que las vidas que ya existen merecen vivirse y no cambian, y llegan vidas que no lo merecen, ningún criterio aprueba.
+Límite: en 16.807 curvas de nivel para poblaciones de 1 a 5 seres, crecer de uno en uno lo aprueba la vía personal si el nivel sube y la vida del nuevo merece vivirse, y la suma si lo que pierde cada uno, por el número de los que ya existían, es menor que el nivel del nuevo. Todo crecimiento que aprueba la vía personal lo aprueba la suma, y si el nivel más alto merece vivirse, la suma nunca prefiere una población menor que la primera que lo alcanza.
+  En las 86 curvas que suben y después bajan con vidas que merecen vivirse, la vía personal se detiene en la cima. La suma sigue creciendo en 34 de ellas, y en todas cada uno acaba viviendo peor. En la curva de Smith y Malthus, la vía personal se detiene en 3 seres con nivel 9 y la suma en 6 con nivel 7.
+Parfit: en 224 comparaciones con niveles de 1 a 8 y hasta 8 seres, Python halla el menor número de vidas de nivel bajo cuya suma supera a la de vidas de nivel alto. Cada paso de la v0.10 lo cumple la suma, y la vía personal no da ninguno.
+Neutralidad: en las 912 parejas de relaciones sobre tres opciones en que «igual de buena» es simétrica, transitiva y excluye «mejor», y B es mejor que C, nunca son B y C igual de buenas que A.
+Probable: con vidas independientes, cada una buena con probabilidad p, la probabilidad de que haya más vidas buenas que malas crece con el número de vidas si p > 1/2, baja si p < 1/2 y no cambia si p = 1/2 (números impares de 1 a 15). Con p = 3/4 pasa de 0.75 a 0.98; con p = 1/4, de 0.25 a 0.02.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v20.py
+Saber: en 16.275 problemas con hasta 3 opciones y efectos de -2 a 2, saberlo todo nunca lleva a nadie a algo peor para su fin. Para el otro es un bien si quien elige quiere el bien y un daño si quiere dañar. Sin saber, quien quiere el bien puede acabar, por error, en algo peor para el otro en 10.500 problemas, y quien quiere dañar, en algo mejor para el otro, en 10.500.
+Verdad suelta: de 38.500 maneras de corregir una sola creencia falsa en problemas de 2 a 3 opciones, 662 empeoran con seguridad la elección de quien quiere el bien, y en todas queda otra creencia falsa. Corregirlas todas nunca la empeora. Una sola corrección frena con seguridad a quien quiere dañar en 662 casos.
+Mentira: en 4.400 casos con hasta 4 opciones, para cada opción hay una mentira con la que quien quiere el bien, o quien quiere dañar, la elige a ella sola, y con toda la verdad no acaba en nada peor para su fin. A quien le da igual el efecto, ninguna mentira le hace elegir.
+Agresor: con la verdad, quien quiere dañar encuentra a la víctima; con la mentira, no; con el silencio, puede encontrarla o no. Frente a la verdad, la mentira es mejor para la víctima y no peor para nadie.
+Difusión: en 1.524 casos con hasta 6 receptores, la vía personal aprueba transmitir un saber que no sirve para dañar si lo recibe alguien que quiere el bien, y uno de doble uso sólo si no lo recibe nadie que quiera dañar. La suma lo aprueba si el bien que hacen unos supera el daño de los otros.
+Voluntad: en 152 grupos de hasta 4 receptores en que cada uno que quiere el bien se ve igual que alguno que quiere dañar, ninguna de las 4 reglas que dependen de lo que se ve es aprobada por la vía personal para un saber de doble uso. En los 74 grupos en que lo que se ve separa las voluntades, dar el saber a quien se ve que quiere el bien es aprobado.
+Probable: si cada receptor quiere el bien con probabilidad 3/4, cada uno que lo usa bien hace un bien 1 y cada uno que lo usa mal un daño 2, la probabilidad de que la vía personal apruebe publicar un saber de doble uso pasa de 0,75 con un receptor a 0,06 con 10 y 0,00 con 60; la de uno que no sirve para dañar, de 0,75 a 1,00. La suma aprueba el de doble uso con probabilidad 0,75, 0,78 y 0,91. Si la probabilidad es 1/2, la de la suma baja de 0,50 a 0,00.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v21.py
+Juicio: en 96.300 casos con hasta 3 opciones, quedarse con una opción sabiendo toda la verdad nunca es mejor para el propio fin que lo que se juzga mejor, y es peor en los 53.500 en que no es de las mejores.
+Aspectos: en 625 pares de opciones con dos aspectos, todos los 18 fines monótonos probados prefieren o igualan la otra opción sólo si no es peor en ningún aspecto. En los 100 pares en que es mejor en el primero y peor en el segundo, unos fines prefieren cada una.
+Revisión: en 33.600 casos en que lo que se elige vale de verdad menos que otra opción, la elegida está sobrestimada o la otra, subestimada. En 1.550 problemas con un error común, lo elegido es ya lo mejor de verdad, y descontar a todas el error de la elegida no cambia la elección.
+Reglas: con dos opciones, valores reales de 0 a 4 y errores de 0 a 3, se cuentan los casos en que quien elige A se entera de lo que vale y B pasa a parecerle mejor. Si el error es común, cambiar empeora en el 100 % de 11 casos. Si cada opción tiene su propio error, empeora en el 38 % y mejora en el 31 % de 48. Si la estimación de B era exacta, mejora en el 100 % de 11.
+Tentación: en 1.368 casos de hasta 4 episodios en que cada cambio real se siente igual que alguna tentación, ninguna de las 4 reglas que dependen de lo que se siente domina a mantener la resolución. En 3.069 casos, seguir siempre lo que se siente gana en total sólo si G por los cambios reales supera a L por las tentaciones. En 6.138, esperar a la calma domina a mantener si hay algún cambio real.
+Compromiso: en 180 casos, la vía personal aprueba romper una promesa sólo si la compensación cubre el daño de quien confió y la ganancia lo supera; sin compensación, sólo si no le quita nada. La suma lo aprueba si la ganancia supera al daño, pague o no.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v22.py
+Mineros: no tapar ninguno no es lo mejor si están en A ni si están en B, y es lo único que garantiza salvar a 9. En 5.150 probabilidades k/n con n hasta 100, supera en la media a tapar un pozo exactamente si la probabilidad de A está entre 1/10 y 9/10. En 90 variantes con hasta 12 mineros y probabilidades en centésimas, no tapar ninguno gana en la media para alguna probabilidad si y sólo si salva a más de la mitad.
+Sin saber: según lo que se sabe, ninguno de los tres actos es peor para alguien y mejor para nadie que otro; la regla de no desperdiciar los permite todos, también con los diez mineros por separado, sea o no el mismo el de más abajo en cada pozo.
+No desperdiciar: en 36.714 menús de hasta tres opciones para dos y tres personas, siempre hay una opción permitida, y lo que más suma siempre lo está.
+Ayudar: en 60 casos, la regla de no desperdiciar obliga a ayudar sólo si no cuesta nada y sirve de algo, y la suma, si da más de lo que cuesta. En los 15 casos en que cuesta algo y da más, la regla permite ayudar y no ayudar, y la suma obliga a ayudar. Si ayudar beneficia a quien ayuda, la regla obliga siempre que el otro no pierda, y la suma, también si el otro pierde menos de lo que gana quien ayuda.
+Mérito: en 16.275 menús, todo lo que permite la suma vale lo mismo. En 5.348, la regla de no desperdiciar permite opciones que suman distinto: deja sitio a hacer más de lo debido.
+Clases: en 1.056 casos con 8 reglas de clases monótonas, la regla de clases sólo obliga donde obliga la suma y siempre que obliga la regla de no desperdiciar. En el estanque obliga y la regla de no desperdiciar no; en la granada, la suma obliga y la regla de clases no, también con los tres salvados como personas distintas. En el límite, evitar un daño de 5 sólo obliga a lo que no cuesta nada, y evitar uno de 6 obliga a pagar hasta 5. Con dos clases, no perder nada y perder algo, la regla de clases es la de no desperdiciar; con una clase para cada cantidad, es la suma.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v23.py
+Tres opciones: 4.096 deberes, 125 explicados por algún «mejor», justo los que cumplen alfa y gamma.
+De los 189 que pueden cumplirse, 13 tienen un «mejor» transitivo, justo los que cumplen alfa y beta; es único y es el de los pares.
+Sin poder cumplirse, 61 deberes tienen más de un «mejor»; los 13 preórdenes totales vuelven a sí mismos.
+4 opciones: 75 deberes coherentes que pueden cumplirse, los mismos que dan los preórdenes totales.
+5 opciones: 541 deberes coherentes que pueden cumplirse, los mismos que dan los preórdenes totales.
+Con la suma, en 511 menús: alfa y beta; se lee la propia valoración.
+Con lo que se garantiza, en 511 menús: alfa y beta; se lee la propia valoración.
+No desperdiciar: alfa y gamma; beta falla en 888 pares de menús; «no ser superada» falla la transitividad en 14 ternas; 9 pares sin comparar.
+Mineros: lo que se garantiza no coincide con lo mejor en ningún estado; en 56.650 casos con 2 a 12 mineros, la media coincide con lo mejor en A si y sólo si la probabilidad de A pasa de (N-1)/N, y en B si no llega a 1/N.
+Cortesía: puede cumplirse; alfa falla en 4 pares de bandejas; ninguna de las 65.536 relaciones entre frutas la explica; descrita la fruta por si es la última de su clase, sí.
+Ciclo de la v0.10: los 7 deberes que respetan los pares incumplen alfa y ningún «mejor» los explica. Con el menú en la descripción, los 4.096 deberes de tres opciones tienen un «mejor».
+Todas las comprobaciones de v0.23 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v24.py
+Reglas: en 255 pares de caso y devolución (lo adelantado de 0 a 4, lo ganado de 1 a 6), ninguna devolución domina a otra y todas suman lo mismo; la vía personal aprueba 75, exactamente las que cubren lo adelantado sin pasar de lo ganado.
+Exigir: 504 comprobaciones de que no imponer nunca equivale a no pasar del mínimo compatible. En especie, 81 de 1.296 exigencias no imponen, todas las que no piden nada; con dinero a la vista, 1.944 de 20.736, entre ellas pedir lo adelantado.
+Cuidar: en 49 casos nunca impone y es lo más que se devuelve sin imponer ni hacer ganar; repone todo en 28. En especie, en 36 casos pide algo que ninguna exigencia sin imponer puede pedir.
+Aceptar: lo pactado nunca impone; de 405 exigencias que usan la respuesta, 90 no imponen, exactamente las que no piden más de lo aceptado a quien acepta ni nada a quien rechaza.
+Aprovechar: sabiendo el precio, ninguno de 54 casos impone; sin saberlo, imponen 10, los que ganan algo pero menos que el precio.
+Hume: en 40 casos, sin promesa nadie confía; en 25 se pierde un cambio que la vía personal aprueba, y en 20 una promesa previa haría ganar a los dos.
+Dependencia: en 72 casos, con tiempo basta avisar, sin tiempo sólo cumplir y, si no hubo dependencia, ninguna salida deja peor.
+Urgencia: de 504 casos, reembolsar no deja peor según lo que se sabía en 192; en 88 de ellos puede salir mal y dejar peor después. Con la garantía, siempre deja peor.
+Todas las comprobaciones de v0.24 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v25.py
+Neutral: con n pares de situación y acto, de 1 a 5, hay 2^n − 1 éticas con algún deber, todas menos la vacía. Cada par lo prohíben 2^(n−1) y lo permiten 2^(n−1) − 1; con 4 pares, 8 y 7. Con un solo par, aceptar que hay deberes lo decide.
+Primer principio: con 3 opciones, de 189 deberes que eligen dentro de cada menú, 13 cumplen alfa y beta, y son justo los que explica un «mejor» transitivo. En cada par, 5 de ellos eligen una opción, 5 la otra y 3 las dos.
+Atarse: en 14.425 casos con hasta 3 ataduras y 2 actos, quien sólo está atado consigo mismo tiene todo a su alcance (584 casos con ataduras). Lo que prohíbe una atadura de otro sin soltar, o de nadie, queda siempre fuera.
+Primer deber: con hasta 4 deberes, las 1.114 cadenas en que cada deber se justifica con alguno repiten uno y desde ahí dan vueltas; en 288 pares de estructura y deber, el deber se justifica a sí mismo. Con puntos de partida, 1.031 cadenas llegan a uno y 1.681 dan vueltas.
+Nihilismo: en 146 casos, añadir la ética uniforme no cambia qué conducta es mejor. En 2.114 casos con la vara del valor, la ética sin valores deja sin valor esperado toda conducta, y si no dar valor es no dar razón, no cambia nada. Una ética que da valor a una conducta y no a la otra cambia el orden en 3.862 de 8.456 casos.
+Todas las comprobaciones de v0.25 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v26.py
+Origen: de 676 poblaciones con 3 orígenes, en 40 el origen no sigue a la verdad, y ninguna intuición que salga sólo del origen es allí indicio. En 1.662 pares de población y regla la intuición es indicio, y siempre hay un origen que la produce y es más frecuente donde H es verdadera. Con reglas que miran la verdad, 817 pares son indicio aunque el origen no la siga.
+Acuerdo: en 243 casos con hasta 3 personas, el acuerdo de personas independientes tiene las frecuencias de una elevadas al número de personas, y es indicio si y sólo si lo es la intuición de una. Si todas copian un mismo origen, coincidir no añade nada. Con 3 personas, el acuerdo refuerza el indicio en los 12 casos en que una sola era indicio sin ser segura. Ejemplo: 2/3 frente a 1/3 da un cociente de 2; tres personas independientes que coinciden dan 8/27 frente a 1/27, un cociente de 8.
+Lo que se impone: de 225 poblaciones, en 27 la intuición va contra el deseo y no es función de él, sale sólo de un origen que no sigue a la verdad y no es indicio. Una pareja de casos con el mismo deseo e intuición distinta nunca deja que la intuición sea función del deseo.
+Relato: en 3.600 casos, un relato que se haría igual sin la experiencia no es indicio, y si la experiencia no lo es, el relato tampoco. Si se cuenta más con la experiencia, el relato es indicio si y sólo si ella lo es, y su cociente nunca supera el de la experiencia; es menor en 720 casos.
+Todas las comprobaciones de v0.26 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v27.py
+El mal: de 5.184 casos con tres mundos, en ninguno un Dios bueno hace real un mundo con mal si tiene a su alcance un mundo sin mal que vale más que cualquiera con mal. Dios es bueno y hay mal en 924 casos. En 117, el mundo sin mal que valdría más existe pero no está a su alcance, como en Plantinga; en 807, ningún mundo sin mal vale más que todos los que tienen mal. Con un alcance sin límites quedan 168, y en todos ningún mundo sin mal vale más que los que tienen mal.
+Saberlo todo: en las 66.067 maneras de asignar a cada elemento de una colección de hasta 4 una parte de ella, la parte diagonal nunca queda asignada, y siempre hay más partes que elementos. No interviene que los elementos sean verdades.
+¿Basta pensarlo?: de 62 modelos con 1 a 5 mundos, en 10 Dios no puede faltar: o existe en todos los mundos o en ninguno, y nunca son posibles a la vez que exista y que falte. En 4.164 casos con hasta 3 cosas, siempre que de todo lo que no existe puede pensarse algo mayor, lo máximo existe; hay algo máximo, y existe, en 645. Sin esa premisa, algo máximo no existe en 737. De 530 maneras de ordenar las cosas por grandeza, 353 no tienen nada máximo.
+Lo general y lo primero: en 11 modelos hay alguna verdad y ningún ser; en 430 hay seres y ninguno es la medida de lo verdadero; en 140 alguno lo es. Eutifrón: en las 12 aprobaciones con que el bien voluntarista depende de lo que Dios apruebe, hay una lectura en que Dios aprueba lo bueno por sí, con los mismos datos en el escenario real, en la que el bien no depende.
+Negar: en las 11 asignaciones coherentes de verdad a lenguajes de 1 a 4 frases que incluyen «ninguna frase es verdadera», siempre hay alguna verdad. De 656 tablas de verdad por perspectivas, en las 92 en que «ninguna frase es objetiva» dice lo mismo para todos, esa frase es objetiva y falsa; 368 tienen frases objetivas y otras que no. Negar todo bien es coherente en 12 modelos con verdades; con el puente que hace bueno conocer la verdad, los 28 modelos tienen algo bueno.
+Todas las comprobaciones de v0.27 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v28.py
+Válido no es verdadero: de 4.096 razonamientos con dos premisas sobre dos frases simples, 2.401 son válidos. Ninguno de ellos tiene premisas verdaderas y conclusión falsa en ninguna de las 4 situaciones posibles; pero en 4.116 pares de razonamiento válido y situación la conclusión es falsa, porque alguna premisa lo es. En 676 pares, un razonamiento no válido tiene premisas y conclusión verdaderas. Sin premisas sólo se deduce lo que vale en todas las situaciones.
+Saber lo que se deduce: en 1.152 casos con tres mundos, el saber que descarta todas las alternativas siempre pasa a lo que se deduce. Con el saber sensible, en 20 casos se sabe la premisa, se cree la conclusión que se sigue de ella y no se sabe. En 16 casos el saber sensible sabe una premisa que el otro no sabe.
+Conocimiento nuevo: en 65.536 sistemas de 4 frases con reglas «si x, entonces y», lo que se llega a saber deduciendo es exactamente lo que se sigue de las premisas, y lo sabido en cada paso deja en pie los mismos modelos. Deduciendo se aprenden 92.672 frases que no estaban entre las premisas; en 13.824 sistemas hacen falta dos pasos o más, hasta 3.
+Las primeras premisas: de 66.066 maneras de ordenar hasta 4 cosas, 572 no tienen círculos. En ellas, nada puede saberse si todo lo sabido se deduce de algo sabido anterior, y todo saber descansa en alguna primera premisa sabida; en las que tienen círculos, siempre puede. La tortuga añade 30 premisas sin que Z esté entre ellas, y con la regla Z se acepta en cada paso.
+No poder negar: de 98 modelos con 1 a 4 mundos, en 39 no se puede negar a Dios con la lógica sola y Dios no existe; en todos ellos falla la premisa de que toda verdad se demuestra. Esa premisa sólo vale con un mundo, y entonces Dios se demuestra o se refuta: si no se puede negar, existe (1 modelo). Con premisas fijas y verdaderas, en 171 casos no se puede negar a Dios y no existe. Con premisas verdaderas cualesquiera, que no se pueda negar a Dios equivale siempre a que exista.
+Del bien a la moral: en 1.048.576 combinaciones de dos perspectivas, dos actos, un juicio del bien y una regla para cada perspectiva, un bien objetivo con la misma regla para todos da siempre un deber objetivo. Con un bien objetivo, en 196.608 combinaciones las reglas distintas dan deberes distintos; en 192 la misma regla no pide nada aunque haya algo bueno; y en 576 un bien que no es objetivo da el mismo deber, no vacío, a todos.
+Todas las comprobaciones de v0.28 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v29.py
+Los dos axiomas: de 65.536 modelos con dos perspectivas, dos frases y tres estados, en 28.672 hay una verdad para todos. En 6.400 vale además el segundo axioma, y en todos ellos hay un bien objetivo. En 5.103 hay una verdad para todos y ningún bien objetivo; en 3.564 de ellos, conocer esa verdad es mejor para alguien.
+Qué significa «mejor»: en 98.415 problemas con tres mundos, dos actos y cinco maneras de saber, saber nunca baja lo que se espera, y saber más nunca espera menos que saber menos. En 13.104 sube lo esperado. En 978, saber empeora el resultado en algún mundo posible.
+Imponer la verdad: en 9 situaciones, lo que se sigue de las dos premisas y la transitividad es exactamente la dominancia, 27 pares, y no compara imponer con callar. Con 16 regímenes de pesos, imponer es mejor en 6, peor en 6 e igual en 4; ofrecer la verdad y que se acepte es mejor que las dos en todos.
+El bien y el mal como indicios: en 4.096 pares de hipótesis sobre tres resultados, ninguna encaja mejor que otra con todos; en los 3.864 en que algún resultado favorece a una, otro favorece a la otra. En 216 repartos de casos, que haya valores objetivos favorece a Dios frente a una teoría sin valores exactamente cuando hay casos de los dos, y nunca frente a un realismo sin Dios. De 63 maneras de repartir los mundos de Dios, el mundo mezclado lo favorece frente a la indiferencia en 10 y lo desfavorece en 44; en las 10 primeras, otro mundo lo desfavorece, y en 2 un mundo sólo bueno también lo favorece, a costa de uno sólo malo.
+Todas las comprobaciones de v0.29 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v30.py
+Lo que da «bueno es mejor»: de 262.144 modelos con dos perspectivas y tres estados, en 50.176 vale «bueno es mejor». En todos ellos, lo bueno para todos es mejor para todos que lo que no es bueno para nadie, y, si «mejor» no va en los dos sentidos, nada que no sea bueno supera a algo bueno. En 34.551, algo es mejor que otra cosa sin que ninguna de las dos sea buena; en 1.024, conocer la verdad es mejor que ignorarla para todos y nada es bueno.
+Mejor que su ausencia: de 256 maneras de valorar dos estados y sus ausencias, con la definición de Brogan lo bueno es mejor que todo lo que no es bueno en 176, y no en las otras 80. En 172 hay un mal menor: algo que no es bueno y es mejor que otra cosa que tampoco lo es.
+Mejor que lo indiferente: con una medida común, en 4.096 combinaciones de valores y estados indiferentes, lo que es mejor que algún estado indiferente es mejor que todo lo que no lo es. Sin medida común entre autonomía y saber, de 511 conjuntos de estados indiferentes, en 248 algo bueno no es mejor que algo que no lo es.
+El bien supremo: de 242 maneras de ordenar hasta 4 cosas sin círculos, todas tienen algo que nada supera; en 88 hay algo mejor que todo lo demás, y en 154 hay varias cosas que nada supera y ninguna mejor que todas. Con autonomía y saber sin medida común, de 511 conjuntos de situaciones, en 170 no hay ninguna mejor que todas.
+Todas las comprobaciones de v0.30 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v31.py
+Lo mejor es bueno: de 512 modelos con tres cosas, en 125 todo lo que es mejor que algo es bueno, y en ninguno de ellos hay un mal menor, algo que no es bueno y es mejor que otra cosa que tampoco lo es; lo hay en 207 de los demás. Con «bueno es mejor» y algo que no es bueno, en los 16 modelos con los dos axiomas «bueno» coincide con «mejor que algo». Si lo mejor de cada menú es bueno y hay menús de una sola opción, todo es bueno; con menús de al menos dos, equivale a la primera lectura, y en 61 modelos vale sin que todo sea bueno. Con «bueno es mejor», asimetría y algo bueno, lo mejor de todo es bueno en los 24 modelos que lo tienen.
+Bueno es mejor que malo: de 4.096 modelos con tres cosas, el axioma vale en 1.248, y en ninguno hay algo bueno y malo a la vez. Siempre que vale «bueno es mejor» y lo malo no es bueno, vale también este; en 384 vale este y no aquel. En 243 hay un mal menor, en 1.024 algo que no es bueno ni malo, y en 128 conocer la verdad es mejor que ignorarla, es malo y nada es bueno. Con un punto neutro, el axioma vale en los 19 órdenes transitivos y, sin medida común entre autonomía y saber, en los 9 puntos neutros posibles; en 5 de ellos falla «bueno es mejor». Con la definición de Brogan, de 256 valoraciones, el axioma falla en 40.
+Lo mejor en términos absolutos: en 77.824 combinaciones de órdenes, comparaciones, males, bienes y conocimientos sobre tres cosas, hay algo mejor en términos absolutos en las 38.080 que conocen algo y no tienen empates; con empates, falta en 1.976. Si todo lo conocido es malo, lo es cualquiera, en 23.104. Con «bueno es mejor», asimetría y nada bueno y malo a la vez, «lo mejor es bueno» falla en 9.918, y en todas ellas no se conoce nada bueno comparable. Si debe valer se sepa lo que se sepa, todo es bueno. Con una medida común, de 27 valoraciones, en 11 no hay nada mejor en términos absolutos, siempre por un empate arriba. Sin medida común entre autonomía y saber, de 511 conjuntos de situaciones conocidas, si todo cuenta como comparable, en 160 no hay nada mejor en términos absolutos; si sólo cuenta lo comparable, siempre lo hay, pero en 127 algo así no es bueno y en 15 es malo.
+Todas las comprobaciones de v0.31 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v32.py
+El mejor bien conocido: en 4.096 combinaciones de «mejor», bienes y conocimientos sobre tres cosas, lo mejor en términos objetivos siempre es bueno, no existe si no se conoce ningún bien y, con «bueno es mejor», supera a todo lo demás conocido. Con órdenes sin círculos, de 703 combinaciones con algún bien conocido, existe siempre que los bienes conocidos se puedan ordenar, y falta en 73. Sin medida común entre autonomía y saber, de 511 conjuntos de situaciones conocidas, 448 tienen algún bien; en 64 no hay un mejor bien conocido, y en 64 hay uno que no supera a algo conocido que no es bueno.
+El menos malo: en 152 combinaciones de órdenes sin círculos y conocimientos sobre tres cosas, siempre hay algo mejor conocido si se conoce algo, y lo que deja de serlo al conocer algo mejor no vuelve a serlo al saber más. Hay varios en 31. Leído como «mejor que todo lo conocido», hay 54 casos en que el puesto se pierde al conocer algo que no se puede comparar. Con los males, en 1.216 combinaciones, si sólo se conocen males, el menos malo es lo mejor conocido, y un mal comparte el puesto con algo que no es malo en 126. Con los bienes, en otras 1.216, si vale «bueno es mejor» y se conoce algún bien, lo mejor conocido es bueno y el mejor bien conocido está entre lo mejor conocido; si además los bienes se pueden ordenar, coinciden, y si no, difieren en 37 de 109. Con bienes y males, en 9.728, «bueno es mejor que malo» y un bien conocido bastan para que ningún mal sea lo mejor conocido. Sin medida común, de 511 conjuntos de situaciones conocidas, todos tienen algo mejor conocido; en 170 hay varios, y en 8 un mal comparte el puesto con algo que no es malo.
+Objetivo y conocido: de 225 pares de conocimientos sobre bienes que valen 1, 2 y 3, en 140 el mejor bien conocido cambia de uno a otro. El mejor bien, si se conoce, es siempre el mejor bien conocido, y conocer un bien mejor le quita el puesto al que lo tenía. Con bienes cada vez mejores, lo mejor conocido es siempre el último que se conoce.
+Todas las comprobaciones de v0.32 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v33.py
+Sin juez común: de 255 conjuntos de reglas de ayuda que aciertan o fallan en el estanque, la granada y el escalón, sólo 159 tienen una regla mejor que todas, y en 96 hay varias que nada supera. Entre no desperdiciar, la suma y la regla de clases intermedias no hay una mejor, y ninguna supera a otra.
+Títulos que chocan: de 256 títulos posibles entre dos personas y dos actos, en 207 alguien tiene el título sobre una persona para una cosa y alguien, el mismo u otro, para la contraria. Son exactamente los que no caben como autoridad en una moral coherente. Restringidos a los casos sin oposición, ninguno choca. Con tres personas, en 1.323 combinaciones de títulos enfrentados y órdenes de precedencia que no van en los dos sentidos, el título que prevalece nunca choca; manda alguien en 468 y no manda nadie en 855.
+Acuerdos: de 84 series de uno a tres acuerdos de Carla con Ana o con Bruno, en 56 se compromete a cosas contrarias. Si todos valen, la moral se contradice; si prevalece el primero, nunca.
+Mal menor: de 511 conjuntos de opciones con autonomía y saber de 0 a 2, juzgadas igual por todos, 170 tienen varias que nada supera, con 186 parejas de males menores que dos personas podrían querer imponer a la vez.
+Imaginar y conocer: de 256 repartos de imaginar, aprobar, reprobar y desear sobre dos cosas, 36 reprueban algo sin aprobarlo y exigen imaginar lo que reprueban; en ninguno imaginar es aprobar, y en 13 imaginar va con desear. De 256 combinaciones de lo que manda una moral sobre conocer y cometer el mal y de lo que exige cada acto, siempre con que conocerlo exige cometerlo, 76 son coherentes y mandan lo que exige lo que mandan; ninguna que mande conocer el mal manda abstenerse de él, y 24 mandan abstenerse sin mandar conocerlo.
+Lo que la lógica no fija: de 64 morales posibles sobre a quién da cada uno el pan, 27 son coherentes, y la coherencia no elige entre ellas. Un privilegio de uno solo que no se contradice nunca choca. De 16 formas de medir el beneficio de dos opciones de 0 a 3, en 4 hay empate y «el máximo beneficio» choca; en las demás, no.
+Todas las comprobaciones de v0.33 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v34.py
+No forzar: sin obligación de obedecer sobre el pan hay 16 combinaciones coherentes de prohibiciones de forzar; en 4 ambos pueden forzar (estado de naturaleza) y en 4 ambos tienen prohibido forzar (N3). De 256 títulos entre dos personas y dos actos, 207 tienen algún choque; con la regla sin oposición y la premisa puente, en todos ellos nadie debe obedecer ni nadie puede forzar. Cuando sí hay deber, la premisa puente deja 4 variantes que incluyen tanto permitir como prohibir la fuerza.
+Simetría y precedencia: de 256 reglas sobre el pan de Carla, 81 son coherentes y 27 consagran el privilegio de Ana en el choque; 16 son anónimas y 3 son a la vez anónimas y coherentes, y en las 3 la regla se abstiene en las situaciones simétricas (nadie pide o piden ambos). Con tiempos de 0 a 2 (9 perfiles), «llegar antes» desempata en los 6 casos sin empate y se abstiene en los 3 empates. De 81 cruces de hambre y rasgo arbitrario, en 9 la regla anónima por rasgo da el pan a quien menos hambre tiene.
+Deber implica poder y puente: en el pan, de 4 morales las 4 cumplen «deber implica poder», 3 cumplen aglomeración y exactamente 1 es un dilema que cumple lo primero y falla lo segundo. Ante un acto imposible, 3 morales son coherentes pero sólo 2 cumplen «deber implica poder». En el puente estrecho, de 16 morales, 9 son coherentes y cumplen aglomeración individual, pero sólo 8 son realizables en conjunto: exactamente 1 (mandar cruzar a ambos) pasa la v0.33 y falla en el mundo. De 256 títulos sobre el puente, 49 pasan la coherencia de la v0.33, 40 son realizables en conjunto y 9 chocan entre personas distintas sin contradecir a ninguna por separado.
+Núcleo ampliado: la moral vacía satisface todas las condiciones lógicas. En el puente con tiempos de 0 a 3 (16 perfiles), la regla de llegada es realizable en conjunto y anónima en los 16, coordina el paso en los 12 casos sin empate y se abstiene prohibiendo forzar en los 4 empates.
+Todas las comprobaciones de v0.34 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v35.py
+Tres opciones (Sen): de 36 perfiles de órdenes estrictos entre dos personas con esferas que comparten una opción, en 2 chocan la libertad propia y «no desperdiciar» sin dejar ninguna opción sin superar.
+Cuatro opciones (Bool × Bool): de 576 perfiles de órdenes estrictos, 476 dejan al menos una opción sin superar bajo N3 y «no desperdiciar», 28 presentan un choque puro de Sen (hay equilibrio en el juego de N3, pero desperdicia) y 72 presentan un choque interno de N3 sin usar Pareto (Gibbard: sin equilibrio puro; en 8 de ellos los cuatro estados son óptimos de Pareto). En los 144 perfiles separables el juego de N3 siempre tiene un único equilibrio. En los 28 choques puros de Sen existe un pacto óptimo de Pareto que mejora a ambos, y en los 28 ese pacto es inestable si puede romperse sin vínculo.
+Tolerancia: en los 48 perfiles donde Ana es tolerante y Bruno tiene cualquier orden estricto (incluso entrometido), y en los 4 perfiles donde ambos son tolerantes, siempre existe una opción sin superar bajo N3 y «no desperdiciar» que además es óptimo de Pareto y equilibrio de Nash (0 choques).
+Todas las comprobaciones de v0.35 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v36.py
+Cuidado y cooperación: de 16 combinaciones de peso del cuidado mutuo en el dilema de la v0.35, en 4 (cuando ambos valoran al otro al menos tanto como a sí mismos) el pacto óptimo es el único equilibrio sin fuerza; en 2 el cuidado unilateral deja a Ana explotada con pago 0, y en 1 el equilibrio sigue siendo el desperdicio. En 25 casos de ayuda con coste positivo, «no desperdiciar» no obliga en ninguno y el cuidado mueve a ayudar en 10.
+Selectivo frente a universal: de 256 comparaciones de repartos entre Bruno y Carla (valores de 0 a 3), el amor selectivo hacia Bruno elige contra el mayor bien universal en 11, es indiferente a mejorar sólo a Carla en 24 y viola el anonimato en 60. El amor universal es anónimo en las 256 y empata en los 12 choques simétricos.
+Límites y propuesta: de 27 morales coherentes sobre Carla, 0 admiten el paternalismo enfrentado. Sobre sentir frente a actuar, de 9 morales coherentes, 6 cumplen «deber implica poder» (ninguna manda sentir afecto involuntario) y 2 son composibles y mandan actuar con cuidado. En 63 menús no vacíos, «amor universal bajo justicia» jamás elige imponer por la fuerza, da opción elegible anónima en los 56 menús con alguna opción justa y queda vacío en los 7 formados sólo por imposiciones.
+Todas las comprobaciones de v0.36 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v37.py
+Unanimidad y mayoría: de 216 perfiles de 3 votantes sobre 3 opciones, 12 forman ciclos de Condorcet sin ganador —y en los 12 el orden de votación permite hacer ganar a cualquiera de las 3 opciones—; en los 204 con ganador, en 180 gana una opción a pesar de perjudicar a alguna minoría. Bajo unanimidad (veto), el punto de partida bloquea todo cambio en 510 de 648 casos y el resultado cambia según el punto de partida en 216 de 216 perfiles.
+Ventaja descentralizada: con 4 comunidades en asuntos separables (16 perfiles), en 14 toda regla central uniforme falla al menos en una comunidad, mientras la decisión descentralizada acierta en todas. Cuando el centro sólo observa la suma agregada de 2 comunidades, 0 de 64 reglas centrales aciertan en los 4 mundos, frente al acierto pleno con información local.
+Fallos locales y subsidiariedad: en 24 casos de río compartido, la decisión puramente local contamina en todos y causa al tercero un daño mayor que su ahorro en 14. En 16 escenarios locales de 3 votantes con o sin salida, la mayoría local impone pérdidas a una minoría atrapada en 3 casos sin suelo común y en 0 bajo subsidiariedad. Sobre las tres pruebas, la subsidiariedad justa supera estrictamente tanto a la centralización uniforme como a la descentralización sin suelo, mientras los dos extremos no se superan entre sí.
+Todas las comprobaciones de v0.37 terminaron correctamente.
+
+salida = 0
+
+$ python3 versiones/TEMO_pruebas_v38.py
+Reparación y daño moral: de 256 comparaciones de daños (material y moral de 0 a 3), en 48 empatan en coste material pero difieren en daño moral, y en 11 incluir el daño moral invierte el orden. Ningún pago económico sin reconocimiento repara el daño moral. Al medir por ingresos, el mismo daño corporal recibe distinto valor en 60 de 75 casos. Todo precio finito para la muerte es superado por daños leves; bajo «deber implica poder», ninguna moral obliga a devolver la vida y sí cabe obligar a mitigar.
+Previsibilidad y suerte moral: de 256 funciones sobre los 8 episodios (4 niveles de previsibilidad × daño 0 o 5), 16 cumplen el principio de control, 1 mide el daño efectivo y 0 cumplen ambos a la vez. A igual daño positivo, aumentar la previsibilidad agrava estrictamente el reproche en los 30 pares ordenados.
+Intención (medio frente a colateral): de 144 planes causales, 18 usan el daño como medio (0 admisibles bajo doble efecto) y 18 son daños colaterales previstos; de estos últimos, 12 quedan prohibidos por desproporcionados o evitables y los 6 admisibles conservan un daño real que reparar.
+Responsabilidad en cadena: de 16 escenarios de transmisión ante un tercero, la causalidad pura culpa al transmisor prudente en 1 caso, la ruptura total por tercero libre absuelve al cómplice en 1 caso, y la responsabilidad por abuso previsible imputa responsabilidad compartida sin eximir nunca al tercero en 1 caso.
+Todas las comprobaciones de v0.38 terminaron correctamente.
+
+salida = 0
+
+Órdenes con error: 0 de 76
