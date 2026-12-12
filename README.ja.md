@@ -1,8 +1,8 @@
 # 道徳における客観と主観 · コンピュータ検証研究
 
-**v0.45** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.46** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
-**コンピュータ検証による形式倫理学研究**として、論理が届く範囲と道徳的選択の起点を機械証明で描き出します（Lean 4 で 528 件の定理、Python で 42 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
+**コンピュータ検証による形式倫理学研究**として、論理が届く範囲と道徳的選択の起点を機械証明で描き出します（Lean 4 で 532 件の定理、Python で 43 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
 
 ## 誰にでも適用できる倫理原則
 
@@ -13,16 +13,16 @@
 3. **公正な合意を結び、言葉を守る。** 自由で明確かつ第三者を尊重する合意を求め（[v0.17](versiones/estudio_v17.md)）、他者への約束を果たすか、自分に頼る相手へ早めに知らせます（[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)）。
 4. **私的な愛着と公職を分ける。** 第三者を尊重しつつ自分の時間と資源で身内を優先し（[v0.36](versiones/estudio_v36.md)）、公職や共有資金では実力で選び身内が関わる案件から身を引きます（[v0.41](versiones/estudio_v41.md)）。
 5. **実損を償い、偶発の危険を分かち合う。** 過失と賠償を切り分け、道徳的損害には誠実な承認を添え（[v0.38](versiones/estudio_v38.md)）、大きな偶発事故は同じ活動に参加する人々の共同基金で補います（[v0.39](versiones/estudio_v39.md)）。
-6. **身近で決め、裁定者を監視する。** 地域のことは当事者の近くで決めつつ隣人と少数派を守る共通ルールを置き（[v0.37](versiones/estudio_v37.md)）、裁定者を相互監視・透明性・市民の解任権のもとに置きます（[v0.40](versiones/estudio_v40.md)）。
+6. **身近で決め、裁定者を監視し、法を簡潔に保つ。** 地域のことは当事者の近くで決めつつ隣人と少数派を守る共通ルールを置き（[v0.37](versiones/estudio_v37.md)）、裁定者を相互監視・透明性・市民の解任権のもとに置き（[v0.40](versiones/estudio_v40.md)）、共有道徳で十分回る領域では自発的規範を生かし少数で明快な法にとどめます（[v0.46](versiones/estudio_v46.md)）。
 7. **弱い存在・共有資源・市場の境界を守る。** 契約の枠外にいる感覚ある存在を保護し、共有資源では持続可能な上限を守り（[v0.43](versiones/estudio_v43.md)）、価格と自由参入を合わせて資源を節約し古い超過利得を薄めつつ、公職・法的責任・人命を市場の外に保ちます（[v0.44](versiones/estudio_v44.md)・[v0.45](versiones/estudio_v45.md)）。
 
 ## 本研究が見いだしたこと
 
 - **論理と選択の正確な切り分け。** 論理だけでも確かな真理は定まります——客観的真理は存在し（[v0.27](versiones/estudio_v27.md)）、一貫した命令は両立し同時に実行できることが要ります（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）。同時に、善の定義や他者の自由を守る義務は選ぶ前提として残ります。
 - **七つの柱の調和。** 上記七つの指針は、集団合計より一人ひとりを優先する具体的モデルの中で首尾一貫して両立します。各柱はいずれも必須で（外すと検証が破れる）、しきい値や合意の異なる複数の正当な社会が並び立ちます（[v0.42](versiones/estudio_v42.md)・[v0.43](versiones/estudio_v43.md)）。
-- **単一処方箋に補いが要る正確な地点。** 反例モデルにより、すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約のみに頼る形（[v0.43](versiones/estudio_v43.md)）、透明性や解任権を欠く牽制（[v0.40](versiones/estudio_v40.md)）、孤立した価格や市場のみの形（[v0.44](versiones/estudio_v44.md)・[v0.45](versiones/estudio_v45.md)）の補完点が明確になります。
+- **単一処方箋に補いが要る正確な地点。** 反例モデルにより、すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約のみに頼る形（[v0.43](versiones/estudio_v43.md)）、透明性や解任権を欠く牽制（[v0.40](versiones/estudio_v40.md)）、孤立した価格や市場のみの形（[v0.44](versiones/estudio_v44.md)・[v0.45](versiones/estudio_v45.md)）、さらに社会的圧力のみの形と過剰な法規制（[v0.46](versiones/estudio_v46.md)）の補完点が明確になります。
 - **一体検証された三つの領域**（[v0.42](versiones/estudio_v42.md)）：
-  - **客観**（好みを超える）：論理、両立し実行できる命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、および協力・分権・リスク共有・権力監視・私的領域と公職の分離・変化する希少性のもとでの価格利用と開放競争の必然的帰結（[v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)）。
+  - **客観**（好みを超える）：論理、両立し実行できる命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、および協力・分権・リスク共有・権力監視・私的領域と公職の分離・変化する希少性のもとでの価格利用と開放競争・共有道徳と過剰な法および最小法基盤の区別の必然的帰結（[v0.35](versiones/estudio_v35.md)–[v0.46](versiones/estudio_v46.md)）。
   - **重複**（人や合意から生まれ現実の事実・拘束を生む）：苦痛と幸福、約束、信頼、受諾や自ら生んだ依存による結びつき、手元の知識に基づく慎重判断、共同活動基金、当事者監視（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.32](versiones/estudio_v32.md)・[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主観**（論理の外の自由選択）：人生計画、第三者を尊重しつつ自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある規範を最初に受け入れる決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
 
@@ -48,6 +48,7 @@
 - **初期の依存・共有資源・世界の伝統。** 中国・仏教・アフリカの倫理伝統から見ると、純粋契約論は拡張が要ります。人は皆ケアに頼って生を始めるため盲従に代えて第三者の尊重で区切る世代間時間差互恵が要り、契約外の感覚ある存在には義務の枠外での受動的保護がふさわしく、相互依存する共有資源では単独では「無害」な小行為が集まり系を崩すため持続可能な上限が要ります。正義で区切る段階的配慮は 2500 年前の墨子・孟子論争と合流します（[v0.43](versiones/estudio_v43.md)）。
 - **経済計算・貨幣と限界。** 公正なルール下の物質財では計算力の維持が不確実性と無駄を減らし、避けられる欠乏と苦しみを和らげたい人々にとって世界を良くします。希少性が変化する代替財では価格が固定計画より無駄を省き（希少性が一定なら並ぶ）、それをより良いと評するには価値前提（N1）の明示が要ります。孤立価格には三つの盲点——共有資源の枯渇、善意と搾取双方の増幅、貨幣外の感覚ある存在の見落とし——があり、公平性・法・尊厳を守るには公職・法的責任・人命を市場の外に置き続けます（[v0.44](versiones/estudio_v44.md)）。
 - **自由競争・ゼロ利潤・独占と規制の虜。** 複製でき参入自由な財では価格競争が超過利得をゼロへ近づけ供給を広げますが、平均ゼロだけでは独占（`+m`）と破綻（`-m`）の相殺を見落とします。さらに国家の外でも独占は生まれ（高い固定費・ネットワーク効果・自発的カルテル）、発明には一時的マージンと速やかな模倣——強制ゼロ利潤と永続独占の双方を利用量で上回る——か別建ての事前資金が要ります。最後に免責された裁定者は法的独占の保護を有利にし、裸の市場は共有資源を崩すため、自由参入と相互監視・透明性・市民解任権のある最小共通ルールの結合が双方の危険を閉じます（[v0.45](versiones/estudio_v45.md)）。
+- **共有道徳・社会的圧力と過剰な法。** 互いの行動が見える共同体で評判と道徳的歯止めが誘惑を上回るとき、共有規範は強制費用ゼロで協力を支えます。対照的に、匿名状態、個人負担の重いボイコット、証拠を離れた噂、逃げ場の乏しい少数派、共有資源には最低限の保障が要ります。道徳で十分保たれていた場に軽い罰金を置くと義務が料金へ変わり結果が悪化し、重複する重い罰金も管理費を増やします。法の複雑さが普通市民の監査能力を超えると実効的透明性が失われて密約が再発し（[v0.40](versiones/estudio_v40.md)）、固定の手続き費用は小規模な競争相手を締め出して大手を守ります（[v0.45](versiones/estudio_v45.md)）。第三者や共有資源の保護、道徳だけでは届きにくい場面の補完、費用を上回る実害の回避、明快さと平等な参入の維持という四つの独立基準が過剰な法を客観的に見分け最小限の法の土台を基礎づけ、中間の予防リスクは各社会の多様な判断に委ねられます（[v0.46](versiones/estudio_v46.md)）。
 
 ## 射程と限界
 
@@ -58,9 +59,9 @@
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 528 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 119 件を集約。
-- **Python：** 標準ライブラリのみを使う 42 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 90 件のコマンドが成功（[ログ](versiones/resultados_v45.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 532 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 123 件を集約。
+- **Python：** 標準ライブラリのみを使う 43 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 92 件のコマンドが成功（[ログ](versiones/resultados_v46.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -73,7 +74,7 @@ lake build
 ## 構成
 
 - [`SINTESIS.md`](SINTESIS.md)：平易な言葉による総合まとめ（スペイン語）。
-- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.45）の本編・監査・テスト・実行ログおよび履歴。
+- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.46）の本編・監査・テスト・実行ログおよび履歴。
 - [`lean/`](lean/Estudio.lean)：版ごとのモジュールと共通入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：全体をビルド・検証するスクリプト。
 
@@ -88,6 +89,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). "Rational Choice Functions and Orderings." *Economica*, New Series, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/impartiality/)
+- Bicchieri, C., Muldoon, R., & Sontuoso, A. (2023 [2011]). "Social Norms." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/social-norms/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [オープンアクセス](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Bok, H. (2014). "Baron de Montesquieu, Charles-Louis de Secondat." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
@@ -102,12 +104,14 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Follesdal, A. (2022). "Federalism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). "Autonomy, Necessity, and Love." *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Helm (2021), "Love," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). "Mohism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/mohism/)
+- Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. Rundle & Waldron (2026), "The Rule of Law," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rule-of-law/)
 - Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). "Ethics in Indian and Tibetan Buddhism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
 - Gyekye, K. (2010). "African Ethics." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O., & Grüne-Yanoff, T. (2022). "Preferences." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
+- Hart, H. L. A. (1961). *The Concept of Law*. Oxford: Clarendon Press. Green & Adams (2025), "Legal Positivism," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/legal-positivism/)
 - Hart, H. L. A., & Honoré, T. (1985 [1959]). *Causation in the Law*, 2nd ed. Oxford University Press. Moore (2024), "Causation in the Law," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). "The Use of Knowledge in Society." *American Economic Review* 35 (4): 519–530. Schmidtz & Boettke (2025), "Friedrich Hayek," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). "Markets." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/markets/)
@@ -139,11 +143,12 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Nelkin, D. K. (2025). "Moral Luck." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rights/)
+- Ostrom, E. (2000). "Collective Action and The Evolution of Social Norms." *Journal of Economic Perspectives* 14 (3): 137–158. Bicchieri, Muldoon, & Sontuoso (2023), "Social Norms," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie、*Internet Encyclopedia of Philosophy* より引用：["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/)。
 - Rawls, J. (1993). *Political Liberalism*. New York: Columbia University Press. Wenar (2025), "John Rawls," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). "Theories of the Common Law of Torts." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/tort-theories/)
-- Rundle, K. (2026 [2016]). "The Rule of Law." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/rule-of-law/)
+- Rundle, K., & Waldron, J. (2026 [2016]). "The Rule of Law." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/rule-of-law/)
 - Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. New York: Farrar Straus Giroux. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -154,6 +159,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). "Collective Responsibility." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/collective-responsibility/)
 - Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, Book I, ch. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
+- Stanton-Ife, J. (2022). "The Limits of Law." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/law-limits/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.

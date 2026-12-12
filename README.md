@@ -1,8 +1,8 @@
 # Lo objetivo y lo subjetivo en la moral · Estudio comprobable
 
-**v0.45** · **Español** · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.46** · **Español** · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudio formal y comprobable de la ética** que traza por ordenador dónde acaba la lógica y dónde empieza la elección moral: 528 teoremas en Lean 4 y 42 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
+**Estudio formal y comprobable de la ética** que traza por ordenador dónde acaba la lógica y dónde empieza la elección moral: 532 teoremas en Lean 4 y 43 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
 
 ## Principios éticos aplicables a cualquiera
 
@@ -13,16 +13,16 @@ Bajo las premisas explícitas de este estudio —valorar el bienestar de quien s
 3. **Haz acuerdos limpios y sostén la palabra dada.** Exige tratos libres, claros y respetuosos con terceros ([v0.17](versiones/estudio_v17.md)), y cumple tus promesas ante otros o avisa a tiempo cuando alguien depende de ti ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md)).
 4. **Separa afecto privado y cargo común.** Prioriza a los tuyos con tu propio tiempo y medios respetando a los demás ([v0.36](versiones/estudio_v36.md)); en un puesto o fondo público decide por mérito y apártate si interviene alguien cercano ([v0.41](versiones/estudio_v41.md)).
 5. **Repara el daño y comparte el azar.** Distingue culpa y reparación, ofrece reconocimiento sincero ante el daño moral ([v0.38](versiones/estudio_v38.md)) y cubre los accidentes fortuitos grandes mediante fondos entre quienes comparten esa actividad ([v0.39](versiones/estudio_v39.md)).
-6. **Decide cerca y vigila al que arbitra.** Resuelve lo local cerca de los afectados con un suelo común para vecinos y minorías ([v0.37](versiones/estudio_v37.md)), y somete a quien arbitra a control recíproco, transparencia y revocación ciudadana ([v0.40](versiones/estudio_v40.md)).
+6. **Decide cerca, vigila al árbitro y limita las leyes.** Resuelve lo local cerca de los afectados con un suelo común para vecinos y minorías ([v0.37](versiones/estudio_v37.md)), somete a quien arbitra a control recíproco, transparencia y revocación ciudadana ([v0.40](versiones/estudio_v40.md)), y conserva pocas leyes claras que dejen paso a la moral compartida allí donde ya basta ([v0.46](versiones/estudio_v46.md)).
 7. **Cuida lo frágil, lo común y el límite del mercado.** Protege a los seres sintientes al margen de contratos, respeta cuotas sostenibles en bienes compartidos ([v0.43](versiones/estudio_v43.md)) y aprovecha los precios junto con la libre entrada para ahorrar recursos y erosionar rentas viejas, manteniendo fuera del mercado los cargos públicos, la ley y las vidas humanas ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 
 ## Qué descubre este estudio
 
 - **Corte exacto entre lógica y elección.** La lógica fija verdades por sí sola —existe verdad objetiva ([v0.27](versiones/estudio_v27.md)), y todo mandato coherente exige ser compatible y cumplible a la vez ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md))—, mientras deja como premisas elegidas qué cuenta como bueno y el deber de respetar la libertad ajena.
 - **Siete pilares en equilibrio.** Todos los criterios anteriores conviven con coherencia en un único modelo concreto que respeta a cada persona por encima de la suma del grupo; cada pilar es esencial (quitar cualquiera rompe una prueba) y caben varias sociedades válidas con distintos umbrales o acuerdos ([v0.42](versiones/estudio_v42.md), [v0.43](versiones/estudio_v43.md)).
-- **Límites exactos de las recetas únicas.** Contramodelos concretos marcan dónde piden complemento decidir todo en local ([v0.37](versiones/estudio_v37.md)), basarlo todo en contratos ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacos o ajenos a la revocación ([v0.40](versiones/estudio_v40.md)) y fiarlo todo al precio o al mercado aislado ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
+- **Límites exactos de las recetas únicas.** Contramodelos concretos marcan dónde piden complemento decidir todo en local ([v0.37](versiones/estudio_v37.md)), basarlo todo en contratos ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacos o ajenos a la revocación ([v0.40](versiones/estudio_v40.md)), fiarlo todo al precio o al mercado aislado ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)), y tanto la presión social sola como la hiperregulación ([v0.46](versiones/estudio_v46.md)).
 - **Tres zonas comprobadas en bloque** ([v0.42](versiones/estudio_v42.md)):
-  - **Objetiva** (al margen del gusto): lógica, límites de mandatos compatibles y realizables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) y consecuencias necesarias de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de lo público y usar precios y competencia abierta ante escasez cambiante ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
+  - **Objetiva** (al margen del gusto): lógica, límites de mandatos compatibles y realizables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) y consecuencias necesarias de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de lo público, usar precios y competencia abierta ante escasez cambiante y distinguir moral informal, leyes sobrantes y suelo legal mínimo ([v0.35](versiones/estudio_v35.md)–[v0.46](versiones/estudio_v46.md)).
   - **Solapamiento** (nace de personas o acuerdos y fija hechos o vínculos reales): sufrimiento y bienestar, promesas, confianza, lazos por aceptación o dependencia creada, prudencia con lo sabido, fondos de actividad y vigilancia de los afectados ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.32](versiones/estudio_v32.md), [v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)).
   - **Subjetiva** (libre elección más allá de la lógica): proyectos de vida, a quién querer y priorizar con medios propios respetando a terceros, generosidad por encima del deber y compromiso inicial con normas sustantivas ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -48,6 +48,7 @@ Parte de la experiencia consciente —sentir, vivir con bienestar, elegir el pro
 - **Dependencia inicial, bienes comunes y otras tradiciones.** Ante objeciones chinas, budistas y africanas, el marco contractual puro pide ampliarse: toda persona nace dependiente (exige reciprocidad diferida entre generaciones, acotada por respeto a terceros frente a la obediencia ciega); los seres sintientes ajenos al pacto merecen protección pasiva por su sufrimiento, libres de deberes; en bienes interdependientes, actos pequeños «inofensivos» por separado colapsan juntos el sistema y piden cuotas sostenibles; y el cuidado gradual acotado por justicia converge con el debate de hace 2.500 años entre Mozi y Mencio ([v0.43](versiones/estudio_v43.md)).
 - **Cálculo económico, dinero y sus límites.** Bajo reglas justas y en bienes materiales, conservar capacidad de cálculo reduce incertidumbre y desperdicio, mejorando el mundo para quienes alivian escasez y sufrimiento evitable. Con bienes sustituibles y escasez cambiante, los precios ahorran desperdicio frente a cualquier plan fijo (con escasez constante igualan), y declararlo preferible exige explicitar la premisa de valor (N1). El precio aislado tiene tres cegueras —agota bienes comunes, sirve igual al abuso que al bienestar y deja fuera a sintientes ajenos al dinero—; por eso, cuidar imparcialidad, ley y dignidad mantiene cargos públicos, responsabilidad legal y vidas humanas fuera del mercado ([v0.44](versiones/estudio_v44.md)).
 - **Competencia libre, margen cero, monopolios y captura.** En bienes replicables y abiertos, la competencia en precios empuja el margen extraordinario hacia cero y amplía el acceso; aun así, la media cero sola engaña porque un monopolio (`+m`) compensado por una ruina (`-m`) también promedia cero. Además, surgen monopolios al margen del Estado (costes fijos altos, efectos de red y cárteles voluntarios) e inventar exige margen temporal seguido de rápida imitación —superando en acceso tanto al margen cero forzado como al monopolio permanente— o financiación previa aparte. Por último, un árbitro impune vuelve rentable blindar monopolios mientras el mercado desnudo colapsa bienes comunes: combinar libre entrada con un suelo común bajo control recíproco, transparencia y revocación cierra ambos riesgos ([v0.45](versiones/estudio_v45.md)).
+- **Moral compartida, presión social y leyes sobrantes.** En comunidades visibles donde la reputación y el freno moral superan la tentación, las normas compartidas sostienen la convivencia a coste coercitivo cero; en cambio, el anonimato, el coste personal de boicotear, los rumores ajenos a toda prueba, las minorías atrapadas y los bienes comunes piden garantías mínimas. Poner multas débiles donde la moral ya bastaba desplaza el deber hacia un precio y empeora el resultado, mientras las multas redundantes desperdician gestión. Cuando la complejidad legal rebasa lo que una persona corriente puede auditar, apaga la transparencia y reabre la colusión ([v0.40](versiones/estudio_v40.md)), y su papeleo fijo expulsa a pequeños competidores blindando a los grandes ([v0.45](versiones/estudio_v45.md)). Cuatro filtros independientes —proteger a terceros o bienes comunes, cubrir donde la moral sola se queda corta, ahorrar más daño que su coste y preservar claridad con acceso igualitario— señalan objetivamente las leyes sobrantes y justifican un núcleo legal mínimo, dejando los riesgos preventivos intermedios al pluralismo de cada sociedad ([v0.46](versiones/estudio_v46.md)).
 
 ## Alcance y límites
 
@@ -58,9 +59,9 @@ Parte de la experiencia consciente —sentir, vivir con bienestar, elegir el pro
 
 ## Comprobación
 
-- **Lean 4:** 528 teoremas demostrados por completo en Lean 4.19.0 (Mathlib fijada), apoyados únicamente en axiomas lógicos estándar (`propext`, `Classical.choice` y `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne los 119 principales.
-- **Python:** 42 programas (sólo biblioteca estándar) que repasan cada modelo finito caso por caso.
-- **Registro:** última comprobación completada con éxito en 90 órdenes ([registro](versiones/resultados_v45.txt)).
+- **Lean 4:** 532 teoremas demostrados por completo en Lean 4.19.0 (Mathlib fijada), apoyados únicamente en axiomas lógicos estándar (`propext`, `Classical.choice` y `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne los 123 principales.
+- **Python:** 43 programas (sólo biblioteca estándar) que repasan cada modelo finito caso por caso.
+- **Registro:** última comprobación completada con éxito en 92 órdenes ([registro](versiones/resultados_v46.txt)).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -73,7 +74,7 @@ lake build
 ## Estructura
 
 - [`SINTESIS.md`](SINTESIS.md): síntesis completa en lenguaje claro.
-- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega (de la v0.4 a la v0.45) y el historial.
+- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega (de la v0.4 a la v0.46) y el historial.
 - [`lean/`](lean/Estudio.lean): módulos por versión y archivo común `Estudio.lean`.
 - [`verificar.sh`](verificar.sh): compila y comprueba todo.
 
@@ -88,6 +89,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. Citado según Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nueva serie, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
+- Bicchieri, C., Muldoon, R. y Sontuoso, A. (2023 [2011]). «Social Norms». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-norms/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Acceso abierto](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
@@ -102,12 +104,14 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». En *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Citado según Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mohism/)
+- Fuller, L. L. (1969 [1964]). *The Morality of Law*, ed. rev. New Haven: Yale University Press. Citado según Rundle y Waldron (2026), «The Rule of Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). «Ethics in Indian and Tibetan Buddhism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
 - Gyekye, K. (2010). «African Ethics». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
+- Hart, H. L. A. (1961). *The Concept of Law*. Oxford: Clarendon Press. Citado según Green y Adams (2025), «Legal Positivism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/legal-positivism/)
 - Hart, H. L. A. y Honoré, T. (1985 [1959]). *Causation in the Law*, 2.ª ed. Oxford University Press. Citado según Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citado según Schmidtz y Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). «Markets». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
@@ -139,11 +143,12 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nueva York: Basic Books. Citado según Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
+- Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. Citado según Bicchieri, Muldoon y Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga y Mackie, según la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
 - Rawls, J. (1993). *Political Liberalism*. Nueva York: Columbia University Press. Citado según Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
-- Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
+- Rundle, K. y Waldron, J. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. Nueva York: Farrar Straus Giroux. Citado según Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Citado según Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -154,6 +159,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). «Collective Responsibility». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/collective-responsibility/)
 - Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, libro I, cap. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
+- Stanton-Ife, J. (2022). «The Limits of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/law-limits/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Citado según Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.

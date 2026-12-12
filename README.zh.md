@@ -1,8 +1,8 @@
 # 道德中的客观与主观 · 可验证伦理学研究
 
-**v0.45** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.46** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 528 条定理与 Python 中 42 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 532 条定理与 Python 中 43 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 适用于任何人的伦理原则
 
@@ -13,16 +13,16 @@
 3. **订清晰协议，守当面诺言。** 坚持自由、透明且尊重第三方的协议（[v0.17](versiones/estudio_v17.md)）；信守向他人许下的承诺，或在他人依赖你时及时提前告知（[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)）。
 4. **分清私情与公职。** 在尊重他人前提下用自身时间与资源优先照料亲友（[v0.36](versiones/estudio_v36.md)）；身处公职或管理公共基金时按能力选拔，遇亲近者参与主动回避（[v0.41](versiones/estudio_v41.md)）。
 5. **弥补实损，共担意外。** 区分过错与赔偿，面对道德伤害给予真诚承认（[v0.38](versiones/estudio_v38.md)），并由共同参与同一活动的人通过分担基金覆盖重大意外（[v0.39](versiones/estudio_v39.md)）。
-6. **就近决策，监督裁判。** 本地事务贴近当事方决定，同时以共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)），并让裁判者接受相互监督、公开透明与公民罢免（[v0.40](versiones/estudio_v40.md)）。
+6. **就近决策、监督裁判并精简法律。** 本地事务贴近当事方决定，同时以共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)），让裁判者接受相互监督、公开透明与公民罢免（[v0.40](versiones/estudio_v40.md)），并保留少数清晰法律，在共享道德已足以维系之处让位于自觉规范（[v0.46](versiones/estudio_v46.md)）。
 7. **护弱者、守公地、明市场边界。** 保护处于契约之外的感知生命，对共享资源遵守可持续限额（[v0.43](versiones/estudio_v43.md)），并把价格与自由准入结合以节约资源、消解陈旧租金，同时把公职、法治责任与人的生命留在市场之外（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）。
 
 ## 本研究的核心发现
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
 - **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的具体模型中自洽并存；每根支柱都至关重要（撤掉任意一根即破一项检验），且多个合法社会可在门槛或协议上存在差异（[v0.42](versiones/estudio_v42.md)、[v0.43](versiones/estudio_v43.md)）。
-- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）以及孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）各自在何处需要补充。
+- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）以及单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）各自在何处需要补充。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职与在稀缺性变化时用价格和开放竞争的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)）。
+  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争以及界定日常道德、冗余法律与最低法网的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.46](versiones/estudio_v46.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -48,6 +48,7 @@
 - **初始依赖、公共资源与世界传统。** 经中国、佛教与非洲伦理检验，纯契约框架须拓展：人人降生皆依赖照料（要求以尊重第三方为界、取代盲从的跨代延迟互惠）；契约外的感知生命应依痛苦获被动保护，处于义务之外；相互依存的公共资源中，单个「无害」小行为叠加即摧毁系统，要求可持续限额；以正义为界的差等关爱呼应两千五百年前墨子与孟子之辩（[v0.43](versiones/estudio_v43.md)）。
 - **经济计算、货币与边界。** 在公正规则与物质产品下，保持计算能力降低不确定性与浪费，造福缓解可避免匮乏与痛苦的人。面对稀缺性变化的可替代物资，价格比固定计划更省浪费（稀缺性恒定时持平），判定其更佳须明示价值前提（N1）。孤立价格有三盲区——耗竭公共资源、既服务善意也服务剥削、遗漏货币外的感知生命——因此守护公正、法治与尊严要把公职、法律责任与生命留在市场之外（[v0.44](versiones/estudio_v44.md)）。
 - **自由竞争、零利润边际、垄断与俘获。** 在可复制且自由准入的商品上，价格竞争把超额利润推向零并扩大可及性；但单看零均值会误导，因为垄断（`+m`）配亏损（`-m`）均值同样为零。此外，即便在国家之外也会出现垄断（高固定成本、网络效应与自愿卡特尔），而高成本创新要么需要阶段性利润随后迅速模仿——在可及性上胜过强行零利润与永久垄断——要么需要另行预先筹资。最后，免责裁判者会使花钱筑起垄断壁垒对双方有利，而孤立市场会耗竭公共资源：把自由准入与受相互监督、公开透明及公民罢免约束的共同底线结合起来，就能同时化解两种风险（[v0.45](versiones/estudio_v45.md)）。
+- **共享道德、社会压力与冗余法律。** 在彼此可见的社群中，只要声誉与道德自律胜过诱惑，共同规范就能以零强制成本维系合作；相反，匿名状态、个人抵制的高昂代价、脱离证据的流言、受困少数群体与公共资源需要最低保障。在道德本已奏效之处引入轻罚，会把责任变成标价并恶化结果，而重复重罚则徒增管理开销。法律复杂度一旦超出普通公民的审视能力，有效透明便告失效，暗箱串通重新抬头（[v0.40](versiones/estudio_v40.md)），固定合规文书成本也会挤出小竞争者、护住巨头（[v0.45](versiones/estudio_v45.md)）。四项独立筛查——保护第三方或公共资源、补足单靠道德尚待补位之处、避免的损害大于总成本、保持清晰度与平等准入——能够客观识别冗余法律并确立必要最低法网，而中间程度的预防风险则留给各社会自主多元抉择（[v0.46](versiones/estudio_v46.md)）。
 
 ## 研究范围与边界
 
@@ -58,9 +59,9 @@
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 528 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 119 项主要结果。
-- **Python：** 42 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 90 条命令（[验证日志](versiones/resultados_v45.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 532 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 123 项主要结果。
+- **Python：** 43 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 92 条命令（[验证日志](versiones/resultados_v46.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -73,7 +74,7 @@ lake build
 ## 仓库结构
 
 - [`SINTESIS.md`](SINTESIS.md)：通俗完整的综合综述（西班牙语）。
-- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.45）的正文、审计、Python 检验脚本、运行日志及演变历史。
+- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.46）的正文、审计、Python 检验脚本、运行日志及演变历史。
 - [`lean/`](lean/Estudio.lean)：按版本组织的 Lean 模块及统一入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：一键编译并核验全部内容。
 
@@ -88,6 +89,7 @@ lake build
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, New Series, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. 转引自 Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
+- Bicchieri, C., Muldoon, R. & Sontuoso, A. (2023 [2011]). «Social Norms». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-norms/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [开放获取](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
@@ -102,12 +104,14 @@ lake build
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». 载于 *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. 转引自 Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mohism/)
+- Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. 转引自 Rundle & Waldron (2026), «The Rule of Law», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). «Ethics in Indian and Tibetan Buddhism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
 - Gyekye, K. (2010). «African Ethics». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O. & Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
+- Hart, H. L. A. (1961). *The Concept of Law*. Oxford: Clarendon Press. 转引自 Green & Adams (2025), «Legal Positivism», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/legal-positivism/)
 - Hart, H. L. A. & Honoré, T. (1985 [1959]). *Causation in the Law*, 2nd ed. Oxford University Press. 转引自 Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. 转引自 Schmidtz & Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). «Markets». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
@@ -139,11 +143,12 @@ lake build
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
+- Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. 转引自 Bicchieri, Muldoon & Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie，转引自 *Internet Encyclopedia of Philosophy*：[«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/)。
 - Rawls, J. (1993). *Political Liberalism*. New York: Columbia University Press. 转引自 Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)
-- Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
+- Rundle, K. & Waldron, J. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
 - Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. New York: Farrar Straus Giroux. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -154,6 +159,7 @@ lake build
 - Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). «Collective Responsibility». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/collective-responsibility/)
 - Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, Book I, ch. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
+- Stanton-Ife, J. (2022). «The Limits of Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/law-limits/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.

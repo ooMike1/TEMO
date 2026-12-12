@@ -1,8 +1,8 @@
 # L'objectiu i el subjectiu en la moral · Estudi comprovable
 
-**v0.45** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.46** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 528 teoremes en Lean 4 i 42 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
+**Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 532 teoremes en Lean 4 i 43 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
 
 ## Principis ètics aplicables a qualsevol persona
 
@@ -13,16 +13,16 @@ Sota les premisses explícites d'aquest estudi —valorar el benestar de qui sen
 3. **Fes acords nets i sostén la paraula donada.** Exigeix tractes lliures, clars i respectuosos amb tercers ([v0.17](versiones/estudio_v17.md)), i compleix les promeses davant altres o avisa a temps quan algú depèn de tu ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md)).
 4. **Separa afecte privat i càrrec comú.** Prioritza els teus amb el teu propi temps i mitjans respectant els altres ([v0.36](versiones/estudio_v36.md)); en un càrrec o fons públic decideix per mèrit i aparta't si hi intervé algú proper ([v0.41](versiones/estudio_v41.md)).
 5. **Repara el dany i comparteix l'atzar.** Distingeix culpa i reparació, ofereix reconeixement sincer davant el dany moral ([v0.38](versiones/estudio_v38.md)) i cobreix els accidents fortuïts grans mitjançant fons entre els qui comparteixen aquesta activitat ([v0.39](versiones/estudio_v39.md)).
-6. **Decideix a prop i vigila qui arbitra.** Resol allò local a prop dels afectats amb un sòl comú per a veïns i minories ([v0.37](versiones/estudio_v37.md)), i sotmet qui arbitra a control recíproc, transparència i revocació ciutadana ([v0.40](versiones/estudio_v40.md)).
+6. **Decideix a prop, vigila qui arbitra i limita les lleis.** Resol allò local a prop dels afectats amb un sòl comú per a veïns i minories ([v0.37](versiones/estudio_v37.md)), sotmet qui arbitra a control recíproc, transparència i revocació ciutadana ([v0.40](versiones/estudio_v40.md)), i conserva poques lleis clares que deixin pas a la moral compartida allà on ja basta ([v0.46](versiones/estudio_v46.md)).
 7. **Cuida allò fràgil, allò comú i el límit del mercat.** Protegeix els éssers sentents al marge de contractes, respecta quotes sostenibles en béns compartits ([v0.43](versiones/estudio_v43.md)) i aprofita els preus juntament amb la lliure entrada per estalviar recursos i erosionar rendes velles, mantenint fora del mercat els càrrecs públics, la llei i les vides humanes ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 
 ## Què descobreix aquest estudi
 
 - **Tall exacte entre lògica i elecció.** La lògica fixa veritats per si sola —existeix veritat objectiva ([v0.27](versiones/estudio_v27.md)), i tot mandat coherent exigeix ser compatible i executable alhora ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md))—, mentre deixa com a premisses triades què compta com a bo i el deure de respectar la llibertat aliena.
 - **Set pilars en equilibri.** Tots els criteris anteriors conviuen amb coherència en un únic model concret que respecta cada persona per sobre de la suma del grup; cada pilar és essencial (treure'n qualsevol trenca una prova) i hi caben diverses societats vàlides amb llindars o acords diferents ([v0.42](versiones/estudio_v42.md), [v0.43](versiones/estudio_v43.md)).
-- **Límits exactes de les receptes úniques.** Contramodels concrets marquen on demanen complement decidir-ho tot en local ([v0.37](versiones/estudio_v37.md)), basar-ho tot en contractes ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacs o aliens a la revocació ([v0.40](versiones/estudio_v40.md)) i fiar-ho tot al preu o al mercat aïllat ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
+- **Límits exactes de les receptes úniques.** Contramodels concrets marquen on demanen complement decidir-ho tot en local ([v0.37](versiones/estudio_v37.md)), basar-ho tot en contractes ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacs o aliens a la revocació ([v0.40](versiones/estudio_v40.md)), fiar-ho tot al preu o al mercat aïllat ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)), i tant la pressió social sola com la hiperregulació ([v0.46](versiones/estudio_v46.md)).
 - **Tres zones comprovades en bloc** ([v0.42](versiones/estudio_v42.md)):
-  - **Objectiva** (al marge del gust): lògica, límits de mandats compatibles i realitzables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i conseqüències necessàries de cooperar, descentralitzar, repartir riscos, vigilar el poder, separar l'àmbit privat del públic i fer servir preus i competència oberta davant escassetat canviant ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
+  - **Objectiva** (al marge del gust): lògica, límits de mandats compatibles i realitzables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i conseqüències necessàries de cooperar, descentralitzar, repartir riscos, vigilar el poder, separar l'àmbit privat del públic, fer servir preus i competència oberta davant escassetat canviant i distingir moral informal, lleis sobrants i sòl legal mínim ([v0.35](versiones/estudio_v35.md)–[v0.46](versiones/estudio_v46.md)).
   - **Solapament** (neix de persones o acords i fixa fets o vincles reals): sofriment i benestar, promeses, confiança, lligams per acceptació o dependència creada, prudència amb allò sabut, fons d'activitat i vigilància dels afectats ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.32](versiones/estudio_v32.md), [v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)).
   - **Subjectiva** (lliure elecció més enllà de la lògica): projectes de vida, a qui estimar i prioritzar amb mitjans propis respectant tercers, generositat per sobre del deure i compromís inicial amb normes substantives ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -48,6 +48,7 @@ Parteix de l'experiència conscient —sentir, viure amb benestar, triar el prop
 - **Dependència inicial, béns comuns i altres tradicions.** Davant objeccions xineses, budistes i africanes, el marc contractual pur demana ampliar-se: tota persona neix dependent (exigeix reciprocitat diferida entre generacions, acotada per respecte a tercers davant l'obediència cega); els éssers sentents aliens al pacte mereixen protecció passiva pel seu sofriment, lliures de deures; en béns interdependents, actes petits «inofensius» per separat col·lapsen junts el sistema i demanen quotes sostenibles; i la cura gradual acotada per justícia convergeix amb el debat de fa 2.500 anys entre Mozi i Menci ([v0.43](versiones/estudio_v43.md)).
 - **Càlcul econòmic, diners i els seus límits.** Sota regles justes i en béns materials, conservar capacitat de càlcul redueix incertesa i malbaratament, millorant el món per a qui alleuja escassetat i sofriment evitable. Amb béns substituïbles i escassetat canviant, els preus estalvien malbaratament davant qualsevol pla fix (amb escassetat constant igualen), i declarar-lo preferible exigeix explicitar la premissa de valor (N1). El preu aïllat té tres cegueses —esgota béns comuns, serveix igual per a l'abús que per al benestar i deixa fora sentents aliens als diners—; per això, cuidar imparcialitat, llei i dignitat manté càrrecs públics, responsabilitat legal i vides humanes fora del mercat ([v0.44](versiones/estudio_v44.md)).
 - **Competència lliure, marge zero, monopolis i captura.** En béns replicables i oberts, la competència en preus empeny el marge extraordinari cap a zero i amplia l'accés; així i tot, la mitjana zero sola enganya perquè un monopoli (`+m`) compensat per una ruïna (`-m`) també fa mitjana zero. A més, sorgeixen monopolis al marge de l'Estat (costos fixos alts, efectes de xarxa i càrtels voluntaris) i inventar exigeix marge temporal seguit d'imitació ràpida —superant en accés tant el marge zero forçat com el monopoli permanent— o finançament previ a part. Per últim, un àrbitre impune torna rendible blindar monopolis mentre el mercat nu col·lapsa béns comuns: combinar lliure entrada amb un sòl comú sota control recíproc, transparència i revocació tanca tots dos riscos ([v0.45](versiones/estudio_v45.md)).
+- **Moral compartida, pressió social i lleis sobrants.** En comunitats visibles on la reputació i el fre moral superen la temptació, les normes compartides sostenen la convivència a cost coercitiu zero; en canvi, l'anonimat, el cost personal de boicotejar, els rumors aliens a tota prova, les minories atrapades i els béns comuns demanen garanties mínimes. Posar multes febles on la moral ja bastava desplaça el deure cap a un preu i empitjora el resultat, mentre les multes redundants malbaraten gestió. Quan la complexitat legal depassa allò que una persona corrent pot auditar, apaga la transparència i reobre la col·lusió ([v0.40](versiones/estudio_v40.md)), i la seva paperassa fixa expulsa petits competidors blindant els grans ([v0.45](versiones/estudio_v45.md)). Quatre filtres independents —protegir tercers o béns comuns, cobrir allà on la moral sola queda curta, estalviar més dany que el seu cost i preservar claredat amb accés igualitari— assenyalen objectivament les lleis sobrants i justifiquen un nucli legal mínim, deixant els riscos preventius intermedis al pluralisme de cada societat ([v0.46](versiones/estudio_v46.md)).
 
 ## Abast i límits
 
@@ -58,9 +59,9 @@ Parteix de l'experiència conscient —sentir, viure amb benestar, triar el prop
 
 ## Comprovació
 
-- **Lean 4:** 528 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 119 principals.
-- **Python:** 42 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
-- **Registre:** última comprovació completada amb èxit en 90 ordres ([registre](versiones/resultados_v45.txt)).
+- **Lean 4:** 532 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 123 principals.
+- **Python:** 43 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
+- **Registre:** última comprovació completada amb èxit en 92 ordres ([registre](versiones/resultados_v46.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -73,7 +74,7 @@ lake build
 ## Estructura
 
 - [`SINTESIS.md`](SINTESIS.md): síntesi completa en llenguatge clar (en castellà).
-- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.45) i l'historial.
+- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.46) i l'historial.
 - [`lean/`](lean/Estudio.lean): mòduls per versió i fitxer comú `Estudio.lean`.
 - [`verificar.sh`](verificar.sh): compila i comprova tot.
 
@@ -88,6 +89,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nova sèrie, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Citat segons Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
+- Bicchieri, C., Muldoon, R. i Sontuoso, A. (2023 [2011]). «Social Norms». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-norms/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Accés obert](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
@@ -102,12 +104,14 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». A *Necessity, Volition, and Love*, p. 129–141. Cambridge University Press. Citat segons Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mohism/)
+- Fuller, L. L. (1969 [1964]). *The Morality of Law*, ed. rev. New Haven: Yale University Press. Citat segons Rundle i Waldron (2026), «The Rule of Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). «Ethics in Indian and Tibetan Buddhism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
 - Gyekye, K. (2010). «African Ethics». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O. i Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
+- Hart, H. L. A. (1961). *The Concept of Law*. Oxford: Clarendon Press. Citat segons Green i Adams (2025), «Legal Positivism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/legal-positivism/)
 - Hart, H. L. A. i Honoré, T. (1985 [1959]). *Causation in the Law*, 2a ed. Oxford University Press. Citat segons Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citat segons Schmidtz i Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). «Markets». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
@@ -139,11 +143,12 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nova York: Basic Books. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
+- Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. Citat segons Bicchieri, Muldoon i Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga i Mackie, segons la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
 - Rawls, J. (1993). *Political Liberalism*. Nova York: Columbia University Press. Citat segons Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
-- Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
+- Rundle, K. i Waldron, J. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. Nova York: Farrar Straus Giroux. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -154,6 +159,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). «Collective Responsibility». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/collective-responsibility/)
 - Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, llibre I, cap. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
+- Stanton-Ife, J. (2022). «The Limits of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/law-limits/)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.

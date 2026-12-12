@@ -38,6 +38,7 @@ import Estudio_v42
 import Estudio_v43
 import Estudio_v44
 import Estudio_v45
+import Estudio_v46
 
 -- Estudio · Lo objetivo y lo subjetivo en la moral.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -204,3 +205,9 @@ import Estudio_v45
 #print axioms Estudio45.monopolios_sin_estado
 #print axioms Estudio45.margen_temporal_e_innovacion
 #print axioms Estudio45.captura_regulatoria_y_libre_entrada
+
+-- Moral compartida, presión social y criterio de ley sobrante (v0.46)
+#print axioms Estudio46.presion_social_y_sus_limites
+#print axioms Estudio46.desplazamiento_moral_por_multa
+#print axioms Estudio46.complejidad_legal_opacidad_y_barrera
+#print axioms Estudio46.criterio_ley_sobrante_y_frontera
