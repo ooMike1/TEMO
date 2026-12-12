@@ -1,8 +1,8 @@
-# TEMO · The Boundary Between Objectivity and Subjectivity in Morality
+# TEMO · A Formal, Machine-Verified Study of Ethics
 
 **v0.42** · [Español](README.md) · [Català](README.ca.md) · **English**
 
-This **open, verified philosophical inquiry** seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, advancing through revisable releases that examine what can be sustained objectively and what depends on proposals or personal choices. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality; filenames keep "Tratado" for continuity.)* Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
+This **open, verified inquiry** is a **formal, machine-verified study of ethics** showing **which principles contradict themselves and which actions hold once explicit premises are chosen**, while mapping **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**. It advances through revisable releases, with every formal result proved in Lean 4 and every finite model checked by enumeration in Python. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality; filenames keep "Tratado" for continuity.)* The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 
 ## The theory
 

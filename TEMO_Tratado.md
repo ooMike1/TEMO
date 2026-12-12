@@ -1,10 +1,10 @@
 # TEMO · Síntesis
 
-**La frontera entre lo objetivo y lo subjetivo en la moral (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.42, 12 de diciembre de 2026.**
+**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.42, 12 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 
-Este documento resume el estado actual de esta **investigación filosófica abierta y verificada**: qué ha establecido, con qué premisas y qué queda abierto. Su objetivo es razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
+Este documento resume el estado actual de este **estudio formal y comprobable de la ética**: qué principios se contradicen solos, qué actuaciones se sostienen una vez elegidas unas premisas explícitas, dónde cae la frontera —y dónde se solapan— lo objetivo y lo subjetivo en la moral, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
 ## 1. La teoría
 

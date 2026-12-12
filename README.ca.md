@@ -1,8 +1,8 @@
-# TEMO · La frontera entre l'objectiu i el subjectiu en la moral
+# TEMO · Estudi formal i comprovable de l'ètica
 
 **v0.42** · [Español](README.md) · **Català** · [English](README.en.md)
 
-Aquesta **recerca filosòfica oberta i verificada** busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, avançant per lliuraments revisables que examinen què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva; els noms de fitxer mantenen «Tratado» per continuïtat.)* Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
+Aquesta **recerca oberta i verificada** és un **estudi formal i comprovable de l'ètica** que mostra **quins principis es contradiuen sols i quines actuacions se sostenen un cop triades unes premisses explícites**, traçant a més **on cau la frontera —i on se solapen— l'objectiu i el subjectiu en la moral**. Avança per lliuraments revisables, amb cada resultat formal demostrat en Lean 4 i cada model finit comprovat per enumeració en Python. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva; els noms de fitxer mantenen «Tratado» per continuïtat.)* La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
 
 ## La teoria
 

@@ -1,8 +1,8 @@
-# TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
+# TEMO · Estudio formal y comprobable de la ética
 
 **v0.42** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
-Esta **investigación filosófica abierta y verificada** busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, avanzando por entregas revisables que examinan qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva; los nombres de archivo mantienen «Tratado» por continuidad.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
+Esta **investigación abierta y verificada** es un **estudio formal y comprobable de la ética** que muestra **qué principios se contradicen solos y qué actuaciones se sostienen una vez elegidas unas premisas explícitas**, trazando además **dónde cae la frontera —y dónde se solapan— lo objetivo y lo subjetivo en la moral**. Avanza por entregas revisables, con cada resultado formal demostrado en Lean 4 y cada modelo finito comprobado por enumeración en Python. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva; los nombres de archivo mantienen «Tratado» por continuidad.)* La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
 ## La teoría
 
