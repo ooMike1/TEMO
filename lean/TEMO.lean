@@ -26,6 +26,8 @@ import TEMO_v30
 import TEMO_v31
 import TEMO_v32
 import TEMO_v33
+import TEMO_v34
+import TEMO_v35
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -117,3 +119,18 @@ import TEMO_v33
 #print axioms TEMO33.premisas_que_se_quedan
 #print axioms TEMO33.imaginar_y_conocer
 #print axioms TEMO33.lo_que_no_fija_la_logica
+
+-- Frontera del núcleo lógico (v0.34)
+#print axioms TEMO34.no_obedecer_no_prohibe_forzar
+#print axioms TEMO34.simetria_bloquea_mandato
+#print axioms TEMO34.tirano_y_desempate
+#print axioms TEMO34.jerarquia_del_poder
+#print axioms TEMO34.dilemas_y_promesas
+#print axioms TEMO34.puente_y_titulos_interpersonales
+#print axioms TEMO34.limites_del_nucleo_ampliado
+
+-- Libertad propia (N3), «no desperdiciar» y pacto (v0.35)
+#print axioms TEMO35.choque_libertad_y_pareto
+#print axioms TEMO35.tolerancia_concilia
+#print axioms TEMO35.juego_y_pacto
+#print axioms TEMO35.choque_sin_pareto

@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Teoría Existencial de la Moral Objetiva. Estado tras la v0.33, 11 de diciembre de 2026.**
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.35, 12 de diciembre de 2026.**
 
 Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
@@ -39,11 +39,17 @@ Son propuestas normativas, no verdades demostradas. Las voluntades reales saben 
 - la necesidad, el conocimiento o un beneficio mayor que no hacer nada no dan por sí solos autoridad sobre otros;
 - asumir un mal menor no da derecho a imponerlo;
 - la justicia limita los medios: un fin bueno no basta para cualquier medio;
-- la primera frase de la N3;
+- la primera frase de la N3 en su lectura de no deber obedecer;
 - en la N4, la aceptación libre, la posibilidad de rechazar y el respeto a los derechos de terceros;
 - imaginar algo no equivale a aprobarlo.
 
-El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5 y los demás conceptos. El núcleo depende de que una moral objetiva no pueda mandar cosas contrarias, como sostuvo Kant. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
+La [v0.34](versiones/TEMO_Tratado_v34.md) acota y amplía ese núcleo en cuatro direcciones:
+- **De no obedecer a no forzar:** la v0.33 sólo probó que nadie debe obedecer un título enfrentado; pasar a que esté prohibido forzarlo (la otra mitad de la N3) exige la premisa puente «no forzar a quien no debe», y la lógica sola siempre admite la moral vacía.
+- **Anonimato:** al cruzar coherencia con que los nombres no importen ([v0.7](versiones/TEMO_Tratado_v07.md)), cae el privilegio de un solo tirano y ninguna precedencia anónima puede desempatar un choque simétrico, aunque siguen cabiendo rasgos arbitrarios (la N2 sustantiva sigue aparte).
+- **Deber implica poder y dilemas:** con mundos posibles, «deber implica poder» demuestra que un ser incapaz no es agente moral, pero sin aglomeración siguen cabiendo dilemas; con aglomeración se obtiene la coherencia de la v0.33 y el bloqueo de promesas incompatibles.
+- **Choques entre varias personas:** exigir que todos puedan cumplir a la vez sus deberes en un mismo mundo (realizabilidad conjunta) extiende el núcleo a conflictos entre personas distintas —como cruzar a la vez un puente estrecho— que la v0.33 no detectaba.
+
+El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5, la premisa puente de no forzar y los demás conceptos. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
 
 ## 2. El método
 
@@ -146,6 +152,8 @@ Ante la decisión de ayudar, las tres son la misma regla con más o menos clases
 
 **¿Es un principio aceptar que hay deberes?** Aceptar que hay algún deber sólo descarta el nihilismo y no resuelve ningún caso. Lo que uno sólo acepta ante sí mismo puede soltarlo. Atan los deberes aceptados ante otro, que sólo el otro puede soltar, y los que no suelta nadie. Aceptar las normas de la TEMO es deliberar con ellas como premisas, y eso no las hace verdaderas. ([v0.25](versiones/TEMO_Tratado_v25.md))
 
+**¿Chocan la libertad propia (N3) y «no desperdiciar»?** Con preferencias individuales racionales pero entrometidas, sí: exigir a la vez esferas personales protegidas y no desperdiciar (Pareto) forma ciclos y no deja ninguna opción sin superar (Sen). El choque exige entrometimiento mutuo: basta que una sola persona sea tolerante para que ambos principios coincidan sin ciclos. Leer N3 como juego de decisiones libres elimina el ciclo con preferencias separables, pero el equilibrio desperdicia; un pacto voluntario (N4) recupera «no desperdiciar» sin imponer nada, aunque es inestable si puede romperse sin vínculo ni confianza. Y si las preferencias se invierten según lo que haga el otro (Gibbard), las esferas privadas chocan incluso sin invocar «no desperdiciar»: no hay equilibrio puro ni pacto que mejore a ambos. ([v0.35](versiones/TEMO_Tratado_v35.md))
+
 ## 9. La intuición como indicio
 
 Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple. Si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no es indicio, por muchos que coincidan. Hay tres salidas:
@@ -187,7 +195,8 @@ La TEMO no afirma ni niega a Dios.
 - Una vía hacia la verdad moral distinta de la intuición.
 - Lo creíble que sea de entrada cada hipótesis sobre Dios, cómo leer «bueno» y qué axioma lo une con «mejor».
 - Qué cuenta como conocido al hablar de lo mejor, y cómo elegir entre varias cosas que nada supera.
-- Si una moral objetiva admite dilemas, si deber implica poder y qué precedencia resuelve los choques sin medida común.
+- Si una moral objetiva adopta la realizabilidad conjunta frente a los dilemas, cómo justificar la premisa puente de no forzar a quien no debe y cómo tratar los empates simétricos cuando abstenerse tiene coste.
+- Las decisiones colectivas sin unanimidad (regla de mayoría y teorema de Arrow) y la distinción formal entre daño, intención, error previsible y responsabilidad.
 
 ## 12. Cómo leer el detalle
 

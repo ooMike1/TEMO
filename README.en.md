@@ -14,7 +14,7 @@ TEMO starts from conscious experience. The good includes the continuity of that 
 - valid consent;
 - and limited defense.
 
-They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself.
+They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself, and [v0.34](versiones/TEMO_Tratado_v34.md) determines its real reach by crossing it with anonymity and "ought implies can."
 
 The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
 
@@ -54,7 +54,8 @@ The method does not seek to prove the theory at any cost, but to find out under 
   - If what is objectively best is the best known good, it is always good and no evil passes for good, though it may be missing. What is best among the known—what nothing known surpasses—may be the least bad until something better is known. It is objective if the judgment is the same for everyone, even when each knows different things.
 
   ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
-- **What cannot be denied.** An objective morality cannot command anyone to do both one thing and its opposite (Kant 1797). Under that condition, nothing that two opposing sides can both possess at the same time confers authority by itself: neither being able to do something, nor needing it, nor knowing more, nor wanting it for one's own ends, nor taking it as the lesser evil. The premises of TEMO that state this form its core. What counts as good, impartiality, and defense remain proposals, because denying them does not lead to contradiction (Mill 1863). Anyone who admits dilemmas will see dilemmas where this framework finds contradictions (Marcus 1980). ([v0.33](versiones/TEMO_Tratado_v33.md))
+- **What cannot be denied and its limits.** An objective morality cannot command anyone to do both one thing and its opposite (Kant 1797). Under that condition, nothing that two opposing sides can both possess at the same time confers authority by itself: neither being able to do something, nor needing it, nor knowing more, nor wanting it for one's own ends, nor taking it as the lesser evil. The premises of TEMO that state this form its core. What counts as good, impartiality, and defense remain proposals, because denying them does not lead to contradiction (Mill 1863). Anyone who admits dilemmas will see dilemmas where this framework finds contradictions (Marcus 1980). However, having no duty to obey does not yet forbid using force: moving to the prohibition of subjugation requires a bridge premise, and logic alone always allows an empty morality. Adding anonymity rules out the privilege of a single tyrant, yet no anonymous precedence can break a strictly symmetric tie. With possible worlds, "ought implies can" (Kant 1793) separates beings unable to follow norms from moral agents, agglomeration marks the exact boundary with dilemmas (Williams 1965), and joint realizability across persons catches physical clashes between different agents (Steiner 1994). ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md))
+- **Personal liberty and "not wasting."** Protecting a personal sphere (N3) and never choosing an option worse for everyone than an available alternative clash whenever at least two people meddle in each other's choices (Sen 1970). It is enough for one person to be tolerant for both principles to agree without cycles. Reading N3 as a game of independent choices avoids the cycle under separable preferences but wastes (Nozick 1974); a voluntary agreement (N4) recovers efficiency without coercion, though it breaks down without a binding commitment. And when preferences flip depending on what the other does, N3 cycles on its own without invoking efficiency, leaving neither a pure equilibrium nor a mutually beneficial agreement (Gibbard 1974). ([v0.35](versiones/TEMO_Tratado_v35.md))
 
 ## What is not claimed
 
@@ -65,9 +66,9 @@ The method does not seek to prove the theory at any cost, but to find out under 
 
 ## Verification
 
-- **Lean.** There are 476 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 68 main results.
-- **Python.** There are 30 programs using only the standard library that repeat the finite models case by case.
-- **Log.** The latest full verification ran 71 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v33.txt).
+- **Lean.** There are 487 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 79 main results.
+- **Python.** There are 32 programs using only the standard library that repeat the finite models case by case.
+- **Log.** The latest full verification ran 70 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v35.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -80,7 +81,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): the synthesis.
-- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.33, and the history.
+- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.35, and the history.
 - [`lean/`](lean/TEMO.lean): one module folder and one root file per version, and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and runs everything.
 
@@ -98,11 +99,13 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Chisholm, R. M., and Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
 - Draper, P. (1989). "Pain and Pleasure: An Evidential Problem for Theists." *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O., and Grüne-Yanoff, T. (2022). "Preferences." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
 - Hobbes, T. (1651). *Leviathan*, chs. 14 and 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kant, I. (1793). *Die Religion innerhalb der Grenzen der bloßen Vernunft*, Part I. Akademie-Ausgabe VI, 50. [korpora.org](https://korpora.org/kant/aa06/050.html)
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N., and MacFarlane, J. (2010). "Ifs and Oughts." *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
@@ -110,15 +113,19 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
 - Mill, J. S. (1863). *Utilitarianism*, ch. 1. 7th ed., London, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
+- Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
+- Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. Cited via List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7th ed., Book III, ch. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
+- Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
+- Williams, B. (1965). "Ethical Consistency." *Proceedings of the Aristotelian Society*, suppl. vol. 39: 103–124. Cited via McConnell (2022), "Moral Dilemmas," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-dilemmas/)
 
 Each treatise in [`versiones/`](versiones/README.md) cites the rest of its sources, with verbatim quotations checked against the original.
