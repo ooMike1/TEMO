@@ -1,6 +1,6 @@
 # TEMO · A Formal, Machine-Verified Study of Ethics
 
-**v0.43** · [Español](README.md) · [Català](README.ca.md) · **English**
+**v0.44** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 This project is a **formal, machine-verified study of ethics**: it shows **which principles contradict themselves**, **which actions hold once clear premises are chosen**, and **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**. It advances through revisable releases, with every proof checked by computer in Lean 4 and every finite model tested case by case in Python. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality; filenames keep "Tratado" for continuity.)* The [synthesis](TEMO_Tratado.md) summarizes everything in detail and [versions](versiones/README.md) preserves each step (in Spanish).
 
@@ -20,7 +20,7 @@ They are put forward as testable premises, not proven dogmas. [v0.33](versiones/
 
 Taken as a whole—and checked as a single unified system in [v0.42](versiones/TEMO_Tratado_v42.md)—the map falls into three zones:
 
-- **Objective zone:** what does not depend on anyone's taste: logic, the limits that rule out contradictory or impossible commands ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the unavoidable consequences of cooperating, decentralizing, sharing risk, checking power, or separating private care from public office ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
+- **Objective zone:** what does not depend on anyone's taste: logic, the limits that rule out contradictory or impossible commands ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the unavoidable consequences of cooperating, decentralizing, sharing risk, checking power, separating private care from public office, or using prices under changing scarcity ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.44](versiones/TEMO_Tratado_v44.md)).
 - **Overlapping zone:** things born in human subjects or agreements that become real facts or binding ties: suffering and well-being, promises, trust, special bonds from free acceptance or created dependence, prudence under what each person knows, shared activity funds, and oversight exercised by those affected ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **Subjective zone:** where logic neither rules nor belongs: personal life projects, whom to love and prioritize with one's own resources without harming third parties, generosity beyond duty, and the initial commitment to substantive norms ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)).
 
@@ -35,6 +35,7 @@ The method does not try to prove the theory at any cost; it tests under what con
 - **Group decisions and checking the referee.** Without unanimity, veto power favors keeping things as they are, while majority votes can loop so agenda order decides. Local decision-making wins on local matters and uses local knowledge, yet fails alone against harm to neighbors (like polluting a river) and trapped minorities; combining local choice with a minimal common floor beats both extremes ([v0.37](versiones/TEMO_Tratado_v37.md)). Pure top-down oversight always leaves an unchecked top: reciprocal oversight and equal rules for referees are needed. Checks and balances stop lone abuse, yet only transparency paired with citizen power to remove officials stops watchers from colluding in secret—while keeping bureaucracy proportionate so oversight does not cost more than the corruption prevented ([v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Everything checked together.** All seven pillars coexist without contradiction in a single non-empty model without sacrificing anyone to group totals. No pillar is redundant (dropping any single one breaks a concrete test), and several equally valid societies can legitimately differ on thresholds or agreements—clearly separating the objective, overlapping, and subjective zones ([v0.42](versiones/TEMO_Tratado_v42.md)).
 - **Initial dependence, interdependence, and non-Western traditions.** Tested against objections from Chinese, Buddhist, and African ethics, the study shows where a purely contractarian frame falls short: nobody is born signing contracts (sustained generations need deferred intergenerational reciprocity without blind obedience that harms third parties); sentient beings unable to cooperate or contract need passive protection based on suffering without assigning impossible duties; in interdependent commons, small acts "harmless" on their own collapse the system together and require sustainable shared limits; and justice-bounded graded care converges with the 2,500-year-old debate between Mozi and Mencius ([v0.43](versiones/TEMO_Tratado_v43.md)).
+- **Economic calculation, money, and its limits.** Under fair rules and for material goods, losing economic calculation capacity increases uncertainty and waste, making the world worse for anyone who wants to avoid needless scarcity and suffering. For replaceable goods under changing scarcity, prices waste strictly less than any fixed blind plan (when scarcity does not vary, that advantage vanishes), though calling a world without money worse requires stating that value premise explicitly (N1). Moreover, bare prices suffer three blind spots—collapsing shared commons, serving abuse just as well as care, and ignoring sentient beings with no money—and corrupt impartiality, law, and dignity when public offices, legal impunity, or human lives are put up for sale ([v0.44](versiones/TEMO_Tratado_v44.md)).
 
 ## What is not claimed
 
@@ -45,9 +46,9 @@ The method does not try to prove the theory at any cost; it tests under what con
 
 ## Verification
 
-- **Lean 4:** 520 theorems in Lean 4.19.0 (with Mathlib pinned to a specific commit), with no `sorry` and no custom axioms; at most they use Lean's standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 111 main results.
-- **Python:** 40 programs (standard library only) checking the finite models case by case.
-- **Log:** the latest full verification ran 86 commands with zero errors, recorded in the [log](versiones/TEMO_resultados_v43.txt).
+- **Lean 4:** 524 theorems in Lean 4.19.0 (with Mathlib pinned to a specific commit), with no `sorry` and no custom axioms; at most they use Lean's standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 115 main results.
+- **Python:** 41 programs (standard library only) checking the finite models case by case.
+- **Log:** the latest full verification ran 88 commands with zero errors, recorded in the [log](versiones/TEMO_resultados_v44.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -60,7 +61,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): full plain-language synthesis (in Spanish).
-- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.43) and the history.
+- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.44) and the history.
 - [`lean/`](lean/TEMO.lean): per-version modules and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and checks everything.
 
@@ -72,6 +73,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 
 ## Main sources
 
+- Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. Cited via Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). "Rational Choice Functions and Orderings." *Economica*, New Series, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Cited via Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/impartiality/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Open access](https://researchonline.lse.ac.uk/id/eprint/126246)
@@ -95,6 +97,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
 - Hart, H. L. A., and Honoré, T. (1985 [1959]). *Causation in the Law*, 2nd ed. Oxford University Press. Cited via Moore (2024), "Causation in the Law," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). "The Use of Knowledge in Society." *American Economic Review* 35 (4): 519–530. Cited via Schmidtz and Boettke (2025), "Friedrich Hayek," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/friedrich-hayek/)
+- Herzog, L. (2025 [2013]). "Markets." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
 - Hobbes, T. (1651). *Leviathan*, chs. 14 and 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hodges, W. (2020 [2001]). "Model Theory." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). "Egoism, Partiality, and Impartiality." In R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Cited via Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/impartiality/)
@@ -114,6 +117,8 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - McIntyre, A. (2023). "Doctrine of Double Effect." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/double-effect/)
 - Mill, J. S. (1859). *On Liberty*, ch. 3. Cited via Dworkin (2020), "Paternalism," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, ch. 1. 7th ed., London, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
+- Mises, L. v. (1949). *Human Action: A Treatise on Economics*. New Haven: Yale University Press. Cited via Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
+- Mongin, P. (2006). "Value Judgments and Value Neutrality in Economics." *Economica* 73: 257–286. Cited via Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. Cited via Bok (2014), "Baron de Montesquieu, Charles-Louis de Secondat," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). "Causation in the Law." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/causation-law/)
 - Nagel, T. (1979). "Moral Luck." In *Mortal Questions*. Cambridge University Press. Cited via Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-luck/)
@@ -125,6 +130,8 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Rawls, J. (1993). *Political Liberalism*. New York: Columbia University Press. Cited via Wenar (2025), "John Rawls," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). "Theories of the Common Law of Torts." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. (2026 [2016]). "The Rule of Law." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rule-of-law/)
+- Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. New York: Farrar Straus Giroux. Cited via Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
+- Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Cited via Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). "Relationships and Responsibilities." *Philosophy & Public Affairs* 26: 189–209. Cited via Jeske (2026), "Special Obligations," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/special-obligations/)
 - Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. Cited via List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-choice/)

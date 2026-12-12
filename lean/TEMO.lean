@@ -36,6 +36,7 @@ import TEMO_v40
 import TEMO_v41
 import TEMO_v42
 import TEMO_v43
+import TEMO_v44
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -190,3 +191,9 @@ import TEMO_v43
 #print axioms TEMO43.proteccion_de_no_cooperantes
 #print axioms TEMO43.danos_por_interdependencia
 #print axioms TEMO43.sintesis_mozi_y_mencio
+
+-- Cálculo económico, dinero y sus límites morales (v0.44)
+#print axioms TEMO44.ventaja_del_calculo_con_precios
+#print axioms TEMO44.hecho_no_basta_sin_premisa
+#print axioms TEMO44.cegueras_del_precio_solo
+#print axioms TEMO44.limites_morales_del_mercado

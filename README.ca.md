@@ -1,6 +1,6 @@
 # TEMO · Estudi formal i comprovable de l'ètica
 
-**v0.43** · [Español](README.md) · **Català** · [English](README.en.md)
+**v0.44** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 Aquest projecte és un **estudi formal i comprovable de l'ètica**: mostra **quins principis es contradiuen sols**, **quines actuacions se sostenen un cop triades unes premisses clares** i **on cau la frontera —i on se solapen— l'objectiu i el subjectiu en la moral**. Avança per lliuraments revisables, amb cada demostració comprovada per ordinador en Lean 4 i cada model finit repassat cas per cas en Python. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva; els fitxers mantenen «Tratado» per continuïtat.)* La [síntesi](TEMO_Tratado.md) ho reuneix en detall i les [versions](versiones/README.md) guarden cada entrega (en castellà).
 
@@ -20,7 +20,7 @@ No es presenten com a veritats demostrades, sinó com a premisses a prova. La [v
 
 Vist en conjunt —i comprovat com un sol sistema a la [v0.42](versiones/TEMO_Tratado_v42.md)—, el mapa queda dividit en tres zones:
 
-- **Zona objectiva:** allò que no depèn del gust de ningú: la lògica, els límits que impedeixen mandats contradictoris o impossibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències inevitables de cooperar, descentralitzar, repartir riscos, vigilar el poder o separar l'àmbit privat dels càrrecs comuns ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
+- **Zona objectiva:** allò que no depèn del gust de ningú: la lògica, els límits que impedeixen mandats contradictoris o impossibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències inevitables de cooperar, descentralitzar, repartir riscos, vigilar el poder, separar l'àmbit privat dels càrrecs comuns o fer servir preus davant l'escassetat canviant ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.44](versiones/TEMO_Tratado_v44.md)).
 - **Zona de solapament:** coses que neixen de subjectes o acords humans però passen a ser fets o lligams reals: el sofriment i el benestar, les promeses, la confiança, els vincles nascuts d'acceptació o dependència creada, la prudència amb el que cadascú sap, els fons d'activitat i la vigilància exercida pels afectats ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **Zona subjectiva:** on la lògica no mana ni ha d'entrar: els projectes de vida propis, a qui triar estimar i cuidar amb els propis mitjans sense danyar tercers, la generositat per sobre del deure i el compromís inicial amb les normes amb contingut ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)).
 
@@ -35,6 +35,7 @@ El mètode no busca donar la raó a la teoria a qualsevol preu, sinó descobrir 
 - **Decisions en grup i control de qui arbitra.** Sense unanimitat, exigir vet privilegia no canviar res i votar per majoria pot entrar en bucles on mana qui tria l'ordre. Decidir en local guanya en assumptes propis i aprofita el que se sap de prop, però falla sola davant danys a veïns (com contaminar un riu) i minories sense sortida; combinar autonomia local amb un sòl comú mínim supera tots dos extrems ([v0.37](versiones/TEMO_Tratado_v37.md)). Vigilar només de dalt a baix deixa sempre un cim sense vigilant: cal vigilància recíproca i que qui arbitra respongui sota la mateixa regla que els altres. Els contrapesos frenen l'abús en solitari, però només afegir transparència i poder ciutadà de revocació evita que els vigilants pactin en secret —recordant que apilar burocràcia sense límit acaba costant més que la corrupció evitada ([v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Tot comprovat alhora.** Els set pilars anteriors conviuen sense contradicció en un únic model no buit i sense sacrificar ningú per la suma del grup. Cap pilar no sobra (retirar-ne qualsevol trenca alguna prova) i hi caben diverses societats igual de vàlides que difereixen legítimament en llindars o acords, deixant separades la zona objectiva, la de solapament i la subjectiva ([v0.42](versiones/TEMO_Tratado_v42.md)).
 - **Dependència inicial, interdependència i altres tradicions.** Sotmès a objeccions de la filosofia xinesa, budista i africana, l'estudi mostra on es queda curt un enfocament purament contractual: ningú no neix signant contractes (cal reciprocitat diferida entre generacions, però sense obediència cega que danyi tercers); els qui senten però no poden cooperar ni pactar necessiten protecció passiva basada en el seu sofriment sense imposar-los deures; en béns interdependents, petits actes «inofensius» per separat col·lapsen junts el sistema i exigeixen quotes sostenibles; i la cura gradual acotada per justícia convergeix amb el debat de fa 2.500 anys entre Mozi i Menci ([v0.43](versiones/TEMO_Tratado_v43.md)).
+- **Càlcul econòmic, diners i els seus límits.** Amb regles justes i en béns materials, perdre capacitat de càlcul econòmic augmenta la incertesa i el malbaratament, i fa pitjor el món per a qui vol evitar escassetat i sofriment innecessaris. En béns substituïbles amb escassetat canviant, els preus malbaraten menys que qualsevol pla fix (si l'escassetat no varia, l'avantatge desapareix), tot i que declarar pitjor un món sense diners exigeix explicitar aquesta premissa de valor (N1). A més, el preu aïllat té tres cegueses —col·lapsa béns comuns, serveix igual per a l'abús que per al benestar i ignora éssers sentents sense diners— i corromp la imparcialitat, la llei i la dignitat si es posen en venda càrrecs públics, impunitat o vides humanes ([v0.44](versiones/TEMO_Tratado_v44.md)).
 
 ## Què no s'afirma
 
@@ -45,9 +46,9 @@ El mètode no busca donar la raó a la teoria a qualsevol preu, sinó descobrir 
 
 ## Comprovació
 
-- **Lean 4:** 520 teoremes en Lean 4.19.0 (amb Mathlib fixada en una versió concreta), sense `sorry` ni axiomes propis; com a molt depenen dels axiomes lògics estàndard de Lean (`propext`, `Classical.choice` i `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 111 resultats principals.
-- **Python:** 40 programes (només biblioteca estàndard) que repassen els models finits cas per cas.
-- **Registre:** l'última comprovació va executar 86 ordres sense cap error i és al [registre](versiones/TEMO_resultados_v43.txt).
+- **Lean 4:** 524 teoremes en Lean 4.19.0 (amb Mathlib fixada en una versió concreta), sense `sorry` ni axiomes propis; com a molt depenen dels axiomes lògics estàndard de Lean (`propext`, `Classical.choice` i `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 115 resultats principals.
+- **Python:** 41 programes (només biblioteca estàndard) que repassen els models finits cas per cas.
+- **Registre:** l'última comprovació va executar 88 ordres sense cap error i és al [registre](versiones/TEMO_resultados_v44.txt).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -60,7 +61,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): síntesi completa en llenguatge clar (en castellà).
-- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.43) i l'historial.
+- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.44) i l'historial.
 - [`lean/`](lean/TEMO.lean): mòduls per versió i fitxer comú `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila i comprova tot.
 
@@ -72,6 +73,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 
 ## Fonts principals
 
+- Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nova sèrie, 26: 121–127.
 - Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Citat segons Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Accés obert](https://researchonline.lse.ac.uk/id/eprint/126246)
@@ -95,6 +97,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
 - Hart, H. L. A. i Honoré, T. (1985 [1959]). *Causation in the Law*, 2a ed. Oxford University Press. Citat segons Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citat segons Schmidtz i Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
+- Herzog, L. (2025 [2013]). «Markets». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Hobbes, T. (1651). *Leviathan*, cap. 14 i 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». A R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, p. 719–728. Oxford University Press. Citat segons Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
@@ -114,6 +117,8 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - McIntyre, A. (2023). «Doctrine of Double Effect». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/double-effect/)
 - Mill, J. S. (1859). *On Liberty*, cap. 3. Citat segons Dworkin (2020), «Paternalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, cap. 1. 7a ed., Londres, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
+- Mises, L. v. (1949). *Human Action: A Treatise on Economics*. New Haven: Yale University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
+- Mongin, P. (2006). «Value Judgments and Value Neutrality in Economics». *Economica* 73: 257–286. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, llibre XI, cap. 4. Citat segons Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Nagel, T. (1979). «Moral Luck». A *Mortal Questions*. Cambridge University Press. Citat segons Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
@@ -125,6 +130,8 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Rawls, J. (1993). *Political Liberalism*. Nova York: Columbia University Press. Citat segons Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
+- Sandel, M. J. (2012). *What Money Can't Buy: The Moral Limits of Markets*. Nova York: Farrar Straus Giroux. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
+- Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). «Relationships and Responsibilities». *Philosophy & Public Affairs* 26: 189–209. Citat segons Jeske (2026), «Special Obligations», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. Citat segons List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)

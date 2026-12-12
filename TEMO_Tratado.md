@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.43, 12 de diciembre de 2026.**
+**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.44, 12 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 
@@ -51,7 +51,7 @@ La [v0.34](versiones/TEMO_Tratado_v34.md) midió el alcance real de ese núcleo 
 Todo lo demás sigue como propuesta explícita (qué cuenta como bien, N1, N2, N5, la regla de no forzar y el amor práctico de la [v0.36](versiones/TEMO_Tratado_v36.md)): negarlo no produce contradicción lógica, y sin un juez común ninguna propuesta puede declararse «la mejor conocida» con su propia vara.
 
 **Las tres zonas de la moral.** Comprobado como un único sistema en la [v0.42](versiones/TEMO_Tratado_v42.md), el mapa separa tres terrenos:
-- **Zona objetiva (no depende del gusto de nadie):** la lógica, que exista alguna verdad ([v0.27](versiones/TEMO_Tratado_v27.md)), los límites que impiden mandatos contradictorios o imposibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, descentralizar, repartir riesgos, vigilar el poder o separar lo privado de los cargos comunes ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
+- **Zona objetiva (no depende del gusto de nadie):** la lógica, que exista alguna verdad ([v0.27](versiones/TEMO_Tratado_v27.md)), los límites que impiden mandatos contradictorios o imposibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de los cargos comunes o usar precios bajo escasez cambiante ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.44](versiones/TEMO_Tratado_v44.md)).
 - **Zona de solapamiento (nace en sujetos, pero fija hechos o ataduras reales):** el sufrimiento y el bienestar ([v0.4](versiones/TEMO_Tratado_v04.md), [v0.7](versiones/TEMO_Tratado_v07.md)), que sólo existen vividos por alguien pero son reales te gusten o no; los acuerdos, la confianza y los vínculos nacidos de aceptación o dependencia creada ([v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.41](versiones/TEMO_Tratado_v41.md)); la prudencia con lo que cada uno sabe ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.32](versiones/TEMO_Tratado_v32.md)); y la responsabilidad por daño, los fondos compartidos y la vigilancia ejercida por los afectados ([v0.38](versiones/TEMO_Tratado_v38.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Zona subjetiva (donde la lógica no decide ni debe entrar):** los proyectos de vida propios, a quién elegir querer y cuidar con los propios medios sin dañar a nadie ([v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)), dar más de lo debido, elegir entre bienes justos incompatibles ([v0.22](versiones/TEMO_Tratado_v22.md)) y comprometerse con las normas con contenido.
 
@@ -172,6 +172,13 @@ Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ah
 - En bienes compartidos interdependientes, una regla bilateral aislada no ve el colapso por acumulación: un acto pequeño no rompe nada solo, pero bastantes actos idénticos derrumban el sistema, exigiendo cuotas sostenibles conjuntas.
 - El debate clásico chino entre Mozi (cuidado inclusivo) y Mencio (raíz familiar) converge con la v0.41: el cuidado gradual acotado por justicia evita a la vez la agresión tribal, el borrado de la familia y el nepotismo en cargos comunes.
 
+**Cálculo económico, dinero y sus límites** ([v0.44](versiones/TEMO_Tratado_v44.md)):
+- **Con reglas justas y en bienes materiales, perder capacidad de cálculo económico aumenta la incertidumbre y el desperdicio, y hace peor el mundo para quienes quieren evitar escasez y sufrimiento innecesarios.**
+- En bienes sustituibles con escasez cambiante, guiarse por señales de precio desperdicia estrictamente menos que cualquier plan fijo sin precios; cuando la escasez no cambia, esa ventaja desaparece.
+- Que haya menos desperdicio es un hecho descriptivo: para declarar peor o indeseable un mundo sin cálculo económico hace falta añadir explícitamente una premisa de valor (N1, «menos desperdicio de recursos útiles es mejor»); una vez añadida, la conclusión es objetiva para quienes la comparten.
+- El precio sin límites morales tiene tres cegueras: aprueba extracciones privadas que colapsan bienes comunes (v0.43), amplifica tanto el abuso como el bienestar según el fin de quien calcula (v0.20), y deja invisibles a seres sintientes sin dinero.
+- Poner precio de mercado a cargos públicos, impunidad legal, reconocimiento moral o vidas humanas rompe la imparcialidad (v0.41), la reciprocidad ante la ley (v0.40) y la dignidad (v0.38): el dinero funciona bien como herramienta acotada dentro de un suelo común justo, no como medida universal de todo valor.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/TEMO_Tratado_v26.md)).
@@ -195,7 +202,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
-- El límite de subsistencia y segunda oportunidad al recobrar deudas futuras de un culpable, cómo trazar en la práctica los casos dudosos entre imprevisible e imprudente, y la frontera práctica entre asunto local y efecto sobre terceros.
+- El límite de subsistencia y segunda oportunidad al recobrar deudas futuras de un culpable, cómo trazar en la práctica los casos dudosos entre imprevisible e imprudente, cómo internalizar daños externos en los precios sin captura regulatoria y la frontera práctica entre asunto local y efecto sobre terceros.
 
 ## 12. Cómo leer el detalle
 
