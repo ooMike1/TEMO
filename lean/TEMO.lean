@@ -33,6 +33,7 @@ import TEMO_v37
 import TEMO_v38
 import TEMO_v39
 import TEMO_v40
+import TEMO_v41
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -169,3 +170,9 @@ import TEMO_v40
 #print axioms TEMO40.nadie_juez_en_propia_causa
 #print axioms TEMO40.contrapesos_y_colusion
 #print axioms TEMO40.reciprocidad_en_subsidiariedad
+
+-- Vínculos cercanos frente a imparcialidad (v0.41)
+#print axioms TEMO41.parcialidad_bajo_anonimato
+#print axioms TEMO41.esfera_privada_y_nepotismo
+#print axioms TEMO41.limites_frente_a_terceros
+#print axioms TEMO41.origen_de_los_vinculos

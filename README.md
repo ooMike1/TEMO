@@ -1,6 +1,6 @@
 # TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
 
-**v0.40** · **Español** · [Català](README.ca.md) · [English](README.en.md)
+**v0.41** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
 Esta **investigación filosófica abierta y verificada** busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, avanzando por entregas revisables que examinan qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva; los nombres de archivo mantienen «Tratado» por continuidad.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
@@ -17,9 +17,9 @@ La TEMO parte de la experiencia consciente. El bien incluye la continuidad de es
 Son propuestas, no verdades demostradas. La [v0.33](versiones/TEMO_Tratado_v33.md) separa de ellas un núcleo sobre los límites de la autoridad, que una moral objetiva no puede negar sin contradecirse, y la [v0.34](versiones/TEMO_Tratado_v34.md) fija su alcance real al cruzarlo con el anonimato y «deber implica poder».
 
 Visto en conjunto, el proyecto traza tres zonas:
-- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar, repartir riesgo o controlar el poder ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
-- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento y la confianza aceptados ante otro (decisiones libres que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño, riesgo compartido y vigilancia recíproca entre el perjuicio efectivo, el reconocimiento, la previsibilidad, la transparencia y la revocación ciudadana ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
-- **Subjetiva:** los proyectos de vida propios, los vínculos afectivos particulares, la entrega por encima del deber y el compromiso inicial con las propuestas con contenido ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
+- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar, repartir riesgo, controlar el poder o separar esfera privada y cargo común ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
+- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento, la confianza y los vínculos nacidos de aceptación o dependencia creada (decisiones y actos que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño, riesgo compartido y vigilancia recíproca ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
+- **Subjetiva:** los proyectos de vida propios, la elección de afectos y cuidado preferente con recursos propios dentro de los límites de justicia ([v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)), la entrega por encima del deber y el compromiso inicial con las propuestas con contenido ([v0.22](versiones/TEMO_Tratado_v22.md)).
 
 El método no busca demostrar la teoría a cualquier precio, sino averiguar en qué condiciones vale y dónde falla. Cada enunciado se clasifica como definición, premisa, teorema, contramodelo o pregunta abierta. Además, se comprueba qué ocurre al retirar cada premisa.
 
@@ -66,6 +66,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 - **Daño, reparación, previsibilidad y responsabilidad.** Medir el daño por su coste de reparación a precio de mercado da objetividad en bienes materiales sustituibles, pero falla si omite el **daño moral** —que además no se repara sólo con dinero, sin reconocimiento—, si tasa daños corporales por ingresos (contra N2) o si fija un precio finito a la muerte (superado por bastantes daños leves, v0.15). Bajo «deber implica poder» (v0.34), una muerte irreparable exige mitigación y reconocimiento, no lo imposible. Mezclar el principio de control con el daño efectivo en una sola vara es contradictorio (suerte moral: Williams 1976; Nagel 1979), y desdoblar *culpa* y *deber de reparar* lo resuelve. Además, la estructura causal separa usar el daño como medio (N3) de causarlo como efecto colateral previsto —que aún exige necesidad, proporcionalidad y reparación (McIntyre 2023)—, y la responsabilidad por abuso previsible resuelve la cadena ante un tercero libre sin eximirlo nunca (Hart y Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
 - **Reparación social, accidentes sin culpa y riesgo compartido.** Ante un accidente imprevisible grande, ningún reparto entre los dos inocentes evita arruinar al menos a uno, mientras que un fondo compartido entre participantes de la actividad común repara el daño sin arruinar ni empeorar a nadie (Calabresi 1965; Ripstein 2026). Esa carga se funda en compartir la actividad o un acuerdo previo (N4) sin tocar a terceros ajenos (N3) ni atribuir culpa colectiva (Smiley 2022); en infortunios totalmente ajenos a toda actividad o pacto, la solidaridad exige una propuesta adicional (N1 o v0.36). Un fondo ciego que cubra también imprudencias evitables vuelve dominante ser imprudente y empeora a todos, mientras que filtrarlo por previsibilidad —sólo mala suerte bruta (Dworkin 2000)— devuelve la prudencia como único equilibrio. Y si un culpable no puede pagar, el respaldo con derecho de recobro repara a la víctima sin borrar la deuda ni suplir el reconocimiento moral (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
 - **Control del árbitro y reciprocidad de la responsabilidad.** En cualquier organización finita, una vigilancia puramente jerárquica deja siempre al menos una cima sin vigilante; vigilar a todos sin autojuicio exige un ciclo recíproco. Si el árbitro juzga sus propios abusos o queda fuera de la norma que exige a los ciudadanos, abusar le conviene estrictamente (Locke 1689; Rundle 2026). Los contrapesos mutuos frenan la corrupción unilateral (Montesquieu 1748), pero permiten la colusión si falta transparencia o falta capacidad ciudadana de revocar; cerrar el circuito completo (Madison 1788) deja la honestidad como único equilibrio y devuelve su ventaja a la subsidiariedad, con el límite de que demasiadas capas de burocracia acaban costando más que la corrupción evitada. ([v0.40](versiones/TEMO_Tratado_v40.md))
+- **Vínculos cercanos frente a imparcialidad.** Priorizar a los propios seres queridos bajo una regla relacional («cada cual cuida de los suyos») cumple el anonimato bajo cualquier cambio de nombres (imparcialidad de segundo nivel: Barry 1995; Hooker 2013), a diferencia del privilegio nominal. La frontera práctica separa la esfera privada —legítima con recursos propios sin dañar a terceros— del cargo común, donde favorecer a un allegado con menos mérito es nepotismo y exige recusación (v0.40). Ningún vínculo autoriza a dañar a un tercero inocente (N3); ante urgencias extremas ajenas (Scheffler 1997), conciliar vínculos y ayuda exige fijar un umbral explícito, y los deberes especiales legítimos nacen de aceptación libre o dependencia creada, nunca de etiquetas grupales impuestas (Jeske 2026). ([v0.41](versiones/TEMO_Tratado_v41.md))
 
 ## Qué no se afirma
 
@@ -76,9 +77,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 508 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 99 resultados principales.
-- **Python.** Hay 37 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 80 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v40.txt).
+- **Lean.** Hay 512 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 103 resultados principales.
+- **Python.** Hay 38 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 82 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v41.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -91,7 +92,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.40, y el historial.
+- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.41, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -104,6 +105,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 ## Fuentes principales
 
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nueva serie, 26: 121–127.
+- Barry, B. (1995). *Justice as Impartiality*. Oxford University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Acceso abierto](https://researchonline.lse.ac.uk/id/eprint/126246)
 - Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
@@ -123,7 +125,10 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Hart, H. L. A. y Honoré, T. (1985 [1959]). *Causation in the Law*, 2.ª ed. Oxford University Press. Citado según Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citado según Schmidtz y Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hooker, B. (2013). «Egoism, Partiality, and Impartiality». En R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
+- Jollimore, T. (2026 [2002]). «Impartiality». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Kant, I. (1785). *Grundlegung zur Metaphysik der Sitten*, sección primera. Akademie-Ausgabe IV, 399. [korpora.org](https://korpora.org/kant/aa04/399.html)
 - Kant, I. (1793). *Die Religion innerhalb der Grenzen der bloßen Vernunft*, primer tratado. Akademie-Ausgabe VI, 50. [korpora.org](https://korpora.org/kant/aa06/050.html)
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
@@ -148,6 +153,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
+- Scheffler, S. (1997). «Relationships and Responsibilities». *Philosophy & Public Affairs* 26: 189–209. Citado según Jeske (2026), «Special Obligations», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. Citado según List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7.ª ed., libro III, cap. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
