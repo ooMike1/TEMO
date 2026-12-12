@@ -4,7 +4,7 @@
 
 **Étude formelle et vérifiable de l'éthique** qui trace par ordinateur où finit la logique et où commence le choix moral : 524 théorèmes en Lean 4 et 41 vérifications finies en Python. La [synthèse](SINTESIS.md) détaille l'ensemble et [`versiones/`](versiones/README.md) conserve chaque livraison (en espagnol).
 
-## Guide rapide pour le quotidien
+## Principes éthiques applicables à chacun
 
 Sous les prémisses explicites de cette étude — valoriser le bien-être des êtres sensibles et respecter l'autonomie de chacun —, ces sept repères orientent les décisions de tous les jours :
 

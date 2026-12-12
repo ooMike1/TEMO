@@ -4,7 +4,7 @@
 
 **Estudio formal y comprobable de la ética** que traza por ordenador dónde acaba la lógica y dónde empieza la elección moral: 524 teoremas en Lean 4 y 41 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
 
-## Guía rápida para el día a día
+## Principios éticos aplicables a cualquiera
 
 Bajo las premisas explícitas de este estudio —valorar el bienestar de quien siente y respetar la autonomía de cada persona—, estos siete criterios orientan las decisiones cotidianas:
 

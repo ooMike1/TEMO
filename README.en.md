@@ -4,9 +4,9 @@
 
 A **formal, machine-verified study of ethics** mapping where logic ends and moral choice begins: 524 theorems in Lean 4 and 41 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
 
-## Quick guide for everyday decisions
+## Ethical principles applicable to anyone
 
-Under the explicit premises of this study—valuing the well-being of sentient beings and respecting each person's autonomy—these seven rules of thumb guide everyday choices:
+Under the explicit premises of this study—valuing the well-being of sentient beings and respecting each person's autonomy—these seven principles guide everyday choices:
 
 1. **Ask for a valid basis to command.** Strength, need, majority benefit, or greater knowledge require an added grounding before conferring authority over another person ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
 2. **Act with precaution and full truth.** Amid doubt about whether another being feels, apply precaution ([v0.18](versiones/estudio_v18.md)); seek the whole truth before deciding ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)), and pick the safe option matched to what you know ([v0.22](versiones/estudio_v22.md)).

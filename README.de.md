@@ -4,7 +4,7 @@
 
 **Formale, rechnergeprüfte Untersuchung der Ethik**, die per Computerbeweis absteckt, wo Logik endet und moralische Wahl beginnt: 524 Theoreme in Lean 4 und 41 endliche Prüfungen in Python. Die [Gesamtsynthese](SINTESIS.md) fasst alles im Detail zusammen, [`versiones/`](versiones/README.md) bewahrt jede Version (auf Spanisch).
 
-## Kurzleitfaden für den Alltag
+## Allgemein anwendbare ethische Grundsätze
 
 Unter den ausdrücklichen Prämissen dieser Studie — das Wohlergehen empfindungsfähiger Wesen achten und die Selbstbestimmung jedes Menschen respektieren — helfen diese sieben Leitlinien im Alltag:
 

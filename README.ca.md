@@ -4,7 +4,7 @@
 
 **Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 524 teoremes en Lean 4 i 41 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
 
-## Guia ràpida per al dia a dia
+## Principis ètics aplicables a qualsevol persona
 
 Sota les premisses explícites d'aquest estudi —valorar el benestar de qui sent i respectar l'autonomia de cada persona—, aquests set criteris orienten les decisions quotidianes:
 
