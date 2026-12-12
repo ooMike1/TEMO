@@ -37,6 +37,7 @@ import Estudio_v41
 import Estudio_v42
 import Estudio_v43
 import Estudio_v44
+import Estudio_v45
 
 -- Estudio · Lo objetivo y lo subjetivo en la moral.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -197,3 +198,9 @@ import Estudio_v44
 #print axioms Estudio44.hecho_no_basta_sin_premisa
 #print axioms Estudio44.cegueras_del_precio_solo
 #print axioms Estudio44.limites_morales_del_mercado
+
+-- Competencia, margen cero, monopolios y captura del árbitro (v0.45)
+#print axioms Estudio45.erosion_del_margen_y_limite_de_la_media
+#print axioms Estudio45.monopolios_sin_estado
+#print axioms Estudio45.margen_temporal_e_innovacion
+#print axioms Estudio45.captura_regulatoria_y_libre_entrada

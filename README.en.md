@@ -1,8 +1,8 @@
 # Objective and Subjective in Morality · A Machine-Verified Study
 
-**v0.44** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.45** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-A **formal, machine-verified study of ethics** mapping where logic ends and moral choice begins: 524 theorems in Lean 4 and 41 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
+A **formal, machine-verified study of ethics** mapping where logic ends and moral choice begins: 528 theorems in Lean 4 and 42 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
 
 ## Ethical principles applicable to anyone
 
@@ -14,15 +14,15 @@ Under the explicit premises of this study—valuing the well-being of sentient b
 4. **Separate private care from public office.** Prioritize your loved ones with your own time and means while respecting others ([v0.36](versiones/estudio_v36.md)); in a public role or shared fund, decide by merit and step aside when relatives are involved ([v0.41](versiones/estudio_v41.md)).
 5. **Repair real harm and share chance risk.** Separate blame from repair, give sincere recognition for moral harm ([v0.38](versiones/estudio_v38.md)), and cover major chance accidents through shared funds among participants in that activity ([v0.39](versiones/estudio_v39.md)).
 6. **Decide close to home and check the referee.** Keep local choices close to those affected alongside a common floor protecting neighbors and minorities ([v0.37](versiones/estudio_v37.md)), and hold referees to reciprocal oversight, transparency, and citizen recall ([v0.40](versiones/estudio_v40.md)).
-7. **Protect the vulnerable, the commons, and market limits.** Protect sentient beings outside contracts, keep shared resources within sustainable quotas ([v0.43](versiones/estudio_v43.md)), and use prices to save resources while keeping public offices, legal accountability, and human lives off the market ([v0.44](versiones/estudio_v44.md)).
+7. **Protect the vulnerable, the commons, and market limits.** Protect sentient beings outside contracts, keep shared resources within sustainable quotas ([v0.43](versiones/estudio_v43.md)), and combine prices with open entry to save resources and erode stale rents while keeping public offices, legal accountability, and human lives off the market ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 
 ## What this study uncovers
 
 - **An exact line between logic and choice.** Logic settles firm truths alone—objective truth exists ([v0.27](versiones/estudio_v27.md)), and every consistent command must be compatible and jointly feasible ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md))—while leaving what counts as good and the duty to respect others' liberty as chosen premises.
 - **Seven pillars in balance.** All seven principles above coexist coherently in one concrete model putting every person above group totals; every pillar is essential (dropping any breaks a test) and several valid societies can differ on thresholds or agreements ([v0.42](versiones/estudio_v42.md), [v0.43](versiones/estudio_v43.md)).
-- **Exact limits of single recipes.** Concrete countermodels pinpoint where deciding everything locally ([v0.37](versiones/estudio_v37.md)), basing all morality on contracts ([v0.43](versiones/estudio_v43.md)), opaque checks detached from recall ([v0.40](versiones/estudio_v40.md)), and bare prices ([v0.44](versiones/estudio_v44.md)) need a complement.
+- **Exact limits of single recipes.** Concrete countermodels pinpoint where deciding everything locally ([v0.37](versiones/estudio_v37.md)), basing all morality on contracts ([v0.43](versiones/estudio_v43.md)), opaque checks detached from recall ([v0.40](versiones/estudio_v40.md)), and bare prices or bare markets ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)) need a complement.
 - **Three verified zones** ([v0.42](versiones/estudio_v42.md)):
-  - **Objective** (beyond taste): logic, limits ensuring compatible and feasible commands ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), and necessary consequences of cooperating, decentralizing, sharing risk, checking power, separating private care from public office, and using prices under changing scarcity ([v0.35](versiones/estudio_v35.md)–[v0.44](versiones/estudio_v44.md)).
+  - **Objective** (beyond taste): logic, limits ensuring compatible and feasible commands ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), and necessary consequences of cooperating, decentralizing, sharing risk, checking power, separating private care from public office, and using prices and open competition under changing scarcity ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
   - **Overlapping** (born in persons or pacts, creating real facts or ties): suffering and well-being, promises, trust, bonds from acceptance or created dependence, prudence with known facts, shared activity funds, and oversight by those affected ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.32](versiones/estudio_v32.md), [v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)).
   - **Subjective** (free choice beyond logic): life projects, whom to love and prioritize with own means respecting third parties, generosity beyond duty, and initial commitment to substantive norms ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -47,6 +47,7 @@ It starts from conscious experience—feeling, living in well-being, steering on
 - **Group decisions and checking power.** Amid disagreement, veto freezes the status quo and majority votes can loop so order decides. Local choice uses local knowledge on local matters, yet protecting neighbors (like river pollution) and trapped minorities calls for a minimal common floor; combining both beats either extreme ([v0.37](versiones/estudio_v37.md)). Because pure top-down oversight leaves a top outside oversight, covering everyone needs reciprocal oversight and the same rule for referees. Checks curb lone abuse, and adding transparency plus citizen recall ensures accountability against secret collusion—keeping bureaucracy bounded below the corruption prevented ([v0.40](versiones/estudio_v40.md)).
 - **Initial dependence, commons, and global traditions.** Under Chinese, Buddhist, and African objections, pure contracts need widening: everyone starts dependent (requiring deferred intergenerational reciprocity bounded by respect for third parties over blind obedience); sentient beings outside pacts merit passive protection from suffering, free of duties; in interdependent commons, small "harmless" acts collapse the system together and need sustainable quotas; and justice-bounded graded care converges with the 2,500-year-old Mozi–Mencius debate ([v0.43](versiones/estudio_v43.md)).
 - **Economic calculation, money, and its limits.** Under fair rules and for material goods, preserving calculation cuts uncertainty and waste, improving the world for those relieving avoidable scarcity and suffering. With replaceable goods and changing scarcity, prices save waste over fixed plans (under constant scarcity they match), and calling that world preferable requires stating the value premise (N1). Bare prices have three blind spots—exhausting commons, serving abuse as readily as care, and leaving out sentient beings outside money—so guarding impartiality, law, and dignity keeps public offices, legal accountability, and human lives off the market ([v0.44](versiones/estudio_v44.md)).
+- **Open competition, zero margin, monopolies, and capture.** For replicable goods under open entry, price competition pushes excess margins toward zero and expands access; yet a zero mean alone misleads because a monopoly (`+m`) offset by ruin (`-m`) also averages zero. Monopolies also emerge outside the state (high fixed costs, network effects, and voluntary cartels), and inventing requires either a temporary margin followed by rapid imitation—beating both forced zero margin and permanent monopoly in access—or separate upfront funding. Finally, an immune referee makes shielding legal monopolies profitable while bare markets collapse commons: combining open entry with a minimal common floor under reciprocal oversight, transparency, and recall closes both risks ([v0.45](versiones/estudio_v45.md)).
 
 ## Scope and limits
 
@@ -57,9 +58,9 @@ It starts from conscious experience—feeling, living in well-being, steering on
 
 ## Verification
 
-- **Lean 4:** 524 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 115 main results.
-- **Python:** 41 programs (standard library only) testing each finite model case by case.
-- **Log:** latest verification completed all 88 commands successfully ([log](versiones/resultados_v44.txt)).
+- **Lean 4:** 528 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 119 main results.
+- **Python:** 42 programs (standard library only) testing each finite model case by case.
+- **Log:** latest verification completed all 90 commands successfully ([log](versiones/resultados_v45.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -72,7 +73,7 @@ lake build
 ## Structure
 
 - [`SINTESIS.md`](SINTESIS.md): full plain-language synthesis (in Spanish).
-- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.44) and the history.
+- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.45) and the history.
 - [`lean/`](lean/Estudio.lean): per-version modules and the common entry point `Estudio.lean`.
 - [`verificar.sh`](verificar.sh): builds and checks everything.
 
@@ -91,6 +92,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Bok, H. (2014). "Baron de Montesquieu, Charles-Louis de Secondat." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Buchanan, J. M., and Tullock, G. (1962). *The Calculus of Consent*. Cited via Vallier (2026), "Neoliberalism," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Calabresi, G. (1965). "The Decision for Accidents: An Approach to Nonfault Allocation of Costs." *Harvard Law Review* 78 (4): 713–745. Cited via Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
 - Chisholm, R. M., and Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Cited via Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
@@ -123,6 +125,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Lippert-Rasmussen, K. (2023). "Justice and Bad Luck." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
+- Mack, E. (2026 [2014]). "Robert Nozick's Political Philosophy." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). "Doctrine of Double Effect." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/double-effect/)
@@ -150,10 +153,12 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7th ed., Book III, ch. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). "Collective Responsibility." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/collective-responsibility/)
+- Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, Book I, ch. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
 - Wenar, L. (2025 [2008]). "John Rawls." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rawls/)

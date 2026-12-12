@@ -1,8 +1,8 @@
 # Objektivität und Subjektivität in der Moral · Eine rechnergeprüfte Untersuchung
 
-**v0.44** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
+**v0.45** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
 
-**Formale, rechnergeprüfte Untersuchung der Ethik**, die per Computerbeweis absteckt, wo Logik endet und moralische Wahl beginnt: 524 Theoreme in Lean 4 und 41 endliche Prüfungen in Python. Die [Gesamtsynthese](SINTESIS.md) fasst alles im Detail zusammen, [`versiones/`](versiones/README.md) bewahrt jede Version (auf Spanisch).
+**Formale, rechnergeprüfte Untersuchung der Ethik**, die per Computerbeweis absteckt, wo Logik endet und moralische Wahl beginnt: 528 Theoreme in Lean 4 und 42 endliche Prüfungen in Python. Die [Gesamtsynthese](SINTESIS.md) fasst alles im Detail zusammen, [`versiones/`](versiones/README.md) bewahrt jede Version (auf Spanisch).
 
 ## Allgemein anwendbare ethische Grundsätze
 
@@ -14,15 +14,15 @@ Unter den ausdrücklichen Prämissen dieser Studie — das Wohlergehen empfindun
 4. **Trenne private Nähe und öffentliches Amt.** Bevorzuge Angehörige mit eigener Zeit und eigenen Mitteln unter Achtung anderer ([v0.36](versiones/estudio_v36.md)); entscheide im Amt oder gemeinsamen Fonds nach Eignung und tritt bei Befangenheit zurück ([v0.41](versiones/estudio_v41.md)).
 5. **Gleiche Schäden aus und teile Zufallsrisiken.** Trenne Schuld und Wiedergutmachung, zeige aufrichtige Anerkennung bei immateriellem Schaden ([v0.38](versiones/estudio_v38.md)) und decke schwere Zufallsunfälle über gemeinsame Fonds der Beteiligten derselben Tätigkeit ab ([v0.39](versiones/estudio_v39.md)).
 6. **Entscheide bürgernah und kontrolliere Schiedsrichter.** Kläre lokale Fragen vor Ort neben einem Mindestfundament für Nachbarn und Minderheiten ([v0.37](versiones/estudio_v37.md)), und binde Schiedsrichter an wechselseitige Aufsicht, Transparenz und bürgerliche Abberufbarkeit ([v0.40](versiones/estudio_v40.md)).
-7. **Schütze Verletzliche, Gemeingüter und Marktgrenzen.** Schütze empfindungsfähige Wesen außerhalb von Verträgen, halte Gemeingüter in nachhaltigen Quoten ([v0.43](versiones/estudio_v43.md)) und nutze Preise zum Ressourcensparen, während öffentliche Ämter, Recht und Menschenleben außerhalb des Marktes bleiben ([v0.44](versiones/estudio_v44.md)).
+7. **Schütze Verletzliche, Gemeingüter und Marktgrenzen.** Schütze empfindungsfähige Wesen außerhalb von Verträgen, halte Gemeingüter in nachhaltigen Quoten ([v0.43](versiones/estudio_v43.md)) und verbinde Preise mit offenem Marktzugang, um Ressourcen zu sparen und alte Renten abzubauen, während öffentliche Ämter, Recht und Menschenleben außerhalb des Marktes bleiben ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 
 ## Was diese Untersuchung zeigt
 
 - **Eine genaue Grenze zwischen Logik und Wahl.** Die Logik sichert aus sich heraus feste Wahrheiten — objektive Wahrheit existiert ([v0.27](versiones/estudio_v27.md)), und jedes stimmige Gebot muss vereinbar und gemeinsam erfüllbar sein ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) — und belässt als gewählte Prämissen, was als gut zählt und die Pflicht, fremde Freiheit zu achten.
 - **Sieben Säulen im Einklang.** Alle sieben Leitlinien oben bestehen stimmig in einem konkreten Modell, das jeden Menschen über die Gruppensumme stellt; jede Säule ist wesentlich (ihr Wegfall bricht einen Test), und mehrere gültige Gesellschaften dürfen bei Schwellen oder Abmachungen variieren ([v0.42](versiones/estudio_v42.md), [v0.43](versiones/estudio_v43.md)).
-- **Genaue Grenzen von Einzellösungen.** Konkrete Gegenmodelle zeigen, wo alles lokal zu entscheiden ([v0.37](versiones/estudio_v37.md)), alles auf Verträge zu stützen ([v0.43](versiones/estudio_v43.md)), intransparente Kontrollen abseits der Abberufbarkeit ([v0.40](versiones/estudio_v40.md)) und der bloße Preis ([v0.44](versiones/estudio_v44.md)) Ergänzung verlangen.
+- **Genaue Grenzen von Einzellösungen.** Konkrete Gegenmodelle zeigen, wo alles lokal zu entscheiden ([v0.37](versiones/estudio_v37.md)), alles auf Verträge zu stützen ([v0.43](versiones/estudio_v43.md)), intransparente Kontrollen abseits der Abberufbarkeit ([v0.40](versiones/estudio_v40.md)) und der bloße Preis oder bloße Markt ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)) Ergänzung verlangen.
 - **Drei gemeinsam geprüfte Zonen** ([v0.42](versiones/estudio_v42.md)):
-  - **Objektiv** (jenseits des Geschmacks): Logik, Grenzen vereinbarer und erfüllbarer Gebote ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) sowie notwendige Folgen von Kooperation, Dezentralisierung, Risikoteilung, Machtkontrolle, Trennung von Privatbereich und Amt sowie Preisen bei wechselnder Knappheit ([v0.35](versiones/estudio_v35.md)–[v0.44](versiones/estudio_v44.md)).
+  - **Objektiv** (jenseits des Geschmacks): Logik, Grenzen vereinbarer und erfüllbarer Gebote ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) sowie notwendige Folgen von Kooperation, Dezentralisierung, Risikoteilung, Machtkontrolle, Trennung von Privatbereich und Amt sowie Preisen und offenem Wettbewerb bei wechselnder Knappheit ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
   - **Überschneidung** (aus Personen oder Abmachungen, doch reale Tatsachen oder Bindungen): Leid und Wohlergehen, Versprechen, Vertrauen, Bindungen aus Zustimmung oder geschaffener Abhängigkeit, Klugheit nach eigenem Wissen, Tätigkeitsfonds und Aufsicht durch Betroffene ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.32](versiones/estudio_v32.md), [v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)).
   - **Subjektiv** (freie Wahl jenseits der Logik): Lebenspläne, wen man mit eigenen Mitteln unter Achtung Dritter liebt und bevorzugt, Großzügigkeit über die Pflicht hinaus sowie das anfängliche Bekenntnis zu inhaltlichen Normen ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -47,6 +47,7 @@ Ausgangspunkt ist die bewusste Erfahrung — empfinden, im Wohlergehen leben, da
 - **Gruppenentscheidungen und Machtkontrolle.** Bei Uneinigkeit friert Veto den Ist-Zustand ein und Mehrheitswahlen können nach Tagesordnung kreisen. Lokale Entscheidungen nutzen örtliches Wissen in eigenen Fragen, doch Nachbarschutz (wie Flussverschmutzung) und eingeschlossene Minderheiten brauchen ein gemeinsames Mindestfundament; beides zusammen schlägt beide Extreme ([v0.37](versiones/estudio_v37.md)). Da rein hierarchische Kontrolle stets eine Spitze außerhalb der Aufsicht lässt, verlangt vollständige Kontrolle wechselseitige Aufsicht und gleiche Regeln für Schiedsrichter. Gewaltenteilung bremst Einzelmissbrauch, Transparenz plus Abberufbarkeit sichern Rechenschaft gegen heimliche Absprachen — bei Bürokratie unter den Kosten verhinderter Korruption ([v0.40](versiones/estudio_v40.md)).
 - **Anfängliche Abhängigkeit, Gemeingüter und andere Traditionen.** Gegenüber chinesischer, buddhistischer und afrikanischer Ethik verlangt reine Vertragstheorie Erweiterung: Jeder beginnt angewiesen auf Fürsorge (nötig ist zeitversetzte Generationengegenseitigkeit, begrenzt durch Achtung Dritter statt blinden Gehorsams); empfindungsfähige Wesen außerhalb von Verträgen verdienen passiven Schutz auf Basis ihres Leids, frei von Pflichten; bei Gemeingütern kippen isoliert „harmlose“ Handlungen zusammen das System und fordern nachhaltige Quoten; und abgestufte Fürsorge im Rahmen der Gerechtigkeit trifft den 2.500 Jahre alten Streit zwischen Mozi und Menzius ([v0.43](versiones/estudio_v43.md)).
 - **Wirtschaftsrechnung, Geld und Grenzen.** Unter gerechten Regeln und bei materiellen Gütern senkt erhaltene Rechenfähigkeit Unsicherheit und Verschwendung für alle, die vermeidbaren Mangel und Leid lindern wollen. Bei ersetzbaren Gütern unter wechselnder Knappheit sparen Preise Verschwendung gegenüber festen Plänen (bei konstanter Knappheit ziehen beide gleich), und das als besser einzustufen verlangt die Wertprämisse (N1). Bloße Preise haben drei blinde Flecken — sie erschöpfen Gemeingüter, dienen Ausbeutung wie Fürsorge und übersehen empfindungsfähige Wesen jenseits des Geldes —; Unparteilichkeit, Recht und Würde zu schützen hält daher Ämter, rechtliche Verantwortlichkeit und Menschenleben außerhalb des Marktes ([v0.44](versiones/estudio_v44.md)).
+- **Freier Wettbewerb, Nullmarge, Monopole und Vereinnahmung.** Bei nachahmbaren Gütern mit offenem Zugang drückt Preiswettbewerb Übergewinne gegen null und erweitert den Zugang; ein Mittelwert von null allein täuscht jedoch, da ein Monopol (`+m`) neben einem Ruin (`-m`) ebenfalls null ergibt. Zudem entstehen Monopole auch außerhalb des Staates (hohe Fixkosten, Netzwerkeffekte und freiwillige Kartelle), und Erfindungen brauchen entweder eine zeitweilige Marge mit rascher Nachahmung — im Zugang besser als erzwungene Nullmarge wie als Dauermonopol — oder gesonderte Vorabfinanzierung. Schließlich macht ein straffreier Schiedsrichter das Abschirmen von Monopolen lukrativ, während bloße Märkte Gemeingüter kippen: Offener Zugang plus ein gemeinsames Mindestfundament unter wechselseitiger Aufsicht, Transparenz und Abberufbarkeit schließt beide Risiken ([v0.45](versiones/estudio_v45.md)).
 
 ## Reichweite und Grenzen
 
@@ -57,9 +58,9 @@ Ausgangspunkt ist die bewusste Erfahrung — empfinden, im Wohlergehen leben, da
 
 ## Überprüfung
 
-- **Lean 4:** 524 vollständig bewiesene Theoreme in Lean 4.19.0 (festgeschriebene Mathlib), allein auf Standard-Logikaxiomen (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 115 Hauptergebnisse.
-- **Python:** 41 Programme (nur Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
-- **Protokoll:** Letzter Gesamtlauf erfolgreich mit allen 88 Befehlen ([Protokoll](versiones/resultados_v44.txt)).
+- **Lean 4:** 528 vollständig bewiesene Theoreme in Lean 4.19.0 (festgeschriebene Mathlib), allein auf Standard-Logikaxiomen (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 119 Hauptergebnisse.
+- **Python:** 42 Programme (nur Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
+- **Protokoll:** Letzter Gesamtlauf erfolgreich mit allen 90 Befehlen ([Protokoll](versiones/resultados_v45.txt)).
 
 Zum Nachvollziehen mit installiertem [elan](https://lean-lang.org/install/manual/):
 
@@ -72,7 +73,7 @@ lake build
 ## Aufbau
 
 - [`SINTESIS.md`](SINTESIS.md): vollständige Synthese in klarer Sprache (auf Spanisch).
-- [`versiones/`](versiones/README.md): Ausarbeitung, Prüfung, Tests und Protokoll jeder Version (v0.4 bis v0.44) samt Verlauf.
+- [`versiones/`](versiones/README.md): Ausarbeitung, Prüfung, Tests und Protokoll jeder Version (v0.4 bis v0.45) samt Verlauf.
 - [`lean/`](lean/Estudio.lean): Module nach Version und gemeinsamer Einstiegspunkt `Estudio.lean`.
 - [`verificar.sh`](verificar.sh): baut und prüft das gesamte Projekt.
 
@@ -91,6 +92,7 @@ Forschung von Miquel Rodríguez Gámez (`ooMike1`), aufgebaut auf den Werken der
 - Bok, H. (2014). „Baron de Montesquieu, Charles-Louis de Secondat“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). „The Fundamental Value Universal“. *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Buchanan, J. M. und Tullock, G. (1962). *The Calculus of Consent*. Zitiert nach Vallier (2026), „Neoliberalism“, *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/neoliberalism/)
 - Calabresi, G. (1965). „The Decision for Accidents: An Approach to Nonfault Allocation of Costs“. *Harvard Law Review* 78 (4): 713–745. Zitiert nach Ripstein (2026), „Theories of the Common Law of Torts“, *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/tort-theories/)
 - Chisholm, R. M. und Sosa, E. (1966). „On the Logic of 'Intrinsically Better'“. *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Zitiert nach Ripstein (2026), „Theories of the Common Law of Torts“, *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/tort-theories/)
@@ -123,6 +125,7 @@ Forschung von Miquel Rodríguez Gámez (`ooMike1`), aufgebaut auf den Werken der
 - Lippert-Rasmussen, K. (2023). „Justice and Bad Luck“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *Second Treatise of Government*, Kap. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Übers. B. Rabjerg und R. Stern. Oxford University Press.
+- Mack, E. (2026 [2014]). „Robert Nozick's Political Philosophy“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, Nr. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). „Moral Dilemmas and Consistency“. *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). „Doctrine of Double Effect“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/double-effect/)
@@ -150,10 +153,12 @@ Forschung von Miquel Rodríguez Gámez (`ooMike1`), aufgebaut auf den Werken der
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7. Aufl., Buch III, Kap. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). „Famine, Affluence, and Morality“. *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). „Collective Responsibility“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/collective-responsibility/)
+- Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, Buch I, Kap. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Zitiert nach Wenar (2025), „Rights“, *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). „A Darwinian Dilemma for Realist Theories of Value“. *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). „A Continuum Argument for Intransitivity“. *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). „Saints and Heroes“. In A. I. Melden (Hrsg.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallier, K. (2026 [2021]). „Neoliberalism“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). „Mencius“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). „How Should We Aggregate Competing Claims?“. *Ethics* 125 (1): 64–87.
 - Wenar, L. (2025 [2008]). „John Rawls“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/rawls/)

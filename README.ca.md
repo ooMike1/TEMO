@@ -1,8 +1,8 @@
 # L'objectiu i el subjectiu en la moral · Estudi comprovable
 
-**v0.44** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.45** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 524 teoremes en Lean 4 i 41 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
+**Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 528 teoremes en Lean 4 i 42 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
 
 ## Principis ètics aplicables a qualsevol persona
 
@@ -14,15 +14,15 @@ Sota les premisses explícites d'aquest estudi —valorar el benestar de qui sen
 4. **Separa afecte privat i càrrec comú.** Prioritza els teus amb el teu propi temps i mitjans respectant els altres ([v0.36](versiones/estudio_v36.md)); en un càrrec o fons públic decideix per mèrit i aparta't si hi intervé algú proper ([v0.41](versiones/estudio_v41.md)).
 5. **Repara el dany i comparteix l'atzar.** Distingeix culpa i reparació, ofereix reconeixement sincer davant el dany moral ([v0.38](versiones/estudio_v38.md)) i cobreix els accidents fortuïts grans mitjançant fons entre els qui comparteixen aquesta activitat ([v0.39](versiones/estudio_v39.md)).
 6. **Decideix a prop i vigila qui arbitra.** Resol allò local a prop dels afectats amb un sòl comú per a veïns i minories ([v0.37](versiones/estudio_v37.md)), i sotmet qui arbitra a control recíproc, transparència i revocació ciutadana ([v0.40](versiones/estudio_v40.md)).
-7. **Cuida allò fràgil, allò comú i el límit del mercat.** Protegeix els éssers sentents al marge de contractes, respecta quotes sostenibles en béns compartits ([v0.43](versiones/estudio_v43.md)) i aprofita els preus per estalviar recursos mantenint fora del mercat els càrrecs públics, la llei i les vides humanes ([v0.44](versiones/estudio_v44.md)).
+7. **Cuida allò fràgil, allò comú i el límit del mercat.** Protegeix els éssers sentents al marge de contractes, respecta quotes sostenibles en béns compartits ([v0.43](versiones/estudio_v43.md)) i aprofita els preus juntament amb la lliure entrada per estalviar recursos i erosionar rendes velles, mantenint fora del mercat els càrrecs públics, la llei i les vides humanes ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 
 ## Què descobreix aquest estudi
 
 - **Tall exacte entre lògica i elecció.** La lògica fixa veritats per si sola —existeix veritat objectiva ([v0.27](versiones/estudio_v27.md)), i tot mandat coherent exigeix ser compatible i executable alhora ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md))—, mentre deixa com a premisses triades què compta com a bo i el deure de respectar la llibertat aliena.
 - **Set pilars en equilibri.** Tots els criteris anteriors conviuen amb coherència en un únic model concret que respecta cada persona per sobre de la suma del grup; cada pilar és essencial (treure'n qualsevol trenca una prova) i hi caben diverses societats vàlides amb llindars o acords diferents ([v0.42](versiones/estudio_v42.md), [v0.43](versiones/estudio_v43.md)).
-- **Límits exactes de les receptes úniques.** Contramodels concrets marquen on demanen complement decidir-ho tot en local ([v0.37](versiones/estudio_v37.md)), basar-ho tot en contractes ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacs o aliens a la revocació ([v0.40](versiones/estudio_v40.md)) i fiar-ho tot al preu aïllat ([v0.44](versiones/estudio_v44.md)).
+- **Límits exactes de les receptes úniques.** Contramodels concrets marquen on demanen complement decidir-ho tot en local ([v0.37](versiones/estudio_v37.md)), basar-ho tot en contractes ([v0.43](versiones/estudio_v43.md)), confiar en contrapesos opacs o aliens a la revocació ([v0.40](versiones/estudio_v40.md)) i fiar-ho tot al preu o al mercat aïllat ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
 - **Tres zones comprovades en bloc** ([v0.42](versiones/estudio_v42.md)):
-  - **Objectiva** (al marge del gust): lògica, límits de mandats compatibles i realitzables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i conseqüències necessàries de cooperar, descentralitzar, repartir riscos, vigilar el poder, separar l'àmbit privat del públic i fer servir preus davant escassetat canviant ([v0.35](versiones/estudio_v35.md)–[v0.44](versiones/estudio_v44.md)).
+  - **Objectiva** (al marge del gust): lògica, límits de mandats compatibles i realitzables ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i conseqüències necessàries de cooperar, descentralitzar, repartir riscos, vigilar el poder, separar l'àmbit privat del públic i fer servir preus i competència oberta davant escassetat canviant ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
   - **Solapament** (neix de persones o acords i fixa fets o vincles reals): sofriment i benestar, promeses, confiança, lligams per acceptació o dependència creada, prudència amb allò sabut, fons d'activitat i vigilància dels afectats ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.32](versiones/estudio_v32.md), [v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)).
   - **Subjectiva** (lliure elecció més enllà de la lògica): projectes de vida, a qui estimar i prioritzar amb mitjans propis respectant tercers, generositat per sobre del deure i compromís inicial amb normes substantives ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -47,6 +47,7 @@ Parteix de l'experiència conscient —sentir, viure amb benestar, triar el prop
 - **Decisions en grup i control del poder.** Davant desacord, el vet congela l'estat actual i la majoria pot entrar en bucles on decideix l'ordre. Allò local aprofita el saber proper en assumptes propis, però protegir veïns afectats (com contaminar un riu) i minories atrapades exigeix un sòl comú mínim; unir-los tots dos supera els dos extrems ([v0.37](versiones/estudio_v37.md)). Com que vigilar només de dalt a baix deixa sempre un cim fora de control, cobrir tothom demana vigilància recíproca i la mateixa regla per a qui arbitra. Els contrapesos frenen l'abús solitari, i sumar transparència amb revocació ciutadana assegura comptes clars davant pactes secrets —amb una burocràcia acotada que costi menys que la corrupció evitada ([v0.40](versiones/estudio_v40.md)).
 - **Dependència inicial, béns comuns i altres tradicions.** Davant objeccions xineses, budistes i africanes, el marc contractual pur demana ampliar-se: tota persona neix dependent (exigeix reciprocitat diferida entre generacions, acotada per respecte a tercers davant l'obediència cega); els éssers sentents aliens al pacte mereixen protecció passiva pel seu sofriment, lliures de deures; en béns interdependents, actes petits «inofensius» per separat col·lapsen junts el sistema i demanen quotes sostenibles; i la cura gradual acotada per justícia convergeix amb el debat de fa 2.500 anys entre Mozi i Menci ([v0.43](versiones/estudio_v43.md)).
 - **Càlcul econòmic, diners i els seus límits.** Sota regles justes i en béns materials, conservar capacitat de càlcul redueix incertesa i malbaratament, millorant el món per a qui alleuja escassetat i sofriment evitable. Amb béns substituïbles i escassetat canviant, els preus estalvien malbaratament davant qualsevol pla fix (amb escassetat constant igualen), i declarar-lo preferible exigeix explicitar la premissa de valor (N1). El preu aïllat té tres cegueses —esgota béns comuns, serveix igual per a l'abús que per al benestar i deixa fora sentents aliens als diners—; per això, cuidar imparcialitat, llei i dignitat manté càrrecs públics, responsabilitat legal i vides humanes fora del mercat ([v0.44](versiones/estudio_v44.md)).
+- **Competència lliure, marge zero, monopolis i captura.** En béns replicables i oberts, la competència en preus empeny el marge extraordinari cap a zero i amplia l'accés; així i tot, la mitjana zero sola enganya perquè un monopoli (`+m`) compensat per una ruïna (`-m`) també fa mitjana zero. A més, sorgeixen monopolis al marge de l'Estat (costos fixos alts, efectes de xarxa i càrtels voluntaris) i inventar exigeix marge temporal seguit d'imitació ràpida —superant en accés tant el marge zero forçat com el monopoli permanent— o finançament previ a part. Per últim, un àrbitre impune torna rendible blindar monopolis mentre el mercat nu col·lapsa béns comuns: combinar lliure entrada amb un sòl comú sota control recíproc, transparència i revocació tanca tots dos riscos ([v0.45](versiones/estudio_v45.md)).
 
 ## Abast i límits
 
@@ -57,9 +58,9 @@ Parteix de l'experiència conscient —sentir, viure amb benestar, triar el prop
 
 ## Comprovació
 
-- **Lean 4:** 524 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 115 principals.
-- **Python:** 41 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
-- **Registre:** última comprovació completada amb èxit en 88 ordres ([registre](versiones/resultados_v44.txt)).
+- **Lean 4:** 528 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 119 principals.
+- **Python:** 42 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
+- **Registre:** última comprovació completada amb èxit en 90 ordres ([registre](versiones/resultados_v45.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -72,7 +73,7 @@ lake build
 ## Estructura
 
 - [`SINTESIS.md`](SINTESIS.md): síntesi completa en llenguatge clar (en castellà).
-- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.44) i l'historial.
+- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.45) i l'historial.
 - [`lean/`](lean/Estudio.lean): mòduls per versió i fitxer comú `Estudio.lean`.
 - [`verificar.sh`](verificar.sh): compila i comprova tot.
 
@@ -91,6 +92,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Buchanan, J. M. i Tullock, G. (1962). *The Calculus of Consent*. Citat segons Vallier (2026), «Neoliberalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/neoliberalism/)
 - Calabresi, G. (1965). «The Decision for Accidents: An Approach to Nonfault Allocation of Costs». *Harvard Law Review* 78 (4): 713–745. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Chisholm, R. M. i Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
@@ -123,6 +125,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Lippert-Rasmussen, K. (2023). «Justice and Bad Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *Second Treatise of Government*, cap. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg i R. Stern. Oxford University Press.
+- Mack, E. (2026 [2014]). «Robert Nozick's Political Philosophy». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, núm. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). «Doctrine of Double Effect». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/double-effect/)
@@ -150,10 +153,12 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7a ed., llibre III, cap. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). «Famine, Affluence, and Morality». *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). «Collective Responsibility». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/collective-responsibility/)
+- Smith, A. (1776). *An Inquiry into the Nature and Causes of the Wealth of Nations*, llibre I, cap. VII. [Project Gutenberg](https://www.gutenberg.org/ebooks/3300)
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). «Saints and Heroes». A A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallier, K. (2026 [2021]). «Neoliberalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
 - Wenar, L. (2025 [2008]). «John Rawls». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)

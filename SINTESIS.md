@@ -1,6 +1,6 @@
 # Lo objetivo y lo subjetivo en la moral · Síntesis
 
-**Estudio comprobable de la ética. Estado tras la v0.44, 12 de diciembre de 2026.**
+**Estudio comprobable de la ética. Estado tras la v0.45, 12 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 
@@ -51,7 +51,7 @@ La [v0.34](versiones/estudio_v34.md) midió el alcance real de ese núcleo en cu
 Todo lo demás sigue como propuesta explícita (qué cuenta como bien, N1, N2, N5, la regla de no forzar y el amor práctico de la [v0.36](versiones/estudio_v36.md)): negarlo no produce contradicción lógica, y sin un juez común ninguna propuesta puede declararse «la mejor conocida» con su propia vara.
 
 **Las tres zonas de la moral.** Comprobado como un único sistema en la [v0.42](versiones/estudio_v42.md), el mapa separa tres terrenos:
-- **Zona objetiva (no depende del gusto de nadie):** la lógica, que exista alguna verdad ([v0.27](versiones/estudio_v27.md)), los límites que impiden mandatos contradictorios o imposibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), y las consecuencias estructurales de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de los cargos comunes o usar precios bajo escasez cambiante ([v0.35](versiones/estudio_v35.md)–[v0.44](versiones/estudio_v44.md)).
+- **Zona objetiva (no depende del gusto de nadie):** la lógica, que exista alguna verdad ([v0.27](versiones/estudio_v27.md)), los límites que impiden mandatos contradictorios o imposibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), y las consecuencias estructurales de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de los cargos comunes o usar precios y competencia libre bajo escasez cambiante ([v0.35](versiones/estudio_v35.md)–[v0.45](versiones/estudio_v45.md)).
 - **Zona de solapamiento (nace en sujetos, pero fija hechos o ataduras reales):** el sufrimiento y el bienestar ([v0.4](versiones/estudio_v04.md), [v0.7](versiones/estudio_v07.md)), que sólo existen vividos por alguien pero son reales te gusten o no; los acuerdos, la confianza y los vínculos nacidos de aceptación o dependencia creada ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.41](versiones/estudio_v41.md)); la prudencia con lo que cada uno sabe ([v0.22](versiones/estudio_v22.md), [v0.32](versiones/estudio_v32.md)); y la responsabilidad por daño, los fondos compartidos y la vigilancia ejercida por los afectados ([v0.38](versiones/estudio_v38.md)–[v0.40](versiones/estudio_v40.md)).
 - **Zona subjetiva (donde la lógica no decide ni debe entrar):** los proyectos de vida propios, a quién elegir querer y cuidar con los propios medios sin dañar a nadie ([v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)), dar más de lo debido, elegir entre bienes justos incompatibles ([v0.22](versiones/estudio_v22.md)) y comprometerse con las normas con contenido.
 
@@ -179,6 +179,12 @@ Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ah
 - El precio sin límites morales tiene tres cegueras: aprueba extracciones privadas que colapsan bienes comunes (v0.43), amplifica tanto el abuso como el bienestar según el fin de quien calcula (v0.20), y deja invisibles a seres sintientes sin dinero.
 - Poner precio de mercado a cargos públicos, impunidad legal, reconocimiento moral o vidas humanas rompe la imparcialidad (v0.41), la reciprocidad ante la ley (v0.40) y la dignidad (v0.38): el dinero funciona bien como herramienta acotada dentro de un suelo común justo, no como medida universal de todo valor.
 
+**Competencia libre, margen cero, monopolios y captura del árbitro** ([v0.45](versiones/estudio_v45.md)):
+- En bienes replicables sin barreras legales, la competencia en precios empuja el margen extraordinario hacia cero y amplía el acceso frente al monopolio; pero mirar sólo la media del margen engaña, porque un monopolio (`+m`) compensado por una ruina (`-m`) también da media cero.
+- Retirar al Estado elimina privilegios legales, pero no impide todos los monopolios: costes fijos altos crean monopolio natural, el efecto de red concentra elecciones libres y los cárteles voluntarios replican al monopolista ([v0.17](versiones/estudio_v17.md)).
+- Forzar margen cero desde el primer día impide amortizar inventos costosos (`acceso = 0`); la competencia dinámica —margen temporal para inventar seguido de rápida erosión al coste— supera en acceso tanto al margen cero forzado como al monopolio permanente con una media baja pero positiva (operar a coste desde el día uno exige financiación previa aparte).
+- Un árbitro impune convierte las barreras monopolísticas en ganancia mutua (captura regulatoria), mientras un mercado sin suelo común colapsa bienes compartidos: hace falta unir libre entrada con un suelo común mínimo bajo control recíproco, transparencia y revocación ciudadana ([v0.40](versiones/estudio_v40.md)).
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
@@ -202,7 +208,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
-- El límite de subsistencia y segunda oportunidad al recobrar deudas futuras de un culpable, cómo trazar en la práctica los casos dudosos entre imprevisible e imprudente, cómo internalizar daños externos en los precios sin captura regulatoria y la frontera práctica entre asunto local y efecto sobre terceros.
+- El límite de subsistencia y segunda oportunidad al recobrar deudas futuras de un culpable, cómo trazar en la práctica los casos dudosos entre imprevisible e imprudente, cómo gestionar monopolios naturales y efectos de red (interoperabilidad, gestión cooperativa o tarifas auditadas) sin captura ni ahogar la innovación, y la frontera práctica entre asunto local y efecto sobre terceros.
 
 ## 12. Cómo leer el detalle
 
