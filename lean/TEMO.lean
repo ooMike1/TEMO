@@ -34,6 +34,7 @@ import TEMO_v38
 import TEMO_v39
 import TEMO_v40
 import TEMO_v41
+import TEMO_v42
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -176,3 +177,9 @@ import TEMO_v41
 #print axioms TEMO41.esfera_privada_y_nepotismo
 #print axioms TEMO41.limites_frente_a_terceros
 #print axioms TEMO41.origen_de_los_vinculos
+
+-- Prueba conjunta unificada: consistencia global, independencia y mapa de zonas (v0.42)
+#print axioms TEMO42.consistencia_unificada
+#print axioms TEMO42.independencia_de_pilares
+#print axioms TEMO42.pluralidad_y_fronteras
+#print axioms TEMO42.mapa_de_las_tres_zonas

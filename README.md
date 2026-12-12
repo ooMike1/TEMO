@@ -1,6 +1,6 @@
 # TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
 
-**v0.41** · **Español** · [Català](README.ca.md) · [English](README.en.md)
+**v0.42** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
 Esta **investigación filosófica abierta y verificada** busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, avanzando por entregas revisables que examinan qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva; los nombres de archivo mantienen «Tratado» por continuidad.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
@@ -16,7 +16,7 @@ La TEMO parte de la experiencia consciente. El bien incluye la continuidad de es
 
 Son propuestas, no verdades demostradas. La [v0.33](versiones/TEMO_Tratado_v33.md) separa de ellas un núcleo sobre los límites de la autoridad, que una moral objetiva no puede negar sin contradecirse, y la [v0.34](versiones/TEMO_Tratado_v34.md) fija su alcance real al cruzarlo con el anonimato y «deber implica poder».
 
-Visto en conjunto, el proyecto traza tres zonas:
+Visto en conjunto —y comprobado como sistema único en la [v0.42](versiones/TEMO_Tratado_v42.md)—, el proyecto traza tres zonas:
 - **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar, repartir riesgo, controlar el poder o separar esfera privada y cargo común ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento, la confianza y los vínculos nacidos de aceptación o dependencia creada (decisiones y actos que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño, riesgo compartido y vigilancia recíproca ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **Subjetiva:** los proyectos de vida propios, la elección de afectos y cuidado preferente con recursos propios dentro de los límites de justicia ([v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)), la entrega por encima del deber y el compromiso inicial con las propuestas con contenido ([v0.22](versiones/TEMO_Tratado_v22.md)).
@@ -67,6 +67,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 - **Reparación social, accidentes sin culpa y riesgo compartido.** Ante un accidente imprevisible grande, ningún reparto entre los dos inocentes evita arruinar al menos a uno, mientras que un fondo compartido entre participantes de la actividad común repara el daño sin arruinar ni empeorar a nadie (Calabresi 1965; Ripstein 2026). Esa carga se funda en compartir la actividad o un acuerdo previo (N4) sin tocar a terceros ajenos (N3) ni atribuir culpa colectiva (Smiley 2022); en infortunios totalmente ajenos a toda actividad o pacto, la solidaridad exige una propuesta adicional (N1 o v0.36). Un fondo ciego que cubra también imprudencias evitables vuelve dominante ser imprudente y empeora a todos, mientras que filtrarlo por previsibilidad —sólo mala suerte bruta (Dworkin 2000)— devuelve la prudencia como único equilibrio. Y si un culpable no puede pagar, el respaldo con derecho de recobro repara a la víctima sin borrar la deuda ni suplir el reconocimiento moral (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
 - **Control del árbitro y reciprocidad de la responsabilidad.** En cualquier organización finita, una vigilancia puramente jerárquica deja siempre al menos una cima sin vigilante; vigilar a todos sin autojuicio exige un ciclo recíproco. Si el árbitro juzga sus propios abusos o queda fuera de la norma que exige a los ciudadanos, abusar le conviene estrictamente (Locke 1689; Rundle 2026). Los contrapesos mutuos frenan la corrupción unilateral (Montesquieu 1748), pero permiten la colusión si falta transparencia o falta capacidad ciudadana de revocar; cerrar el circuito completo (Madison 1788) deja la honestidad como único equilibrio y devuelve su ventaja a la subsidiariedad, con el límite de que demasiadas capas de burocracia acaban costando más que la corrupción evitada. ([v0.40](versiones/TEMO_Tratado_v40.md))
 - **Vínculos cercanos frente a imparcialidad.** Priorizar a los propios seres queridos bajo una regla relacional («cada cual cuida de los suyos») cumple el anonimato bajo cualquier cambio de nombres (imparcialidad de segundo nivel: Barry 1995; Hooker 2013), a diferencia del privilegio nominal. La frontera práctica separa la esfera privada —legítima con recursos propios sin dañar a terceros— del cargo común, donde favorecer a un allegado con menos mérito es nepotismo y exige recusación (v0.40). Ningún vínculo autoriza a dañar a un tercero inocente (N3); ante urgencias extremas ajenas (Scheffler 1997), conciliar vínculos y ayuda exige fijar un umbral explícito, y los deberes especiales legítimos nacen de aceptación libre o dependencia creada, nunca de etiquetas grupales impuestas (Jeske 2026). ([v0.41](versiones/TEMO_Tratado_v41.md))
+- **Prueba conjunta unificada y mapa de las tres zonas.** Los siete pilares construidos de la v0.33 a la v0.41 conviven sin contradicción en un único modelo no vacío y sin sumas interpersonales coercitivas (Tarski 1936; Hodges 2020). Ningún pilar es redundante: en una prueba de estrés de 128 combinaciones (`2⁷`), retirar cualquier pilar rompe un teorema concreto y sólo la configuración completa pasa las siete pruebas. A la vez, existen múltiples sociedades TEMO igualmente válidas que discrepan legítimamente en la zona de solapamiento (pluralismo razonable: Rawls 1993; Wenar 2025), separando formalmente la zona objetiva (invariante en toda sociedad válida), la de solapamiento (plural entre sociedades) y la subjetiva (opciones privadas opuestas dentro de la misma sociedad). ([v0.42](versiones/TEMO_Tratado_v42.md))
 
 ## Qué no se afirma
 
@@ -77,9 +78,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 512 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 103 resultados principales.
-- **Python.** Hay 38 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 82 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v41.txt).
+- **Lean.** Hay 516 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 107 resultados principales.
+- **Python.** Hay 39 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 84 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v42.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -92,7 +93,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.41, y el historial.
+- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.42, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -125,6 +126,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Hart, H. L. A. y Honoré, T. (1985 [1959]). *Causation in the Law*, 2.ª ed. Oxford University Press. Citado según Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citado según Schmidtz y Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». En R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
@@ -150,6 +152,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nueva York: Basic Books. Citado según Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga y Mackie, según la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
+- Rawls, J. (1993). *Political Liberalism*. Nueva York: Columbia University Press. Citado según Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -164,6 +167,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). «Saints and Heroes». En A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
+- Wenar, L. (2025 [2008]). «John Rawls». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, vol. supl. 39: 103–124. Citado según McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-dilemmas/)
 - Williams, B. (1976). «Moral Luck». *Proceedings of the Aristotelian Society*, vol. supl. 50: 115–135. Citado según Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Williams, B. (1981). «Persons, Character and Morality». En *Moral Luck*. Cambridge University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)

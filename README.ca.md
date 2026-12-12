@@ -1,6 +1,6 @@
 # TEMO · La frontera entre l'objectiu i el subjectiu en la moral
 
-**v0.41** · [Español](README.md) · **Català** · [English](README.en.md)
+**v0.42** · [Español](README.md) · **Català** · [English](README.en.md)
 
 Aquesta **recerca filosòfica oberta i verificada** busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, avançant per lliuraments revisables que examinen què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva; els noms de fitxer mantenen «Tratado» per continuïtat.)* Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
 
@@ -16,7 +16,7 @@ La TEMO parteix de l'experiència conscient. El bé inclou la continuïtat d'aqu
 
 Són propostes, no veritats demostrades. La [v0.33](versiones/TEMO_Tratado_v33.md) en separa un nucli sobre els límits de l'autoritat, que una moral objectiva no pot negar sense contradir-se, i la [v0.34](versiones/TEMO_Tratado_v34.md) en fixa l'abast real en creuar-lo amb l'anonimat i «deure implica poder».
 
-Vist en conjunt, el projecte traça tres zones:
+Vist en conjunt —i comprovat com a sistema únic a la [v0.42](versiones/TEMO_Tratado_v42.md)—, el projecte traça tres zones:
 - **Objectiva:** la lògica, els límits que impedeixen mandats contradictoris, tiranies o deures incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències estructurals de cooperar, tenir cura, descentralitzar, repartir risc, controlar el poder o separar esfera privada i càrrec comú ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **De solapament:** el sofriment i el benestar (viscuts per subjectes, però reals amb independència de qui els jutja), el consentiment, la confiança i els vincles nascuts d'acceptació o dependència creada (decisions i actes que passen a lligar objectivament), la prudència segons allò que cadascú coneix i la responsabilitat per dany, risc compartit i vigilància recíproca ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.41](versiones/TEMO_Tratado_v41.md)).
 - **Subjectiva:** els projectes de vida propis, l'elecció d'afectes i cura preferent amb recursos propis dins els límits de justícia ([v0.36](versiones/TEMO_Tratado_v36.md), [v0.41](versiones/TEMO_Tratado_v41.md)), el lliurament per sobre del deure i el compromís inicial amb les propostes amb contingut ([v0.22](versiones/TEMO_Tratado_v22.md)).
@@ -67,6 +67,7 @@ El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quin
 - **Reparació social, accidents sense culpa i risc compartit.** Davant un accident imprevisible gran, cap repartiment entre els dos innocents no evita arruïnar-ne almenys un, mentre que un fons compartit entre participants de l'activitat comuna repara el dany sense arruïnar ni empitjorar ningú (Calabresi 1965; Ripstein 2026). Aquesta càrrega es fonamenta a compartir l'activitat o un acord previ (N4) sense tocar tercers aliens (N3) ni atribuir culpa col·lectiva (Smiley 2022); en infortunis totalment aliens a tota activitat o pacte, la solidaritat exigeix una proposta addicional (N1 o v0.36). Un fons cec que cobreixi també imprudències evitables fa dominant ser imprudent i empitjora tothom, mentre que filtrar-lo per previsibilitat —només mala sort bruta (Dworkin 2000)— torna la prudència com a únic equilibri. I si un culpable no pot pagar, el suport amb dret de recobrament repara la víctima sense esborrar el deute ni suplir el reconeixement moral (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
 - **Control de l'àrbitre i reciprocitat de la responsabilitat.** En qualsevol organització finita, una vigilància purament jeràrquica deixa sempre almenys un cim sense vigilant; vigilar tothom sense autojudici exigeix un cicle recíproc. Si l'àrbitre jutja els seus propis abusos o queda fora de la norma que exigeix als ciutadans, abusar li convé estrictament (Locke 1689; Rundle 2026). Els contrapesos mutus frenen la corrupció unilateral (Montesquieu 1748), però permeten la col·lusió si falta transparència o capacitat ciutadana de revocar; tancar el circuit complet (Madison 1788) deixa l'honestedat com a únic equilibri i retorna el seu avantatge a la subsidiarietat, amb el límit que massa capes de burocràcia acaben costant més que la corrupció evitada. ([v0.40](versiones/TEMO_Tratado_v40.md))
 - **Vincles propers davant la imparcialitat.** Prioritzar els propis éssers estimats sota una regla relacional («cadascú té cura dels seus») compleix l'anonimat sota qualsevol canvi de noms (imparcialitat de segon nivell: Barry 1995; Hooker 2013), a diferència del privilegi nominal. La frontera pràctica separa l'esfera privada —legítima amb recursos propis sense danyar tercers— del càrrec comú, on afavorir un proper amb menys mèrit és nepotisme i exigeix recusació (v0.40). Cap vincle no autoritza a danyar un tercer innocent (N3); davant urgències extremes alienes (Scheffler 1997), conciliar vincles i ajuda exigeix fixar un llindar explícit, i els deures especials legítims neixen d'acceptació lliure o dependència creada, mai d'etiquetes grupals imposades (Jeske 2026). ([v0.41](versiones/TEMO_Tratado_v41.md))
+- **Prova conjunta unificada i mapa de les tres zones.** Els set pilars construïts de la v0.33 a la v0.41 conviuen sense contradicció en un únic model no buit i sense sumes interpersonals coercitives (Tarski 1936; Hodges 2020). Cap pilar no és redundant: en una prova d'estrès de 128 combinacions (`2⁷`), retirar qualsevol pilar trenca un teorema concret i només la configuració completa passa les set proves. Alhora, existeixen múltiples societats TEMO igualment vàlides que discrepen legítimament a la zona de solapament (pluralisme raonable: Rawls 1993; Wenar 2025), separant formalment la zona objectiva (invariant en tota societat vàlida), la de solapament (plural entre societats) i la subjectiva (opcions privades oposades dins la mateixa societat). ([v0.42](versiones/TEMO_Tratado_v42.md))
 
 ## Què no s'afirma
 
@@ -77,9 +78,9 @@ El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quin
 
 ## Comprovació
 
-- **Lean.** Hi ha 512 teoremes en Lean 4.19.0, amb Mathlib fixada en una versió concreta. Cap no fa servir `sorry` ni declara axiomes propis. Com a molt, depenen dels tres axiomes lògics estàndard de Lean: `propext`, `Classical.choice` i `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 103 resultats principals.
-- **Python.** Hi ha 38 programes que només fan servir la biblioteca estàndard i repeteixen els models finits cas per cas.
-- **Registre.** L'última verificació completa va executar 82 ordres, totes sense error, i és al [registre](versiones/TEMO_resultados_v41.txt).
+- **Lean.** Hi ha 516 teoremes en Lean 4.19.0, amb Mathlib fixada en una versió concreta. Cap no fa servir `sorry` ni declara axiomes propis. Com a molt, depenen dels tres axiomes lògics estàndard de Lean: `propext`, `Classical.choice` i `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 107 resultats principals.
+- **Python.** Hi ha 39 programes que només fan servir la biblioteca estàndard i repeteixen els models finits cas per cas.
+- **Registre.** L'última verificació completa va executar 84 ordres, totes sense error, i és al [registre](versiones/TEMO_resultados_v42.txt).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -92,7 +93,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesi.
-- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament, de la v0.4 a la v0.41, i l'historial.
+- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament, de la v0.4 a la v0.42, i l'historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de mòduls i una arrel per versió, i l'entrada comuna `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila i executa tot.
 
@@ -125,6 +126,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Hart, H. L. A. i Honoré, T. (1985 [1959]). *Causation in the Law*, 2a ed. Oxford University Press. Citat segons Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citat segons Schmidtz i Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Hobbes, T. (1651). *Leviathan*, cap. 14 i 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». A R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, p. 719–728. Oxford University Press. Citat segons Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
@@ -150,6 +152,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nova York: Basic Books. Citat segons Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga i Mackie, segons la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
+- Rawls, J. (1993). *Political Liberalism*. Nova York: Columbia University Press. Citat segons Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
@@ -164,6 +167,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). «Saints and Heroes». A A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
+- Wenar, L. (2025 [2008]). «John Rawls». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, vol. supl. 39: 103–124. Citat segons McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-dilemmas/)
 - Williams, B. (1976). «Moral Luck». *Proceedings of the Aristotelian Society*, vol. supl. 50: 115–135. Citat segons Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Williams, B. (1981). «Persons, Character and Morality». A *Moral Luck*. Cambridge University Press. Citat segons Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
