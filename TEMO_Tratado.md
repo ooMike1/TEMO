@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Teoría Existencial de la Moral Objetiva. Estado tras la v0.36, 12 de diciembre de 2026.**
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.37, 12 de diciembre de 2026.**
 
 Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
@@ -156,6 +156,8 @@ Ante la decisión de ayudar, las tres son la misma regla con más o menos clases
 
 **El amor como propuesta de valor y motivación.** La TEMO adopta el amor universal práctico —orientar voluntariamente la acción hacia el cuidado de toda conciencia— como propuesta explícita, fuera del núcleo lógico y subordinada a los límites de justicia (N3–N4). El cuidado mutuo estabiliza sin fuerza el pacto óptimo de la v0.35 y mueve a ayudar con coste propio más allá del deber, pero el cuidado unilateral expone a la explotación. El amor selectivo hacia personas concretas puede perjudicar o ignorar a terceros y viola el anonimato; el universal es anónimo, pero empata en choques simétricos. Además, amar a alguien no da autoridad para imponerle «su bien» por la fuerza (paternalismo), y bajo «deber implica poder» sólo puede exigirse el cuidado voluntario, nunca un sentimiento involuntario (Kant). ([v0.36](versiones/TEMO_Tratado_v36.md))
 
+**Decisiones en grupo: unanimidad, mayoría y descentralización.** Cuando un grupo debe elegir una sola regla común sin unanimidad, exigir veto de todos convierte el punto de partida en un privilegio oculto, mientras que la mayoría por pares entra en ciclos donde decide quien fija el orden de votación (Condorcet) y puede perjudicar a minorías. La descentralización supera a la centralización uniforme en asuntos separables, aprovecha el conocimiento local (Hayek) y protege mediante la salida voluntaria (N4). Sin embargo, sin un suelo común mínimo falla en tres casos: efectos sobre terceros sin voto (río contaminado), bienes compartidos donde decidir por separado desperdicia (v0.35), y minorías atrapadas sin salida frente a mayorías locales. La subsidiariedad justa —decidir en local lo separable con un suelo común mínimo para terceros y minorías sin salida— supera estrictamente a ambos extremos, pero pierde esa ventaja si el suelo común se corrompe. ([v0.37](versiones/TEMO_Tratado_v37.md))
+
 ## 9. La intuición como indicio
 
 Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple. Si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no es indicio, por muchos que coincidan. Hay tres salidas:
@@ -198,7 +200,7 @@ La TEMO no afirma ni niega a Dios.
 - Lo creíble que sea de entrada cada hipótesis sobre Dios, cómo leer «bueno» y qué axioma lo une con «mejor».
 - Qué cuenta como conocido al hablar de lo mejor, y cómo elegir entre varias cosas que nada supera.
 - Si una moral objetiva adopta la realizabilidad conjunta frente a los dilemas, cómo justificar la premisa puente de no forzar a quien no debe y cómo tratar los empates simétricos cuando abstenerse tiene coste.
-- Las decisiones colectivas sin unanimidad (regla de mayoría y teorema de Arrow), la distinción formal entre daño, intención, error previsible y responsabilidad, y cómo articular vínculos particulares legítimos con la imparcialidad hacia terceros sin una medida escalar universal.
+- La distinción formal entre daño, intención, error previsible y responsabilidad, cómo trazar la frontera entre asunto local y efecto sobre terceros, cómo frenar la corrupción de un suelo común en subsidiariedad, y cómo articular vínculos particulares legítimos con la imparcialidad hacia terceros sin una medida escalar universal.
 
 ## 12. Cómo leer el detalle
 

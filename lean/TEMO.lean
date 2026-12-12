@@ -29,6 +29,7 @@ import TEMO_v33
 import TEMO_v34
 import TEMO_v35
 import TEMO_v36
+import TEMO_v37
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -141,3 +142,9 @@ import TEMO_v36
 #print axioms TEMO36.selectivo_y_universal
 #print axioms TEMO36.limites_del_amor
 #print axioms TEMO36.amor_bajo_justicia
+
+-- Decisiones en grupo: unanimidad, mayoría y descentralización (v0.37)
+#print axioms TEMO37.unanimidad_y_mayoria
+#print axioms TEMO37.ventaja_descentralizada
+#print axioms TEMO37.limites_descentralizacion
+#print axioms TEMO37.subsidiariedad_supera_extremos

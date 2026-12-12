@@ -1,6 +1,6 @@
 # TEMO · Teoría Existencial de la Moral Objetiva
 
-**v0.36** · **Español** · [Català](README.ca.md) · [English](README.en.md)
+**v0.37** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
 Esta investigación filosófica examina qué puede sostenerse de una moral objetiva y con qué premisas. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
@@ -57,6 +57,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 - **Lo que no puede negarse y sus límites.** Una moral objetiva no puede mandar a nadie una cosa y su contraria (Kant 1797). Con esa condición, nada que puedan tener a la vez dos partes enfrentadas da autoridad por sí solo: ni poder hacer algo, ni necesitarlo, ni saber más, ni quererlo para los propios fines, ni tomarlo por el mal menor. Las premisas de la TEMO que lo dicen forman su núcleo. Lo que cuenta como bien, la imparcialidad y la defensa siguen como propuestas, porque negarlos no lleva a contradicción (Mill 1863). Quien admita dilemas verá dilemas donde aquí hay contradicciones (Marcus 1980). Sin embargo, no deber obedecer no prohíbe todavía forzar: pasar a la prohibición de someter exige una premisa puente, y la lógica sola admite la moral vacía. Al añadir el anonimato cae el privilegio de un solo tirano, pero ninguna precedencia anónima desempata un choque simétrico. Con mundos posibles, «deber implica poder» (Kant 1793) separa al ser incapaz del agente moral, la aglomeración marca la frontera exacta con los dilemas (Williams 1965) y la realizabilidad conjunta entre varias personas atrapa los choques físicos entre agentes distintos (Steiner 1994). ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md))
 - **Libertad propia y «no desperdiciar».** Proteger una esfera personal (N3) y no elegir algo peor para todos que otra opción chocan si al menos dos personas se entrometen en lo ajeno (Sen 1970). Basta que una sea tolerante para que coincidan sin ciclos. Leer N3 como juego de decisiones libres evita el ciclo con preferencias separables pero desperdicia (Nozick 1974); un pacto voluntario (N4) recupera «no desperdiciar» sin imponer nada, aunque se deshace sin compromiso vinculante. Y si las preferencias se invierten según lo que haga el otro, N3 forma un ciclo por sí sola sin usar «no desperdiciar», sin equilibrio puro ni pacto que mejore a ambos (Gibbard 1974). ([v0.35](versiones/TEMO_Tratado_v35.md))
 - **El amor como propuesta de valor.** La TEMO adopta el amor universal práctico (cuidado voluntario de toda conciencia) como propuesta explícita subordinada a la justicia (N3–N4), no deducible por lógica. El cuidado mutuo estabiliza sin fuerza el acuerdo de la v0.35 y mueve a ayudar más allá del deber (Frankfurt 1999), pero el cuidado unilateral expone a la explotación. El amor selectivo puede perjudicar a terceros y rompe el anonimato (Williams 1981); el universal es anónimo pero empata en choques simétricos. Ningún amor autoriza a imponer «el bien» por la fuerza (Mill 1859), y bajo «deber implica poder» sólo puede exigirse el cuidado voluntario, nunca un sentimiento involuntario (Kant 1785). ([v0.36](versiones/TEMO_Tratado_v36.md))
+- **Decisiones en grupo y descentralización.** Sin unanimidad, el veto convierte el punto de partida en privilegio oculto, mientras que la mayoría entra en ciclos donde decide quien fija el orden de votación (Condorcet 1785) y puede perjudicar a minorías. La descentralización gana en asuntos separables, información local (Hayek 1945) y salida voluntaria (N4), pero falla sola ante daños a terceros, bienes compartidos y minorías atrapadas sin salida. La subsidiariedad —decisión local en lo separable más suelo común mínimo— supera a ambos extremos mientras el suelo común no se corrompa. ([v0.37](versiones/TEMO_Tratado_v37.md))
 
 ## Qué no se afirma
 
@@ -67,9 +68,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 492 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 83 resultados principales.
-- **Python.** Hay 33 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 72 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v36.txt).
+- **Lean.** Hay 496 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 87 resultados principales.
+- **Python.** Hay 34 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 74 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v37.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -82,7 +83,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.36, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.37, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -99,12 +100,15 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Chisholm, R. M. y Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
+- Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. París. Citado según List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». En *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Citado según Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
+- Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. Citado según Schmidtz y Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Kant, I. (1785). *Grundlegung zur Metaphysik der Sitten*, sección primera. Akademie-Ausgabe IV, 399. [korpora.org](https://korpora.org/kant/aa04/399.html)
