@@ -2,7 +2,7 @@
 
 **v0.37** · [Español](README.md) · **Català** · [English](README.en.md)
 
-Aquesta recerca filosòfica examina què es pot sostenir d'una moral objectiva i amb quines premisses. Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
+Aquesta recerca filosòfica busca raonar amb lògica **on cau la frontera —i on se solapen— l'objectivitat i la subjectivitat en la moral**, examinant què es pot sostenir de manera objectiva i què depèn de propostes o decisions personals. Cada resultat formal està demostrat en Lean 4, i cada model finit es comprova per enumeració en Python. La [síntesi](TEMO_Tratado.md) reuneix els resultats, i les [versions](versiones/README.md) conserven cada pas (en castellà).
 
 ## La teoria
 
@@ -15,6 +15,11 @@ La TEMO parteix de l'experiència conscient. El bé inclou la continuïtat d'aqu
 - i la defensa limitada.
 
 Són propostes, no veritats demostrades. La [v0.33](versiones/TEMO_Tratado_v33.md) en separa un nucli sobre els límits de l'autoritat, que una moral objectiva no pot negar sense contradir-se, i la [v0.34](versiones/TEMO_Tratado_v34.md) en fixa l'abast real en creuar-lo amb l'anonimat i «deure implica poder».
+
+Vist en conjunt, el projecte traça tres zones:
+- **Objectiva:** la lògica, els límits que impedeixen mandats contradictoris, tiranies o deures incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), i les conseqüències estructurals de cooperar, tenir cura o descentralitzar ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.37](versiones/TEMO_Tratado_v37.md)).
+- **De solapament:** el sofriment i el benestar (viscuts per subjectes, però reals amb independència de qui els jutja), el consentiment i la confiança acceptats davant un altre (decisions lliures que passen a lligar objectivament) i la prudència segons allò que cadascú coneix ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md)).
+- **Subjectiva:** els projectes de vida propis, els vincles afectius particulars, el lliurament per sobre del deure i el compromís inicial amb les propostes amb contingut ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 El mètode no busca demostrar la teoria a qualsevol preu, sinó esbrinar en quines condicions val i on falla. Cada enunciat es classifica com a definició, premissa, teorema, contramodel o pregunta oberta. A més, es comprova què passa en retirar cada premissa.
 

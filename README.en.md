@@ -2,7 +2,7 @@
 
 **v0.37** · [Español](README.md) · [Català](README.ca.md) · **English**
 
-This philosophical investigation examines what can be sustained about an objective morality and under which premises. Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
+This philosophical investigation seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, examining what can be sustained objectively and what depends on proposals or personal choices. Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 
 ## The theory
 
@@ -15,6 +15,11 @@ TEMO starts from conscious experience. The good includes the continuity of that 
 - and limited defense.
 
 They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself, and [v0.34](versiones/TEMO_Tratado_v34.md) determines its real reach by crossing it with anonymity and "ought implies can."
+
+Taken as a whole, the project maps three zones:
+- **Objective:** logic, the limits that rule out contradictory commands, tyrannies, or jointly impossible duties ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the structural consequences of cooperating, caring, or decentralizing ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.37](versiones/TEMO_Tratado_v37.md)).
+- **Overlapping:** suffering and well-being (experienced by subjects, yet real independently of any observer's approval), consent and trust accepted before another (free choices that become objectively binding), and prudence under what each person knows ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md)).
+- **Subjective:** personal life projects, particular affective bonds, generosity beyond duty, and the initial commitment of the will to substantive proposals ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
 

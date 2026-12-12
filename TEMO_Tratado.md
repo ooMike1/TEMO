@@ -2,7 +2,7 @@
 
 **Teoría Existencial de la Moral Objetiva. Estado tras la v0.37, 12 de diciembre de 2026.**
 
-Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
+Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Su objetivo es razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
 ## 1. La teoría
 
@@ -50,6 +50,11 @@ La [v0.34](versiones/TEMO_Tratado_v34.md) acota y amplía ese núcleo en cuatro 
 - **Choques entre varias personas:** exigir que todos puedan cumplir a la vez sus deberes en un mismo mundo (realizabilidad conjunta) extiende el núcleo a conflictos entre personas distintas —como cruzar a la vez un puente estrecho— que la v0.33 no detectaba.
 
 El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5, la premisa puente de no forzar, el amor universal práctico ([v0.36](versiones/TEMO_Tratado_v36.md)) y los demás conceptos. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
+
+**La frontera entre lo objetivo y lo subjetivo.** Visto en conjunto, el tratado distribuye la moral en tres zonas:
+- **Zona objetiva (no depende de ningún sujeto particular):** la lógica, que exista alguna verdad ([v0.27](versiones/TEMO_Tratado_v27.md)), los límites de autoridad que impiden contradicciones, tiranías y mandatos imposibles o incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, entrometerse, cuidar o descentralizar ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.37](versiones/TEMO_Tratado_v37.md)).
+- **Zona de solapamiento (nace en sujetos, pero fija hechos o ataduras objetivos):** el sufrimiento y el bienestar ([v0.4](versiones/TEMO_Tratado_v04.md), [v0.7](versiones/TEMO_Tratado_v07.md)), que sólo existen vividos por alguien pero no cambian según la aprobación del observador; el consentimiento y la confianza aceptados ante otro ([v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md)), que nacen de una decisión libre y pasan a atar objetivamente; y la prudencia o lo mejor conocido ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.32](versiones/TEMO_Tratado_v32.md)), donde el criterio es común pero lo conocido y lo posible varían según cada sujeto.
+- **Zona subjetiva (donde la lógica no decide ni debe invadir):** los proyectos propios, los vínculos afectivos particulares, la generosidad por encima del deber, la elección entre bienes justos incompatibles ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)) y el compromiso inicial de la voluntad con las propuestas con contenido (N1–N2, no forzar y amor universal).
 
 ## 2. El método
 
