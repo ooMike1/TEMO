@@ -39,6 +39,7 @@ import Estudio_v43
 import Estudio_v44
 import Estudio_v45
 import Estudio_v46
+import Estudio_v47
 
 -- Estudio · Lo objetivo y lo subjetivo en la moral.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -211,3 +212,9 @@ import Estudio_v46
 #print axioms Estudio46.desplazamiento_moral_por_multa
 #print axioms Estudio46.complejidad_legal_opacidad_y_barrera
 #print axioms Estudio46.criterio_ley_sobrante_y_frontera
+
+-- Paradoja de la tolerancia, corte de conducta y captura del censor (v0.47)
+#print axioms Estudio47.asimetria_y_supervivencia_tolerancia
+#print axioms Estudio47.corte_entre_ideas_y_fuerza
+#print axioms Estudio47.captura_del_censor
+#print axioms Estudio47.frontera_defensa_tolerancia

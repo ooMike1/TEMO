@@ -1,7 +1,7 @@
 name = "estudio"
-version = "0.46.0"
+version = "0.47.0"
 srcDir = "lean"
-defaultTargets = ["Estudio_v06", "Estudio_v07", "Estudio_v08", "Estudio_v09", "Estudio_v10", "Estudio_v11", "Estudio_v12", "Estudio_v13", "Estudio_v14", "Estudio_v15", "Estudio_v16", "Estudio_v17", "Estudio_v18", "Estudio_v19", "Estudio_v20", "Estudio_v21", "Estudio_v22", "Estudio_v23", "Estudio_v24", "Estudio_v25", "Estudio_v26", "Estudio_v27", "Estudio_v28", "Estudio_v29", "Estudio_v30", "Estudio_v31", "Estudio_v32", "Estudio_v33", "Estudio_v34", "Estudio_v35", "Estudio_v36", "Estudio_v37", "Estudio_v38", "Estudio_v39", "Estudio_v40", "Estudio_v41", "Estudio_v42", "Estudio_v43", "Estudio_v44", "Estudio_v45", "Estudio_v46", "Estudio"]
+defaultTargets = ["Estudio_v06", "Estudio_v07", "Estudio_v08", "Estudio_v09", "Estudio_v10", "Estudio_v11", "Estudio_v12", "Estudio_v13", "Estudio_v14", "Estudio_v15", "Estudio_v16", "Estudio_v17", "Estudio_v18", "Estudio_v19", "Estudio_v20", "Estudio_v21", "Estudio_v22", "Estudio_v23", "Estudio_v24", "Estudio_v25", "Estudio_v26", "Estudio_v27", "Estudio_v28", "Estudio_v29", "Estudio_v30", "Estudio_v31", "Estudio_v32", "Estudio_v33", "Estudio_v34", "Estudio_v35", "Estudio_v36", "Estudio_v37", "Estudio_v38", "Estudio_v39", "Estudio_v40", "Estudio_v41", "Estudio_v42", "Estudio_v43", "Estudio_v44", "Estudio_v45", "Estudio_v46", "Estudio_v47", "Estudio"]
 
 [[require]]
 name = "mathlib"
@@ -131,6 +131,9 @@ name = "Estudio_v45"
 
 [[lean_lib]]
 name = "Estudio_v46"
+
+[[lean_lib]]
+name = "Estudio_v47"
 
 [[lean_lib]]
 name = "Estudio"

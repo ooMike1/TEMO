@@ -1,12 +1,12 @@
 # 道德中的客观与主观 · 可验证伦理学研究
 
-**v0.46** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.47** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 532 条定理与 Python 中 43 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 536 条定理与 Python 中 44 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 开放社会的最低规则框架
 
-在本研究前提下，自由繁荣的社会把价格、协议与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，并让裁判者接受相互监督、公开透明、公民罢免与简洁规则约束。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助与文化（[v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)）。
+在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，并让裁判者接受相互监督、公开透明、公民罢免与简洁规则约束。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助与文化（[v0.37](versiones/estudio_v37.md)–[v0.47](versiones/estudio_v47.md)）。
 
 ## 适用于任何人的伦理原则
 
@@ -17,16 +17,16 @@
 3. **订清晰协议，守当面诺言。** 坚持自由、透明且尊重第三方的协议（[v0.17](versiones/estudio_v17.md)）；信守向他人许下的承诺，或在他人依赖你时及时提前告知（[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)）。
 4. **分清私情与公职。** 在尊重他人前提下用自身时间与资源优先照料亲友（[v0.36](versiones/estudio_v36.md)）；身处公职或管理公共基金时按能力选拔，遇亲近者参与主动回避（[v0.41](versiones/estudio_v41.md)）。
 5. **弥补实损，共担意外。** 区分过错与赔偿，面对道德伤害给予真诚承认（[v0.38](versiones/estudio_v38.md)），并由共同参与同一活动的人通过分担基金覆盖重大意外（[v0.39](versiones/estudio_v39.md)）。
-6. **就近决策、监督裁判并精简法律。** 本地事务贴近当事方决定，同时以共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)），让裁判者接受相互监督、公开透明与公民罢免（[v0.40](versiones/estudio_v40.md)），并保留少数清晰法律，在共享道德已足以维系之处让位于自觉规范（[v0.46](versiones/estudio_v46.md)）。
+6. **就近决策、监督裁判、精简法律并守护公开辩论。** 本地事务贴近当事方决定，同时以共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)），让裁判者接受相互监督、公开透明与公民罢免（[v0.40](versiones/estudio_v40.md)），在共享道德已足以维系之处保持少数清晰法律（[v0.46](versiones/estudio_v46.md)），并用论辩回应不容忍观点、将法律强制限定于有公开证据与受监督裁判把关的胁迫或迫在眉睫的危险（[v0.47](versiones/estudio_v47.md)）。
 7. **护弱者、守公地、明市场边界。** 保护处于契约之外的感知生命，对共享资源遵守可持续限额（[v0.43](versiones/estudio_v43.md)），并把价格与自由准入结合以节约资源、消解陈旧租金，同时把公职、法治责任与人的生命留在市场之外（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）。
 
 ## 本研究的核心发现
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
 - **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的具体模型中自洽并存；每根支柱都至关重要（撤掉任意一根即破一项检验），且多个合法社会可在门槛或协议上存在差异（[v0.42](versiones/estudio_v42.md)、[v0.43](versiones/estudio_v43.md)）。
-- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）以及单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）各自在何处需要补充。
+- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）以及面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）各自在何处需要补充。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争以及界定日常道德、冗余法律与最低法网的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.46](versiones/estudio_v46.md)）。
+  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网以及防卫开放社会免遭胁迫同时防范审查者俘获的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.47](versiones/estudio_v47.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -53,6 +53,7 @@
 - **经济计算、货币与边界。** 在公正规则与物质产品下，保持计算能力降低不确定性与浪费，造福缓解可避免匮乏与痛苦的人。面对稀缺性变化的可替代物资，价格比固定计划更省浪费（稀缺性恒定时持平），判定其更佳须明示价值前提（N1）。孤立价格有三盲区——耗竭公共资源、既服务善意也服务剥削、遗漏货币外的感知生命——因此守护公正、法治与尊严要把公职、法律责任与生命留在市场之外（[v0.44](versiones/estudio_v44.md)）。
 - **自由竞争、零利润边际、垄断与俘获。** 在可复制且自由准入的商品上，价格竞争把超额利润推向零并扩大可及性；但单看零均值会误导，因为垄断（`+m`）配亏损（`-m`）均值同样为零。此外，即便在国家之外也会出现垄断（高固定成本、网络效应与自愿卡特尔），而高成本创新要么需要阶段性利润随后迅速模仿——在可及性上胜过强行零利润与永久垄断——要么需要另行预先筹资。最后，免责裁判者会使花钱筑起垄断壁垒对双方有利，而孤立市场会耗竭公共资源：把自由准入与受相互监督、公开透明及公民罢免约束的共同底线结合起来，就能同时化解两种风险（[v0.45](versiones/estudio_v45.md)）。
 - **共享道德、社会压力与冗余法律。** 在彼此可见的社群中，只要声誉与道德自律胜过诱惑，共同规范就能以零强制成本维系合作；相反，匿名状态、个人抵制的高昂代价、脱离证据的流言、受困少数群体与公共资源需要最低保障。在道德本已奏效之处引入轻罚，会把责任变成标价并恶化结果，而重复重罚则徒增管理开销。法律复杂度一旦超出普通公民的审视能力，有效透明便告失效，暗箱串通重新抬头（[v0.40](versiones/estudio_v40.md)），固定合规文书成本也会挤出小竞争者、护住巨头（[v0.45](versiones/estudio_v45.md)）。四项独立筛查——保护第三方或公共资源、补足单靠道德尚待补位之处、避免的损害大于总成本、保持清晰度与平等准入——能够客观识别冗余法律并确立必要最低法网，而中间程度的预防风险则留给各社会自主多元抉择（[v0.46](versiones/estudio_v46.md)）。
+- **宽容悖论、观点与强制的界线以及审查者俘获。** 把宽容界定为平等且兼容的自由即可化解逻辑矛盾（[v0.34](versiones/estudio_v34.md)）：阻挡奴役守护自由共处，而对持续胁迫无限宽容会在有限时间内摧毁开放社会，以防卫为名削减和平自由亦然。只要反驳论证与公共舆论能够遏制错误观念，禁止可辩论意见便属冗余法律（[v0.46](versiones/estudio_v46.md)），法律强制仅应介入暴力胁迫或来不及辩论的迫近危险。同时，免责审查者必有动机滥用否决权，模糊标签会熄灭透明并重开暗箱串通（[v0.40](versiones/estudio_v40.md)），无证据惩处会迫使和平批评者噤声：四项独立条件——胁迫或迫近危险行为、清晰公开证据、可罢免的相互监督与合比例性——将正当防卫同滥权审查区分开来，而依据制度稳固度划定的预防缓冲区间则留给各社会多元选择（[v0.47](versiones/estudio_v47.md)）。
 
 ## 研究范围与边界
 
@@ -63,9 +64,9 @@
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 532 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 123 项主要结果。
-- **Python：** 43 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 92 条命令（[验证日志](versiones/resultados_v46.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 536 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 127 项主要结果。
+- **Python：** 44 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 94 条命令（[验证日志](versiones/resultados_v47.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -78,7 +79,7 @@ lake build
 ## 仓库结构
 
 - [`SINTESIS.md`](SINTESIS.md)：通俗完整的综合综述（西班牙语）。
-- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.46）的正文、审计、Python 检验脚本、运行日志及演变历史。
+- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.47）的正文、审计、Python 检验脚本、运行日志及演变历史。
 - [`lean/`](lean/Estudio.lean)：按版本组织的 Lean 模块及统一入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：一键编译并核验全部内容。
 
@@ -106,6 +107,7 @@ lake build
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
 - Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. 转引自 Lippert-Rasmussen (2023), «Justice and Bad Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/federalism/)
+- Forst, R. (2026 [2007]). «Toleration». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/toleration/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». 载于 *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. 转引自 Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mohism/)
 - Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. 转引自 Rundle & Waldron (2026), «The Rule of Law», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
@@ -122,6 +124,7 @@ lake build
 - Hobbes, T. (1651). *Leviathan*, chs. 14 & 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». 载于 R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. 转引自 Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
+- Howard, J. W. (2024). «Freedom of Speech». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/freedom-speech/)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/special-obligations/)
 - Jollimore, T. (2026 [2002]). «Impartiality». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
@@ -150,6 +153,8 @@ lake build
 - Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. 转引自 Bicchieri, Muldoon & Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie，转引自 *Internet Encyclopedia of Philosophy*：[«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/)。
+- Popper, K. R. (1945). *The Open Society and Its Enemies*, vol. 1, ch. 7, note 4. London: Routledge.
+- Rawls, J. (1971). *A Theory of Justice*, § 35. Cambridge, MA: Harvard University Press.
 - Rawls, J. (1993). *Political Liberalism*. New York: Columbia University Press. 转引自 Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)
 - Rundle, K. & Waldron, J. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
