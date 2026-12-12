@@ -98,7 +98,7 @@ lake build
 
 The texts are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The code (Lean, Python, and scripts) is licensed under [Apache 2.0](LICENSE). Quotations from other authors are not covered by these licenses.
 
-Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
+Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited authors and developed in dialogue with AI assistants. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
 
 ## Main sources
 

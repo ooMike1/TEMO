@@ -98,7 +98,7 @@ lake build
 
 Los textos están bajo [CC BY 4.0](LICENSE-CC-BY-4.0.txt). El código (Lean, Python y scripts) está bajo [Apache 2.0](LICENSE). Las citas de otros autores no quedan cubiertas por estas licencias.
 
-Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean comprueba las demostraciones; las premisas y la lectura de los autores quedan a juicio del lector.
+Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA. Lean comprueba las demostraciones; las premisas y la lectura de los autores quedan a juicio del lector.
 
 ## Fuentes principales
 
