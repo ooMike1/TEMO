@@ -1,6 +1,6 @@
 # TEMO · Existential Theory of Objective Morality
 
-[Español](README.md) · **English**
+**v0.35** · [Español](README.md) · **English**
 
 This philosophical investigation examines what can be sustained about an objective morality and under which premises. Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 

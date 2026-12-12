@@ -1,6 +1,6 @@
 # TEMO · Teoría Existencial de la Moral Objetiva
 
-**Español** · [English](README.en.md)
+**v0.35** · **Español** · [English](README.en.md)
 
 Esta investigación filosófica examina qué puede sostenerse de una moral objetiva y con qué premisas. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
