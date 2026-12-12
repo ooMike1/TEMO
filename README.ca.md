@@ -4,6 +4,10 @@
 
 **Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 532 teoremes en Lean 4 i 43 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
 
+## Marc mínim de regles per a una societat oberta
+
+Sota les premisses de l'estudi, una societat lliure i pròspera deixa preus, acords i convivència quotidiana a la iniciativa i la moral compartida, i concentra la llei en set garanties mínimes. Assegura reparació davant força, robatori i engany, contractes i propietat clars entre desconeguts, judicis amb proves i defensa que separen culpa i atzar, i límits davant danys a tercers i esgotament de béns comuns. Alhora, protegeix la lliure entrada davant privilegis, càrtels i monopolis naturals o de xarxa, manté fora del mercat càrrecs públics, justícia, vides humanes i éssers fora de contracte, i sotmet els àrbitres a control recíproc, transparència, revocació i regles simples. Sobre aquest sòl hi caben múltiples societats vàlides que trien lliurement la seva precaució, solidaritat i cultura ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
+
 ## Principis ètics aplicables a qualsevol persona
 
 Sota les premisses explícites d'aquest estudi —valorar el benestar de qui sent i respectar l'autonomia de cada persona—, aquests set criteris orienten les decisions quotidianes:
@@ -15,8 +19,6 @@ Sota les premisses explícites d'aquest estudi —valorar el benestar de qui sen
 5. **Repara el dany i comparteix l'atzar.** Distingeix culpa i reparació, ofereix reconeixement sincer davant el dany moral ([v0.38](versiones/estudio_v38.md)) i cobreix els accidents fortuïts grans mitjançant fons entre els qui comparteixen aquesta activitat ([v0.39](versiones/estudio_v39.md)).
 6. **Decideix a prop, vigila qui arbitra i limita les lleis.** Resol allò local a prop dels afectats amb un sòl comú per a veïns i minories ([v0.37](versiones/estudio_v37.md)), sotmet qui arbitra a control recíproc, transparència i revocació ciutadana ([v0.40](versiones/estudio_v40.md)), i conserva poques lleis clares que deixin pas a la moral compartida allà on ja basta ([v0.46](versiones/estudio_v46.md)).
 7. **Cuida allò fràgil, allò comú i el límit del mercat.** Protegeix els éssers sentents al marge de contractes, respecta quotes sostenibles en béns compartits ([v0.43](versiones/estudio_v43.md)) i aprofita els preus juntament amb la lliure entrada per estalviar recursos i erosionar rendes velles, mantenint fora del mercat els càrrecs públics, la llei i les vides humanes ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
-
-**Marc mínim de regles per a una societat oberta.** Sota les premisses de l'estudi, una societat lliure, pròspera i vigilable deixa preus, acords i convivència quotidiana a la iniciativa i la moral compartida, i concentra la llei en set funcions mínimes que requereixen suport explícit: (1) frenar la força, el robatori i l'engany amb reparació; (2) assegurar propietat clara i compliment de contractes entre desconeguts; (3) resoldre disputes amb proves imparcials, defensa i separació entre culpa i atzar; (4) limitar danys a tercers i fixar quotes sostenibles en béns compartits; (5) preservar la lliure entrada davant privilegis, càrtels i abusos de monopolis naturals o de xarxa; (6) mantenir fora del mercat càrrecs públics, sentències, vides humanes i la protecció de qui queda fora de contractes; i (7) sotmetre els mateixos àrbitres a control recíproc, transparència, revocació i un límit de simplicitat legal. Sobre aquest sòl comú hi caben múltiples societats vàlides que trien lliurement els seus llindars de precaució, solidaritat i cultura ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
 
 ## Què descobreix aquest estudi
 

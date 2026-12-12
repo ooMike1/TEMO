@@ -4,6 +4,10 @@
 
 **Estudio formal y comprobable de la ética** que traza por ordenador dónde acaba la lógica y dónde empieza la elección moral: 532 teoremas en Lean 4 y 43 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
 
+## Marco mínimo de reglas para una sociedad abierta
+
+Bajo las premisas del estudio, una sociedad libre y próspera deja precios, acuerdos y convivencia cotidiana a la iniciativa y la moral compartida, y concentra la ley en siete garantías mínimas. Asegura reparación ante fuerza, robo y engaño, contratos y propiedad claros entre desconocidos, juicios con pruebas y defensa que separan culpa y azar, y límites frente a daños a terceros y agotamiento de bienes comunes. A la vez, protege la libre entrada frente a privilegios, cárteles y monopolios naturales o de red, mantiene fuera del mercado cargos públicos, justicia, vidas humanas y seres fuera de contrato, y somete a los árbitros a control recíproco, transparencia, revocación y reglas simples. Sobre este suelo caben múltiples sociedades válidas que eligen libremente su precaución, solidaridad y cultura ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
+
 ## Principios éticos aplicables a cualquiera
 
 Bajo las premisas explícitas de este estudio —valorar el bienestar de quien siente y respetar la autonomía de cada persona—, estos siete criterios orientan las decisiones cotidianas:
@@ -15,8 +19,6 @@ Bajo las premisas explícitas de este estudio —valorar el bienestar de quien s
 5. **Repara el daño y comparte el azar.** Distingue culpa y reparación, ofrece reconocimiento sincero ante el daño moral ([v0.38](versiones/estudio_v38.md)) y cubre los accidentes fortuitos grandes mediante fondos entre quienes comparten esa actividad ([v0.39](versiones/estudio_v39.md)).
 6. **Decide cerca, vigila al árbitro y limita las leyes.** Resuelve lo local cerca de los afectados con un suelo común para vecinos y minorías ([v0.37](versiones/estudio_v37.md)), somete a quien arbitra a control recíproco, transparencia y revocación ciudadana ([v0.40](versiones/estudio_v40.md)), y conserva pocas leyes claras que dejen paso a la moral compartida allí donde ya basta ([v0.46](versiones/estudio_v46.md)).
 7. **Cuida lo frágil, lo común y el límite del mercado.** Protege a los seres sintientes al margen de contratos, respeta cuotas sostenibles en bienes compartidos ([v0.43](versiones/estudio_v43.md)) y aprovecha los precios junto con la libre entrada para ahorrar recursos y erosionar rentas viejas, manteniendo fuera del mercado los cargos públicos, la ley y las vidas humanas ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
-
-**Marco mínimo de reglas para una sociedad abierta.** Bajo las premisas del estudio, una sociedad libre, próspera y vigilable deja precios, acuerdos y convivencia cotidiana a la iniciativa y la moral compartida, y concentra la ley en siete funciones mínimas que requieren respaldo explícito: (1) frenar la fuerza, el robo y el engaño con reparación; (2) asegurar propiedad clara y cumplimiento de contratos entre desconocidos; (3) resolver disputas con pruebas imparciales, defensa y separación entre culpa y azar; (4) limitar daños a terceros y fijar cuotas sostenibles en bienes compartidos; (5) preservar la libre entrada frente a privilegios, cárteles y abusos de monopolios naturales o de red; (6) mantener fuera del mercado cargos públicos, sentencias, vidas humanas y la protección de quien está fuera de contratos; y (7) someter a los propios árbitros a control recíproco, transparencia, revocación y un tope de simplicidad legal. Sobre este suelo común caben múltiples sociedades válidas que eligen libremente sus umbrales de precaución, solidaridad y cultura ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
 
 ## Qué descubre este estudio
 

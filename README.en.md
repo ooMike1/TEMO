@@ -4,6 +4,10 @@
 
 A **formal, machine-verified study of ethics** mapping where logic ends and moral choice begins: 532 theorems in Lean 4 and 43 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
 
+## Minimal rule framework for an open society
+
+Under the study's premises, a free and prosperous society leaves prices, agreements, and everyday life to initiative and shared morality, concentrating law on seven minimal guarantees. It secures repair for force, theft, and fraud, clear property and contracts among strangers, trials with evidence and defense rights separating blame from chance, and limits against third-party harm and exhausted commons. At the same time, it keeps entry open against privileges, cartels, and natural or network monopolies, holds public offices, justice, human lives, and beings outside contracts off the market, and binds referees to reciprocal oversight, transparency, recall, and simple rules. Upon this common floor, multiple valid societies freely choose their own precaution, solidarity, and culture ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
+
 ## Ethical principles applicable to anyone
 
 Under the explicit premises of this study—valuing the well-being of sentient beings and respecting each person's autonomy—these seven principles guide everyday choices:
@@ -15,8 +19,6 @@ Under the explicit premises of this study—valuing the well-being of sentient b
 5. **Repair real harm and share chance risk.** Separate blame from repair, give sincere recognition for moral harm ([v0.38](versiones/estudio_v38.md)), and cover major chance accidents through shared funds among participants in that activity ([v0.39](versiones/estudio_v39.md)).
 6. **Decide close to home, check the referee, and keep laws lean.** Keep local choices close to those affected alongside a common floor protecting neighbors and minorities ([v0.37](versiones/estudio_v37.md)), hold referees to reciprocal oversight, transparency, and citizen recall ([v0.40](versiones/estudio_v40.md)), and rely on few clear laws leaving room for shared morality wherever it already suffices ([v0.46](versiones/estudio_v46.md)).
 7. **Protect the vulnerable, the commons, and market limits.** Protect sentient beings outside contracts, keep shared resources within sustainable quotas ([v0.43](versiones/estudio_v43.md)), and combine prices with open entry to save resources and erode stale rents while keeping public offices, legal accountability, and human lives off the market ([v0.44](versiones/estudio_v44.md), [v0.45](versiones/estudio_v45.md)).
-
-**Minimal rule framework for an open society.** Under the study's premises, a free, prosperous, accountable society leaves prices, deals, and everyday life to personal initiative and shared morality, concentrating law on seven minimal functions needing explicit backing: (1) curbing force, theft, and fraud with repair; (2) securing clear property and contract enforcement among strangers; (3) settling disputes with impartial evidence, defense rights, and separation of blame from chance; (4) capping third-party harm and setting sustainable quotas for shared commons; (5) keeping entry open against legal privileges, cartels, and abuse by natural or network monopolies; (6) keeping public offices, rulings, human lives, and protection for those outside contracts off the market; and (7) binding referees themselves to reciprocal oversight, transparency, recall, and a cap on legal complexity. Upon this common floor, multiple valid societies freely pick their own thresholds for precaution, solidarity, and culture ([v0.37](versiones/estudio_v37.md)–[v0.46](versiones/estudio_v46.md)).
 
 ## What this study uncovers
 
