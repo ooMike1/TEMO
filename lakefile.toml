@@ -1,7 +1,7 @@
 name = "temo"
-version = "0.42.0"
+version = "0.43.0"
 srcDir = "lean"
-defaultTargets = ["TEMO_v06", "TEMO_v07", "TEMO_v08", "TEMO_v09", "TEMO_v10", "TEMO_v11", "TEMO_v12", "TEMO_v13", "TEMO_v14", "TEMO_v15", "TEMO_v16", "TEMO_v17", "TEMO_v18", "TEMO_v19", "TEMO_v20", "TEMO_v21", "TEMO_v22", "TEMO_v23", "TEMO_v24", "TEMO_v25", "TEMO_v26", "TEMO_v27", "TEMO_v28", "TEMO_v29", "TEMO_v30", "TEMO_v31", "TEMO_v32", "TEMO_v33", "TEMO_v34", "TEMO_v35", "TEMO_v36", "TEMO_v37", "TEMO_v38", "TEMO_v39", "TEMO_v40", "TEMO_v41", "TEMO_v42", "TEMO"]
+defaultTargets = ["TEMO_v06", "TEMO_v07", "TEMO_v08", "TEMO_v09", "TEMO_v10", "TEMO_v11", "TEMO_v12", "TEMO_v13", "TEMO_v14", "TEMO_v15", "TEMO_v16", "TEMO_v17", "TEMO_v18", "TEMO_v19", "TEMO_v20", "TEMO_v21", "TEMO_v22", "TEMO_v23", "TEMO_v24", "TEMO_v25", "TEMO_v26", "TEMO_v27", "TEMO_v28", "TEMO_v29", "TEMO_v30", "TEMO_v31", "TEMO_v32", "TEMO_v33", "TEMO_v34", "TEMO_v35", "TEMO_v36", "TEMO_v37", "TEMO_v38", "TEMO_v39", "TEMO_v40", "TEMO_v41", "TEMO_v42", "TEMO_v43", "TEMO"]
 
 [[require]]
 name = "mathlib"
@@ -119,6 +119,9 @@ name = "TEMO_v41"
 
 [[lean_lib]]
 name = "TEMO_v42"
+
+[[lean_lib]]
+name = "TEMO_v43"
 
 [[lean_lib]]
 name = "TEMO"

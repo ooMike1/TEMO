@@ -1,6 +1,6 @@
 # TEMO · A Formal, Machine-Verified Study of Ethics
 
-**v0.42** · [Español](README.md) · [Català](README.ca.md) · **English**
+**v0.43** · [Español](README.md) · [Català](README.ca.md) · **English**
 
 This project is a **formal, machine-verified study of ethics**: it shows **which principles contradict themselves**, **which actions hold once clear premises are chosen**, and **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**. It advances through revisable releases, with every proof checked by computer in Lean 4 and every finite model tested case by case in Python. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality; filenames keep "Tratado" for continuity.)* The [synthesis](TEMO_Tratado.md) summarizes everything in detail and [versions](versiones/README.md) preserves each step (in Spanish).
 
@@ -34,18 +34,20 @@ The method does not try to prove the theory at any cost; it tests under what con
 - **Harm, blame, repair, and no-fault accidents.** Market prices give an objective footing for replaceable things, yet fail when they ignore **moral harm** (which needs recognition, not just money), price injuries by income, or set a finite price on death; irreparable death does not demand the impossible, but does call for mitigation and recognition. Mixing what a person controlled with harm caused by luck creates a contradiction: splitting **blame** (aggravated by foreseeability) from the **duty to repair** (tied to real harm) resolves it. Using harm as a means is ruled out; foreseen side-effect harm is allowed only when unavoidable and proportionate, and still calls for repair ([v0.38](versiones/TEMO_Tratado_v38.md)). In a major unforeseeable accident, both parties are blameless: splitting the blow between them ruins at least one, while a shared fund among participants in that activity repairs the harm without ruining anyone or billing outsiders. That fund must cover only unforeseeable bad luck (covering recklessness rewards carelessness), and when a culprit cannot pay, it should backstop the victim immediately without forgiving the debt or replacing personal moral recognition ([v0.39](versiones/TEMO_Tratado_v39.md)).
 - **Group decisions and checking the referee.** Without unanimity, veto power favors keeping things as they are, while majority votes can loop so agenda order decides. Local decision-making wins on local matters and uses local knowledge, yet fails alone against harm to neighbors (like polluting a river) and trapped minorities; combining local choice with a minimal common floor beats both extremes ([v0.37](versiones/TEMO_Tratado_v37.md)). Pure top-down oversight always leaves an unchecked top: reciprocal oversight and equal rules for referees are needed. Checks and balances stop lone abuse, yet only transparency paired with citizen power to remove officials stops watchers from colluding in secret—while keeping bureaucracy proportionate so oversight does not cost more than the corruption prevented ([v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Everything checked together.** All seven pillars coexist without contradiction in a single non-empty model without sacrificing anyone to group totals. No pillar is redundant (dropping any single one breaks a concrete test), and several equally valid societies can legitimately differ on thresholds or agreements—clearly separating the objective, overlapping, and subjective zones ([v0.42](versiones/TEMO_Tratado_v42.md)).
+- **Initial dependence, interdependence, and non-Western traditions.** Tested against objections from Chinese, Buddhist, and African ethics, the study shows where a purely contractarian frame falls short: nobody is born signing contracts (sustained generations need deferred intergenerational reciprocity without blind obedience that harms third parties); sentient beings unable to cooperate or contract need passive protection based on suffering without assigning impossible duties; in interdependent commons, small acts "harmless" on their own collapse the system together and require sustainable shared limits; and justice-bounded graded care converges with the 2,500-year-old debate between Mozi and Mencius ([v0.43](versiones/TEMO_Tratado_v43.md)).
 
 ## What is not claimed
 
 - **TEMO is not proved as an absolute truth.** Every theorem holds under its premises, and each audit shows what those premises are and what fails when they are dropped.
 - **Originality is not claimed for individual ideas.** Almost all come from known philosophers; the project's contribution is checking them together by computer with every premise in plain sight.
 - **Most models are small and schematic**, designed to isolate each tension (except in the general theorems).
+- **Origin bias in sources.** Most releases (v0.4 to v0.42) draw primarily on European and English-language literature; starting with [v0.43](versiones/TEMO_Tratado_v43.md), direct formal tests from Chinese, Buddhist, and African traditions are added, while keeping the inquiry open to criticism from other cultures.
 
 ## Verification
 
-- **Lean 4:** 516 theorems in Lean 4.19.0 (with Mathlib pinned to a specific commit), with no `sorry` and no custom axioms; at most they use Lean's standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 107 main results.
-- **Python:** 39 programs (standard library only) checking the finite models case by case.
-- **Log:** the latest full verification ran 84 commands with zero errors, recorded in the [log](versiones/TEMO_resultados_v42.txt).
+- **Lean 4:** 520 theorems in Lean 4.19.0 (with Mathlib pinned to a specific commit), with no `sorry` and no custom axioms; at most they use Lean's standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 111 main results.
+- **Python:** 40 programs (standard library only) checking the finite models case by case.
+- **Log:** the latest full verification ran 86 commands with zero errors, recorded in the [log](versiones/TEMO_resultados_v43.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -58,7 +60,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): full plain-language synthesis (in Spanish).
-- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.42) and the history.
+- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release (from v0.4 to v0.43) and the history.
 - [`lean/`](lean/TEMO.lean): per-version modules and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and checks everything.
 
@@ -84,8 +86,11 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. Cited via Lippert-Rasmussen (2023), "Justice and Bad Luck," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). "Federalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). "Autonomy, Necessity, and Love." In *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Cited via Helm (2021), "Love," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/love/)
+- Fraser, C. (2024 [2002]). "Mohism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mohism/)
 - Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
+- Goodman, C. (2024 [2010]). "Ethics in Indian and Tibetan Buddhism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
+- Gyekye, K. (2010). "African Ethics." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O., and Grüne-Yanoff, T. (2022). "Preferences." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
 - Hart, H. L. A., and Honoré, T. (1985 [1959]). *Causation in the Law*, 2nd ed. Oxford University Press. Cited via Moore (2024), "Causation in the Law," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/causation-law/)
@@ -131,6 +136,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
 - Wenar, L. (2025 [2008]). "John Rawls." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). "Ethical Consistency." *Proceedings of the Aristotelian Society*, suppl. vol. 39: 103–124. Cited via McConnell (2022), "Moral Dilemmas," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-dilemmas/)

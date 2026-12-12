@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.42, 12 de diciembre de 2026.**
+**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.43, 12 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 
@@ -166,6 +166,12 @@ Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ah
 - Ningún pilar sobra: en una prueba de estrés de `128` combinaciones, quitar cualquiera de los siete rompe un resultado concreto y sólo la combinación completa pasa todas las pruebas.
 - A la vez, existen múltiples sociedades igual de válidas que discrepan legítimamente en umbrales o acuerdos, dejando probada la separación entre zona objetiva, zona de solapamiento y zona subjetiva.
 
+**Dependencia inicial, interdependencia y tradiciones no occidentales** ([v0.43](versiones/TEMO_Tratado_v43.md)):
+- Nadie empieza la vida firmando contratos: exigir devolución inmediata abandona a niños pequeños y mayores vulnerables, mientras la obediencia jerárquica ciega avala órdenes dañinas contra terceros. La reciprocidad diferida acotada por justicia (en diálogo con la tradición confuciana y la ética comunitaria africana) sostiene a todas las generaciones sin exigir sometimiento ciego.
+- Restringir la protección a contratantes o cooperadores deja fuera a seres que sienten pero no pueden pactar ni cooperar (cerrando el hueco de la v0.19). Proteger por sintiencia (N1 y no dañar budista) cubre a todos los que sienten con protección pasiva sin imponer deberes imposibles a quien no puede seguir normas.
+- En bienes compartidos interdependientes, una regla bilateral aislada no ve el colapso por acumulación: un acto pequeño no rompe nada solo, pero bastantes actos idénticos derrumban el sistema, exigiendo cuotas sostenibles conjuntas.
+- El debate clásico chino entre Mozi (cuidado inclusivo) y Mencio (raíz familiar) converge con la v0.41: el cuidado gradual acotado por justicia evita a la vez la agresión tribal, el borrado de la familia y el nepotismo en cargos comunes.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/TEMO_Tratado_v26.md)).
@@ -183,7 +189,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 
 - Elegir entre el salto entre gravedades, la dependencia del menú o la suma al comparar daños distintos.
 - Justificar el paso de las razones propias a las ajenas sin añadir premisas discutibles.
-- El valor moral de quien no puede cooperar y de las vidas posibles.
+- El valor moral de las vidas futuras posibles y cómo repartir de forma justa cuotas sostenibles en bienes comunes cuando las necesidades son muy desiguales.
 - Cómo decidir con prudencia bajo incertidumbre y dónde fijar el umbral entre ayudar y sacrificarse.
 - Una vía hacia verdades morales distinta de la intuición.
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».

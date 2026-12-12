@@ -1,6 +1,6 @@
 # TEMO · Estudi formal i comprovable de l'ètica
 
-**v0.42** · [Español](README.md) · **Català** · [English](README.en.md)
+**v0.43** · [Español](README.md) · **Català** · [English](README.en.md)
 
 Aquest projecte és un **estudi formal i comprovable de l'ètica**: mostra **quins principis es contradiuen sols**, **quines actuacions se sostenen un cop triades unes premisses clares** i **on cau la frontera —i on se solapen— l'objectiu i el subjectiu en la moral**. Avança per lliuraments revisables, amb cada demostració comprovada per ordinador en Lean 4 i cada model finit repassat cas per cas en Python. *(La sigla TEMO conserva el nom original del projecte, Teoria Existencial de la Moral Objectiva; els fitxers mantenen «Tratado» per continuïtat.)* La [síntesi](TEMO_Tratado.md) ho reuneix en detall i les [versions](versiones/README.md) guarden cada entrega (en castellà).
 
@@ -34,18 +34,20 @@ El mètode no busca donar la raó a la teoria a qualsevol preu, sinó descobrir 
 - **Dany, culpa, reparació i accidents sense culpa.** El preu de mercat ajuda a mesurar danys en coses substituïbles, però falla si ignora el **dany moral** (que exigeix reconeixement, no només diners), si taxa lesions segons ingressos o si posa un preu finit a la mort; davant una mort irreparable no es pot exigir allò impossible, però sí mitigar i reconèixer. Ajuntar allò que un controlava amb el dany ocorregut per atzar porta a contradicció: separar **culpa** (agreujada per la previsibilitat) i **deure de reparar** (lligat al dany real) ho resol. Fer servir el dany com a mitjà queda prohibit; un dany col·lateral previst només cap si és inevitable i proporcionat, i continua demanant reparació ([v0.38](versiones/TEMO_Tratado_v38.md)). En un accident imprevisible gran hi ha dos innocents: repartir-lo només entre ells arruïna almenys un, mentre que un fons entre qui comparteix aquesta activitat cobreix el cop sense arruïnar ningú ni cobrar a desconeguts. Aquest fons ha de cobrir només allò imprevisible (si cobreix imprudències, premia el descuit) i, si un culpable no pot pagar, avançar la reparació a la víctima sense perdonar el deute ni substituir el reconeixement moral ([v0.39](versiones/TEMO_Tratado_v39.md)).
 - **Decisions en grup i control de qui arbitra.** Sense unanimitat, exigir vet privilegia no canviar res i votar per majoria pot entrar en bucles on mana qui tria l'ordre. Decidir en local guanya en assumptes propis i aprofita el que se sap de prop, però falla sola davant danys a veïns (com contaminar un riu) i minories sense sortida; combinar autonomia local amb un sòl comú mínim supera tots dos extrems ([v0.37](versiones/TEMO_Tratado_v37.md)). Vigilar només de dalt a baix deixa sempre un cim sense vigilant: cal vigilància recíproca i que qui arbitra respongui sota la mateixa regla que els altres. Els contrapesos frenen l'abús en solitari, però només afegir transparència i poder ciutadà de revocació evita que els vigilants pactin en secret —recordant que apilar burocràcia sense límit acaba costant més que la corrupció evitada ([v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Tot comprovat alhora.** Els set pilars anteriors conviuen sense contradicció en un únic model no buit i sense sacrificar ningú per la suma del grup. Cap pilar no sobra (retirar-ne qualsevol trenca alguna prova) i hi caben diverses societats igual de vàlides que difereixen legítimament en llindars o acords, deixant separades la zona objectiva, la de solapament i la subjectiva ([v0.42](versiones/TEMO_Tratado_v42.md)).
+- **Dependència inicial, interdependència i altres tradicions.** Sotmès a objeccions de la filosofia xinesa, budista i africana, l'estudi mostra on es queda curt un enfocament purament contractual: ningú no neix signant contractes (cal reciprocitat diferida entre generacions, però sense obediència cega que danyi tercers); els qui senten però no poden cooperar ni pactar necessiten protecció passiva basada en el seu sofriment sense imposar-los deures; en béns interdependents, petits actes «inofensius» per separat col·lapsen junts el sistema i exigeixen quotes sostenibles; i la cura gradual acotada per justícia convergeix amb el debat de fa 2.500 anys entre Mozi i Menci ([v0.43](versiones/TEMO_Tratado_v43.md)).
 
 ## Què no s'afirma
 
 - **La TEMO no queda demostrada com a veritat absoluta.** Cada teorema val sota les seves premisses, i cada auditoria diu quines són i què passa en treure-les.
 - **No es reclama originalitat per a cada idea.** Gairebé totes vénen de filòsofs coneguts; allò propi del projecte és comprovar-les juntes amb ordinador i amb les premisses a la vista.
 - **Molts models són petits i esquemàtics**, pensats per aïllar cada tensió (llevat dels teoremes generals).
+- **Biaix d'origen en les fonts.** La major part dels lliuraments (v0.4 a v0.42) parteixen sobretot de bibliografia europea i anglosaxona; a partir de la [v0.43](versiones/TEMO_Tratado_v43.md) s'hi incorporen proves directes des de tradicions xinesa, budista i africana, però l'estudi continua obert a crítica des d'altres cultures.
 
 ## Comprovació
 
-- **Lean 4:** 516 teoremes en Lean 4.19.0 (amb Mathlib fixada en una versió concreta), sense `sorry` ni axiomes propis; com a molt depenen dels axiomes lògics estàndard de Lean (`propext`, `Classical.choice` i `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 107 resultats principals.
-- **Python:** 39 programes (només biblioteca estàndard) que repassen els models finits cas per cas.
-- **Registre:** l'última comprovació va executar 84 ordres sense cap error i és al [registre](versiones/TEMO_resultados_v42.txt).
+- **Lean 4:** 520 teoremes en Lean 4.19.0 (amb Mathlib fixada en una versió concreta), sense `sorry` ni axiomes propis; com a molt depenen dels axiomes lògics estàndard de Lean (`propext`, `Classical.choice` i `Quot.sound`). [`lean/TEMO.lean`](lean/TEMO.lean) reuneix els 111 resultats principals.
+- **Python:** 40 programes (només biblioteca estàndard) que repassen els models finits cas per cas.
+- **Registre:** l'última comprovació va executar 86 ordres sense cap error i és al [registre](versiones/TEMO_resultados_v43.txt).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -58,7 +60,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): síntesi completa en llenguatge clar (en castellà).
-- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.42) i l'historial.
+- [`versiones/`](versiones/README.md): desenvolupament, auditoria, proves i registre de cada lliurament (de la v0.4 a la v0.43) i l'historial.
 - [`lean/`](lean/TEMO.lean): mòduls per versió i fitxer comú `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila i comprova tot.
 
@@ -84,8 +86,11 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. Citat segons Lippert-Rasmussen (2023), «Justice and Bad Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/federalism/)
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». A *Necessity, Volition, and Love*, p. 129–141. Cambridge University Press. Citat segons Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
+- Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mohism/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
+- Goodman, C. (2024 [2010]). «Ethics in Indian and Tibetan Buddhism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
+- Gyekye, K. (2010). «African Ethics». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/african-ethics/)
 - Hansson, S. O. i Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
 - Hart, H. L. A. i Honoré, T. (1985 [1959]). *Causation in the Law*, 2a ed. Oxford University Press. Citat segons Moore (2024), «Causation in the Law», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
@@ -131,6 +136,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`), construïda sobre l'obra dels a
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
 - Urmson, J. O. (1958). «Saints and Heroes». A A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
 - Wenar, L. (2025 [2008]). «John Rawls». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, vol. supl. 39: 103–124. Citat segons McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-dilemmas/)
