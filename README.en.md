@@ -1,8 +1,8 @@
 # TEMO · The Boundary Between Objectivity and Subjectivity in Morality
 
-**v0.39** · [Español](README.md) · [Català](README.ca.md) · **English**
+**v0.40** · [Español](README.md) · [Català](README.ca.md) · **English**
 
-This philosophical investigation seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, examining what can be sustained objectively and what depends on proposals or personal choices. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality.)* Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
+This **open, verified philosophical inquiry** seeks to reason logically about **where the boundary lies—and where they overlap—between objectivity and subjectivity in morality**, advancing through revisable releases that examine what can be sustained objectively and what depends on proposals or personal choices. *(The acronym TEMO preserves the project's original name, Existential Theory of Objective Morality; filenames keep "Tratado" for continuity.)* Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
 
 ## The theory
 
@@ -17,8 +17,8 @@ TEMO starts from conscious experience. The good includes the continuity of that 
 They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself, and [v0.34](versiones/TEMO_Tratado_v34.md) determines its real reach by crossing it with anonymity and "ought implies can."
 
 Taken as a whole, the project maps three zones:
-- **Objective:** logic, the limits that rule out contradictory commands, tyrannies, or jointly impossible duties ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the structural consequences of cooperating, caring, decentralizing, or sharing responsibility and risk ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.39](versiones/TEMO_Tratado_v39.md)).
-- **Overlapping:** suffering and well-being (experienced by subjects, yet real independently of any observer's approval), consent and trust accepted before another (free choices that become objectively binding), prudence under what each person knows, and responsibility for harm and shared risk linking actual damage, recognition, foreseeability, intention, and activity-based funds ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md), [v0.39](versiones/TEMO_Tratado_v39.md)).
+- **Objective:** logic, the limits that rule out contradictory commands, tyrannies, or jointly impossible duties ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), and the structural consequences of cooperating, caring, decentralizing, sharing risk, or checking power ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
+- **Overlapping:** suffering and well-being (experienced by subjects, yet real independently of any observer's approval), consent and trust accepted before another (free choices that become objectively binding), prudence under what each person knows, and responsibility for harm, shared risk, and reciprocal oversight linking actual damage, recognition, foreseeability, transparency, and citizen revocation ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Subjective:** personal life projects, particular affective bonds, generosity beyond duty, and the initial commitment of the will to substantive proposals ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
@@ -65,6 +65,7 @@ The method does not seek to prove the theory at any cost, but to find out under 
 - **Group decisions and decentralization.** Without unanimity, veto power turns the status quo into a hidden privilege, while majority rule cycles so that agenda order decides the winner (Condorcet 1785) and can harm minorities. Decentralization wins on separable issues, local knowledge (Hayek 1945), and voluntary exit (N4), yet fails alone when facing third-party harms, shared goods, and trapped minorities without exit. Subsidiarity—local decision on separable matters plus a minimal common floor—strictly outperforms both extremes as long as the common floor stays uncorrupted. ([v0.37](versiones/TEMO_Tratado_v37.md))
 - **Harm, repair, foreseeability, and responsibility.** Measuring harm by repair cost at market prices offers objectivity for replaceable material goods, yet fails when it omits **moral harm**—which money alone without recognition cannot repair—when it prices bodily injury by income (against N2), or when it assigns a finite price to death (outweighed by enough minor harms, v0.15). Under "ought implies can" (v0.34), irreparable death requires mitigation and recognition, not the impossible. Merging the control principle and actual harm into a single scale is inconsistent (moral luck: Williams 1976; Nagel 1979); splitting *blame* and *duty of repair* resolves the conflict. Moreover, causal structure distinguishes using harm as a means (N3) from causing it as a foreseen side effect—which still requires necessity, proportionality, and repair (McIntyre 2023)—and foreseeable-abuse liability resolves causal chains with a free third party without ever excusing that third party (Hart and Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
 - **Social repair, no-fault accidents, and shared risk.** In a large unforeseeable accident, no bilateral split between the two blameless parties avoids ruining at least one, whereas a shared fund among participants in the common activity repairs the harm without ruining or worsening anyone (Calabresi 1965; Ripstein 2026). That burden rests on shared activity or prior agreement (N4) without charging unrelated outsiders (N3) or attributing collective guilt (Smiley 2022); for pure misfortunes unrelated to any shared activity or pact, solidarity requires an added proposal (N1 or v0.36). A blind pool that also absorbs avoidable recklessness makes recklessness dominant and worsens everyone, whereas filtering by foreseeability—covering only brute luck (Dworkin 2000)—restores prudence as the unique equilibrium. And when a culprit cannot pay, backstop repair with recovery protects the victim immediately without erasing the debt or replacing personal moral recognition (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
+- **Checking the referee and reciprocity of responsibility.** In any finite organization, purely hierarchical oversight always leaves at least one unchecked top; overseeing everyone without self-judging requires a reciprocal cycle. If the referee judges their own abuses or stands above the rule applied to citizens, abusing strictly pays off (Locke 1689; Rundle 2026). Mutual checks deter unilateral corruption (Montesquieu 1748), yet still allow collusion whenever transparency or citizen revocation is missing; closing the full loop (Madison 1788) makes honesty the unique equilibrium and restores subsidiarity's advantage, bounded by the fact that piling up layers of bureaucracy eventually costs more than the corruption prevented. ([v0.40](versiones/TEMO_Tratado_v40.md))
 
 ## What is not claimed
 
@@ -75,9 +76,9 @@ The method does not seek to prove the theory at any cost, but to find out under 
 
 ## Verification
 
-- **Lean.** There are 504 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 95 main results.
-- **Python.** There are 36 programs using only the standard library that repeat the finite models case by case.
-- **Log.** The latest full verification ran 78 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v39.txt).
+- **Lean.** There are 508 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 99 main results.
+- **Python.** There are 37 programs using only the standard library that repeat the finite models case by case.
+- **Log.** The latest full verification ran 80 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v40.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -90,7 +91,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): the synthesis.
-- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.39, and the history.
+- [`versiones/`](versiones/README.md): write-up, audit, tests, and log for each release, from v0.4 to v0.40, and the history.
 - [`lean/`](lean/TEMO.lean): one module folder and one root file per version, and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and runs everything.
 
@@ -104,6 +105,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 
 - Arrow, K. J. (1959). "Rational Choice Functions and Orderings." *Economica*, New Series, 26: 121–127.
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Open access](https://researchonline.lse.ac.uk/id/eprint/126246)
+- Bok, H. (2014). "Baron de Montesquieu, Charles-Louis de Secondat." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Calabresi, G. (1965). "The Decision for Accidents: An Approach to Nonfault Allocation of Costs." *Harvard Law Review* 78 (4): 713–745. Cited via Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
@@ -128,11 +130,14 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Kolodny, N., and MacFarlane, J. (2010). "Ifs and Oughts." *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). "Justice and Bad Luck." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
+- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
+- Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). "Doctrine of Double Effect." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/double-effect/)
 - Mill, J. S. (1859). *On Liberty*, ch. 3. Cited via Dworkin (2020), "Paternalism," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, ch. 1. 7th ed., London, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
+- Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. Cited via Bok (2014), "Baron de Montesquieu, Charles-Louis de Secondat," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). "Causation in the Law." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/causation-law/)
 - Nagel, T. (1979). "Moral Luck." In *Mortal Questions*. Cambridge University Press. Cited via Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-luck/)
 - Nelkin, D. K. (2025). "Moral Luck." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-luck/)
@@ -141,6 +146,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).
 - Ripstein, A. (2026 [2022]). "Theories of the Common Law of Torts." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/tort-theories/)
+- Rundle, K. (2026 [2016]). "The Rule of Law." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rule-of-law/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. Cited via List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.

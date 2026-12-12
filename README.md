@@ -1,8 +1,8 @@
 # TEMO · La frontera entre lo objetivo y lo subjetivo en la moral
 
-**v0.39** · **Español** · [Català](README.ca.md) · [English](README.en.md)
+**v0.40** · **Español** · [Català](README.ca.md) · [English](README.en.md)
 
-Esta investigación filosófica busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, examinando qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
+Esta **investigación filosófica abierta y verificada** busca razonar con lógica **dónde cae la frontera —y dónde se solapan— la objetividad y la subjetividad en la moral**, avanzando por entregas revisables que examinan qué puede sostenerse de forma objetiva y qué depende de propuestas o decisiones personales. *(La sigla TEMO conserva el nombre original del proyecto, Teoría Existencial de la Moral Objetiva; los nombres de archivo mantienen «Tratado» por continuidad.)* Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
 ## La teoría
 
@@ -17,8 +17,8 @@ La TEMO parte de la experiencia consciente. El bien incluye la continuidad de es
 Son propuestas, no verdades demostradas. La [v0.33](versiones/TEMO_Tratado_v33.md) separa de ellas un núcleo sobre los límites de la autoridad, que una moral objetiva no puede negar sin contradecirse, y la [v0.34](versiones/TEMO_Tratado_v34.md) fija su alcance real al cruzarlo con el anonimato y «deber implica poder».
 
 Visto en conjunto, el proyecto traza tres zonas:
-- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar o repartir responsabilidad y riesgo ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.39](versiones/TEMO_Tratado_v39.md)).
-- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento y la confianza aceptados ante otro (decisiones libres que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño y riesgo compartido entre el perjuicio efectivo, el reconocimiento, la previsibilidad, la intención y los fondos de actividad ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md), [v0.39](versiones/TEMO_Tratado_v39.md)).
+- **Objetiva:** la lógica, los límites que impiden mandatos contradictorios, tiranías o deberes incompatibles ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md)), y las consecuencias estructurales de cooperar, cuidar, descentralizar, repartir riesgo o controlar el poder ([v0.35](versiones/TEMO_Tratado_v35.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
+- **De solapamiento:** el sufrimiento y el bienestar (vividos por sujetos, pero reales con independencia de quien los juzga), el consentimiento y la confianza aceptados ante otro (decisiones libres que pasan a atar objetivamente), la prudencia según lo que cada uno conoce y la responsabilidad por daño, riesgo compartido y vigilancia recíproca entre el perjuicio efectivo, el reconocimiento, la previsibilidad, la transparencia y la revocación ciudadana ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md), [v0.32](versiones/TEMO_Tratado_v32.md), [v0.38](versiones/TEMO_Tratado_v38.md)–[v0.40](versiones/TEMO_Tratado_v40.md)).
 - **Subjetiva:** los proyectos de vida propios, los vínculos afectivos particulares, la entrega por encima del deber y el compromiso inicial con las propuestas con contenido ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.36](versiones/TEMO_Tratado_v36.md)).
 
 El método no busca demostrar la teoría a cualquier precio, sino averiguar en qué condiciones vale y dónde falla. Cada enunciado se clasifica como definición, premisa, teorema, contramodelo o pregunta abierta. Además, se comprueba qué ocurre al retirar cada premisa.
@@ -65,6 +65,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 - **Decisiones en grupo y descentralización.** Sin unanimidad, el veto convierte el punto de partida en privilegio oculto, mientras que la mayoría entra en ciclos donde decide quien fija el orden de votación (Condorcet 1785) y puede perjudicar a minorías. La descentralización gana en asuntos separables, información local (Hayek 1945) y salida voluntaria (N4), pero falla sola ante daños a terceros, bienes compartidos y minorías atrapadas sin salida. La subsidiariedad —decisión local en lo separable más suelo común mínimo— supera a ambos extremos mientras el suelo común no se corrompa. ([v0.37](versiones/TEMO_Tratado_v37.md))
 - **Daño, reparación, previsibilidad y responsabilidad.** Medir el daño por su coste de reparación a precio de mercado da objetividad en bienes materiales sustituibles, pero falla si omite el **daño moral** —que además no se repara sólo con dinero, sin reconocimiento—, si tasa daños corporales por ingresos (contra N2) o si fija un precio finito a la muerte (superado por bastantes daños leves, v0.15). Bajo «deber implica poder» (v0.34), una muerte irreparable exige mitigación y reconocimiento, no lo imposible. Mezclar el principio de control con el daño efectivo en una sola vara es contradictorio (suerte moral: Williams 1976; Nagel 1979), y desdoblar *culpa* y *deber de reparar* lo resuelve. Además, la estructura causal separa usar el daño como medio (N3) de causarlo como efecto colateral previsto —que aún exige necesidad, proporcionalidad y reparación (McIntyre 2023)—, y la responsabilidad por abuso previsible resuelve la cadena ante un tercero libre sin eximirlo nunca (Hart y Honoré 1959). ([v0.38](versiones/TEMO_Tratado_v38.md))
 - **Reparación social, accidentes sin culpa y riesgo compartido.** Ante un accidente imprevisible grande, ningún reparto entre los dos inocentes evita arruinar al menos a uno, mientras que un fondo compartido entre participantes de la actividad común repara el daño sin arruinar ni empeorar a nadie (Calabresi 1965; Ripstein 2026). Esa carga se funda en compartir la actividad o un acuerdo previo (N4) sin tocar a terceros ajenos (N3) ni atribuir culpa colectiva (Smiley 2022); en infortunios totalmente ajenos a toda actividad o pacto, la solidaridad exige una propuesta adicional (N1 o v0.36). Un fondo ciego que cubra también imprudencias evitables vuelve dominante ser imprudente y empeora a todos, mientras que filtrarlo por previsibilidad —sólo mala suerte bruta (Dworkin 2000)— devuelve la prudencia como único equilibrio. Y si un culpable no puede pagar, el respaldo con derecho de recobro repara a la víctima sin borrar la deuda ni suplir el reconocimiento moral (Coleman 2001). ([v0.39](versiones/TEMO_Tratado_v39.md))
+- **Control del árbitro y reciprocidad de la responsabilidad.** En cualquier organización finita, una vigilancia puramente jerárquica deja siempre al menos una cima sin vigilante; vigilar a todos sin autojuicio exige un ciclo recíproco. Si el árbitro juzga sus propios abusos o queda fuera de la norma que exige a los ciudadanos, abusar le conviene estrictamente (Locke 1689; Rundle 2026). Los contrapesos mutuos frenan la corrupción unilateral (Montesquieu 1748), pero permiten la colusión si falta transparencia o falta capacidad ciudadana de revocar; cerrar el circuito completo (Madison 1788) deja la honestidad como único equilibrio y devuelve su ventaja a la subsidiariedad, con el límite de que demasiadas capas de burocracia acaban costando más que la corrupción evitada. ([v0.40](versiones/TEMO_Tratado_v40.md))
 
 ## Qué no se afirma
 
@@ -75,9 +76,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 504 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 95 resultados principales.
-- **Python.** Hay 36 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 78 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v39.txt).
+- **Lean.** Hay 508 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 99 resultados principales.
+- **Python.** Hay 37 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 80 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v40.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -90,7 +91,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.39, y el historial.
+- [`versiones/`](versiones/README.md): desarrollo, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.40, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -104,6 +105,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 
 - Arrow, K. J. (1959). «Rational Choice Functions and Orderings». *Economica*, nueva serie, 26: 121–127.
 - Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Acceso abierto](https://researchonline.lse.ac.uk/id/eprint/126246)
+- Bok, H. (2014). «Baron de Montesquieu, Charles-Louis de Secondat». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Calabresi, G. (1965). «The Decision for Accidents: An Approach to Nonfault Allocation of Costs». *Harvard Law Review* 78 (4): 713–745. Citado según Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
@@ -128,11 +130,14 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Kolodny, N. y MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, parte I, § 8. Trad. de E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). «Justice and Bad Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-bad-luck/)
+- Locke, J. (1689). *Second Treatise of Government*, cap. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg y R. Stern. Oxford University Press.
+- Madison, J. (1788). *The Federalist*, n.º 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). «Doctrine of Double Effect». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/double-effect/)
 - Mill, J. S. (1859). *On Liberty*, cap. 3. Citado según Dworkin (2020), «Paternalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, cap. 1. 7.ª ed., Londres, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
+- Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, libro XI, cap. 4. Citado según Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Nagel, T. (1979). «Moral Luck». En *Mortal Questions*. Cambridge University Press. Citado según Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
@@ -141,6 +146,7 @@ Investigación de Miquel Rodríguez Gámez (`ooMike1`), construida sobre la obra
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga y Mackie, según la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
+- Rundle, K. (2026 [2016]). «The Rule of Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rule-of-law/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. Citado según List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
