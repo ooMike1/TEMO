@@ -1,4 +1,4 @@
-# TEMO · Estudio formal y comprobable de la ética
+# Lo objetivo y lo subjetivo en la moral · Estudio comprobable (TEMO)
 
 **v0.44** · **Español** · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 

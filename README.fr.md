@@ -1,4 +1,4 @@
-# TEMO · Étude formelle et vérifiable de l'éthique
+# L'objectif et le subjectif en morale · Étude vérifiable (TEMO)
 
 **v0.44** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
 

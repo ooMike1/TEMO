@@ -1,4 +1,4 @@
-# TEMO · コンピュータ検証による形式倫理学研究
+# 道徳における客観と主観 · コンピュータ検証研究（TEMO）
 
 **v0.44** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 

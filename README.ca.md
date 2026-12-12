@@ -1,4 +1,4 @@
-# TEMO · Estudi formal i comprovable de l'ètica
+# L'objectiu i el subjectiu en la moral · Estudi comprovable (TEMO)
 
 **v0.44** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 

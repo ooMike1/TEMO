@@ -1,6 +1,6 @@
-# TEMO · Síntesis
+# Lo objetivo y lo subjetivo en la moral · Síntesis (TEMO)
 
-**Estudio formal y comprobable de la ética (sigla original: Teoría Existencial de la Moral Objetiva). Estado tras la v0.44, 12 de diciembre de 2026.**
+**Estudio comprobable de la ética (código histórico: TEMO, Teoría Existencial de la Moral Objetiva). Estado tras la v0.44, 12 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 

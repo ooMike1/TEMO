@@ -1,4 +1,4 @@
-# TEMO · 可由计算机验证的形式化伦理学研究
+# 道德中的客观与主观 · 可验证伦理学研究（TEMO）
 
 **v0.44** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 

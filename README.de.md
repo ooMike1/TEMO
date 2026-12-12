@@ -1,4 +1,4 @@
-# TEMO · Eine formale, rechnergeprüfte Untersuchung der Ethik
+# Objektivität und Subjektivität in der Moral · Eine rechnergeprüfte Untersuchung (TEMO)
 
 **v0.44** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
 

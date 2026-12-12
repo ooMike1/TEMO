@@ -1,4 +1,4 @@
-# Historial de versiones de la TEMO
+# Historial de versiones · Lo objetivo y lo subjetivo en la moral (TEMO)
 
 Resumen de cada entrega de este estudio formal y comprobable de la ética, de la más reciente a la más antigua. La [síntesis](../TEMO_Tratado.md) reúne el estado actual, y el [README](../README.md) explica cómo comprobarlo todo.
 

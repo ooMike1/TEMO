@@ -1,4 +1,4 @@
-# TEMO · A Formal, Machine-Verified Study of Ethics
+# Objective and Subjective in Morality · A Machine-Verified Study (TEMO)
 
 **v0.44** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
