@@ -1,0 +1,120 @@
+# TEMO · Existential Theory of Objective Morality
+
+[Español](README.md) · **English**
+
+This philosophical investigation examines what can be sustained about an objective morality and under which premises. Each formal result is proved in Lean 4, and each finite model is checked by enumeration in Python. The [synthesis](TEMO_Tratado.md) brings the results together, and [versions](versiones/README.md) preserves each step (in Spanish).
+
+## The theory
+
+TEMO starts from conscious experience. The good includes the continuity of that experience, well-being, autonomy, and integrity. There is no single measure that reduces them to a number or compares different people with one another. Justice limits the means: benefit to the majority, need, or knowledge do not by themselves confer authority over anyone. Five norms, N1 to N5, propose:
+
+- taking suffering into account;
+- impartiality;
+- not subjugating anyone without justification;
+- valid consent;
+- and limited defense.
+
+They are proposals, not proven truths.
+
+The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
+
+## Findings
+
+- **From my reasons to yours.** Someone who recognizes that another is suffering may still have no reason to prevent it, even if they reason logically, pursue their own ends, and disregard names. Every argument moving from one's own reasons to another's adds a premise: Parfit's personal identity, the ground of reason, address, or demand. And an outcome being better for the whole does not tell us who may decide for whom. ([v0.6](versiones/TEMO_Tratado_v06.md), [v0.7](versiones/TEMO_Tratado_v07.md), [v0.9](versiones/TEMO_Tratado_v09.md))
+- **Harms of different severity.** Without premises that trade one harm for another, only dominance follows: what is better in nothing and worse in something is worse. Holding that no amount of minor discomfort outweighs a death has a price, and one of three must be paid:
+  - accepting that enough minor harms outweigh a severe one;
+  - admitting a discontinuity between levels of severity;
+  - or giving up transitivity (Norcross 1997; Temkin 1996; Scanlon 1998).
+
+  If a death weighs by the future it takes away, a class of harms that do not aggregate contains either all deaths or none; it can only be salvaged by measuring the will to live (Harris 1985). If which harms count depends on the distance between them, there is always some menu in which what is chosen depends on what other options are offered (Voorhoeve 2014). ([v0.10](versiones/TEMO_Tratado_v10.md), [v0.14](versiones/TEMO_Tratado_v14.md), [v0.16](versiones/TEMO_Tratado_v16.md))
+- **Agreements and third parties.** If consent is the only criterion, a cartel without force or deception is permissible. To condemn it, one must accept that an agreement can be unjust even if each of its acts is permissible separately, and every criterion that allows this comes at a cost. ([v0.17](versiones/TEMO_Tratado_v17.md))
+- **Knowing and not knowing.**
+  - When experience does not decide, taking as true whatever nobody has refuted leads to accepting both a claim and its negation.
+  - A signal is only evidence if it is more frequent where the claim is true.
+  - No experiment decides whether another feels, and treating as sentient anyone experience does not rule out is the narrowest safe rule (Birch 2024).
+  - For the listener, the whole truth is never worse than a lie, but an isolated truth among false beliefs can worsen a choice.
+  - For a good decision-maker, learning something for free never lowers expected value (Good 1967), though it can worsen a particular case.
+
+  ([v0.18](versiones/TEMO_Tratado_v18.md), [v0.20](versiones/TEMO_Tratado_v20.md), [v0.29](versiones/TEMO_Tratado_v29.md))
+- **More lives.** More lives make the world better, without summing one person's good with another's, when voluntary cooperation improves existing people without making anyone worse off. That path stops once more people leave less for each. From there, only summing calls for more lives, leading to Parfit's repugnant conclusion (1984). Adding someone who does not change anyone else's life is neither better nor worse, and that neutrality cannot be equality (Broome 2004). ([v0.19](versiones/TEMO_Tratado_v19.md))
+- **The best and the required.**
+  - What is objectively best does not obligate without a further premise. With ten miners trapped in one of two shafts, what is required is an act known not to be the best (Kolodny and MacFarlane 2010).
+  - The rule against waste does not require pulling the child from the pond if getting wet costs anything (Singer 1972). The summing rule also requires throwing oneself on a grenade and leaves nothing beyond duty (Urmson 1958).
+  - If what is required is consistent when removing and adding options, it yields a unique "best," and that "best" gives back the same duty. The two define each other (Arrow 1959; Sen 1971).
+
+  ([v0.22](versiones/TEMO_Tratado_v22.md), [v0.23](versiones/TEMO_Tratado_v23.md))
+- **Trust and accepted duties.** Trusting someone is not enough to demand anything from them if what they gain is not visible. It can, however, create a silent duty to care for the one who trusted (Løgstrup 1956), and acceptance makes it enforceable. Accepting that duties exist only rules out nihilism and resolves no specific case. And what one accepts only before oneself can be released by oneself (Hobbes 1651). ([v0.24](versiones/TEMO_Tratado_v24.md), [v0.25](versiones/TEMO_Tratado_v25.md))
+- **Intuitions.** An intuition is only evidence of a truth if it is more frequent where that truth holds. If it comes solely from an evolutionary and cultural origin that does not track truth, it is not evidence, no matter how many people share it (Street 2006). Agreements only add weight when they come from independent sources (Sidgwick 1907). ([v0.26](versiones/TEMO_Tratado_v26.md))
+- **God, truth, and the good.**
+  - Neither the existence of God nor its impossibility is proved. Evil does not contradict a good God if God cannot make free creatures always choose the good (Plantinga against Mackie). Thinking of a being that cannot fail to exist does not decide anything either, because it can be thought both to exist and to fail to exist.
+  - Denying that there is any truth refutes itself. Denying all good does not refute itself, unless knowing the truth is held to be a good. And being unable to deny God does not prove that God exists.
+  - The existence of an objective good fits better with God than with a value-free theory, but no better than with a realism without God. No hypothesis fits better than another with everything that could happen (Hume 1779; Draper 1989).
+  - That the good is better does not make the best good or guarantee a supreme good (Brogan 1919; Chisholm and Sosa 1966; Leibniz 1710).
+  - "The best is good" makes the truth good, yet erases the lesser evil; "good is better than bad" preserves it. If the objectively best in absolute terms is that against which everything known and comparable is bad or worse, it always exists among finite options without ties. Yet requiring it to be good only adds something where nothing known and comparable is good, and there it makes the bad good (Hansson and Grüne-Yanoff 2022).
+  - If what is objectively best is the best known good, it is always good and no evil passes for good, though it may be missing. What is best among the known—what nothing known surpasses—may be the least bad until something better is known. It is objective if the judgment is the same for everyone, even when each knows different things.
+
+  ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
+
+## What is not claimed
+
+- **TEMO is not proved.** The theorems hold under their premises. Each audit states what they are and what happens when they are dropped.
+- **Many results are nearly immediate** once the model is fixed. What is substantive are the countermodels, which show which premise is needed, and the general theorems.
+- **Originality is not claimed for every result.** Almost all the ideas come from known authors. The contribution is checking them together, with the premises in plain sight.
+- **The models are small and finite**, except in the general theorems.
+
+## Verification
+
+- **Lean.** There are 471 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 64 main results.
+- **Python.** There are 29 programs using only the standard library that repeat the finite models case by case.
+- **Log.** The latest full verification ran 68 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v32.txt).
+
+To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
+
+```bash
+lake exe cache get Mathlib.Logic.Equiv.Basic Mathlib.Order.Bounds.Basic Mathlib.Data.Finset.Card
+lake build
+./verificar.sh
+```
+
+## Structure
+
+- [`TEMO_Tratado.md`](TEMO_Tratado.md): the synthesis.
+- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.32, and the history.
+- [`lean/`](lean/TEMO.lean): one module folder and one root file per version, and the common entry point `TEMO.lean`.
+- [`verificar.sh`](verificar.sh): builds and runs everything.
+
+## License and authorship
+
+The texts are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The code (Lean, Python, and scripts) is licensed under [Apache 2.0](LICENSE). Quotations from other authors are not covered by these licenses.
+
+Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
+
+## Main sources
+
+- Arrow, K. J. (1959). "Rational Choice Functions and Orderings." *Economica*, New Series, 26: 121–127.
+- Birch, J. (2024). *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI*. Oxford University Press. [Open access](https://researchonline.lse.ac.uk/id/eprint/126246)
+- Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
+- Broome, J. (2004). *Weighing Lives*. Oxford University Press.
+- Chisholm, R. M., and Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
+- Draper, P. (1989). "Pain and Pleasure: An Evidential Problem for Theists." *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
+- Hansson, S. O., and Grüne-Yanoff, T. (2022). "Preferences." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/preferences/)
+- Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
+- Hobbes, T. (1651). *Leviathan*, ch. 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kolodny, N., and MacFarlane, J. (2010). "Ifs and Oughts." *The Journal of Philosophy* 107: 115–143.
+- Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
+- Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
+- Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
+- Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
+- Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).
+- Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
+- Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.
+- Sidgwick, H. (1907). *The Methods of Ethics*, 7th ed., Book III, ch. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
+- Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
+- Street, S. (2006). "A Darwinian Dilemma for Realist Theories of Value." *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
+- Temkin, L. S. (1996). "A Continuum Argument for Intransitivity." *Philosophy & Public Affairs* 25: 175–210.
+- Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
+
+Each treatise in [`versiones/`](versiones/README.md) cites the rest of its sources, with verbatim quotations checked against the original.
