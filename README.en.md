@@ -14,7 +14,7 @@ TEMO starts from conscious experience. The good includes the continuity of that 
 - valid consent;
 - and limited defense.
 
-They are proposals, not proven truths.
+They are proposals, not proven truths. [v0.33](versiones/TEMO_Tratado_v33.md) separates from them a core on the limits of authority, which an objective morality cannot deny without contradicting itself.
 
 The method does not seek to prove the theory at any cost, but to find out under what conditions it holds and where it fails. Each statement is classified as a definition, premise, theorem, countermodel, or open question. In addition, the effect of dropping each premise is checked.
 
@@ -54,6 +54,7 @@ The method does not seek to prove the theory at any cost, but to find out under 
   - If what is objectively best is the best known good, it is always good and no evil passes for good, though it may be missing. What is best among the known—what nothing known surpasses—may be the least bad until something better is known. It is objective if the judgment is the same for everyone, even when each knows different things.
 
   ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
+- **What cannot be denied.** An objective morality cannot command anyone to do both one thing and its opposite (Kant 1797). Under that condition, nothing that two opposing sides can both possess at the same time confers authority by itself: neither being able to do something, nor needing it, nor knowing more, nor wanting it for one's own ends, nor taking it as the lesser evil. The premises of TEMO that state this form its core. What counts as good, impartiality, and defense remain proposals, because denying them does not lead to contradiction (Mill 1863). Anyone who admits dilemmas will see dilemmas where this framework finds contradictions (Marcus 1980). ([v0.33](versiones/TEMO_Tratado_v33.md))
 
 ## What is not claimed
 
@@ -64,9 +65,9 @@ The method does not seek to prove the theory at any cost, but to find out under 
 
 ## Verification
 
-- **Lean.** There are 471 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 64 main results.
-- **Python.** There are 29 programs using only the standard library that repeat the finite models case by case.
-- **Log.** The latest full verification ran 68 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v32.txt).
+- **Lean.** There are 476 theorems in Lean 4.19.0, with Mathlib pinned to a specific version. None uses `sorry` or declares custom axioms. At most, they depend on Lean's three standard logical axioms: `propext`, `Classical.choice`, and `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) gathers the 68 main results.
+- **Python.** There are 30 programs using only the standard library that repeat the finite models case by case.
+- **Log.** The latest full verification ran 71 commands, all without error, and is recorded in the [log](versiones/TEMO_resultados_v33.txt).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -79,7 +80,7 @@ lake build
 ## Structure
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): the synthesis.
-- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.32, and the history.
+- [`versiones/`](versiones/README.md): treatise, audit, tests, and log for each release, from v0.4 to v0.33, and the history.
 - [`lean/`](lean/TEMO.lean): one module folder and one root file per version, and the common entry point `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): builds and runs everything.
 
@@ -100,11 +101,14 @@ Research by ooMike1, developed in dialogue with AI assistants. Lean verifies the
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O., and Grüne-Yanoff, T. (2022). "Preferences." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. London: Routledge.
-- Hobbes, T. (1651). *Leviathan*, ch. 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hobbes, T. (1651). *Leviathan*, chs. 14 and 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N., and MacFarlane, J. (2010). "Ifs and Oughts." *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
+- Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
+- Mill, J. S. (1863). *Utilitarianism*, ch. 1. 7th ed., London, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).

@@ -25,6 +25,7 @@ import TEMO_v29
 import TEMO_v30
 import TEMO_v31
 import TEMO_v32
+import TEMO_v33
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -110,3 +111,9 @@ import TEMO_v32
 #print axioms TEMO32.mejor_bien_conocido
 #print axioms TEMO32.el_menos_malo
 #print axioms TEMO32.objetivo_y_conocido
+
+-- Qué premisas no pueden negarse (v0.33)
+#print axioms TEMO33.titulos_enfrentados
+#print axioms TEMO33.premisas_que_se_quedan
+#print axioms TEMO33.imaginar_y_conocer
+#print axioms TEMO33.lo_que_no_fija_la_logica

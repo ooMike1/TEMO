@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Teoría Existencial de la Moral Objetiva. Estado tras la v0.32, 11 de diciembre de 2026.**
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.33, 11 de diciembre de 2026.**
 
 Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
@@ -33,6 +33,17 @@ Asumir un mal menor no da derecho a imponerlo.
 - **N5. Defensa limitada.** Se admite defender a uno mismo o a otro, con condiciones.
 
 Son propuestas normativas, no verdades demostradas. Las voluntades reales saben poco y pueden poco. El ideal orienta, pero no garantiza que todos lleguen a coincidir.
+
+**Núcleo y propuestas.** La [v0.33](versiones/TEMO_Tratado_v33.md) separó lo que una moral objetiva no puede negar sin mandar a alguien una cosa y su contraria, porque los títulos chocan de hecho. Forman ese núcleo:
+- una capacidad no equivale a un derecho, si el derecho es una pretensión;
+- la necesidad, el conocimiento o un beneficio mayor que no hacer nada no dan por sí solos autoridad sobre otros;
+- asumir un mal menor no da derecho a imponerlo;
+- la justicia limita los medios: un fin bueno no basta para cualquier medio;
+- la primera frase de la N3;
+- en la N4, la aceptación libre, la posibilidad de rechazar y el respeto a los derechos de terceros;
+- imaginar algo no equivale a aprobarlo.
+
+El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5 y los demás conceptos. El núcleo depende de que una moral objetiva no pueda mandar cosas contrarias, como sostuvo Kant. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
 
 ## 2. El método
 
@@ -176,6 +187,7 @@ La TEMO no afirma ni niega a Dios.
 - Una vía hacia la verdad moral distinta de la intuición.
 - Lo creíble que sea de entrada cada hipótesis sobre Dios, cómo leer «bueno» y qué axioma lo une con «mejor».
 - Qué cuenta como conocido al hablar de lo mejor, y cómo elegir entre varias cosas que nada supera.
+- Si una moral objetiva admite dilemas, si deber implica poder y qué precedencia resuelve los choques sin medida común.
 
 ## 12. Cómo leer el detalle
 

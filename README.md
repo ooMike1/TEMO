@@ -1,5 +1,7 @@
 # TEMO · Teoría Existencial de la Moral Objetiva
 
+**Español** · [English](README.en.md)
+
 Esta investigación filosófica examina qué puede sostenerse de una moral objetiva y con qué premisas. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
 ## La teoría
@@ -12,7 +14,7 @@ La TEMO parte de la experiencia consciente. El bien incluye la continuidad de es
 - el consentimiento válido;
 - y la defensa limitada.
 
-Son propuestas, no verdades demostradas.
+Son propuestas, no verdades demostradas. La [v0.33](versiones/TEMO_Tratado_v33.md) separa de ellas un núcleo sobre los límites de la autoridad, que una moral objetiva no puede negar sin contradecirse.
 
 El método no busca demostrar la teoría a cualquier precio, sino averiguar en qué condiciones vale y dónde falla. Cada enunciado se clasifica como definición, premisa, teorema, contramodelo o pregunta abierta. Además, se comprueba qué ocurre al retirar cada premisa.
 
@@ -52,6 +54,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
   - Si lo mejor en términos objetivos es el mejor bien conocido, siempre es bueno y ningún mal pasa por bueno, pero puede faltar. Lo mejor conocido, lo que nada de lo conocido supera, puede ser el menos malo hasta que se conozca algo mejor. Es objetivo si el juicio es igual para todos, aunque cada uno conozca cosas distintas.
 
   ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
+- **Lo que no puede negarse.** Una moral objetiva no puede mandar a nadie una cosa y su contraria (Kant 1797). Con esa condición, nada que puedan tener a la vez dos partes enfrentadas da autoridad por sí solo: ni poder hacer algo, ni necesitarlo, ni saber más, ni quererlo para los propios fines, ni tomarlo por el mal menor. Las premisas de la TEMO que lo dicen forman su núcleo. Lo que cuenta como bien, la imparcialidad y la defensa siguen como propuestas, porque negarlos no lleva a contradicción (Mill 1863). Quien admita dilemas verá dilemas donde aquí hay contradicciones (Marcus 1980). ([v0.33](versiones/TEMO_Tratado_v33.md))
 
 ## Qué no se afirma
 
@@ -62,9 +65,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 471 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 64 resultados principales.
-- **Python.** Hay 29 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 68 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v32.txt).
+- **Lean.** Hay 476 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 68 resultados principales.
+- **Python.** Hay 30 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 71 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v33.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -77,7 +80,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.32, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.33, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -98,11 +101,14 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
-- Hobbes, T. (1651). *Leviathan*, cap. 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
+- Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N. y MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, parte I, § 8. Trad. de E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg y R. Stern. Oxford University Press.
+- Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
+- Mill, J. S. (1863). *Utilitarianism*, cap. 1. 7.ª ed., Londres, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga y Mackie, según la *Internet Encyclopedia of Philosophy*: [«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/).
