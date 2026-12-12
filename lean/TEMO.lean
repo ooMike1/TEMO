@@ -28,6 +28,7 @@ import TEMO_v32
 import TEMO_v33
 import TEMO_v34
 import TEMO_v35
+import TEMO_v36
 
 -- TEMO · Teoría Existencial de la Moral Objetiva.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -134,3 +135,9 @@ import TEMO_v35
 #print axioms TEMO35.tolerancia_concilia
 #print axioms TEMO35.juego_y_pacto
 #print axioms TEMO35.choque_sin_pareto
+
+-- El amor como propuesta de valor: alcance y límites (v0.36)
+#print axioms TEMO36.alcance_del_cuidado
+#print axioms TEMO36.selectivo_y_universal
+#print axioms TEMO36.limites_del_amor
+#print axioms TEMO36.amor_bajo_justicia

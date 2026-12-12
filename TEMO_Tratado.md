@@ -1,6 +1,6 @@
 # TEMO · Síntesis
 
-**Teoría Existencial de la Moral Objetiva. Estado tras la v0.35, 12 de diciembre de 2026.**
+**Teoría Existencial de la Moral Objetiva. Estado tras la v0.36, 12 de diciembre de 2026.**
 
 Este documento resume qué ha establecido la investigación, con qué premisas, y qué queda abierto. Cada sección remite a las versiones que contienen las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/TEMO.lean`](lean/TEMO.lean).
 
@@ -49,7 +49,7 @@ La [v0.34](versiones/TEMO_Tratado_v34.md) acota y amplía ese núcleo en cuatro 
 - **Deber implica poder y dilemas:** con mundos posibles, «deber implica poder» demuestra que un ser incapaz no es agente moral, pero sin aglomeración siguen cabiendo dilemas; con aglomeración se obtiene la coherencia de la v0.33 y el bloqueo de promesas incompatibles.
 - **Choques entre varias personas:** exigir que todos puedan cumplir a la vez sus deberes en un mismo mundo (realizabilidad conjunta) extiende el núcleo a conflictos entre personas distintas —como cruzar a la vez un puente estrecho— que la v0.33 no detectaba.
 
-El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5, la premisa puente de no forzar y los demás conceptos. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
+El resto sigue como propuesta, porque negarlo no lleva a contradicción: lo que cuenta como bien, la falta de una medida común, la N1, la N2, la N5, la premisa puente de no forzar, el amor universal práctico ([v0.36](versiones/TEMO_Tratado_v36.md)) y los demás conceptos. Las propuestas no pueden llamarse objetivamente las mejores conocidas, porque falta un juez común; el núcleo lo comparte cualquier moral objetiva coherente.
 
 ## 2. El método
 
@@ -154,6 +154,8 @@ Ante la decisión de ayudar, las tres son la misma regla con más o menos clases
 
 **¿Chocan la libertad propia (N3) y «no desperdiciar»?** Con preferencias individuales racionales pero entrometidas, sí: exigir a la vez esferas personales protegidas y no desperdiciar (Pareto) forma ciclos y no deja ninguna opción sin superar (Sen). El choque exige entrometimiento mutuo: basta que una sola persona sea tolerante para que ambos principios coincidan sin ciclos. Leer N3 como juego de decisiones libres elimina el ciclo con preferencias separables, pero el equilibrio desperdicia; un pacto voluntario (N4) recupera «no desperdiciar» sin imponer nada, aunque es inestable si puede romperse sin vínculo ni confianza. Y si las preferencias se invierten según lo que haga el otro (Gibbard), las esferas privadas chocan incluso sin invocar «no desperdiciar»: no hay equilibrio puro ni pacto que mejore a ambos. ([v0.35](versiones/TEMO_Tratado_v35.md))
 
+**El amor como propuesta de valor y motivación.** La TEMO adopta el amor universal práctico —orientar voluntariamente la acción hacia el cuidado de toda conciencia— como propuesta explícita, fuera del núcleo lógico y subordinada a los límites de justicia (N3–N4). El cuidado mutuo estabiliza sin fuerza el pacto óptimo de la v0.35 y mueve a ayudar con coste propio más allá del deber, pero el cuidado unilateral expone a la explotación. El amor selectivo hacia personas concretas puede perjudicar o ignorar a terceros y viola el anonimato; el universal es anónimo, pero empata en choques simétricos. Además, amar a alguien no da autoridad para imponerle «su bien» por la fuerza (paternalismo), y bajo «deber implica poder» sólo puede exigirse el cuidado voluntario, nunca un sentimiento involuntario (Kant). ([v0.36](versiones/TEMO_Tratado_v36.md))
+
 ## 9. La intuición como indicio
 
 Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple. Si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no es indicio, por muchos que coincidan. Hay tres salidas:
@@ -196,7 +198,7 @@ La TEMO no afirma ni niega a Dios.
 - Lo creíble que sea de entrada cada hipótesis sobre Dios, cómo leer «bueno» y qué axioma lo une con «mejor».
 - Qué cuenta como conocido al hablar de lo mejor, y cómo elegir entre varias cosas que nada supera.
 - Si una moral objetiva adopta la realizabilidad conjunta frente a los dilemas, cómo justificar la premisa puente de no forzar a quien no debe y cómo tratar los empates simétricos cuando abstenerse tiene coste.
-- Las decisiones colectivas sin unanimidad (regla de mayoría y teorema de Arrow) y la distinción formal entre daño, intención, error previsible y responsabilidad.
+- Las decisiones colectivas sin unanimidad (regla de mayoría y teorema de Arrow), la distinción formal entre daño, intención, error previsible y responsabilidad, y cómo articular vínculos particulares legítimos con la imparcialidad hacia terceros sin una medida escalar universal.
 
 ## 12. Cómo leer el detalle
 

@@ -1,6 +1,6 @@
 # TEMO · Teoría Existencial de la Moral Objetiva
 
-**v0.35** · **Español** · [English](README.en.md)
+**v0.36** · **Español** · [English](README.en.md)
 
 Esta investigación filosófica examina qué puede sostenerse de una moral objetiva y con qué premisas. Cada resultado formal está demostrado en Lean 4, y cada modelo finito se comprueba por enumeración en Python. La [síntesis](TEMO_Tratado.md) reúne los resultados, y las [versiones](versiones/README.md) conservan cada paso.
 
@@ -56,6 +56,7 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
   ([v0.27](versiones/TEMO_Tratado_v27.md), [v0.28](versiones/TEMO_Tratado_v28.md), [v0.29](versiones/TEMO_Tratado_v29.md), [v0.30](versiones/TEMO_Tratado_v30.md), [v0.31](versiones/TEMO_Tratado_v31.md), [v0.32](versiones/TEMO_Tratado_v32.md))
 - **Lo que no puede negarse y sus límites.** Una moral objetiva no puede mandar a nadie una cosa y su contraria (Kant 1797). Con esa condición, nada que puedan tener a la vez dos partes enfrentadas da autoridad por sí solo: ni poder hacer algo, ni necesitarlo, ni saber más, ni quererlo para los propios fines, ni tomarlo por el mal menor. Las premisas de la TEMO que lo dicen forman su núcleo. Lo que cuenta como bien, la imparcialidad y la defensa siguen como propuestas, porque negarlos no lleva a contradicción (Mill 1863). Quien admita dilemas verá dilemas donde aquí hay contradicciones (Marcus 1980). Sin embargo, no deber obedecer no prohíbe todavía forzar: pasar a la prohibición de someter exige una premisa puente, y la lógica sola admite la moral vacía. Al añadir el anonimato cae el privilegio de un solo tirano, pero ninguna precedencia anónima desempata un choque simétrico. Con mundos posibles, «deber implica poder» (Kant 1793) separa al ser incapaz del agente moral, la aglomeración marca la frontera exacta con los dilemas (Williams 1965) y la realizabilidad conjunta entre varias personas atrapa los choques físicos entre agentes distintos (Steiner 1994). ([v0.33](versiones/TEMO_Tratado_v33.md), [v0.34](versiones/TEMO_Tratado_v34.md))
 - **Libertad propia y «no desperdiciar».** Proteger una esfera personal (N3) y no elegir algo peor para todos que otra opción chocan si al menos dos personas se entrometen en lo ajeno (Sen 1970). Basta que una sea tolerante para que coincidan sin ciclos. Leer N3 como juego de decisiones libres evita el ciclo con preferencias separables pero desperdicia (Nozick 1974); un pacto voluntario (N4) recupera «no desperdiciar» sin imponer nada, aunque se deshace sin compromiso vinculante. Y si las preferencias se invierten según lo que haga el otro, N3 forma un ciclo por sí sola sin usar «no desperdiciar», sin equilibrio puro ni pacto que mejore a ambos (Gibbard 1974). ([v0.35](versiones/TEMO_Tratado_v35.md))
+- **El amor como propuesta de valor.** La TEMO adopta el amor universal práctico (cuidado voluntario de toda conciencia) como propuesta explícita subordinada a la justicia (N3–N4), no deducible por lógica. El cuidado mutuo estabiliza sin fuerza el acuerdo de la v0.35 y mueve a ayudar más allá del deber (Frankfurt 1999), pero el cuidado unilateral expone a la explotación. El amor selectivo puede perjudicar a terceros y rompe el anonimato (Williams 1981); el universal es anónimo pero empata en choques simétricos. Ningún amor autoriza a imponer «el bien» por la fuerza (Mill 1859), y bajo «deber implica poder» sólo puede exigirse el cuidado voluntario, nunca un sentimiento involuntario (Kant 1785). ([v0.36](versiones/TEMO_Tratado_v36.md))
 
 ## Qué no se afirma
 
@@ -66,9 +67,9 @@ El método no busca demostrar la teoría a cualquier precio, sino averiguar en q
 
 ## Comprobación
 
-- **Lean.** Hay 487 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 79 resultados principales.
-- **Python.** Hay 32 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
-- **Registro.** La última verificación completa ejecutó 70 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v35.txt).
+- **Lean.** Hay 492 teoremas en Lean 4.19.0, con Mathlib fijada en una versión concreta. Ninguno usa `sorry` ni declara axiomas propios. Como mucho, dependen de los tres axiomas lógicos estándar de Lean: `propext`, `Classical.choice` y `Quot.sound`. [`lean/TEMO.lean`](lean/TEMO.lean) reúne los 83 resultados principales.
+- **Python.** Hay 33 programas que sólo usan la biblioteca estándar y repiten los modelos finitos caso por caso.
+- **Registro.** La última verificación completa ejecutó 72 órdenes, todas sin error, y está en el [registro](versiones/TEMO_resultados_v36.txt).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -81,7 +82,7 @@ lake build
 ## Estructura
 
 - [`TEMO_Tratado.md`](TEMO_Tratado.md): la síntesis.
-- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.35, y el historial.
+- [`versiones/`](versiones/README.md): tratado, auditoría, pruebas y registro de cada entrega, de la v0.4 a la v0.36, y el historial.
 - [`lean/`](lean/TEMO.lean): una carpeta de módulos y una raíz por versión, y la entrada común `TEMO.lean`.
 - [`verificar.sh`](verificar.sh): compila y ejecuta todo.
 
@@ -99,18 +100,21 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Chisholm, R. M. y Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
+- Frankfurt, H. (1999). «Autonomy, Necessity, and Love». En *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Citado según Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/love/)
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Hansson, S. O. y Grüne-Yanoff, T. (2022). «Preferences». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/preferences/)
 - Harris, J. (1985). *The Value of Life: An Introduction to Medical Ethics*. Londres: Routledge.
 - Hobbes, T. (1651). *Leviathan*, caps. 14 y 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, parte XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
+- Kant, I. (1785). *Grundlegung zur Metaphysik der Sitten*, sección primera. Akademie-Ausgabe IV, 399. [korpora.org](https://korpora.org/kant/aa04/399.html)
 - Kant, I. (1793). *Die Religion innerhalb der Grenzen der bloßen Vernunft*, primer tratado. Akademie-Ausgabe VI, 50. [korpora.org](https://korpora.org/kant/aa06/050.html)
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N. y MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, parte I, § 8. Trad. de E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trad. de B. Rabjerg y R. Stern. Oxford University Press.
 - Marcus, R. B. (1980). «Moral Dilemmas and Consistency». *The Journal of Philosophy* 77: 121–136.
+- Mill, J. S. (1859). *On Liberty*, cap. 3. Citado según Dworkin (2020), «Paternalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, cap. 1. 7.ª ed., Londres, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. Nueva York: Basic Books. Citado según Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/rights/)
@@ -127,5 +131,6 @@ Investigación de ooMike1, desarrollada en diálogo con asistentes de IA. Lean c
 - Urmson, J. O. (1958). «Saints and Heroes». En A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, vol. supl. 39: 103–124. Citado según McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-dilemmas/)
+- Williams, B. (1981). «Persons, Character and Morality». En *Moral Luck*. Cambridge University Press. Citado según Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/impartiality/)
 
 Cada tratado de [`versiones/`](versiones/README.md) cita el resto de sus fuentes, con las citas literales cotejadas.
