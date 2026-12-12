@@ -1,476 +1,476 @@
-# Historial de versiones · Lo objetivo y lo subjetivo en la moral (TEMO)
+# Historial de versiones · Lo objetivo y lo subjetivo en la moral
 
-Resumen de cada entrega de este estudio formal y comprobable de la ética, de la más reciente a la más antigua. La [síntesis](../TEMO_Tratado.md) reúne el estado actual, y el [README](../README.md) explica cómo comprobarlo todo.
+Resumen de cada entrega de este estudio formal y comprobable de la ética, de la más reciente a la más antigua. La [síntesis](../SINTESIS.md) reúne el estado actual, y el [README](../README.md) explica cómo comprobarlo todo.
 
-El [tratado v0.44](TEMO_Tratado_v44.md) integra el cálculo económico y el dinero en el estudio y delimita qué dice la economía como hecho frente a qué exige una premisa moral. Prueba primero que en bienes sustituibles con escasez cambiante (`cBajo < cAlto`), las señales de precio desperdician estrictamente menos que cualquier plan fijo ciego (Mises 1949; Hayek 1945; Herzog 2025), mientras que si la escasez no cambia (`cBajo = cAlto`) la ventaja desaparece. Demuestra después la frontera entre hecho y valor (Mongin 2006; v0.28): menos desperdicio es un hecho descriptivo compatible con la neutralidad o incluso con un criterio antieficiencia, y sólo al añadir explícitamente la premisa N1 («menos desperdicio es mejor») el mundo con cálculo económico resulta objetivamente preferible. Expone luego tres cegueras estructurales del precio aislado: aprueba extracciones privadas que colapsan bienes comunes (v0.43), amplifica por igual el bienestar y el abuso según el fin del agente (v0.20), y deja invisibles a seres sintientes sin capacidad de pago (v0.43). Por último, prueba por qué vender cargos públicos, comprar impunidad o tasar con dinero el daño moral y la vida humana corrompe la imparcialidad (v0.41), la reciprocidad ante la ley (v0.40) y la dignidad (v0.38; Anderson 1993; Sandel 2012; Satz 2010), fijando el dinero como herramienta acotada dentro de un suelo común justo. La [auditoría](TEMO_auditoria_v44.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v44.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 520 anteriores.
+El [estudio v0.44](estudio_v44.md) integra el cálculo económico y el dinero en el estudio y delimita qué dice la economía como hecho frente a qué exige una premisa moral. Prueba primero que en bienes sustituibles con escasez cambiante (`cBajo < cAlto`), las señales de precio desperdician estrictamente menos que cualquier plan fijo ciego (Mises 1949; Hayek 1945; Herzog 2025), mientras que si la escasez no cambia (`cBajo = cAlto`) la ventaja desaparece. Demuestra después la frontera entre hecho y valor (Mongin 2006; v0.28): menos desperdicio es un hecho descriptivo compatible con la neutralidad o incluso con un criterio antieficiencia, y sólo al añadir explícitamente la premisa N1 («menos desperdicio es mejor») el mundo con cálculo económico resulta objetivamente preferible. Expone luego tres cegueras estructurales del precio aislado: aprueba extracciones privadas que colapsan bienes comunes (v0.43), amplifica por igual el bienestar y el abuso según el fin del agente (v0.20), y deja invisibles a seres sintientes sin capacidad de pago (v0.43). Por último, prueba por qué vender cargos públicos, comprar impunidad o tasar con dinero el daño moral y la vida humana corrompe la imparcialidad (v0.41), la reciprocidad ante la ley (v0.40) y la dignidad (v0.38; Anderson 1993; Sandel 2012; Satz 2010), fijando el dinero como herramienta acotada dentro de un suelo común justo. La [auditoría](auditoria_v44.md) identifica las premisas de cada resultado. El [registro](resultados_v44.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 520 anteriores.
 
-El [tratado v0.43](TEMO_Tratado_v43.md) somete la TEMO a cuatro objeciones centrales de tradiciones filosóficas no occidentales (china, budista y africana) para contrarrestar el sesgo individualista-contractual de entregas anteriores. Prueba primero que el intercambio simultáneo abandona a niños pequeños y mayores vulnerables, mientras la obediencia jerárquica ciega avala órdenes dañinas contra terceros; la reciprocidad diferida acotada por justicia (en diálogo con la tradición confuciana y la ética comunitaria africana, Gyekye 2010) sostiene a todas las generaciones sin sometimiento ciego. Cierra después el hueco abierto en la v0.19 sobre seres sintientes que no pueden pactar ni cooperar (Śāntideva, según Goodman 2024): proteger por sintiencia (N1) les asegura protección pasiva sin imponerles deberes imposibles (v0.34). Demuestra luego un teorema general de colapso por acumulación en bienes interdependientes: para toda capacidad `u ≥ 1`, ningún acto aislado colapsa el sistema pero `u + 1` actos «inofensivos» lo derrumban, exigiendo límites compartidos sostenibles. Por último, enlaza la v0.41 con el debate clásico entre Mozi (Fraser 2024) y Mencio (Van Norden 2024), probando que el cuidado gradual acotado por justicia supera a la vez la agresión tribal, el borrado familiar y el nepotismo en cargos comunes. La [auditoría](TEMO_auditoria_v43.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v43.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 516 anteriores.
+El [estudio v0.43](estudio_v43.md) somete el estudio a cuatro objeciones centrales de tradiciones filosóficas no occidentales (china, budista y africana) para contrarrestar el sesgo individualista-contractual de entregas anteriores. Prueba primero que el intercambio simultáneo abandona a niños pequeños y mayores vulnerables, mientras la obediencia jerárquica ciega avala órdenes dañinas contra terceros; la reciprocidad diferida acotada por justicia (en diálogo con la tradición confuciana y la ética comunitaria africana, Gyekye 2010) sostiene a todas las generaciones sin sometimiento ciego. Cierra después el hueco abierto en la v0.19 sobre seres sintientes que no pueden pactar ni cooperar (Śāntideva, según Goodman 2024): proteger por sintiencia (N1) les asegura protección pasiva sin imponerles deberes imposibles (v0.34). Demuestra luego un teorema general de colapso por acumulación en bienes interdependientes: para toda capacidad `u ≥ 1`, ningún acto aislado colapsa el sistema pero `u + 1` actos «inofensivos» lo derrumban, exigiendo límites compartidos sostenibles. Por último, enlaza la v0.41 con el debate clásico entre Mozi (Fraser 2024) y Mencio (Van Norden 2024), probando que el cuidado gradual acotado por justicia supera a la vez la agresión tribal, el borrado familiar y el nepotismo en cargos comunes. La [auditoría](auditoria_v43.md) identifica las premisas de cada resultado. El [registro](resultados_v43.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 516 anteriores.
 
-El [tratado v0.42](TEMO_Tratado_v42.md) ejecuta la prueba conjunta unificada de toda la arquitectura TEMO construida de la v0.33 a la v0.41, sin añadir nuevas premisas éticas ni recurrir a sumas interpersonales que autoricen dañar a terceros. Demuestra primero la consistencia conjunta no trivial exhibiendo una sociedad concreta (`sociedadBase`) que cumple simultáneamente los siete pilares integrados (núcleo lógico no vacío, cooperación y amor bajo justicia, subsidiariedad, responsabilidad individual separada, fondo social filtrado con respaldo, control recíproco sin colusión y vínculos cercanos bajo separación de esferas; Tarski 1936; Hodges 2020). Prueba después la independencia exacta de los siete pilares: en una prueba de estrés de `128` combinaciones (`2⁷`), retirar cualquiera de los siete activa un contramodelo formal probado en su versión y sólo la configuración completa pasa todas las pruebas. A continuación demuestra el pluralismo razonable (Rawls 1993; Wenar 2025): existen sociedades TEMO válidas distintas (`sociedadBase` y `sociedadAlternativa`) que deciden al revés en casos intermedios sin infringir ningún límite objetivo, mientras la moral vacía y los empates simétricos marcan los límites del núcleo lógico. Por último, formaliza el mapa de las tres zonas de la investigación (objetiva, solapamiento y subjetiva) sobre el espacio de todas las sociedades válidas. La [auditoría](TEMO_auditoria_v42.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v42.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 512 anteriores.
+El [estudio v0.42](estudio_v42.md) ejecuta la prueba conjunta unificada de toda la arquitectura del estudio construida de la v0.33 a la v0.41, sin añadir nuevas premisas éticas ni recurrir a sumas interpersonales que autoricen dañar a terceros. Demuestra primero la consistencia conjunta no trivial exhibiendo una sociedad concreta (`sociedadBase`) que cumple simultáneamente los siete pilares integrados (núcleo lógico no vacío, cooperación y amor bajo justicia, subsidiariedad, responsabilidad individual separada, fondo social filtrado con respaldo, control recíproco sin colusión y vínculos cercanos bajo separación de esferas; Tarski 1936; Hodges 2020). Prueba después la independencia exacta de los siete pilares: en una prueba de estrés de `128` combinaciones (`2⁷`), retirar cualquiera de los siete activa un contramodelo formal probado en su versión y sólo la configuración completa pasa todas las pruebas. A continuación demuestra el pluralismo razonable (Rawls 1993; Wenar 2025): existen sociedades válidas distintas (`sociedadBase` y `sociedadAlternativa`) que deciden al revés en casos intermedios sin infringir ningún límite objetivo, mientras la moral vacía y los empates simétricos marcan los límites del núcleo lógico. Por último, formaliza el mapa de las tres zonas de la investigación (objetiva, solapamiento y subjetiva) sobre el espacio de todas las sociedades válidas. La [auditoría](auditoria_v42.md) identifica las premisas de cada resultado. El [registro](resultados_v42.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 512 anteriores.
 
-El [tratado v0.41](TEMO_Tratado_v41.md) resuelve la tensión cotidiana entre los vínculos cercanos (familia, amistad) y la imparcialidad (N2), tendiendo un puente entre el amor de la v0.36 y la imparcialidad de los cargos comunes de la v0.40. Prueba primero que la regla relacional «cada cual cuida especialmente de los suyos» cumple estrictamente el anonimato bajo cualquier cambio de nombres (imparcialidad de segundo nivel, Barry 1995; Hooker 2013), rompiendo el empate de la v0.36 sin introducir privilegios por nombre propio. Separa después la esfera privada (donde usar tiempo y recursos propios a favor de un cercano sin dañar a terceros nunca es nepotismo) del cargo común (donde favorecer a un allegado por debajo en mérito perjudica a terceros y exige recusación e incentivos recíprocos, v0.40). Aborda luego la objeción distributiva (Scheffler 1997): el muro negativo de N3 veta siempre dañar a terceros inocentes por grande que sea el beneficio para el cercano, mientras que en la ayuda positiva frente a urgencias extremas ajenas la parcialidad acotada concilia ambos polos al coste explícito de elegir un umbral (como en la v0.22). Por último, responde a la objeción voluntarista (Jeske 2026): los deberes especiales legítimos nacen de la aceptación libre o la dependencia creada (v0.24–v0.25), rechazando las etiquetas grupales impuestas y cualquier complicidad contra terceros. La [auditoría](TEMO_auditoria_v41.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v41.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 508 anteriores.
+El [estudio v0.41](estudio_v41.md) resuelve la tensión cotidiana entre los vínculos cercanos (familia, amistad) y la imparcialidad (N2), tendiendo un puente entre el amor de la v0.36 y la imparcialidad de los cargos comunes de la v0.40. Prueba primero que la regla relacional «cada cual cuida especialmente de los suyos» cumple estrictamente el anonimato bajo cualquier cambio de nombres (imparcialidad de segundo nivel, Barry 1995; Hooker 2013), rompiendo el empate de la v0.36 sin introducir privilegios por nombre propio. Separa después la esfera privada (donde usar tiempo y recursos propios a favor de un cercano sin dañar a terceros nunca es nepotismo) del cargo común (donde favorecer a un allegado por debajo en mérito perjudica a terceros y exige recusación e incentivos recíprocos, v0.40). Aborda luego la objeción distributiva (Scheffler 1997): el muro negativo de N3 veta siempre dañar a terceros inocentes por grande que sea el beneficio para el cercano, mientras que en la ayuda positiva frente a urgencias extremas ajenas la parcialidad acotada concilia ambos polos al coste explícito de elegir un umbral (como en la v0.22). Por último, responde a la objeción voluntarista (Jeske 2026): los deberes especiales legítimos nacen de la aceptación libre o la dependencia creada (v0.24–v0.25), rechazando las etiquetas grupales impuestas y cualquier complicidad contra terceros. La [auditoría](auditoria_v41.md) identifica las premisas de cada resultado. El [registro](resultados_v41.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 508 anteriores.
 
-El [tratado v0.40](TEMO_Tratado_v40.md) cierra el flanco común abierto en las entregas v0.37–v0.39: cómo evitar que se corrompa el árbitro que aplica el suelo común, juzga la previsibilidad o gestiona el fondo compartido, situando la **reciprocidad de la responsabilidad** en el centro. Prueba primero un teorema general sobre organizaciones finitas: toda vigilancia puramente jerárquica (irreflexiva y transitiva) deja necesariamente al menos una cima sin vigilante, mientras que a partir de 2 posiciones un ciclo recíproco vigila a todos sin que nadie se juzgue a sí mismo. Demuestra después que dejar al árbitro como juez en su propia causa o impune frente al ciudadano incentiva su abuso y viola la reciprocidad ante la norma (Locke 1689; Rundle 2026), mientras la responsabilidad recíproca alinea el cumplimiento de ambos. Muestra luego que los contrapesos mutuos (Montesquieu 1748) frenan la corrupción unilateral pero permiten el equilibrio de colusión cuando falta transparencia o falta capacidad de revocación ciudadana; sólo cerrar el circuito completo (Madison 1788) deja la honestidad como único equilibrio. Por último, conecta este control recíproco con la subsidiariedad de la v0.37 —restaurando su superioridad sobre los dos extremos cuando el circuito se cierra— y prueba el límite de la burocracia: apilar capas de control sin tope acaba costando más que la corrupción evitada. La [auditoría](TEMO_auditoria_v40.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v40.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 504 anteriores.
+El [estudio v0.40](estudio_v40.md) cierra el flanco común abierto en las entregas v0.37–v0.39: cómo evitar que se corrompa el árbitro que aplica el suelo común, juzga la previsibilidad o gestiona el fondo compartido, situando la **reciprocidad de la responsabilidad** en el centro. Prueba primero un teorema general sobre organizaciones finitas: toda vigilancia puramente jerárquica (irreflexiva y transitiva) deja necesariamente al menos una cima sin vigilante, mientras que a partir de 2 posiciones un ciclo recíproco vigila a todos sin que nadie se juzgue a sí mismo. Demuestra después que dejar al árbitro como juez en su propia causa o impune frente al ciudadano incentiva su abuso y viola la reciprocidad ante la norma (Locke 1689; Rundle 2026), mientras la responsabilidad recíproca alinea el cumplimiento de ambos. Muestra luego que los contrapesos mutuos (Montesquieu 1748) frenan la corrupción unilateral pero permiten el equilibrio de colusión cuando falta transparencia o falta capacidad de revocación ciudadana; sólo cerrar el circuito completo (Madison 1788) deja la honestidad como único equilibrio. Por último, conecta este control recíproco con la subsidiariedad de la v0.37 —restaurando su superioridad sobre los dos extremos cuando el circuito se cierra— y prueba el límite de la burocracia: apilar capas de control sin tope acaba costando más que la corrupción evitada. La [auditoría](auditoria_v40.md) identifica las premisas de cada resultado. El [registro](resultados_v40.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 504 anteriores.
 
-El [tratado v0.39](TEMO_Tratado_v39.md) examina cuándo corresponde a la sociedad reparar un daño sin culpable —o respaldar a la víctima cuando un culpable no puede pagar—, tendiendo un puente entre la descentralización de la v0.37 y la responsabilidad individual de la v0.38. Prueba primero que en un accidente imprevisible grande (`d > 2 * u`), ningún reparto bilateral entre los dos inocentes evita arruinar al menos a uno, mientras que un fondo compartido entre los participantes de la actividad común repara el daño sin arruinar ni empeorar a nadie (Calabresi 1965; Ripstein 2026). Demuestra después la frontera de legitimidad del grupo responsable: cobrar a terceros ajenos sin actividad compartida ni acuerdo previo los empeora sin vínculo ni consentimiento (N3–N4), sin confundir la co-responsabilidad de actividad con culpa colectiva (Smiley 2022), y en infortunios totalmente ajenos a toda cooperación la cobertura solidaria requiere una propuesta adicional (N1 o v0.36). A continuación prueba un teorema general de riesgo moral en grupos de cualquier tamaño `n ≥ 2`: un fondo ciego que cubra también imprudencias evitables hace que ser imprudente domine a cuidarse y empeora a todos, mientras que filtrarlo por previsibilidad —cubrir sólo la mala suerte bruta (Dworkin 2000)— devuelve la prudencia como estrategia dominante y único equilibrio. Por último, demuestra que ante un culpable sin recursos suficientes, sólo el respaldo social con derecho de recobro repara a la víctima de inmediato sin perdonar la deuda ni exigir hoy lo imposible (Coleman 2001), aunque ningún dinero social sustituye el reconocimiento personal del daño moral (v0.38). La [auditoría](TEMO_auditoria_v39.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v39.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 500 anteriores.
+El [estudio v0.39](estudio_v39.md) examina cuándo corresponde a la sociedad reparar un daño sin culpable —o respaldar a la víctima cuando un culpable no puede pagar—, tendiendo un puente entre la descentralización de la v0.37 y la responsabilidad individual de la v0.38. Prueba primero que en un accidente imprevisible grande (`d > 2 * u`), ningún reparto bilateral entre los dos inocentes evita arruinar al menos a uno, mientras que un fondo compartido entre los participantes de la actividad común repara el daño sin arruinar ni empeorar a nadie (Calabresi 1965; Ripstein 2026). Demuestra después la frontera de legitimidad del grupo responsable: cobrar a terceros ajenos sin actividad compartida ni acuerdo previo los empeora sin vínculo ni consentimiento (N3–N4), sin confundir la co-responsabilidad de actividad con culpa colectiva (Smiley 2022), y en infortunios totalmente ajenos a toda cooperación la cobertura solidaria requiere una propuesta adicional (N1 o v0.36). A continuación prueba un teorema general de riesgo moral en grupos de cualquier tamaño `n ≥ 2`: un fondo ciego que cubra también imprudencias evitables hace que ser imprudente domine a cuidarse y empeora a todos, mientras que filtrarlo por previsibilidad —cubrir sólo la mala suerte bruta (Dworkin 2000)— devuelve la prudencia como estrategia dominante y único equilibrio. Por último, demuestra que ante un culpable sin recursos suficientes, sólo el respaldo social con derecho de recobro repara a la víctima de inmediato sin perdonar la deuda ni exigir hoy lo imposible (Coleman 2001), aunque ningún dinero social sustituye el reconocimiento personal del daño moral (v0.38). La [auditoría](auditoria_v39.md) identifica las premisas de cada resultado. El [registro](resultados_v39.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 500 anteriores.
 
-El [tratado v0.38](TEMO_Tratado_v38.md) estudia la medida del daño por su coste de reparación a precio de mercado, sumando el daño moral y una muerte de coste tendiente a infinito, junto con la previsibilidad, la intención y la responsabilidad en cadena. Prueba primero los límites de medir todo por precio de mercado: omitir el daño moral iguala actos que difieren en humillación o trauma y ningún dinero sin reconocimiento repara el daño moral; valorar daños corporales según ingresos contradice la imparcialidad (N2); todo precio finito para la muerte es superado por bastantes daños leves (v0.15); y bajo «deber implica poder» (v0.34), una muerte irreparable no impone el deber imposible de devolver la vida, pero sí permite exigir mitigación y reconocimiento. Demuestra después la paradoja de la suerte moral (Nagel 1979; Williams 1976): ninguna medida única satisface a la vez el principio de control y el daño efectivo, y separar *culpa* (control y previsibilidad) de *deber de reparar* (daño efectivo) disuelve la contradicción. Formaliza luego la distinción causal entre usar un daño como medio (vetado por N3) y causarlo como efecto colateral previsto (doble efecto, McIntyre 2023), mostrando que ser colateral no basta sin ausencia de alternativa, proporcionalidad ni reparación del daño real. Por último, cierra la pregunta abierta en la v0.20 sobre responsabilidad en cadena ante un tercero libre (Hart y Honoré 1959; Moore 2024): la responsabilidad por abuso previsible evita los extremos de la causalidad pura y la ruptura total, imponiendo responsabilidad compartida sin eximir nunca al tercero. La [auditoría](TEMO_auditoria_v38.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v38.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 496 anteriores.
+El [estudio v0.38](estudio_v38.md) estudia la medida del daño por su coste de reparación a precio de mercado, sumando el daño moral y una muerte de coste tendiente a infinito, junto con la previsibilidad, la intención y la responsabilidad en cadena. Prueba primero los límites de medir todo por precio de mercado: omitir el daño moral iguala actos que difieren en humillación o trauma y ningún dinero sin reconocimiento repara el daño moral; valorar daños corporales según ingresos contradice la imparcialidad (N2); todo precio finito para la muerte es superado por bastantes daños leves (v0.15); y bajo «deber implica poder» (v0.34), una muerte irreparable no impone el deber imposible de devolver la vida, pero sí permite exigir mitigación y reconocimiento. Demuestra después la paradoja de la suerte moral (Nagel 1979; Williams 1976): ninguna medida única satisface a la vez el principio de control y el daño efectivo, y separar *culpa* (control y previsibilidad) de *deber de reparar* (daño efectivo) disuelve la contradicción. Formaliza luego la distinción causal entre usar un daño como medio (vetado por N3) y causarlo como efecto colateral previsto (doble efecto, McIntyre 2023), mostrando que ser colateral no basta sin ausencia de alternativa, proporcionalidad ni reparación del daño real. Por último, cierra la pregunta abierta en la v0.20 sobre responsabilidad en cadena ante un tercero libre (Hart y Honoré 1959; Moore 2024): la responsabilidad por abuso previsible evita los extremos de la causalidad pura y la ruptura total, imponiendo responsabilidad compartida sin eximir nunca al tercero. La [auditoría](auditoria_v38.md) identifica las premisas de cada resultado. El [registro](resultados_v38.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 496 anteriores.
 
-El [tratado v0.37](TEMO_Tratado_v37.md) examina las decisiones colectivas sin unanimidad y la intuición de que un sistema descentralizado tiende a ser más justo que uno centralizado. Prueba primero los límites de las dos reglas centrales clásicas: exigir unanimidad (veto) convierte el punto de partida en un privilegio oculto, mientras que la mayoría simple por pares genera ciclos sin ganador donde decide el orden de votación (Condorcet 1785) y puede imponer pérdidas a minorías. Muestra luego dónde gana la descentralización: en asuntos separables evita imponer normas uniformes a minorías, aprovecha el conocimiento local que un centro agregado no puede observar (Hayek 1945) y permite evitar un error local mediante salida voluntaria (N4). A continuación exhibe tres contramodelos donde la descentralización sola falla: daños a terceros sin voto (río compartido), bienes compartidos con desperdicio (v0.35) y minorías atrapadas sin salida ante mayorías locales. Por último, demuestra que la subsidiariedad justa (decisión local en lo separable más suelo común mínimo) supera estrictamente a ambos extremos, aunque pierde su superioridad si el suelo común se corrompe. La [auditoría](TEMO_auditoria_v37.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v37.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 492 anteriores.
+El [estudio v0.37](estudio_v37.md) examina las decisiones colectivas sin unanimidad y la intuición de que un sistema descentralizado tiende a ser más justo que uno centralizado. Prueba primero los límites de las dos reglas centrales clásicas: exigir unanimidad (veto) convierte el punto de partida en un privilegio oculto, mientras que la mayoría simple por pares genera ciclos sin ganador donde decide el orden de votación (Condorcet 1785) y puede imponer pérdidas a minorías. Muestra luego dónde gana la descentralización: en asuntos separables evita imponer normas uniformes a minorías, aprovecha el conocimiento local que un centro agregado no puede observar (Hayek 1945) y permite evitar un error local mediante salida voluntaria (N4). A continuación exhibe tres contramodelos donde la descentralización sola falla: daños a terceros sin voto (río compartido), bienes compartidos con desperdicio (v0.35) y minorías atrapadas sin salida ante mayorías locales. Por último, demuestra que la subsidiariedad justa (decisión local en lo separable más suelo común mínimo) supera estrictamente a ambos extremos, aunque pierde su superioridad si el suelo común se corrompe. La [auditoría](auditoria_v37.md) identifica las premisas de cada resultado. El [registro](resultados_v37.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 492 anteriores.
 
-El [tratado v0.36](TEMO_Tratado_v36.md) incorpora el amor a la TEMO como propuesta explícita de valor y motivación, fuera del núcleo lógico y subordinada a la justicia (N3–N4), comparando lado a lado el amor selectivo y el universal. Prueba que el cuidado mutuo convierte el acuerdo óptimo de la v0.35 en el único equilibrio estable sin fuerza y mueve a ayudar con coste propio más allá del deber (v0.22), pero que el cuidado unilateral frente a un egoísta expone a la explotación. Muestra también que el amor selectivo viola el anonimato y puede perjudicar o ignorar a terceros, mientras que el amor universal es anónimo pero empata en choques simétricos. Desde el núcleo de la v0.33–v0.34 demuestra que el paternalismo enfrentado no puede dar autoridad (Mill) y que bajo «deber implica poder» sólo puede exigirse el cuidado voluntario (amor práctico), no un sentimiento involuntario (Kant). Por último, comprueba la consistencia conjunta de «amor universal delimitado por justicia». La [auditoría](TEMO_auditoria_v36.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v36.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 5 teoremas a los 487 anteriores.
+El [estudio v0.36](estudio_v36.md) incorpora el amor al estudio como propuesta explícita de valor y motivación, fuera del núcleo lógico y subordinada a la justicia (N3–N4), comparando lado a lado el amor selectivo y el universal. Prueba que el cuidado mutuo convierte el acuerdo óptimo de la v0.35 en el único equilibrio estable sin fuerza y mueve a ayudar con coste propio más allá del deber (v0.22), pero que el cuidado unilateral frente a un egoísta expone a la explotación. Muestra también que el amor selectivo viola el anonimato y puede perjudicar o ignorar a terceros, mientras que el amor universal es anónimo pero empata en choques simétricos. Desde el núcleo de la v0.33–v0.34 demuestra que el paternalismo enfrentado no puede dar autoridad (Mill) y que bajo «deber implica poder» sólo puede exigirse el cuidado voluntario (amor práctico), no un sentimiento involuntario (Kant). Por último, comprueba la consistencia conjunta de «amor universal delimitado por justicia». La [auditoría](auditoria_v36.md) identifica las premisas de cada resultado. El [registro](resultados_v36.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 5 teoremas a los 487 anteriores.
 
-El [tratado v0.35](TEMO_Tratado_v35.md) examina si la protección de una esfera personal (N3) y la regla de «no desperdiciar» (Pareto) caben juntas sin contradecirse. Formaliza el choque general de Amartya Sen (1970) para tres opciones, cuatro opciones y el espacio `Bool × Bool`: con preferencias individuales racionales pero entrometidas, ambos principios forman un ciclo y no dejan ninguna opción sin superar. Prueba luego que el choque exige entrometimiento mutuo: en cualquier producto `A × B`, basta que una sola persona sea tolerante para que N3, «no desperdiciar» y el equilibrio de Nash coincidan sin fricción. Leer N3 como juego de decisiones libres (Nozick; Gaertner, Pattanaik y Suzumura) evita el ciclo con preferencias separables pero cae en un equilibrio que desperdicia; un pacto libre (N4) recupera «no desperdiciar» sin violar N3, aunque es inestable si puede romperse sin vínculo ni confianza (v0.24). Por último, con preferencias condicionales enfrentadas (Gibbard 1974), las esferas privadas chocan incluso sin invocar «no desperdiciar», sin equilibrio puro ni pacto que mejore a ambos. La [auditoría](TEMO_auditoria_v35.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v35.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 483 anteriores.
+El [estudio v0.35](estudio_v35.md) examina si la protección de una esfera personal (N3) y la regla de «no desperdiciar» (Pareto) caben juntas sin contradecirse. Formaliza el choque general de Amartya Sen (1970) para tres opciones, cuatro opciones y el espacio `Bool × Bool`: con preferencias individuales racionales pero entrometidas, ambos principios forman un ciclo y no dejan ninguna opción sin superar. Prueba luego que el choque exige entrometimiento mutuo: en cualquier producto `A × B`, basta que una sola persona sea tolerante para que N3, «no desperdiciar» y el equilibrio de Nash coincidan sin fricción. Leer N3 como juego de decisiones libres (Nozick; Gaertner, Pattanaik y Suzumura) evita el ciclo con preferencias separables pero cae en un equilibrio que desperdicia; un pacto libre (N4) recupera «no desperdiciar» sin violar N3, aunque es inestable si puede romperse sin vínculo ni confianza (v0.24). Por último, con preferencias condicionales enfrentadas (Gibbard 1974), las esferas privadas chocan incluso sin invocar «no desperdiciar», sin equilibrio puro ni pacto que mejore a ambos. La [auditoría](auditoria_v35.md) identifica las premisas de cada resultado. El [registro](resultados_v35.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 4 teoremas a los 483 anteriores.
 
-El [tratado v0.34](TEMO_Tratado_v34.md) examina hasta dónde llega el núcleo lógico de la v0.33 y qué añade cruzarlo con el anonimato y con «deber implica poder». Muestra primero que la v0.33 sólo probó la libertad de no obedecer un título que choca, no el deber ajeno de no forzar: la moral vacía y el estado de naturaleza cumplen la coherencia de la v0.33, y pasar a la prohibición de someter (N3) exige la premisa puente «no forzar sin deber». Al cruzar coherencia y anonimato (v0.7), cae el privilegio de un solo tirano y se demuestra que ninguna precedencia anónima puede desempatar un choque simétrico, aunque siguen cabiendo rasgos arbitrarios (la N2 sustantiva sigue aparte). Al introducir mundos posibles, «deber implica poder» (Kant) formaliza por qué un ser incapaz no es agente moral, pero admite dilemas sin aglomeración (Williams, Marcus); con aglomeración se obtiene la coherencia de la v0.33 y el bloqueo de promesas incompatibles. Por último, la realizabilidad conjunta entre varias personas (composibilidad, Steiner) detecta choques físicos entre deberes de personas distintas —como cruzar a la vez un puente estrecho— que la v0.33 no veía, y se demuestra tanto que la moral vacía sigue cumpliendo todo el núcleo lógico ampliado como que este admite morales no vacías consistentes. La [auditoría](TEMO_auditoria_v34.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v34.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 7 teoremas a los 476 anteriores.
+El [estudio v0.34](estudio_v34.md) examina hasta dónde llega el núcleo lógico de la v0.33 y qué añade cruzarlo con el anonimato y con «deber implica poder». Muestra primero que la v0.33 sólo probó la libertad de no obedecer un título que choca, no el deber ajeno de no forzar: la moral vacía y el estado de naturaleza cumplen la coherencia de la v0.33, y pasar a la prohibición de someter (N3) exige la premisa puente «no forzar sin deber». Al cruzar coherencia y anonimato (v0.7), cae el privilegio de un solo tirano y se demuestra que ninguna precedencia anónima puede desempatar un choque simétrico, aunque siguen cabiendo rasgos arbitrarios (la N2 sustantiva sigue aparte). Al introducir mundos posibles, «deber implica poder» (Kant) formaliza por qué un ser incapaz no es agente moral, pero admite dilemas sin aglomeración (Williams, Marcus); con aglomeración se obtiene la coherencia de la v0.33 y el bloqueo de promesas incompatibles. Por último, la realizabilidad conjunta entre varias personas (composibilidad, Steiner) detecta choques físicos entre deberes de personas distintas —como cruzar a la vez un puente estrecho— que la v0.33 no veía, y se demuestra tanto que la moral vacía sigue cumpliendo todo el núcleo lógico ampliado como que este admite morales no vacías consistentes. La [auditoría](auditoria_v34.md) identifica las premisas de cada resultado. El [registro](resultados_v34.txt) conserva la ejecución completa de `./verificar.sh`. La entrega añade 7 teoremas a los 476 anteriores.
 
-El [tratado v0.33](TEMO_Tratado_v33.md) examina qué premisas de la TEMO no puede negar una moral objetiva sin contradecirse: las que no pueden negarse se quedan, y las que no queda claro van aparte. Una moral se contradice si manda a alguien una cosa y su contraria, como sostuvo Kant. Con esa condición, la lógica fija los límites de la autoridad, pero no qué cuenta como bien. Un título puede dar autoridad por sí solo en una moral coherente si y sólo si nunca se tiene sobre alguien para cosas contrarias. Poder hacer algo, necesitarlo, saber más, quererlo para los propios fines o tomarlo por el mal menor chocan de hecho, así que se quedan las premisas que les niegan autoridad por sí solos, la primera frase de la N3, las condiciones de la N4 que impiden imponer un acuerdo y que imaginar no es aprobar. Una precedencia, como respetar el acuerdo anterior, evita el choque, pero sin medida común puede faltar qué razón es más fuerte. Van aparte lo que cuenta como bien (N1), la falta de una medida común, la imparcialidad (N2), la defensa (N5) y los conceptos que dependen de la experiencia: negarlos no lleva a contradicción, como objetó Mill a Kant. Las propuestas de la TEMO no son por ello las mejores conocidas: con su propio criterio gana cualquiera, y entre las reglas de ayuda de la v0.22 ninguna supera a las demás. Quien admita dilemas, como Marcus, verá dilemas donde aquí hay contradicciones. La [auditoría](TEMO_auditoria_v33.md) identifica las premisas de cada resultado. El [registro](TEMO_resultados_v33.txt) conserva las ejecuciones en Lean y Python. La entrega añade 5 teoremas a los 471 anteriores.
+El [estudio v0.33](estudio_v33.md) examina qué premisas del estudio no puede negar una moral objetiva sin contradecirse: las que no pueden negarse se quedan, y las que no queda claro van aparte. Una moral se contradice si manda a alguien una cosa y su contraria, como sostuvo Kant. Con esa condición, la lógica fija los límites de la autoridad, pero no qué cuenta como bien. Un título puede dar autoridad por sí solo en una moral coherente si y sólo si nunca se tiene sobre alguien para cosas contrarias. Poder hacer algo, necesitarlo, saber más, quererlo para los propios fines o tomarlo por el mal menor chocan de hecho, así que se quedan las premisas que les niegan autoridad por sí solos, la primera frase de la N3, las condiciones de la N4 que impiden imponer un acuerdo y que imaginar no es aprobar. Una precedencia, como respetar el acuerdo anterior, evita el choque, pero sin medida común puede faltar qué razón es más fuerte. Van aparte lo que cuenta como bien (N1), la falta de una medida común, la imparcialidad (N2), la defensa (N5) y los conceptos que dependen de la experiencia: negarlos no lleva a contradicción, como objetó Mill a Kant. Las propuestas del estudio no son por ello las mejores conocidas: con su propio criterio gana cualquiera, y entre las reglas de ayuda de la v0.22 ninguna supera a las demás. Quien admita dilemas, como Marcus, verá dilemas donde aquí hay contradicciones. La [auditoría](auditoria_v33.md) identifica las premisas de cada resultado. El [registro](resultados_v33.txt) conserva las ejecuciones en Lean y Python. La entrega añade 5 teoremas a los 471 anteriores.
 
-La v0.32 conserva el [tratado v0.32](TEMO_Tratado_v32.md), la [auditoría](TEMO_auditoria_v32.md) y el [registro](TEMO_resultados_v32.txt). El tratado examina qué es lo mejor en términos objetivos a partir de dos propuestas: lo mejor en términos objetivos es el mejor bien conocido, y el menos malo es objetivamente el mejor conocido hasta que se conozca algo objetivamente mejor. La primera arregla los fallos de la v0.31: sólo compiten los bienes, así que ni un mal ni lo que no se puede comparar pasan por lo mejor, y si no se conoce ningún bien, no hay nada mejor en términos objetivos. A cambio, «lo mejor es bueno» se cumple por definición y no añade nada, y el mejor bien conocido puede faltar entre bienes que empatan o que no se pueden comparar. La segunda separa dos «mejores»: lo mejor conocido, lo que nada de lo conocido supera, puede ser el menos malo; lo mejor en términos objetivos siempre es bueno. Con «bueno es mejor», si se conoce algún bien y los bienes se pueden ordenar, coinciden. «Hasta que se conozca algo mejor» fija la lectura de «mejor» como lo que nada supera: así siempre hay algo mejor conocido entre opciones finitas, aunque puede haber varios. «Objetivo» y «conocido» se concilian si el juicio es igual para todos y lo que cambia es lo que cada uno conoce; si cuenta todo lo que puede conocerse, lo mejor es igual para todos, pero puede no existir. Aquella entrega añadió 3 teoremas a los 468 anteriores.
+La v0.32 conserva el [estudio v0.32](estudio_v32.md), la [auditoría](auditoria_v32.md) y el [registro](resultados_v32.txt). El estudio examina qué es lo mejor en términos objetivos a partir de dos propuestas: lo mejor en términos objetivos es el mejor bien conocido, y el menos malo es objetivamente el mejor conocido hasta que se conozca algo objetivamente mejor. La primera arregla los fallos de la v0.31: sólo compiten los bienes, así que ni un mal ni lo que no se puede comparar pasan por lo mejor, y si no se conoce ningún bien, no hay nada mejor en términos objetivos. A cambio, «lo mejor es bueno» se cumple por definición y no añade nada, y el mejor bien conocido puede faltar entre bienes que empatan o que no se pueden comparar. La segunda separa dos «mejores»: lo mejor conocido, lo que nada de lo conocido supera, puede ser el menos malo; lo mejor en términos objetivos siempre es bueno. Con «bueno es mejor», si se conoce algún bien y los bienes se pueden ordenar, coinciden. «Hasta que se conozca algo mejor» fija la lectura de «mejor» como lo que nada supera: así siempre hay algo mejor conocido entre opciones finitas, aunque puede haber varios. «Objetivo» y «conocido» se concilian si el juicio es igual para todos y lo que cambia es lo que cada uno conoce; si cuenta todo lo que puede conocerse, lo mejor es igual para todos, pero puede no existir. Aquella entrega añadió 3 teoremas a los 468 anteriores.
 
-La v0.31 conserva el [tratado v0.31](TEMO_Tratado_v31.md), la [auditoría](TEMO_auditoria_v31.md) y el [registro](TEMO_resultados_v31.txt). El tratado examina qué principio une «bueno» con «mejor»: los axiomas «lo mejor es bueno» y «bueno es mejor que malo», y la definición según la cual lo mejor en términos absolutos es aquello frente a lo cual todo lo conocido comparable es malo o peor. Leído como «todo lo que es mejor que algo es bueno», el primer axioma hace buena la verdad, pero borra el mal menor; leído por menús, hace bueno lo que se toma sin alternativa. El segundo deja sitio al mal menor y a lo neutro, y con un punto neutro se sigue de las definiciones, incluso sin medida común; pero no hace buena la verdad, y con la definición de Brogan falla. La definición asegura que haya algo mejor en términos absolutos entre opciones finitas sin empates. Pero, con ella, «lo mejor es bueno» sólo añade algo donde no se conoce nada bueno comparable, y ahí hace bueno el mal mayor, si sólo se conocen males, o lo que no se puede comparar con nada conocido; y si tuviera que valer se sepa lo que se sepa, todo sería bueno. Aquella entrega añadió 4 teoremas a los 464 anteriores.
+La v0.31 conserva el [estudio v0.31](estudio_v31.md), la [auditoría](auditoria_v31.md) y el [registro](resultados_v31.txt). El estudio examina qué principio une «bueno» con «mejor»: los axiomas «lo mejor es bueno» y «bueno es mejor que malo», y la definición según la cual lo mejor en términos absolutos es aquello frente a lo cual todo lo conocido comparable es malo o peor. Leído como «todo lo que es mejor que algo es bueno», el primer axioma hace buena la verdad, pero borra el mal menor; leído por menús, hace bueno lo que se toma sin alternativa. El segundo deja sitio al mal menor y a lo neutro, y con un punto neutro se sigue de las definiciones, incluso sin medida común; pero no hace buena la verdad, y con la definición de Brogan falla. La definición asegura que haya algo mejor en términos absolutos entre opciones finitas sin empates. Pero, con ella, «lo mejor es bueno» sólo añade algo donde no se conoce nada bueno comparable, y ahí hace bueno el mal mayor, si sólo se conocen males, o lo que no se puede comparar con nada conocido; y si tuviera que valer se sepa lo que se sepa, todo sería bueno. Aquella entrega añadió 4 teoremas a los 464 anteriores.
 
-La v0.30 conserva el [tratado v0.30](TEMO_Tratado_v30.md), la [auditoría](TEMO_auditoria_v30.md) y el [registro](TEMO_resultados_v30.txt). El tratado examina qué se obtiene al añadir a los dos axiomas de la v0.29 que «bueno es mejor». Leído como «lo bueno es mejor que lo que no es bueno», el axioma hace esa comparación tan objetiva como lo sea lo bueno y, si «mejor» no va en los dos sentidos, impide que algo que no es bueno supere a algo bueno. Pero no hace bueno lo mejor, porque un mal menor es mejor sin ser bueno, y por eso no se sigue que la verdad sea buena: los tres axiomas pueden cumplirse sin que nada lo sea. La haría buena el axioma inverso, la definición de Brogan, a costa de que lo bueno deje de ser siempre mejor que lo que no lo es. Con la definición de Chisholm y Sosa y una medida común, el axioma se sigue de lo que significa «bueno»; sin medida común, no. Tampoco da un bien supremo: entre infinitas opciones puede no haber ninguna que nada supere, y entre bienes sin medida común puede haber varias y ninguna mejor que todas, así que el mejor de los mundos posibles de Leibniz necesita algo más que el axioma. Ni da deberes. Aquella entrega añadió 4 teoremas a los 460 anteriores.
+La v0.30 conserva el [estudio v0.30](estudio_v30.md), la [auditoría](auditoria_v30.md) y el [registro](resultados_v30.txt). El estudio examina qué se obtiene al añadir a los dos axiomas de la v0.29 que «bueno es mejor». Leído como «lo bueno es mejor que lo que no es bueno», el axioma hace esa comparación tan objetiva como lo sea lo bueno y, si «mejor» no va en los dos sentidos, impide que algo que no es bueno supere a algo bueno. Pero no hace bueno lo mejor, porque un mal menor es mejor sin ser bueno, y por eso no se sigue que la verdad sea buena: los tres axiomas pueden cumplirse sin que nada lo sea. La haría buena el axioma inverso, la definición de Brogan, a costa de que lo bueno deje de ser siempre mejor que lo que no lo es. Con la definición de Chisholm y Sosa y una medida común, el axioma se sigue de lo que significa «bueno»; sin medida común, no. Tampoco da un bien supremo: entre infinitas opciones puede no haber ninguna que nada supere, y entre bienes sin medida común puede haber varias y ninguna mejor que todas, así que el mejor de los mundos posibles de Leibniz necesita algo más que el axioma. Ni da deberes. Aquella entrega añadió 4 teoremas a los 460 anteriores.
 
-La v0.29 conserva el [tratado v0.29](TEMO_Tratado_v29.md), la [auditoría](TEMO_auditoria_v29.md) y el [registro](TEMO_resultados_v29.txt). El tratado examina qué se sigue de tomar como axiomas que la verdad existe de forma objetiva y que la verdad objetiva es mejor, y si Dios encaja mejor como explicación del bien y del mal objetivos. El primer axioma ya era un teorema; el segundo no se sigue de él, y con los dos hay un bien objetivo: conocer la verdad. Ese bien vale en sí, no en cada resultado: saber algo verdadero puede empeorar un caso concreto, aunque nunca empeora lo que cabe esperar para quien decide bien, como probó Good. No da derecho a imponer la verdad, porque sin una medida común entre el saber y la autonomía imponerla no es mejor que respetar a quien no quiere saber. Que haya un bien y un mal objetivos encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Con el mal que se observa, depende de lo que se atribuya a Dios, y ninguna hipótesis encaja mejor que otra con todo lo que podría pasar. Aquella entrega añadió 5 teoremas a los 455 anteriores.
+La v0.29 conserva el [estudio v0.29](estudio_v29.md), la [auditoría](auditoria_v29.md) y el [registro](resultados_v29.txt). El estudio examina qué se sigue de tomar como axiomas que la verdad existe de forma objetiva y que la verdad objetiva es mejor, y si Dios encaja mejor como explicación del bien y del mal objetivos. El primer axioma ya era un teorema; el segundo no se sigue de él, y con los dos hay un bien objetivo: conocer la verdad. Ese bien vale en sí, no en cada resultado: saber algo verdadero puede empeorar un caso concreto, aunque nunca empeora lo que cabe esperar para quien decide bien, como probó Good. No da derecho a imponer la verdad, porque sin una medida común entre el saber y la autonomía imponerla no es mejor que respetar a quien no quiere saber. Que haya un bien y un mal objetivos encaja mejor con Dios que con una teoría sin valores, pero no mejor que con un realismo sin Dios. Con el mal que se observa, depende de lo que se atribuya a Dios, y ninguna hipótesis encaja mejor que otra con todo lo que podría pasar. Aquella entrega añadió 5 teoremas a los 455 anteriores.
 
-La v0.28 conserva el [tratado v0.28](TEMO_Tratado_v28.md), la [auditoría](TEMO_auditoria_v28.md) y el [registro](TEMO_resultados_v28.txt). El tratado examina qué conocimiento da deducir. La deducción es lógica por definición y da conocimiento si las premisas son verdaderas y se saben y si se deduce bien; «válido» se dice del razonamiento, no de la conclusión. Si saber es descartar todas las alternativas, quien sabe las premisas sabe lo que deduce, pero sabe muy poco; con el saber sensible de Nozick y Dretske, quien ve una cebra no sabe, aunque lo deduzca, que no es una mula disfrazada. Deducir no da información nueva sobre el mundo, pero sí saber nuevo sobre lo que se sigue, como mostró el último teorema de Fermat. Las primeras premisas no se deducen, como vio Aristóteles, y la regla de deducir no puede ser una premisa más, como mostró Carroll. Por eso no poder negar a Dios no prueba que exista: la reducción al absurdo propuesta en la revisión necesita que toda verdad pueda demostrarse, y esa premisa se contradice si tampoco puede afirmarse a Dios. Y del bien objetivo sólo sale una moral objetiva con un puente entre el bien y el deber que también sea objetivo; en la TEMO, ese puente son las normas N1 a N5. Aquella entrega añadió 8 teoremas a los 447 anteriores.
+La v0.28 conserva el [estudio v0.28](estudio_v28.md), la [auditoría](auditoria_v28.md) y el [registro](resultados_v28.txt). El estudio examina qué conocimiento da deducir. La deducción es lógica por definición y da conocimiento si las premisas son verdaderas y se saben y si se deduce bien; «válido» se dice del razonamiento, no de la conclusión. Si saber es descartar todas las alternativas, quien sabe las premisas sabe lo que deduce, pero sabe muy poco; con el saber sensible de Nozick y Dretske, quien ve una cebra no sabe, aunque lo deduzca, que no es una mula disfrazada. Deducir no da información nueva sobre el mundo, pero sí saber nuevo sobre lo que se sigue, como mostró el último teorema de Fermat. Las primeras premisas no se deducen, como vio Aristóteles, y la regla de deducir no puede ser una premisa más, como mostró Carroll. Por eso no poder negar a Dios no prueba que exista: la reducción al absurdo propuesta en la revisión necesita que toda verdad pueda demostrarse, y esa premisa se contradice si tampoco puede afirmarse a Dios. Y del bien objetivo sólo sale una moral objetiva con un puente entre el bien y el deber que también sea objetivo; en el estudio, ese puente son las normas N1 a N5. Aquella entrega añadió 8 teoremas a los 447 anteriores.
 
-La v0.27 conserva el [tratado v0.27](TEMO_Tratado_v27.md), la [auditoría](TEMO_auditoria_v27.md) y el [registro](TEMO_resultados_v27.txt). El tratado examina si puede afirmarse o negarse a Dios sin contradicción. Las dos cosas pueden afirmarse sin contradicción: ni la existencia de Dios ni su imposibilidad están demostradas. El mal no contradice a un Dios bueno si Dios no puede hacer que criaturas libres elijan siempre el bien, como sostuvo Plantinga frente a Mackie, y saberlo todo no exige reunir las verdades en un conjunto, frente a Grim. Pensar a Dios tampoco decide: un ser que no puede faltar existe si es posible y falta si es posible que falte, y las dos cosas pueden pensarse. En cambio, negar que haya alguna verdad, o que alguna sea objetiva, se refuta a sí mismo; lo demuestra la lógica, y la ciencia lo presupone. Pero de que haya verdad no se sigue una Verdad primera, como advirtió Tomás de Aquino, ni que haya algo objetivamente bueno: negar todo bien sólo se refuta si conocer la verdad se tiene por un bien. La TEMO no afirma ni niega a Dios; su objetividad sólo chocaría con un bien que dependiera de lo que Dios aprueba. Aquella entrega añadió 9 teoremas a los 438 anteriores.
+La v0.27 conserva el [estudio v0.27](estudio_v27.md), la [auditoría](auditoria_v27.md) y el [registro](resultados_v27.txt). El estudio examina si puede afirmarse o negarse a Dios sin contradicción. Las dos cosas pueden afirmarse sin contradicción: ni la existencia de Dios ni su imposibilidad están demostradas. El mal no contradice a un Dios bueno si Dios no puede hacer que criaturas libres elijan siempre el bien, como sostuvo Plantinga frente a Mackie, y saberlo todo no exige reunir las verdades en un conjunto, frente a Grim. Pensar a Dios tampoco decide: un ser que no puede faltar existe si es posible y falta si es posible que falte, y las dos cosas pueden pensarse. En cambio, negar que haya alguna verdad, o que alguna sea objetiva, se refuta a sí mismo; lo demuestra la lógica, y la ciencia lo presupone. Pero de que haya verdad no se sigue una Verdad primera, como advirtió Tomás de Aquino, ni que haya algo objetivamente bueno: negar todo bien sólo se refuta si conocer la verdad se tiene por un bien. El estudio no afirma ni niega a Dios; su objetividad sólo chocaría con un bien que dependiera de lo que Dios aprueba. Aquella entrega añadió 9 teoremas a los 438 anteriores.
 
-La v0.26 conserva el [tratado v0.26](TEMO_Tratado_v26.md), la [auditoría](TEMO_auditoria_v26.md) y el [registro](TEMO_resultados_v26.txt). El tratado examina si la intuición humana puede ser indicio de algo más grande que el individuo y de la objetividad de la conciencia y la moral. Es posible, pero la intuición sola no lo muestra. Es indicio de la propia conciencia, y una intuición que se impone contra el deseo muestra que no sale del deseo, aunque no de dónde sale. Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple: si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no lo es, por muchos que coincidan, como en el dilema de Sharon Street. Hay tres salidas: que el origen siga a la verdad, que la intuición responda a la verdad además de a su origen, o que coincidan fuentes independientes, y entonces el acuerdo de k personas eleva a k las frecuencias de una. Ninguna se comprueba sólo con intuiciones, porque medir esas frecuencias exige saber por otra vía dónde está la verdad. El relato de una intuición no vale para los demás más que la intuición para quien la tiene, como sostuvo William James. Aquella entrega añadió 7 teoremas a los 431 anteriores.
+La v0.26 conserva el [estudio v0.26](estudio_v26.md), la [auditoría](auditoria_v26.md) y el [registro](resultados_v26.txt). El estudio examina si la intuición humana puede ser indicio de algo más grande que el individuo y de la objetividad de la conciencia y la moral. Es posible, pero la intuición sola no lo muestra. Es indicio de la propia conciencia, y una intuición que se impone contra el deseo muestra que no sale del deseo, aunque no de dónde sale. Una intuición sólo es indicio de una verdad si es más frecuente donde esa verdad se cumple: si sale sólo de un origen evolutivo y cultural que no sigue a la verdad, no lo es, por muchos que coincidan, como en el dilema de Sharon Street. Hay tres salidas: que el origen siga a la verdad, que la intuición responda a la verdad además de a su origen, o que coincidan fuentes independientes, y entonces el acuerdo de k personas eleva a k las frecuencias de una. Ninguna se comprueba sólo con intuiciones, porque medir esas frecuencias exige saber por otra vía dónde está la verdad. El relato de una intuición no vale para los demás más que la intuición para quien la tiene, como sostuvo William James. Aquella entrega añadió 7 teoremas a los 431 anteriores.
 
-La v0.25 conserva el [tratado v0.25](TEMO_Tratado_v25.md), la [auditoría](TEMO_auditoria_v25.md) y el [registro](TEMO_resultados_v25.txt). El tratado examina si aceptar que uno tiene deberes morales es un principio ético. No es una norma con contenido: aceptar que hay algún deber sólo descarta el nihilismo y no decide ningún caso, igual que el primer principio de Tomás de Aquino, hacer el bien y evitar el mal, que cumple cualquier ética con su propio reparto entre bien y mal. Tampoco es lo que hace que los deberes obliguen: lo que uno sólo acepta ante sí mismo puede soltarlo, como vieron Hobbes y Kant, y atan los deberes aceptados ante otro, que sólo el otro suelta, y los que no suelta nadie. Es un punto de partida, porque un deber justificado por aceptarlo se justifica a sí mismo, y esa forma justifica cualquier cosa. Y es una condición para deliberar: quien duda puede dejar fuera el nihilismo si cuenta como Ross, pero no si lo mete en un valor esperado, como objetó MacAskill. Aceptar las normas de la TEMO es deliberar con ellas como premisas; no las hace verdaderas ni objetivas. Aquella entrega añadió 10 teoremas a los 421 anteriores.
+La v0.25 conserva el [estudio v0.25](estudio_v25.md), la [auditoría](auditoria_v25.md) y el [registro](resultados_v25.txt). El estudio examina si aceptar que uno tiene deberes morales es un principio ético. No es una norma con contenido: aceptar que hay algún deber sólo descarta el nihilismo y no decide ningún caso, igual que el primer principio de Tomás de Aquino, hacer el bien y evitar el mal, que cumple cualquier ética con su propio reparto entre bien y mal. Tampoco es lo que hace que los deberes obliguen: lo que uno sólo acepta ante sí mismo puede soltarlo, como vieron Hobbes y Kant, y atan los deberes aceptados ante otro, que sólo el otro suelta, y los que no suelta nadie. Es un punto de partida, porque un deber justificado por aceptarlo se justifica a sí mismo, y esa forma justifica cualquier cosa. Y es una condición para deliberar: quien duda puede dejar fuera el nihilismo si cuenta como Ross, pero no si lo mete en un valor esperado, como objetó MacAskill. Aceptar las normas del estudio es deliberar con ellas como premisas; no las hace verdaderas ni objetivas. Aquella entrega añadió 10 teoremas a los 421 anteriores.
 
-La v0.24 conserva el [tratado v0.24](TEMO_Tratado_v24.md), la [auditoría](TEMO_auditoria_v24.md) y el [registro](TEMO_resultados_v24.txt). El tratado examina si un acto de confianza inicial puede justificar un deber moral. Por sí solo, no basta para que quien confía pueda exigir nada si no se ve lo que gana quien recibe: toda exigencia nacida sólo de haber confiado o no pide nada o puede dejar peor a quien recibe. Sí puede fundar un deber callado de cuidar de quien confió, porque el deber se mide con lo que sabe quien debe y la exigencia, con lo que ven los demás, como en la exigencia callada de Løgstrup. La aceptación lo vuelve exigible, y usar lo recibido sólo vale como aceptar si se sabía el precio. La suma y la regla de no desperdiciar no distinguen entre devolver y quedárselo. Entre quienes sólo cumplen lo exigible, sin una promesa previa nadie confía, como en los granjeros de Hume. Y quien con su acto lleva a otro a depender de él debe cumplir o avisar a tiempo, también cuando es quien confía. Aquella entrega añadió 9 teoremas a los 412 anteriores.
+La v0.24 conserva el [estudio v0.24](estudio_v24.md), la [auditoría](auditoria_v24.md) y el [registro](resultados_v24.txt). El estudio examina si un acto de confianza inicial puede justificar un deber moral. Por sí solo, no basta para que quien confía pueda exigir nada si no se ve lo que gana quien recibe: toda exigencia nacida sólo de haber confiado o no pide nada o puede dejar peor a quien recibe. Sí puede fundar un deber callado de cuidar de quien confió, porque el deber se mide con lo que sabe quien debe y la exigencia, con lo que ven los demás, como en la exigencia callada de Løgstrup. La aceptación lo vuelve exigible, y usar lo recibido sólo vale como aceptar si se sabía el precio. La suma y la regla de no desperdiciar no distinguen entre devolver y quedárselo. Entre quienes sólo cumplen lo exigible, sin una promesa previa nadie confía, como en los granjeros de Hume. Y quien con su acto lleva a otro a depender de él debe cumplir o avisar a tiempo, también cuando es quien confía. Aquella entrega añadió 9 teoremas a los 412 anteriores.
 
-La v0.23 conserva el [tratado v0.23](TEMO_Tratado_v23.md), la [auditoría](TEMO_auditoria_v23.md) y el [registro](TEMO_resultados_v23.txt). El tratado examina si lo mejor puede leerse en lo que se debe, de modo que el deber vaya primero. Si lo que se debe es coherente al quitar y al añadir opciones, de él sale un único «mejor», y ese «mejor» devuelve el mismo deber: los dos se definen el uno por el otro, y la lógica no dice cuál va primero. En la suma y en lo que se garantiza se lee la valoración de la que partían; en la regla de no desperdiciar, sólo un «mejor» a medias. Sin saber, se lee lo mejor según lo que se sabe, no lo mejor de hecho. Hay deberes sin ningún «mejor» detrás, como la cortesía de no tomar la última fruta, pero cambian al quitar o al juntar opciones, y si cada opción se describe junto con su menú, todo deber tiene un «mejor» que puede no decir nada nuevo. Aquella entrega añadió 13 teoremas a los 399 anteriores.
+La v0.23 conserva el [estudio v0.23](estudio_v23.md), la [auditoría](auditoria_v23.md) y el [registro](resultados_v23.txt). El estudio examina si lo mejor puede leerse en lo que se debe, de modo que el deber vaya primero. Si lo que se debe es coherente al quitar y al añadir opciones, de él sale un único «mejor», y ese «mejor» devuelve el mismo deber: los dos se definen el uno por el otro, y la lógica no dice cuál va primero. En la suma y en lo que se garantiza se lee la valoración de la que partían; en la regla de no desperdiciar, sólo un «mejor» a medias. Sin saber, se lee lo mejor según lo que se sabe, no lo mejor de hecho. Hay deberes sin ningún «mejor» detrás, como la cortesía de no tomar la última fruta, pero cambian al quitar o al juntar opciones, y si cada opción se describe junto con su menú, todo deber tiene un «mejor» que puede no decir nada nuevo. Aquella entrega añadió 13 teoremas a los 399 anteriores.
 
-La v0.22 conserva el [tratado v0.22](TEMO_Tratado_v22.md), la [auditoría](TEMO_auditoria_v22.md) y el [registro](TEMO_resultados_v22.txt). El tratado examina si lo objetivamente mejor obliga cuando se actúa conforme a una ética coherente con lo que se sabe. No sin una premisa más. Lo mejor de verdad puede no saberse: con diez mineros atrapados en uno de dos pozos, lo debido es un acto que se sabe que no es el mejor, y hace falta un criterio para actuar sin saber. No elegir lo que es peor para alguien y mejor para nadie siempre puede cumplirse y obliga a ayudar cuando no cuesta nada, pero no a sacar a un niño de un estanque si mojarse cuesta algo. Hacer lo que más suma obliga también a lanzarse sobre una granada para salvar a otros, y no deja nada por encima del deber. Una regla de clases obliga en el estanque y no en la granada, a costa de un escalón. Ante la decisión de ayudar, las tres son la misma regla con más o menos clases. Aquella entrega añadió 9 teoremas a los 390 anteriores.
+La v0.22 conserva el [estudio v0.22](estudio_v22.md), la [auditoría](auditoria_v22.md) y el [registro](resultados_v22.txt). El estudio examina si lo objetivamente mejor obliga cuando se actúa conforme a una ética coherente con lo que se sabe. No sin una premisa más. Lo mejor de verdad puede no saberse: con diez mineros atrapados en uno de dos pozos, lo debido es un acto que se sabe que no es el mejor, y hace falta un criterio para actuar sin saber. No elegir lo que es peor para alguien y mejor para nadie siempre puede cumplirse y obliga a ayudar cuando no cuesta nada, pero no a sacar a un niño de un estanque si mojarse cuesta algo. Hacer lo que más suma obliga también a lanzarse sobre una granada para salvar a otros, y no deja nada por encima del deber. Una regla de clases obliga en el estanque y no en la granada, a costa de un escalón. Ante la decisión de ayudar, las tres son la misma regla con más o menos clases. Aquella entrega añadió 9 teoremas a los 390 anteriores.
 
-La v0.21 conserva el [tratado v0.21](TEMO_Tratado_v21.md), la [auditoría](TEMO_auditoria_v21.md) y el [registro](TEMO_resultados_v21.txt). El tratado examina si va contra la razón mantener una preferencia cuando una información nueva indica que otra opción es mejor. Sólo en un caso: cuando se sabe toda la verdad, la otra opción es mejor para el propio fin y ningún compromiso la excluye. Una opción mejor en algo no obliga a quien pesa otras cosas: a todos los fines sólo los obliga la que no es peor en nada. Un dato suelto sólo lleva a algo peor si queda en pie un error sobre la opción nueva o la vieja, y si el error descubierto es común a todas las creencias, mantener la preferencia es lo que se sigue de él. Si lo que se siente no separa los cambios reales de las tentaciones, ninguna regla basada en ello domina a mantener una resolución, y reconsiderarla con calma es mejor. Romper una promesa sólo lo aprueba la vía personal si se paga todo el daño a quien confió; la suma no ve si se paga. Aquella entrega añadió 7 teoremas a los 383 anteriores.
+La v0.21 conserva el [estudio v0.21](estudio_v21.md), la [auditoría](auditoria_v21.md) y el [registro](resultados_v21.txt). El estudio examina si va contra la razón mantener una preferencia cuando una información nueva indica que otra opción es mejor. Sólo en un caso: cuando se sabe toda la verdad, la otra opción es mejor para el propio fin y ningún compromiso la excluye. Una opción mejor en algo no obliga a quien pesa otras cosas: a todos los fines sólo los obliga la que no es peor en nada. Un dato suelto sólo lleva a algo peor si queda en pie un error sobre la opción nueva o la vieja, y si el error descubierto es común a todas las creencias, mantener la preferencia es lo que se sigue de él. Si lo que se siente no separa los cambios reales de las tentaciones, ninguna regla basada en ello domina a mantener una resolución, y reconsiderarla con calma es mejor. Romper una promesa sólo lo aprueba la vía personal si se paga todo el daño a quien confió; la suma no ve si se paga. Aquella entrega añadió 7 teoremas a los 383 anteriores.
 
-La v0.20 conserva el [tratado v0.20](TEMO_Tratado_v20.md), la [auditoría](TEMO_auditoria_v20.md) y el [registro](TEMO_resultados_v20.txt). El tratado examina si transmitir lo que se sabe hace más probable el bien que el mal. El saber sirve al fin de quien lo tiene: acerca al bien a quien lo quiere y al daño a quien quiere dañar. Un saber que no sirve para dañar mejora las cosas en cuanto lo recibe alguien que quiere el bien. Uno de doble uso sólo lo aprueba la vía personal si no lo recibe nadie que quiera dañar, y si la voluntad no se ve, ninguna regla basada en lo que se ve lo consigue; la suma lo aprueba según la proporción entre buenos y malos usos. Para quien la oye, toda la verdad nunca es peor que una mentira ni que el silencio, porque mentir es decidir por él. Pero una verdad suelta, entre creencias falsas, puede empeorar una elección, y la verdad dicha a un agresor puede dañar a su víctima. Aquella entrega añadió 7 teoremas a los 376 anteriores.
+La v0.20 conserva el [estudio v0.20](estudio_v20.md), la [auditoría](auditoria_v20.md) y el [registro](resultados_v20.txt). El estudio examina si transmitir lo que se sabe hace más probable el bien que el mal. El saber sirve al fin de quien lo tiene: acerca al bien a quien lo quiere y al daño a quien quiere dañar. Un saber que no sirve para dañar mejora las cosas en cuanto lo recibe alguien que quiere el bien. Uno de doble uso sólo lo aprueba la vía personal si no lo recibe nadie que quiera dañar, y si la voluntad no se ve, ninguna regla basada en lo que se ve lo consigue; la suma lo aprueba según la proporción entre buenos y malos usos. Para quien la oye, toda la verdad nunca es peor que una mentira ni que el silencio, porque mentir es decidir por él. Pero una verdad suelta, entre creencias falsas, puede empeorar una elección, y la verdad dicha a un agresor puede dañar a su víctima. Aquella entrega añadió 7 teoremas a los 376 anteriores.
 
-La v0.19 conserva el [tratado v0.19](TEMO_Tratado_v19.md), la [auditoría](TEMO_auditoria_v19.md) y el [registro](TEMO_resultados_v19.txt). El tratado examina si más conciencia hace mejor el universo. Por sí misma, no. Más vidas lo hacen mejor cuando la cooperación voluntaria mejora la vida de quienes ya existen sin empeorar la de nadie, y las vidas nuevas merecen vivirse. Para eso no hace falta sumar el bien de unos con el de otros, y la suma, si se admite, dice lo mismo; la media, en cambio, puede condenarlo. La vía tiene un límite: cuando más gente deja menos para cada uno, deja de aprobar que se crezca, y desde ahí sólo la suma pide más vidas, hasta la conclusión de Parfit, a la que lleva el resultado de la v0.10. La vía valora a quien coopera, no a quien siente, y añadir a alguien que no cambia la vida de nadie no es mejor ni peor: esa neutralidad no puede ser igualdad sin contradecirse. Aquella entrega añadió 9 teoremas a los 367 anteriores.
+La v0.19 conserva el [estudio v0.19](estudio_v19.md), la [auditoría](auditoria_v19.md) y el [registro](resultados_v19.txt). El estudio examina si más conciencia hace mejor el universo. Por sí misma, no. Más vidas lo hacen mejor cuando la cooperación voluntaria mejora la vida de quienes ya existen sin empeorar la de nadie, y las vidas nuevas merecen vivirse. Para eso no hace falta sumar el bien de unos con el de otros, y la suma, si se admite, dice lo mismo; la media, en cambio, puede condenarlo. La vía tiene un límite: cuando más gente deja menos para cada uno, deja de aprobar que se crezca, y desde ahí sólo la suma pide más vidas, hasta la conclusión de Parfit, a la que lleva el resultado de la v0.10. La vía valora a quien coopera, no a quien siente, y añadir a alguien que no cambia la vida de nadie no es mejor ni peor: esa neutralidad no puede ser igualdad sin contradecirse. Aquella entrega añadió 9 teoremas a los 367 anteriores.
 
-La v0.18 conserva el [tratado v0.18](TEMO_Tratado_v18.md), la [auditoría](TEMO_auditoria_v18.md) y el [registro](TEMO_resultados_v18.txt). El tratado examina qué puede saberse con la experiencia que cualquiera puede repetir y cómo actuar con lo que no se sabe. Dar por cierto lo que nadie ha refutado acepta a la vez una afirmación y su contraria cuando la experiencia no decide, y superar una prueba tampoco lo impide. Una señal sólo es indicio si es más frecuente donde la afirmación es verdadera, y la de quien imita no lo es. La experiencia decide la propia conciencia si creer que se siente exige sentir, pero no la ajena: atribuirla exige un puente que ningún experimento comprueba. En siete casos, del adulto al programa que conversa, cada indicio tomado como frontera deja fuera a alguien que otro incluye. Tratar como alguien que puede sentir a quien la experiencia no descarta es la regla de precaución, la más estrecha de las reglas seguras. Aquella entrega añadió 7 teoremas a los 360 anteriores.
+La v0.18 conserva el [estudio v0.18](estudio_v18.md), la [auditoría](auditoria_v18.md) y el [registro](resultados_v18.txt). El estudio examina qué puede saberse con la experiencia que cualquiera puede repetir y cómo actuar con lo que no se sabe. Dar por cierto lo que nadie ha refutado acepta a la vez una afirmación y su contraria cuando la experiencia no decide, y superar una prueba tampoco lo impide. Una señal sólo es indicio si es más frecuente donde la afirmación es verdadera, y la de quien imita no lo es. La experiencia decide la propia conciencia si creer que se siente exige sentir, pero no la ajena: atribuirla exige un puente que ningún experimento comprueba. En siete casos, del adulto al programa que conversa, cada indicio tomado como frontera deja fuera a alguien que otro incluye. Tratar como alguien que puede sentir a quien la experiencia no descarta es la regla de precaución, la más estrecha de las reglas seguras. Aquella entrega añadió 7 teoremas a los 360 anteriores.
 
-La v0.17 conserva el [tratado v0.17](TEMO_Tratado_v17.md), la [auditoría](TEMO_auditoria_v17.md) y el [registro](TEMO_resultados_v17.txt). El tratado examina qué hace justo un intercambio cuando un pacto perjudica a terceros sin forzarlos, como un cártel. Con el consentimiento como único criterio, un cártel sin fuerza ni engaño es lícito. Para condenarlo hay que admitir que un pacto puede ser injusto aunque cada uno de sus actos, por separado, sea lícito. Los cuatro criterios que lo admiten tienen cada uno su coste. No dañar a terceros condena también la competencia. El precio justo condena al vendedor único y, medido por el precio que daría la competencia, impide inventar lo que cuesta inventar. El juego limpio depende de la regla, y con la de un gremio condena a quien baja el precio. Pactar fuera del margen del mercado condena igual al sindicato ante empresas que compiten. Aquella entrega añadió 5 teoremas a los 355 anteriores.
+La v0.17 conserva el [estudio v0.17](estudio_v17.md), la [auditoría](auditoria_v17.md) y el [registro](resultados_v17.txt). El estudio examina qué hace justo un intercambio cuando un pacto perjudica a terceros sin forzarlos, como un cártel. Con el consentimiento como único criterio, un cártel sin fuerza ni engaño es lícito. Para condenarlo hay que admitir que un pacto puede ser injusto aunque cada uno de sus actos, por separado, sea lícito. Los cuatro criterios que lo admiten tienen cada uno su coste. No dañar a terceros condena también la competencia. El precio justo condena al vendedor único y, medido por el precio que daría la competencia, impide inventar lo que cuesta inventar. El juego limpio depende de la regla, y con la de un gremio condena a quien baja el precio. Pactar fuera del margen del mercado condena igual al sindicato ante empresas que compiten. Aquella entrega añadió 5 teoremas a los 355 anteriores.
 
-La v0.16 conserva el [tratado v0.16](TEMO_Tratado_v16.md), la [auditoría](TEMO_auditoria_v16.md) y el [registro](TEMO_resultados_v16.txt). El tratado examina si una muerte puede quedar fuera de la suma de daños menores renunciando a la transitividad, de modo que la elección dependa del menú. Renunciar a ella no basta: los costes de la clase de la v0.14 no dependían de la transitividad. Una relevancia que dependa de la distancia entre los daños sí deja fuera de la suma a las muertes largas sin ir contra el juicio de quien sufre, pero entonces siempre hay un menú del que no puede elegirse nada sin que la elección dependa del menú. El tratado examina también la muerte como aumento de la probabilidad de que el universo deje de contener conciencia: ese aumento es la probabilidad de ser el último consciente, ínfima en un universo poblado, y con un valor sin límite obliga a seguir a cualquiera que pueda ser el último. Aquella entrega añadió 6 teoremas a los 349 anteriores.
+La v0.16 conserva el [estudio v0.16](estudio_v16.md), la [auditoría](auditoria_v16.md) y el [registro](resultados_v16.txt). El estudio examina si una muerte puede quedar fuera de la suma de daños menores renunciando a la transitividad, de modo que la elección dependa del menú. Renunciar a ella no basta: los costes de la clase de la v0.14 no dependían de la transitividad. Una relevancia que dependa de la distancia entre los daños sí deja fuera de la suma a las muertes largas sin ir contra el juicio de quien sufre, pero entonces siempre hay un menú del que no puede elegirse nada sin que la elección dependa del menú. El estudio examina también la muerte como aumento de la probabilidad de que el universo deje de contener conciencia: ese aumento es la probabilidad de ser el último consciente, ínfima en un universo poblado, y con un valor sin límite obliga a seguir a cualquiera que pueda ser el último. Aquella entrega añadió 6 teoremas a los 349 anteriores.
 
-La v0.15 conserva el [tratado v0.15](TEMO_Tratado_v15.md), la [auditoría](TEMO_auditoria_v15.md) y el [registro](TEMO_resultados_v15.txt). El tratado examina si vale algo que el universo contenga conciencia. Por sí mismo, no: que haya conciencia sólo vale a través de quienes la tienen. Darle un valor propio sin límite hace que lo que se debe a alguien dependa de seres a los que ninguna opción afecta, y puede ir contra el juicio del último ser consciente. También examina la tesis de que el valor de la conciencia tiende a infinito: si sólo tiende a infinito, no impide sumar; si es infinito, ningún dolor puede ser más grave que la muerte más corta. Aquella entrega añadió 10 teoremas a los 339 anteriores.
+La v0.15 conserva el [estudio v0.15](estudio_v15.md), la [auditoría](auditoria_v15.md) y el [registro](resultados_v15.txt). El estudio examina si vale algo que el universo contenga conciencia. Por sí mismo, no: que haya conciencia sólo vale a través de quienes la tienen. Darle un valor propio sin límite hace que lo que se debe a alguien dependa de seres a los que ninguna opción afecta, y puede ir contra el juicio del último ser consciente. También examina la tesis de que el valor de la conciencia tiende a infinito: si sólo tiende a infinito, no impide sumar; si es infinito, ningún dolor puede ser más grave que la muerte más corta. Aquella entrega añadió 10 teoremas a los 339 anteriores.
 
-La v0.14 conserva el [tratado v0.14](TEMO_Tratado_v14.md), la [auditoría](TEMO_auditoria_v14.md) y el [registro](TEMO_resultados_v14.txt). El tratado examina si una muerte pesa por el futuro que quita. Si pesa así, entre dos muertes que quitan casi lo mismo sólo hay un pequeño paso, y con transitividad una clase que impide sumar contiene todas las muertes o ninguna. Si las contiene, contiene también los daños pasajeros más graves que la muerte más corta, y bastantes de ellos superan a cualquier muerte. La clase y la compensación de las versiones anteriores sólo se conservan si la pretensión de seguir vivo se mide por la voluntad de vivir y no por el futuro que se pierde. Aquella entrega añadió 8 teoremas a los 331 anteriores.
+La v0.14 conserva el [estudio v0.14](estudio_v14.md), la [auditoría](auditoria_v14.md) y el [registro](resultados_v14.txt). El estudio examina si una muerte pesa por el futuro que quita. Si pesa así, entre dos muertes que quitan casi lo mismo sólo hay un pequeño paso, y con transitividad una clase que impide sumar contiene todas las muertes o ninguna. Si las contiene, contiene también los daños pasajeros más graves que la muerte más corta, y bastantes de ellos superan a cualquier muerte. La clase y la compensación de las versiones anteriores sólo se conservan si la pretensión de seguir vivo se mide por la voluntad de vivir y no por el futuro que se pierde. Aquella entrega añadió 8 teoremas a los 331 anteriores.
 
-La v0.13 conserva el [tratado v0.13](TEMO_Tratado_v13.md), la [auditoría](TEMO_auditoria_v13.md) y el [registro](TEMO_resultados_v13.txt). El tratado examina quién paga la compensación que, según la v0.12, justifica que una clase impida sumar daños. Sólo sirve que pague quien consiente de verdad: si no, la premisa de clase se desplaza a los pagadores, y lo que todos aceptarían antes del daño choca con la clase salvo que alguien rechace siempre el riesgo de morir. Aquella entrega añadió 4 teoremas a los 327 anteriores.
+La v0.13 conserva el [estudio v0.13](estudio_v13.md), la [auditoría](auditoria_v13.md) y el [registro](resultados_v13.txt). El estudio examina quién paga la compensación que, según la v0.12, justifica que una clase impida sumar daños. Sólo sirve que pague quien consiente de verdad: si no, la premisa de clase se desplaza a los pagadores, y lo que todos aceptarían antes del daño choca con la clase salvo que alguien rechace siempre el riesgo de morir. Aquella entrega añadió 4 teoremas a los 327 anteriores.
 
-La v0.12 conserva el [tratado v0.12](TEMO_Tratado_v12.md), la [auditoría](TEMO_auditoria_v12.md) y el [registro](TEMO_resultados_v12.txt). El tratado examina si la reparación justifica que una diferencia de clase impida sumar daños. Entendida como compensación, la justifica sin comparar a unas personas con otras, pero necesita que un daño más grave nunca sea más fácil de compensar y sólo llega hasta donde llegan los medios. Aquella entrega añadió 7 teoremas a los 320 anteriores.
+La v0.12 conserva el [estudio v0.12](estudio_v12.md), la [auditoría](auditoria_v12.md) y el [registro](resultados_v12.txt). El estudio examina si la reparación justifica que una diferencia de clase impida sumar daños. Entendida como compensación, la justifica sin comparar a unas personas con otras, pero necesita que un daño más grave nunca sea más fácil de compensar y sólo llega hasta donde llegan los medios. Aquella entrega añadió 7 teoremas a los 320 anteriores.
 
-La v0.11 conserva el [tratado v0.11](TEMO_Tratado_v11.md), la [auditoría](TEMO_auditoria_v11.md) y el [registro](TEMO_resultados_v11.txt). El tratado examina si el escalón entre daños de distinta gravedad puede justificarse como una diferencia de clase. Muestra que hace falta una condición, que ningún daño de la clase baja sea más grave que uno de la alta, y una premisa, que la clase impida sumar. Con ellas, el escalón queda fijado y todo el peso recae en un solo par de daños. Aquella entrega añadió 8 teoremas a los 312 anteriores.
+La v0.11 conserva el [estudio v0.11](estudio_v11.md), la [auditoría](auditoria_v11.md) y el [registro](resultados_v11.txt). El estudio examina si el escalón entre daños de distinta gravedad puede justificarse como una diferencia de clase. Muestra que hace falta una condición, que ningún daño de la clase baja sea más grave que uno de la alta, y una premisa, que la clase impida sumar. Con ellas, el escalón queda fijado y todo el peso recae en un solo par de daños. Aquella entrega añadió 8 teoremas a los 312 anteriores.
 
-La v0.10 conserva el [tratado v0.10](TEMO_Tratado_v10.md), la [auditoría](TEMO_auditoria_v10.md) y el [registro](TEMO_resultados_v10.txt). El tratado estudia cómo comparar daños de distinta gravedad sin sumar daños de personas distintas, y muestra tres salidas con su coste: dejar que bastantes daños leves superen a uno grave, admitir un escalón o renunciar a la transitividad. Aquella entrega añadió 11 teoremas a los 301 anteriores.
+La v0.10 conserva el [estudio v0.10](estudio_v10.md), la [auditoría](auditoria_v10.md) y el [registro](resultados_v10.txt). El estudio estudia cómo comparar daños de distinta gravedad sin sumar daños de personas distintas, y muestra tres salidas con su coste: dejar que bastantes daños leves superen a uno grave, admitir un escalón o renunciar a la transitividad. Aquella entrega añadió 11 teoremas a los 301 anteriores.
 
-La v0.9 conserva el [tratado v0.9](TEMO_Tratado_v09.md), la [auditoría](TEMO_auditoria_v09.md) y el [registro](TEMO_resultados_v09.txt). El tratado examina cuatro argumentos que intentan pasar de la razón de cada cual ante su propio sufrimiento a razones ante el sufrimiento de los demás: la identidad personal, el fundamento de la razón, la interpelación y la exigencia. Muestra que cada uno añade una premisa y fija hasta dónde llega. Además reúne en una [lista única](TEMO_Tratado_v09.md#7-registro-de-supuestos) los supuestos de la TEMO, con su clase, su origen y lo que ocurre al retirarlos o variarlos. Aquella entrega añadió 9 teoremas a los 292 anteriores.
+La v0.9 conserva el [estudio v0.9](estudio_v09.md), la [auditoría](auditoria_v09.md) y el [registro](resultados_v09.txt). El estudio examina cuatro argumentos que intentan pasar de la razón de cada cual ante su propio sufrimiento a razones ante el sufrimiento de los demás: la identidad personal, el fundamento de la razón, la interpelación y la exigencia. Muestra que cada uno añade una premisa y fija hasta dónde llega. Además reúne en una [lista única](estudio_v09.md#7-registro-de-supuestos) los supuestos del estudio, con su clase, su origen y lo que ocurre al retirarlos o variarlos. Aquella entrega añadió 9 teoremas a los 292 anteriores.
 
-La v0.8 conserva el [tratado v0.8](TEMO_Tratado_v08.md), la [auditoría](TEMO_auditoria_v08.md) y el [registro](TEMO_resultados_v08.txt). El tratado muestra que la prudencia y el altruismo exigen pasos formales del mismo tipo. También fija cuándo cuenta el número de personas rescatadas y propone un consentimiento presunto para socorrer a quien no puede responder. Además unifica los resultados de alcance exacto, precisa cuándo el silencio vale como aceptación y cuándo prever un conflicto obliga a actuar a tiempo, también si sólo es posible que esperar empeore las cosas. Por último, comprueba qué cambia al contemplar el eco de un acto en el imaginario colectivo. Aquella entrega añadió 53 teoremas a los 239 anteriores: 97 hasta la v0.6 y 142 de la v0.7.
+La v0.8 conserva el [estudio v0.8](estudio_v08.md), la [auditoría](auditoria_v08.md) y el [registro](resultados_v08.txt). El estudio muestra que la prudencia y el altruismo exigen pasos formales del mismo tipo. También fija cuándo cuenta el número de personas rescatadas y propone un consentimiento presunto para socorrer a quien no puede responder. Además unifica los resultados de alcance exacto, precisa cuándo el silencio vale como aceptación y cuándo prever un conflicto obliga a actuar a tiempo, también si sólo es posible que esperar empeore las cosas. Por último, comprueba qué cambia al contemplar el eco de un acto en el imaginario colectivo. Aquella entrega añadió 53 teoremas a los 239 anteriores: 97 hasta la v0.6 y 142 de la v0.7.
 
-La v0.7 conserva el [tratado sobre voluntades, invariancia, experiencia y aprendizaje](TEMO_Tratado_v07.md), la [auditoría](TEMO_auditoria_v07.md) y el [registro](TEMO_resultados_v07.txt).
+La v0.7 conserva el [estudio sobre voluntades, invariancia, experiencia y aprendizaje](estudio_v07.md), la [auditoría](auditoria_v07.md) y el [registro](resultados_v07.txt).
 
-La v0.6 conserva el [tratado sobre integridad, justicia y derecho natural](TEMO_Tratado_v06.md), la [auditoría](TEMO_auditoria_v06.md) y el [registro histórico](TEMO_resultados_v06.txt).
+La v0.6 conserva el [estudio sobre integridad, justicia y derecho natural](estudio_v06.md), la [auditoría](auditoria_v06.md) y el [registro histórico](resultados_v06.txt).
 
 ## Dependencias entre versiones
 
-La v0.7 usa las permutaciones de identidades, el orden parcial puntual y el cardinal de conjuntos finitos de Mathlib. La v0.8 usa además el intercambio de dos personas. Las versiones v0.4 a v0.6 sólo importan bibliotecas distribuidas con Lean y módulos propios. La v0.9 y la v0.10 sólo importan sus propios módulos; la v0.11 importa además el módulo `Gravedad` de la v0.10, la v0.12 y la v0.13, los módulos `Clase` y `Ejemplo` de la v0.11, la v0.14, el módulo `Gravedad` de la v0.10, el `Clase` de la v0.11 y el `Reparacion` de la v0.12, la v0.15, el módulo `Ejemplo` de la v0.14, y la v0.16, el módulo `Muerte` de la v0.14 y el `Ejemplo` de la v0.15. La v0.17 no importa nada, la v0.18 importa el módulo `Silencio` de la v0.8, la v0.19, el módulo `Gravedad` de la v0.10, la v0.20, el módulo `Poblacion` de la v0.19, la v0.21, los módulos `Saber` y `Difusion` de la v0.20 y el `Poblacion` de la v0.19, la v0.22 sólo importa sus propios módulos, la v0.23, los módulos `Suma` y `Mineros` de la v0.22 y el `Menu` de la v0.16, la v0.24, el módulo `Compromiso` de la v0.21 y los módulos `Suma` y `Mineros` de la v0.22, la v0.25, el módulo `Revelado` de la v0.23, la v0.26 sólo importa sus propios módulos, la v0.27 no importa ninguno, la v0.28 sólo importa sus propios módulos, la v0.29 y la v0.30 importan además el módulo `Gravedad` de la v0.10, la v0.31, los módulos `Bueno`, `Ausencia` y `Supremo` de la v0.30 y el `Gravedad` de la v0.10, la v0.32, el módulo `Supremo` de la v0.30, el `Absoluto` de la v0.31 y el `Gravedad` de la v0.10, la v0.33, el módulo `MenosMalo` de la v0.32, la v0.34, el módulo `Autoridad` de la v0.33, la v0.35, el módulo `MenosMalo` de la v0.32, la v0.36, módulos de la v0.33, la v0.34 y la v0.35, la v0.37, módulos de la v0.32, la v0.33 y la v0.35, la v0.38, el módulo `Poder` de la v0.34, la v0.39, los módulos `Previsibilidad` y `Reparacion` de la v0.38, la v0.40, el módulo `Subsidiariedad` de la v0.37, la v0.41, el módulo `JuezPropio` de la v0.40, la v0.42, módulos de la v0.34 a la v0.41, la v0.43, el módulo `Poder` de la v0.34 y los módulos `Terceros` y `Esferas` de la v0.41, y la v0.44, `Moral` de la v0.28, `Reparacion` de la v0.38, `JuezPropio` de la v0.40, `Esferas` de la v0.41 e `Interdependencia` y `NoCooperantes` de la v0.43. Cada consulta `lake env lean lean/TEMO_vX.lean` imprime las dependencias transitivas de los teoremas de esa versión, incluso cuando Lake reutiliza compilaciones anteriores. [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) · [Mathlib fijada](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b).
+La v0.7 usa las permutaciones de identidades, el orden parcial puntual y el cardinal de conjuntos finitos de Mathlib. La v0.8 usa además el intercambio de dos personas. Las versiones v0.4 a v0.6 sólo importan bibliotecas distribuidas con Lean y módulos propios. La v0.9 y la v0.10 sólo importan sus propios módulos; la v0.11 importa además el módulo `Gravedad` de la v0.10, la v0.12 y la v0.13, los módulos `Clase` y `Ejemplo` de la v0.11, la v0.14, el módulo `Gravedad` de la v0.10, el `Clase` de la v0.11 y el `Reparacion` de la v0.12, la v0.15, el módulo `Ejemplo` de la v0.14, y la v0.16, el módulo `Muerte` de la v0.14 y el `Ejemplo` de la v0.15. La v0.17 no importa nada, la v0.18 importa el módulo `Silencio` de la v0.8, la v0.19, el módulo `Gravedad` de la v0.10, la v0.20, el módulo `Poblacion` de la v0.19, la v0.21, los módulos `Saber` y `Difusion` de la v0.20 y el `Poblacion` de la v0.19, la v0.22 sólo importa sus propios módulos, la v0.23, los módulos `Suma` y `Mineros` de la v0.22 y el `Menu` de la v0.16, la v0.24, el módulo `Compromiso` de la v0.21 y los módulos `Suma` y `Mineros` de la v0.22, la v0.25, el módulo `Revelado` de la v0.23, la v0.26 sólo importa sus propios módulos, la v0.27 no importa ninguno, la v0.28 sólo importa sus propios módulos, la v0.29 y la v0.30 importan además el módulo `Gravedad` de la v0.10, la v0.31, los módulos `Bueno`, `Ausencia` y `Supremo` de la v0.30 y el `Gravedad` de la v0.10, la v0.32, el módulo `Supremo` de la v0.30, el `Absoluto` de la v0.31 y el `Gravedad` de la v0.10, la v0.33, el módulo `MenosMalo` de la v0.32, la v0.34, el módulo `Autoridad` de la v0.33, la v0.35, el módulo `MenosMalo` de la v0.32, la v0.36, módulos de la v0.33, la v0.34 y la v0.35, la v0.37, módulos de la v0.32, la v0.33 y la v0.35, la v0.38, el módulo `Poder` de la v0.34, la v0.39, los módulos `Previsibilidad` y `Reparacion` de la v0.38, la v0.40, el módulo `Subsidiariedad` de la v0.37, la v0.41, el módulo `JuezPropio` de la v0.40, la v0.42, módulos de la v0.34 a la v0.41, la v0.43, el módulo `Poder` de la v0.34 y los módulos `Terceros` y `Esferas` de la v0.41, y la v0.44, `Moral` de la v0.28, `Reparacion` de la v0.38, `JuezPropio` de la v0.40, `Esferas` de la v0.41 e `Interdependencia` y `NoCooperantes` de la v0.43. Cada consulta `lake env lean lean/Estudio_vX.lean` imprime las dependencias transitivas de los teoremas de esa versión, incluso cuando Lake reutiliza compilaciones anteriores. [Lean 4.19.0](https://github.com/leanprover/lean4/releases/tag/v4.19.0) · [Mathlib fijada](https://github.com/leanprover-community/mathlib4/tree/c44e0c8ee63ca166450922a373c7409c5d26b00b).
 
 Python sólo necesita la biblioteca estándar. La v0.6 busca modelos entre tablas de juicios, señales, perfiles afectivos y pagos, y comprueba qué sucede al retirar premisas. Un resultado universal sobre tipos arbitrarios o tiempos ilimitados necesita un argumento aparte.
 
 ## Registros
 
-Cada registro `TEMO_resultados_vX.txt` conserva las órdenes tal como se ejecutaron. Hasta la v0.30 llevan las rutas de entonces, cuando todos los archivos estaban en la carpeta principal; desde la v0.31, las de las carpetas. En ellos, la carpeta personal se abrevia como `~`. La verificación hecha al ordenar los archivos en carpetas está en el [registro de publicación](TEMO_resultados_publicacion.txt).
+Cada registro `resultados_vX.txt` conserva las órdenes tal como se ejecutaron. Hasta la v0.30 llevan las rutas de entonces, cuando todos los archivos estaban en la carpeta principal; hasta la v0.43 conservan en su texto los nombres históricos originales con los que se ejecutaron; desde la v0.44 reflejan ya la nomenclatura actual. En ellos, la carpeta personal se abrevia como `~`. La verificación hecha al ordenar los archivos en carpetas está en el [registro de publicación](resultados_publicacion.txt).
 
 ## Fuentes formales de v0.44
 
 | Archivo | Pregunta |
 |---|---|
-| [Calculo](../lean/TEMO_v44/Calculo.lean) | ¿Cuándo ahorran desperdicio las señales de precio frente a cualquier plan fijo ciego y dónde desaparece esa ventaja? |
-| [HechoYValor](../lean/TEMO_v44/HechoYValor.lean) | ¿Basta el hecho de que haya menos desperdicio para declarar peor un mundo sin precios, o hace falta una premisa valorativa explícita? |
-| [CeguerasPrecio](../lean/TEMO_v44/CeguerasPrecio.lean) | ¿Qué tres fallos estructurales sufre el cálculo de precios sin suelo moral (bienes comunes, abuso y sintientes sin dinero)? |
-| [FueraDeMercado](../lean/TEMO_v44/FueraDeMercado.lean) | ¿Por qué poner precio a cargos públicos, impunidad legal, daño moral o vida humana corrompe las reglas comunes? |
-| [Raíz de v0.44](../lean/TEMO_v44.lean) | Importaciones y consultas de axiomas |
+| [Calculo](../lean/Estudio_v44/Calculo.lean) | ¿Cuándo ahorran desperdicio las señales de precio frente a cualquier plan fijo ciego y dónde desaparece esa ventaja? |
+| [HechoYValor](../lean/Estudio_v44/HechoYValor.lean) | ¿Basta el hecho de que haya menos desperdicio para declarar peor un mundo sin precios, o hace falta una premisa valorativa explícita? |
+| [CeguerasPrecio](../lean/Estudio_v44/CeguerasPrecio.lean) | ¿Qué tres fallos estructurales sufre el cálculo de precios sin suelo moral (bienes comunes, abuso y sintientes sin dinero)? |
+| [FueraDeMercado](../lean/Estudio_v44/FueraDeMercado.lean) | ¿Por qué poner precio a cargos públicos, impunidad legal, daño moral o vida humana corrompe las reglas comunes? |
+| [Raíz de v0.44](../lean/Estudio_v44.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.43
 
 | Archivo | Pregunta |
 |---|---|
-| [Generaciones](../lean/TEMO_v43/Generaciones.lean) | ¿Cómo sostener a niños y mayores vulnerables sin intercambio simultáneo ni obediencia ciega? |
-| [NoCooperantes](../lean/TEMO_v43/NoCooperantes.lean) | ¿Cómo proteger a seres sintientes que no pueden pactar ni cooperar sin imponerles deberes? |
-| [Interdependencia](../lean/TEMO_v43/Interdependencia.lean) | ¿Por qué falla la regla bilateral aislada ante daños colectivos por acumulación? |
-| [MoziYMencio](../lean/TEMO_v43/MoziYMencio.lean) | ¿Cómo resuelve el cuidado gradual justo el debate clásico chino entre Mozi y Mencio? |
-| [Raíz de v0.43](../lean/TEMO_v43.lean) | Importaciones y consultas de axiomas |
+| [Generaciones](../lean/Estudio_v43/Generaciones.lean) | ¿Cómo sostener a niños y mayores vulnerables sin intercambio simultáneo ni obediencia ciega? |
+| [NoCooperantes](../lean/Estudio_v43/NoCooperantes.lean) | ¿Cómo proteger a seres sintientes que no pueden pactar ni cooperar sin imponerles deberes? |
+| [Interdependencia](../lean/Estudio_v43/Interdependencia.lean) | ¿Por qué falla la regla bilateral aislada ante daños colectivos por acumulación? |
+| [MoziYMencio](../lean/Estudio_v43/MoziYMencio.lean) | ¿Cómo resuelve el cuidado gradual justo el debate clásico chino entre Mozi y Mencio? |
+| [Raíz de v0.43](../lean/Estudio_v43.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.42
 
 | Archivo | Pregunta |
 |---|---|
-| [Mundo](../lean/TEMO_v42/Mundo.lean) | ¿Son conjuntamente consistentes los siete pilares de la TEMO (v0.33 a v0.41) en un único modelo no vacío? |
-| [Independencia](../lean/TEMO_v42/Independencia.lean) | ¿Es necesario cada pilar, o alguno resulta redundante al retirarlo en pruebas de estrés? |
-| [Tensiones](../lean/TEMO_v42/Tensiones.lean) | ¿Admite la teoría pluralismo razonable entre sociedades válidas y dónde persisten la brecha lógica y los empates? |
-| [MapaFrontera](../lean/TEMO_v42/MapaFrontera.lean) | ¿Cómo se separan formalmente las zonas objetiva, de solapamiento y subjetiva sobre todas las sociedades válidas? |
-| [Raíz de v0.42](../lean/TEMO_v42.lean) | Importaciones y consultas de axiomas |
+| [Mundo](../lean/Estudio_v42/Mundo.lean) | ¿Son conjuntamente consistentes los siete pilares del estudio (v0.33 a v0.41) en un único modelo no vacío? |
+| [Independencia](../lean/Estudio_v42/Independencia.lean) | ¿Es necesario cada pilar, o alguno resulta redundante al retirarlo en pruebas de estrés? |
+| [Tensiones](../lean/Estudio_v42/Tensiones.lean) | ¿Admite la teoría pluralismo razonable entre sociedades válidas y dónde persisten la brecha lógica y los empates? |
+| [MapaFrontera](../lean/Estudio_v42/MapaFrontera.lean) | ¿Cómo se separan formalmente las zonas objetiva, de solapamiento y subjetiva sobre todas las sociedades válidas? |
+| [Raíz de v0.42](../lean/Estudio_v42.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.41
 
 | Archivo | Pregunta |
 |---|---|
-| [Niveles](../lean/TEMO_v41/Niveles.lean) | ¿Es compatible priorizar a los propios seres queridos con reglas estrictamente anónimas? |
-| [Esferas](../lean/TEMO_v41/Esferas.lean) | ¿Qué separa el cuidado legítimo en la esfera privada del nepotismo en un cargo común? |
-| [Terceros](../lean/TEMO_v41/Terceros.lean) | ¿Hasta dónde llegan los vínculos ante daños directos y urgencias extremas ajenas? |
-| [Voluntad](../lean/TEMO_v41/Voluntad.lean) | ¿De dónde nacen los deberes especiales legítimos frente a las etiquetas grupales impuestas? |
-| [Raíz de v0.41](../lean/TEMO_v41.lean) | Importaciones y consultas de axiomas |
+| [Niveles](../lean/Estudio_v41/Niveles.lean) | ¿Es compatible priorizar a los propios seres queridos con reglas estrictamente anónimas? |
+| [Esferas](../lean/Estudio_v41/Esferas.lean) | ¿Qué separa el cuidado legítimo en la esfera privada del nepotismo en un cargo común? |
+| [Terceros](../lean/Estudio_v41/Terceros.lean) | ¿Hasta dónde llegan los vínculos ante daños directos y urgencias extremas ajenas? |
+| [Voluntad](../lean/Estudio_v41/Voluntad.lean) | ¿De dónde nacen los deberes especiales legítimos frente a las etiquetas grupales impuestas? |
+| [Raíz de v0.41](../lean/Estudio_v41.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.40
 
 | Archivo | Pregunta |
 |---|---|
-| [Jerarquia](../lean/TEMO_v40/Jerarquia.lean) | ¿Puede una jerarquía finita vigilar a todos sin cima impune, o exige un ciclo recíproco? |
-| [JuezPropio](../lean/TEMO_v40/JuezPropio.lean) | ¿Qué ocurre cuando el árbitro es juez en su propia causa frente a la responsabilidad recíproca? |
-| [Contrapesos](../lean/TEMO_v40/Contrapesos.lean) | ¿Bastan los contrapesos mutuos frente a la colusión, o hacen falta transparencia y revocación ciudadana? |
-| [Reciprocidad](../lean/TEMO_v40/Reciprocidad.lean) | ¿Restaura el control recíproco la subsidiariedad de la v0.37 y dónde está el límite de la burocracia? |
-| [Raíz de v0.40](../lean/TEMO_v40.lean) | Importaciones y consultas de axiomas |
+| [Jerarquia](../lean/Estudio_v40/Jerarquia.lean) | ¿Puede una jerarquía finita vigilar a todos sin cima impune, o exige un ciclo recíproco? |
+| [JuezPropio](../lean/Estudio_v40/JuezPropio.lean) | ¿Qué ocurre cuando el árbitro es juez en su propia causa frente a la responsabilidad recíproca? |
+| [Contrapesos](../lean/Estudio_v40/Contrapesos.lean) | ¿Bastan los contrapesos mutuos frente a la colusión, o hacen falta transparencia y revocación ciudadana? |
+| [Reciprocidad](../lean/Estudio_v40/Reciprocidad.lean) | ¿Restaura el control recíproco la subsidiariedad de la v0.37 y dónde está el límite de la burocracia? |
+| [Raíz de v0.40](../lean/Estudio_v40.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.39
 
 | Archivo | Pregunta |
 |---|---|
-| [Accidente](../lean/TEMO_v39/Accidente.lean) | ¿Por qué falla todo reparto bilateral ante un accidente imprevisible grande y cuándo lo resuelve un fondo compartido? |
-| [QuienResponde](../lean/TEMO_v39/QuienResponde.lean) | ¿Qué grupo responde legítimamente frente a terceros ajenos sin actividad compartida ni pacto? |
-| [Abuso](../lean/TEMO_v39/Abuso.lean) | ¿Qué pasa si el fondo cubre igual las imprudencias evitables que la mala suerte imprevisible? |
-| [Respaldo](../lean/TEMO_v39/Respaldo.lean) | ¿Cómo respaldar a la víctima cuando el culpable no puede pagar sin borrar la deuda ni el reconocimiento moral? |
-| [Raíz de v0.39](../lean/TEMO_v39.lean) | Importaciones y consultas de axiomas |
+| [Accidente](../lean/Estudio_v39/Accidente.lean) | ¿Por qué falla todo reparto bilateral ante un accidente imprevisible grande y cuándo lo resuelve un fondo compartido? |
+| [QuienResponde](../lean/Estudio_v39/QuienResponde.lean) | ¿Qué grupo responde legítimamente frente a terceros ajenos sin actividad compartida ni pacto? |
+| [Abuso](../lean/Estudio_v39/Abuso.lean) | ¿Qué pasa si el fondo cubre igual las imprudencias evitables que la mala suerte imprevisible? |
+| [Respaldo](../lean/Estudio_v39/Respaldo.lean) | ¿Cómo respaldar a la víctima cuando el culpable no puede pagar sin borrar la deuda ni el reconocimiento moral? |
+| [Raíz de v0.39](../lean/Estudio_v39.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.38
 
 | Archivo | Pregunta |
 |---|---|
-| [Reparacion](../lean/TEMO_v38/Reparacion.lean) | ¿Hasta dónde llega medir el daño por reparación a precio de mercado, incluyendo daño moral y muerte irreparable? |
-| [Previsibilidad](../lean/TEMO_v38/Previsibilidad.lean) | ¿Cabe unir principio de control y daño efectivo en una sola medida, o deben separarse culpa y reparación? |
-| [Intencion](../lean/TEMO_v38/Intencion.lean) | ¿Qué separa usar un daño como medio de causarlo como efecto colateral previsto? |
-| [Cadena](../lean/TEMO_v38/Cadena.lean) | ¿Cómo se reparte la responsabilidad en cadena cuando interviene un tercero libre? |
-| [Raíz de v0.38](../lean/TEMO_v38.lean) | Importaciones y consultas de axiomas |
+| [Reparacion](../lean/Estudio_v38/Reparacion.lean) | ¿Hasta dónde llega medir el daño por reparación a precio de mercado, incluyendo daño moral y muerte irreparable? |
+| [Previsibilidad](../lean/Estudio_v38/Previsibilidad.lean) | ¿Cabe unir principio de control y daño efectivo en una sola medida, o deben separarse culpa y reparación? |
+| [Intencion](../lean/Estudio_v38/Intencion.lean) | ¿Qué separa usar un daño como medio de causarlo como efecto colateral previsto? |
+| [Cadena](../lean/Estudio_v38/Cadena.lean) | ¿Cómo se reparte la responsabilidad en cadena cuando interviene un tercero libre? |
+| [Raíz de v0.38](../lean/Estudio_v38.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.37
 
 | Archivo | Pregunta |
 |---|---|
-| [Mayoria](../lean/TEMO_v37/Mayoria.lean) | ¿Qué fallos tienen la unanimidad (veto) y la regla de mayoría (Condorcet y agenda)? |
-| [Centralizado](../lean/TEMO_v37/Centralizado.lean) | ¿Cuándo gana la descentralización en asuntos separables, información local y salida? |
-| [FalloLocal](../lean/TEMO_v37/FalloLocal.lean) | ¿Dónde falla la descentralización sola ante terceros, bienes compartidos y minorías sin salida? |
-| [Subsidiariedad](../lean/TEMO_v37/Subsidiariedad.lean) | ¿Supera la subsidiariedad a ambos extremos y qué ocurre si se corrompe el suelo común? |
-| [Raíz de v0.37](../lean/TEMO_v37.lean) | Importaciones y consultas de axiomas |
+| [Mayoria](../lean/Estudio_v37/Mayoria.lean) | ¿Qué fallos tienen la unanimidad (veto) y la regla de mayoría (Condorcet y agenda)? |
+| [Centralizado](../lean/Estudio_v37/Centralizado.lean) | ¿Cuándo gana la descentralización en asuntos separables, información local y salida? |
+| [FalloLocal](../lean/Estudio_v37/FalloLocal.lean) | ¿Dónde falla la descentralización sola ante terceros, bienes compartidos y minorías sin salida? |
+| [Subsidiariedad](../lean/Estudio_v37/Subsidiariedad.lean) | ¿Supera la subsidiariedad a ambos extremos y qué ocurre si se corrompe el suelo común? |
+| [Raíz de v0.37](../lean/Estudio_v37.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.36
 
 | Archivo | Pregunta |
 |---|---|
-| [Cuidado](../lean/TEMO_v36/Cuidado.lean) | ¿Estabiliza el cuidado mutuo el pacto de la v0.35 y qué pasa con el cuidado unilateral? |
-| [Parcialidad](../lean/TEMO_v36/Parcialidad.lean) | ¿Qué separa el amor selectivo del amor universal ante terceros y empates? |
-| [Limites](../lean/TEMO_v36/Limites.lean) | ¿Autoriza el amor el paternalismo o un deber de afecto involuntario? |
-| [Propuesta](../lean/TEMO_v36/Propuesta.lean) | ¿Es consistente la propuesta «amor universal bajo justicia (N3–N4)»? |
-| [Raíz de v0.36](../lean/TEMO_v36.lean) | Importaciones y consultas de axiomas |
+| [Cuidado](../lean/Estudio_v36/Cuidado.lean) | ¿Estabiliza el cuidado mutuo el pacto de la v0.35 y qué pasa con el cuidado unilateral? |
+| [Parcialidad](../lean/Estudio_v36/Parcialidad.lean) | ¿Qué separa el amor selectivo del amor universal ante terceros y empates? |
+| [Limites](../lean/Estudio_v36/Limites.lean) | ¿Autoriza el amor el paternalismo o un deber de afecto involuntario? |
+| [Propuesta](../lean/Estudio_v36/Propuesta.lean) | ¿Es consistente la propuesta «amor universal bajo justicia (N3–N4)»? |
+| [Raíz de v0.36](../lean/Estudio_v36.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.35
 
 | Archivo | Pregunta |
 |---|---|
-| [Choque](../lean/TEMO_v35/Choque.lean) | ¿Chocan la libertad propia (N3) y «no desperdiciar» con preferencias racionales? |
-| [Tolerancia](../lean/TEMO_v35/Tolerancia.lean) | ¿Basta que una sola persona sea tolerante para conciliarlos? |
-| [Acuerdo](../lean/TEMO_v35/Acuerdo.lean) | ¿Qué logran el juego de derechos (Nozick) y el pacto libre (N4), y dónde falla el pacto sin vínculo? |
-| [Inestable](../lean/TEMO_v35/Inestable.lean) | ¿Choca la propia N3 sin usar «no desperdiciar» cuando las preferencias se invierten según el otro? |
-| [Raíz de v0.35](../lean/TEMO_v35.lean) | Importaciones y consultas de axiomas |
+| [Choque](../lean/Estudio_v35/Choque.lean) | ¿Chocan la libertad propia (N3) y «no desperdiciar» con preferencias racionales? |
+| [Tolerancia](../lean/Estudio_v35/Tolerancia.lean) | ¿Basta que una sola persona sea tolerante para conciliarlos? |
+| [Acuerdo](../lean/Estudio_v35/Acuerdo.lean) | ¿Qué logran el juego de derechos (Nozick) y el pacto libre (N4), y dónde falla el pacto sin vínculo? |
+| [Inestable](../lean/Estudio_v35/Inestable.lean) | ¿Choca la propia N3 sin usar «no desperdiciar» cuando las preferencias se invierten según el otro? |
+| [Raíz de v0.35](../lean/Estudio_v35.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.34
 
 | Archivo | Pregunta |
 |---|---|
-| [NoForzar](../lean/TEMO_v34/NoForzar.lean) | ¿Basta no deber obedecer para que esté prohibido forzar? |
-| [Simetria](../lean/TEMO_v34/Simetria.lean) | ¿Sobrevive el tirano único con anonimato? ¿Qué precedencia puede desempatar? |
-| [Poder](../lean/TEMO_v34/Poder.lean) | ¿Qué añaden «deber implica poder», la aglomeración y la realizabilidad conjunta entre personas? |
-| [Nucleo](../lean/TEMO_v34/Nucleo.lean) | ¿Crea deberes el núcleo lógico ampliado y admite reglas consistentes no vacías? |
-| [Raíz de v0.34](../lean/TEMO_v34.lean) | Importaciones y consultas de axiomas |
+| [NoForzar](../lean/Estudio_v34/NoForzar.lean) | ¿Basta no deber obedecer para que esté prohibido forzar? |
+| [Simetria](../lean/Estudio_v34/Simetria.lean) | ¿Sobrevive el tirano único con anonimato? ¿Qué precedencia puede desempatar? |
+| [Poder](../lean/Estudio_v34/Poder.lean) | ¿Qué añaden «deber implica poder», la aglomeración y la realizabilidad conjunta entre personas? |
+| [Nucleo](../lean/Estudio_v34/Nucleo.lean) | ¿Crea deberes el núcleo lógico ampliado y admite reglas consistentes no vacías? |
+| [Raíz de v0.34](../lean/Estudio_v34.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.33
 
 | Archivo | Pregunta |
 |---|---|
-| [Juez](../lean/TEMO_v33/Juez.lean) | ¿Puede juzgarse mejor una propuesta con su propio criterio? |
-| [Autoridad](../lean/TEMO_v33/Autoridad.lean) | ¿Qué títulos pueden dar autoridad por sí solos sin contradicción? |
-| [Conceptos](../lean/TEMO_v33/Conceptos.lean) | ¿Se contradice tomar imaginar por aprobar, o conocer el mal por cometerlo? |
-| [Contenido](../lean/TEMO_v33/Contenido.lean) | ¿Qué deja la coherencia sin decidir? |
-| [Raíz de v0.33](../lean/TEMO_v33.lean) | Importaciones y consultas de axiomas |
+| [Juez](../lean/Estudio_v33/Juez.lean) | ¿Puede juzgarse mejor una propuesta con su propio criterio? |
+| [Autoridad](../lean/Estudio_v33/Autoridad.lean) | ¿Qué títulos pueden dar autoridad por sí solos sin contradicción? |
+| [Conceptos](../lean/Estudio_v33/Conceptos.lean) | ¿Se contradice tomar imaginar por aprobar, o conocer el mal por cometerlo? |
+| [Contenido](../lean/Estudio_v33/Contenido.lean) | ¿Qué deja la coherencia sin decidir? |
+| [Raíz de v0.33](../lean/Estudio_v33.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.32
 
 | Archivo | Pregunta |
 |---|---|
-| [BienConocido](../lean/TEMO_v32/BienConocido.lean) | ¿Qué da y dónde falta el mejor bien conocido? |
-| [MenosMalo](../lean/TEMO_v32/MenosMalo.lean) | ¿Cuándo es el menos malo lo mejor conocido? |
-| [Objetivo](../lean/TEMO_v32/Objetivo.lean) | ¿Qué tiene de objetivo lo mejor conocido en cada lectura de «conocido»? |
-| [Raíz de v0.32](../lean/TEMO_v32.lean) | Importaciones y consultas de axiomas |
+| [BienConocido](../lean/Estudio_v32/BienConocido.lean) | ¿Qué da y dónde falta el mejor bien conocido? |
+| [MenosMalo](../lean/Estudio_v32/MenosMalo.lean) | ¿Cuándo es el menos malo lo mejor conocido? |
+| [Objetivo](../lean/Estudio_v32/Objetivo.lean) | ¿Qué tiene de objetivo lo mejor conocido en cada lectura de «conocido»? |
+| [Raíz de v0.32](../lean/Estudio_v32.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.31
 
 | Archivo | Pregunta |
 |---|---|
-| [LoMejor](../lean/TEMO_v31/LoMejor.lean) | ¿Qué da «lo mejor es bueno» en sus tres lecturas? |
-| [BuenoMalo](../lean/TEMO_v31/BuenoMalo.lean) | ¿Qué añade «bueno es mejor que malo»? |
-| [Absoluto](../lean/TEMO_v31/Absoluto.lean) | ¿Qué da y dónde falla lo mejor en términos absolutos? |
-| [Raíz de v0.31](../lean/TEMO_v31.lean) | Importaciones y consultas de axiomas |
+| [LoMejor](../lean/Estudio_v31/LoMejor.lean) | ¿Qué da «lo mejor es bueno» en sus tres lecturas? |
+| [BuenoMalo](../lean/Estudio_v31/BuenoMalo.lean) | ¿Qué añade «bueno es mejor que malo»? |
+| [Absoluto](../lean/Estudio_v31/Absoluto.lean) | ¿Qué da y dónde falla lo mejor en términos absolutos? |
+| [Raíz de v0.31](../lean/Estudio_v31.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.30
 
 | Archivo | Pregunta |
 |---|---|
-| [Bueno](../lean/TEMO_v30/Bueno.lean) | ¿Qué da «bueno es mejor» junto a los axiomas de la v0.29? |
-| [Ausencia](../lean/TEMO_v30/Ausencia.lean) | ¿Hace buena la verdad la definición de Brogan? |
-| [Indiferente](../lean/TEMO_v30/Indiferente.lean) | ¿Se sigue «bueno es mejor» de la definición de Chisholm y Sosa? |
-| [Supremo](../lean/TEMO_v30/Supremo.lean) | ¿Da el axioma un bien supremo? |
-| [Raíz de v0.30](../lean/TEMO_v30.lean) | Importaciones y consultas de axiomas |
+| [Bueno](../lean/Estudio_v30/Bueno.lean) | ¿Qué da «bueno es mejor» junto a los axiomas de la v0.29? |
+| [Ausencia](../lean/Estudio_v30/Ausencia.lean) | ¿Hace buena la verdad la definición de Brogan? |
+| [Indiferente](../lean/Estudio_v30/Indiferente.lean) | ¿Se sigue «bueno es mejor» de la definición de Chisholm y Sosa? |
+| [Supremo](../lean/Estudio_v30/Supremo.lean) | ¿Da el axioma un bien supremo? |
+| [Raíz de v0.30](../lean/Estudio_v30.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.29
 
 | Archivo | Pregunta |
 |---|---|
-| [Axiomas](../lean/TEMO_v29/Axiomas.lean) | ¿Qué se sigue de que la verdad exista de forma objetiva y sea mejor? |
-| [Promedio](../lean/TEMO_v29/Promedio.lean) | ¿Empeora saber lo que cabe esperar? ¿Puede una hipótesis encajar mejor con todo? |
-| [Imponer](../lean/TEMO_v29/Imponer.lean) | ¿Da derecho a imponer la verdad que conocerla sea mejor? |
-| [Explicar](../lean/TEMO_v29/Explicar.lean) | ¿Encaja Dios mejor con el bien y el mal objetivos? |
-| [Raíz de v0.29](../lean/TEMO_v29.lean) | Importaciones y consultas de axiomas |
+| [Axiomas](../lean/Estudio_v29/Axiomas.lean) | ¿Qué se sigue de que la verdad exista de forma objetiva y sea mejor? |
+| [Promedio](../lean/Estudio_v29/Promedio.lean) | ¿Empeora saber lo que cabe esperar? ¿Puede una hipótesis encajar mejor con todo? |
+| [Imponer](../lean/Estudio_v29/Imponer.lean) | ¿Da derecho a imponer la verdad que conocerla sea mejor? |
+| [Explicar](../lean/Estudio_v29/Explicar.lean) | ¿Encaja Dios mejor con el bien y el mal objetivos? |
+| [Raíz de v0.29](../lean/Estudio_v29.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.28
 
 | Archivo | Pregunta |
 |---|---|
-| [Validez](../lean/TEMO_v28/Validez.lean) | ¿Hace verdadera su conclusión un razonamiento válido? |
-| [Cierre](../lean/TEMO_v28/Cierre.lean) | ¿Sabe la conclusión quien sabe las premisas y deduce bien? |
-| [Nuevo](../lean/TEMO_v28/Nuevo.lean) | ¿Da conocimiento nuevo deducir? |
-| [Premisas](../lean/TEMO_v28/Premisas.lean) | ¿De dónde salen las primeras premisas y la regla de deducir? |
-| [Ignorancia](../lean/TEMO_v28/Ignorancia.lean) | ¿Demuestra algo no poder negarlo? |
-| [Moral](../lean/TEMO_v28/Moral.lean) | ¿Se desprende una moral objetiva de un bien objetivo? |
-| [Raíz de v0.28](../lean/TEMO_v28.lean) | Importaciones y consultas de axiomas |
+| [Validez](../lean/Estudio_v28/Validez.lean) | ¿Hace verdadera su conclusión un razonamiento válido? |
+| [Cierre](../lean/Estudio_v28/Cierre.lean) | ¿Sabe la conclusión quien sabe las premisas y deduce bien? |
+| [Nuevo](../lean/Estudio_v28/Nuevo.lean) | ¿Da conocimiento nuevo deducir? |
+| [Premisas](../lean/Estudio_v28/Premisas.lean) | ¿De dónde salen las primeras premisas y la regla de deducir? |
+| [Ignorancia](../lean/Estudio_v28/Ignorancia.lean) | ¿Demuestra algo no poder negarlo? |
+| [Moral](../lean/Estudio_v28/Moral.lean) | ¿Se desprende una moral objetiva de un bien objetivo? |
+| [Raíz de v0.28](../lean/Estudio_v28.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.27
 
 | Archivo | Pregunta |
 |---|---|
-| [Mal](../lean/TEMO_v27/Mal.lean) | ¿Contradice el mal a un Dios todopoderoso y bueno? |
-| [Omnisciencia](../lean/TEMO_v27/Omnisciencia.lean) | ¿Impide el teorema de Cantor saberlo todo? |
-| [Pensar](../lean/TEMO_v27/Pensar.lean) | ¿Basta pensar a Dios para que exista? |
-| [Bien](../lean/TEMO_v27/Bien.lean) | ¿Exige la verdad, o el bien, un ser que sea su medida? ¿Depende el bien de lo que Dios aprueba? |
-| [Negar](../lean/TEMO_v27/Negar.lean) | ¿Qué negaciones se refutan a sí mismas? |
-| [Raíz de v0.27](../lean/TEMO_v27.lean) | Importaciones y consultas de axiomas |
+| [Mal](../lean/Estudio_v27/Mal.lean) | ¿Contradice el mal a un Dios todopoderoso y bueno? |
+| [Omnisciencia](../lean/Estudio_v27/Omnisciencia.lean) | ¿Impide el teorema de Cantor saberlo todo? |
+| [Pensar](../lean/Estudio_v27/Pensar.lean) | ¿Basta pensar a Dios para que exista? |
+| [Bien](../lean/Estudio_v27/Bien.lean) | ¿Exige la verdad, o el bien, un ser que sea su medida? ¿Depende el bien de lo que Dios aprueba? |
+| [Negar](../lean/Estudio_v27/Negar.lean) | ¿Qué negaciones se refutan a sí mismas? |
+| [Raíz de v0.27](../lean/Estudio_v27.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.26
 
 | Archivo | Pregunta |
 |---|---|
-| [Origen](../lean/TEMO_v26/Origen.lean) | ¿Es indicio de la verdad una intuición que sale de un origen que no la sigue? |
-| [Acuerdo](../lean/TEMO_v26/Acuerdo.lean) | ¿Cuánto añade que muchas personas coincidan? |
-| [Imponerse](../lean/TEMO_v26/Imponerse.lean) | ¿Qué muestra una intuición que va contra el deseo? |
-| [Relato](../lean/TEMO_v26/Relato.lean) | ¿Cuánto vale para los demás el relato de una experiencia? |
-| [Raíz de v0.26](../lean/TEMO_v26.lean) | Importaciones y consultas de axiomas |
+| [Origen](../lean/Estudio_v26/Origen.lean) | ¿Es indicio de la verdad una intuición que sale de un origen que no la sigue? |
+| [Acuerdo](../lean/Estudio_v26/Acuerdo.lean) | ¿Cuánto añade que muchas personas coincidan? |
+| [Imponerse](../lean/Estudio_v26/Imponerse.lean) | ¿Qué muestra una intuición que va contra el deseo? |
+| [Relato](../lean/Estudio_v26/Relato.lean) | ¿Cuánto vale para los demás el relato de una experiencia? |
+| [Raíz de v0.26](../lean/Estudio_v26.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.25
 
 | Archivo | Pregunta |
 |---|---|
-| [Neutral](../lean/TEMO_v25/Neutral.lean) | ¿Decide algún caso aceptar que hay deberes? |
-| [Principio](../lean/TEMO_v25/Principio.lean) | ¿Qué contenido tiene el primer principio, hacer el bien y evitar el mal? |
-| [Atarse](../lean/TEMO_v25/Atarse.lean) | ¿Ata un deber que uno mismo puede soltar? ¿Y uno que suelta otro o nadie? |
-| [Primero](../lean/TEMO_v25/Primero.lean) | ¿Puede el primer deber justificarse con otro? |
-| [Nihilismo](../lean/TEMO_v25/Nihilismo.lean) | ¿Puede dejarse fuera el nihilismo al deliberar sin saber? |
-| [Raíz de v0.25](../lean/TEMO_v25.lean) | Importaciones y consultas de axiomas |
+| [Neutral](../lean/Estudio_v25/Neutral.lean) | ¿Decide algún caso aceptar que hay deberes? |
+| [Principio](../lean/Estudio_v25/Principio.lean) | ¿Qué contenido tiene el primer principio, hacer el bien y evitar el mal? |
+| [Atarse](../lean/Estudio_v25/Atarse.lean) | ¿Ata un deber que uno mismo puede soltar? ¿Y uno que suelta otro o nadie? |
+| [Primero](../lean/Estudio_v25/Primero.lean) | ¿Puede el primer deber justificarse con otro? |
+| [Nihilismo](../lean/Estudio_v25/Nihilismo.lean) | ¿Puede dejarse fuera el nihilismo al deliberar sin saber? |
+| [Raíz de v0.25](../lean/Estudio_v25.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.24
 
 | Archivo | Pregunta |
 |---|---|
-| [Reglas](../lean/TEMO_v24/Reglas.lean) | ¿Distinguen la suma, no desperdiciar y la vía personal entre devolver y quedárselo? |
-| [Exigir](../lean/TEMO_v24/Exigir.lean) | ¿Qué puede exigirse a quien recibe? ¿Qué cambia al aceptar o al usar lo recibido? |
-| [Dependencia](../lean/TEMO_v24/Dependencia.lean) | ¿Hace falta un deber previo para confiar? ¿Quién debe cumplir o avisar? ¿Y en la urgencia? |
-| [Raíz de v0.24](../lean/TEMO_v24.lean) | Importaciones y consultas de axiomas |
+| [Reglas](../lean/Estudio_v24/Reglas.lean) | ¿Distinguen la suma, no desperdiciar y la vía personal entre devolver y quedárselo? |
+| [Exigir](../lean/Estudio_v24/Exigir.lean) | ¿Qué puede exigirse a quien recibe? ¿Qué cambia al aceptar o al usar lo recibido? |
+| [Dependencia](../lean/Estudio_v24/Dependencia.lean) | ¿Hace falta un deber previo para confiar? ¿Quién debe cumplir o avisar? ¿Y en la urgencia? |
+| [Raíz de v0.24](../lean/Estudio_v24.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.23
 
 | Archivo | Pregunta |
 |---|---|
-| [Revelado](../lean/TEMO_v23/Revelado.lean) | ¿Cuándo hay un «mejor» detrás de un deber? ¿Es único? ¿Devuelve el mismo deber? |
-| [Reglas](../lean/TEMO_v23/Reglas.lean) | ¿Qué «mejor» se lee en la suma, en lo que se garantiza y en no desperdiciar? ¿Y sin saber? |
-| [SinMejor](../lean/TEMO_v23/SinMejor.lean) | ¿Hay deberes sin ningún «mejor» detrás? ¿Qué cuestan? |
-| [Raíz de v0.23](../lean/TEMO_v23.lean) | Importaciones y consultas de axiomas |
+| [Revelado](../lean/Estudio_v23/Revelado.lean) | ¿Cuándo hay un «mejor» detrás de un deber? ¿Es único? ¿Devuelve el mismo deber? |
+| [Reglas](../lean/Estudio_v23/Reglas.lean) | ¿Qué «mejor» se lee en la suma, en lo que se garantiza y en no desperdiciar? ¿Y sin saber? |
+| [SinMejor](../lean/Estudio_v23/SinMejor.lean) | ¿Hay deberes sin ningún «mejor» detrás? ¿Qué cuestan? |
+| [Raíz de v0.23](../lean/Estudio_v23.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.22
 
 | Archivo | Pregunta |
 |---|---|
-| [Mineros](../lean/TEMO_v22/Mineros.lean) | ¿Puede ser debido un acto que se sabe que no es el mejor? ¿Decide sin saber la regla de no desperdiciar? |
-| [Desperdicio](../lean/TEMO_v22/Desperdicio.lean) | ¿Puede cumplirse siempre la regla de no elegir lo que es peor para alguien y mejor para nadie? |
-| [Suma](../lean/TEMO_v22/Suma.lean) | ¿Cuándo obligan a ayudar esa regla y la suma? ¿Deja la suma algo por encima del deber? |
-| [Estanque](../lean/TEMO_v22/Estanque.lean) | ¿Qué regla obliga en el estanque y no en la granada? ¿Qué tienen en común las tres reglas? |
-| [Raíz de v0.22](../lean/TEMO_v22.lean) | Importaciones y consultas de axiomas |
+| [Mineros](../lean/Estudio_v22/Mineros.lean) | ¿Puede ser debido un acto que se sabe que no es el mejor? ¿Decide sin saber la regla de no desperdiciar? |
+| [Desperdicio](../lean/Estudio_v22/Desperdicio.lean) | ¿Puede cumplirse siempre la regla de no elegir lo que es peor para alguien y mejor para nadie? |
+| [Suma](../lean/Estudio_v22/Suma.lean) | ¿Cuándo obligan a ayudar esa regla y la suma? ¿Deja la suma algo por encima del deber? |
+| [Estanque](../lean/Estudio_v22/Estanque.lean) | ¿Qué regla obliga en el estanque y no en la granada? ¿Qué tienen en común las tres reglas? |
+| [Raíz de v0.22](../lean/Estudio_v22.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.21
 
 | Archivo | Pregunta |
 |---|---|
-| [Juicio](../lean/TEMO_v21/Juicio.lean) | ¿Qué pierde quien mantiene su preferencia sabiendo toda la verdad? ¿Cuándo obliga a todos los fines saber que otra opción es mejor? |
-| [Revision](../lean/TEMO_v21/Revision.lean) | ¿Qué error exige pasar a una opción peor? ¿Qué se sigue de descubrir un error común? |
-| [Resolucion](../lean/TEMO_v21/Resolucion.lean) | ¿Puede una regla basada en lo que se siente distinguir la tentación de un cambio real? |
-| [Compromiso](../lean/TEMO_v21/Compromiso.lean) | ¿Cuándo aprueban la vía personal y la suma romper una promesa por una opción mejor? |
-| [Raíz de v0.21](../lean/TEMO_v21.lean) | Importaciones y consultas de axiomas |
+| [Juicio](../lean/Estudio_v21/Juicio.lean) | ¿Qué pierde quien mantiene su preferencia sabiendo toda la verdad? ¿Cuándo obliga a todos los fines saber que otra opción es mejor? |
+| [Revision](../lean/Estudio_v21/Revision.lean) | ¿Qué error exige pasar a una opción peor? ¿Qué se sigue de descubrir un error común? |
+| [Resolucion](../lean/Estudio_v21/Resolucion.lean) | ¿Puede una regla basada en lo que se siente distinguir la tentación de un cambio real? |
+| [Compromiso](../lean/Estudio_v21/Compromiso.lean) | ¿Cuándo aprueban la vía personal y la suma romper una promesa por una opción mejor? |
+| [Raíz de v0.21](../lean/Estudio_v21.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.20
 
 | Archivo | Pregunta |
 |---|---|
-| [Saber](../lean/TEMO_v20/Saber.lean) | ¿Acerca saber más al bien? ¿Puede empeorar una verdad suelta? |
-| [Mentira](../lean/TEMO_v20/Mentira.lean) | ¿Decide la mentira por el otro? ¿Qué hacen la verdad, la mentira y el silencio ante un agresor? |
-| [Difusion](../lean/TEMO_v20/Difusion.lean) | ¿Cuándo aprueban la vía personal y la suma transmitir un saber? ¿Y si la voluntad no se ve? |
-| [Raíz de v0.20](../lean/TEMO_v20.lean) | Importaciones y consultas de axiomas |
+| [Saber](../lean/Estudio_v20/Saber.lean) | ¿Acerca saber más al bien? ¿Puede empeorar una verdad suelta? |
+| [Mentira](../lean/Estudio_v20/Mentira.lean) | ¿Decide la mentira por el otro? ¿Qué hacen la verdad, la mentira y el silencio ante un agresor? |
+| [Difusion](../lean/Estudio_v20/Difusion.lean) | ¿Cuándo aprueban la vía personal y la suma transmitir un saber? ¿Y si la voluntad no se ve? |
+| [Raíz de v0.20](../lean/Estudio_v20.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.19
 
 | Archivo | Pregunta |
 |---|---|
-| [Poblacion](../lean/TEMO_v19/Poblacion.lean) | ¿Basta la cooperación sin sumar? ¿Qué no ve? |
-| [Limite](../lean/TEMO_v19/Limite.lean) | ¿Hasta dónde aprueba crecer cada criterio? ¿Lleva la suma a la conclusión de Parfit? |
-| [Neutralidad](../lean/TEMO_v19/Neutralidad.lean) | ¿Puede ser igualdad la neutralidad de añadir a alguien? |
-| [Raíz de v0.19](../lean/TEMO_v19.lean) | Importaciones y consultas de axiomas |
+| [Poblacion](../lean/Estudio_v19/Poblacion.lean) | ¿Basta la cooperación sin sumar? ¿Qué no ve? |
+| [Limite](../lean/Estudio_v19/Limite.lean) | ¿Hasta dónde aprueba crecer cada criterio? ¿Lleva la suma a la conclusión de Parfit? |
+| [Neutralidad](../lean/Estudio_v19/Neutralidad.lean) | ¿Puede ser igualdad la neutralidad de añadir a alguien? |
+| [Raíz de v0.19](../lean/Estudio_v19.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.18
 
 | Archivo | Pregunta |
 |---|---|
-| [Saber](../lean/TEMO_v18/Saber.lean) | ¿Qué acepta dar por cierto lo no refutado? ¿Basta superar una prueba? ¿Cuándo es una señal un indicio? |
-| [Mentes](../lean/TEMO_v18/Mentes.lean) | ¿Decide la experiencia la propia conciencia y la ajena? |
-| [Precaucion](../lean/TEMO_v18/Precaucion.lean) | ¿Qué regla protege a quien quizá siente? ¿Qué dicen cinco puentes en siete casos? |
-| [Raíz de v0.18](../lean/TEMO_v18.lean) | Importaciones y consultas de axiomas |
+| [Saber](../lean/Estudio_v18/Saber.lean) | ¿Qué acepta dar por cierto lo no refutado? ¿Basta superar una prueba? ¿Cuándo es una señal un indicio? |
+| [Mentes](../lean/Estudio_v18/Mentes.lean) | ¿Decide la experiencia la propia conciencia y la ajena? |
+| [Precaucion](../lean/Estudio_v18/Precaucion.lean) | ¿Qué regla protege a quien quizá siente? ¿Qué dicen cinco puentes en siete casos? |
+| [Raíz de v0.18](../lean/Estudio_v18.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.17
 
 | Archivo | Pregunta |
 |---|---|
-| [Mercado](../lean/TEMO_v17/Mercado.lean) | ¿Qué precio vende más? ¿Se distingue un cártel de un vendedor único por sus efectos? ¿Qué precios permiten inventar? |
-| [Pacto](../lean/TEMO_v17/Pacto.lean) | ¿Qué prohíbe el juego limpio? ¿Qué condenan cinco lecturas de la cláusula de la N4 sobre terceros en nueve casos? |
-| [Raíz de v0.17](../lean/TEMO_v17.lean) | Importaciones y consultas de axiomas |
+| [Mercado](../lean/Estudio_v17/Mercado.lean) | ¿Qué precio vende más? ¿Se distingue un cártel de un vendedor único por sus efectos? ¿Qué precios permiten inventar? |
+| [Pacto](../lean/Estudio_v17/Pacto.lean) | ¿Qué prohíbe el juego limpio? ¿Qué condenan cinco lecturas de la cláusula de la N4 sobre terceros en nueve casos? |
+| [Raíz de v0.17](../lean/Estudio_v17.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.16
 
 | Archivo | Pregunta |
 |---|---|
-| [Menu](../lean/TEMO_v16/Menu.lean) | ¿Cambia algo la clase sin transitividad? ¿Qué cuesta que una muerte larga pase delante de cualquier número de daños menores? |
-| [Ejemplo](../lean/TEMO_v16/Ejemplo.lean) | ¿Puede una muerte larga quedar fuera de la suma respetando el juicio de quien sufre? |
-| [Probabilidad](../lean/TEMO_v16/Probabilidad.lean) | ¿Qué cuesta valorar la muerte por lo que aumenta el riesgo de que no quede conciencia? |
-| [Raíz de v0.16](../lean/TEMO_v16.lean) | Importaciones y consultas de axiomas |
+| [Menu](../lean/Estudio_v16/Menu.lean) | ¿Cambia algo la clase sin transitividad? ¿Qué cuesta que una muerte larga pase delante de cualquier número de daños menores? |
+| [Ejemplo](../lean/Estudio_v16/Ejemplo.lean) | ¿Puede una muerte larga quedar fuera de la suma respetando el juicio de quien sufre? |
+| [Probabilidad](../lean/Estudio_v16/Probabilidad.lean) | ¿Qué cuesta valorar la muerte por lo que aumenta el riesgo de que no quede conciencia? |
+| [Raíz de v0.16](../lean/Estudio_v16.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.15
 
 | Archivo | Pregunta |
 |---|---|
-| [Conciencia](../lean/TEMO_v15/Conciencia.lean) | ¿Qué cuesta dar valor propio a que haya conciencia? ¿Se sigue de la conciencia presente que haya existido siempre? |
-| [Ejemplo](../lean/TEMO_v15/Ejemplo.lean) | ¿Impide sumar un valor de la muerte que tiende a infinito? ¿Y uno infinito? |
-| [Raíz de v0.15](../lean/TEMO_v15.lean) | Importaciones y consultas de axiomas |
+| [Conciencia](../lean/Estudio_v15/Conciencia.lean) | ¿Qué cuesta dar valor propio a que haya conciencia? ¿Se sigue de la conciencia presente que haya existido siempre? |
+| [Ejemplo](../lean/Estudio_v15/Ejemplo.lean) | ¿Impide sumar un valor de la muerte que tiende a infinito? ¿Y uno infinito? |
+| [Raíz de v0.15](../lean/Estudio_v15.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.14
 
 | Archivo | Pregunta |
 |---|---|
-| [Muerte](../lean/TEMO_v14/Muerte.lean) | ¿Puede la muerte formar una clase aparte si pesa por el futuro que quita? |
-| [Ejemplo](../lean/TEMO_v14/Ejemplo.lean) | ¿Qué cambia si toda muerte pesa más que cualquier daño pasajero? |
-| [Raíz de v0.14](../lean/TEMO_v14.lean) | Importaciones y consultas de axiomas |
+| [Muerte](../lean/Estudio_v14/Muerte.lean) | ¿Puede la muerte formar una clase aparte si pesa por el futuro que quita? |
+| [Ejemplo](../lean/Estudio_v14/Ejemplo.lean) | ¿Qué cambia si toda muerte pesa más que cualquier daño pasajero? |
+| [Raíz de v0.14](../lean/Estudio_v14.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.13
 
 | Archivo | Pregunta |
 |---|---|
-| [Riesgo](../lean/TEMO_v13/Riesgo.lean) | ¿Cuándo es compatible con la clase el juicio unánime antes del daño? |
-| [Ejemplo](../lean/TEMO_v13/Ejemplo.lean) | ¿Qué cambia si se sabe quién morirá? |
-| [Raíz de v0.13](../lean/TEMO_v13.lean) | Importaciones y consultas de axiomas |
+| [Riesgo](../lean/Estudio_v13/Riesgo.lean) | ¿Cuándo es compatible con la clase el juicio unánime antes del daño? |
+| [Ejemplo](../lean/Estudio_v13/Ejemplo.lean) | ¿Qué cambia si se sabe quién morirá? |
+| [Raíz de v0.13](../lean/Estudio_v13.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.12
 
 | Archivo | Pregunta |
 |---|---|
-| [Reparación](../lean/TEMO_v12/Reparacion.lean) | ¿Qué exige la compensación y hasta dónde impide sumar? |
-| [Ejemplo](../lean/TEMO_v12/Ejemplo.lean) | ¿Cuánto alcanza con medios limitados y qué pasa si la autonomía no se compensa? |
-| [Raíz de v0.12](../lean/TEMO_v12.lean) | Importaciones y consultas de axiomas |
+| [Reparación](../lean/Estudio_v12/Reparacion.lean) | ¿Qué exige la compensación y hasta dónde impide sumar? |
+| [Ejemplo](../lean/Estudio_v12/Ejemplo.lean) | ¿Cuánto alcanza con medios limitados y qué pasa si la autonomía no se compensa? |
+| [Raíz de v0.12](../lean/Estudio_v12.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.11
 
 | Archivo | Pregunta |
 |---|---|
-| [Clase](../lean/TEMO_v11/Clase.lean) | ¿Qué exige que una clase impida sumar daños y qué clase alta es la mayor coherente? |
-| [Ejemplo](../lean/TEMO_v11/Ejemplo.lean) | ¿Basta clasificar por el bien afectado y qué juicios da la clase sin ciclos? |
-| [Raíz de v0.11](../lean/TEMO_v11.lean) | Importaciones y consultas de axiomas |
+| [Clase](../lean/Estudio_v11/Clase.lean) | ¿Qué exige que una clase impida sumar daños y qué clase alta es la mayor coherente? |
+| [Ejemplo](../lean/Estudio_v11/Ejemplo.lean) | ¿Basta clasificar por el bien afectado y qué juicios da la clase sin ciclos? |
+| [Raíz de v0.11](../lean/Estudio_v11.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.10
 
 | Archivo | Pregunta |
 |---|---|
-| [Gravedad](../lean/TEMO_v10/Gravedad.lean) | ¿Qué se sigue sin intercambios entre gravedades, adónde llevan los pequeños pasos y dónde puede estar un escalón? |
-| [Regímenes](../lean/TEMO_v10/Regimenes.lean) | ¿Hace falta cada premisa del trilema? |
-| [Menú](../lean/TEMO_v10/Menu.lean) | ¿Qué ocurre al elegir cuando la comparación forma un ciclo? |
-| [Raíz de v0.10](../lean/TEMO_v10.lean) | Importaciones y consultas de axiomas |
+| [Gravedad](../lean/Estudio_v10/Gravedad.lean) | ¿Qué se sigue sin intercambios entre gravedades, adónde llevan los pequeños pasos y dónde puede estar un escalón? |
+| [Regímenes](../lean/Estudio_v10/Regimenes.lean) | ¿Hace falta cada premisa del trilema? |
+| [Menú](../lean/Estudio_v10/Menu.lean) | ¿Qué ocurre al elegir cuando la comparación forma un ciclo? |
+| [Raíz de v0.10](../lean/Estudio_v10.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.9
 
 | Archivo | Pregunta |
 |---|---|
-| [Identidad](../lean/TEMO_v09/Identidad.lean) | ¿Lleva a los demás que sólo importe la conexión psicológica (Parfit)? |
-| [Publicidad](../lean/TEMO_v09/Publicidad.lean) | ¿Hasta dónde llegan la publicidad normativa, el fundamento de la razón y la interpelación (Nagel, Korsgaard)? |
-| [Exigencia](../lean/TEMO_v09/Exigencia.lean) | ¿A qué compromete exigir algo a otro (Darwall)? |
-| [Rutas](../lean/TEMO_v09/Rutas.lean) | ¿Pueden cumplirse a la vez varias rutas sin alcanzar a un animal que sufre? |
-| [Raíz de v0.9](../lean/TEMO_v09.lean) | Importaciones y consultas de axiomas |
+| [Identidad](../lean/Estudio_v09/Identidad.lean) | ¿Lleva a los demás que sólo importe la conexión psicológica (Parfit)? |
+| [Publicidad](../lean/Estudio_v09/Publicidad.lean) | ¿Hasta dónde llegan la publicidad normativa, el fundamento de la razón y la interpelación (Nagel, Korsgaard)? |
+| [Exigencia](../lean/Estudio_v09/Exigencia.lean) | ¿A qué compromete exigir algo a otro (Darwall)? |
+| [Rutas](../lean/Estudio_v09/Rutas.lean) | ¿Pueden cumplirse a la vez varias rutas sin alcanzar a un animal que sufre? |
+| [Raíz de v0.9](../lean/Estudio_v09.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.8
 
 | Archivo | Pregunta |
 |---|---|
-| [Método](../lean/TEMO_v08/Metodo.lean) | ¿Qué forma comparten los resultados de alcance exacto y dónde dejan de aplicarse? |
-| [Instancias](../lean/TEMO_v08/Instancias.lean) | ¿Se reobtienen doce teoremas de v0.7 con esa forma común? |
-| [Paridad](../lean/TEMO_v08/Paridad.lean) | ¿Tiene la prudencia alguna ventaja formal sobre el altruismo? |
-| [Número](../lean/TEMO_v08/Numero.lean) | ¿Qué premisas hacen que cuente el número de personas rescatadas? |
-| [Urgencia](../lean/TEMO_v08/Urgencia.lean) | ¿Cuándo puede socorrerse a quien no puede consentir? |
-| [Silencio](../lean/TEMO_v08/Silencio.lean) | ¿Cuándo vale callar como aceptar? |
-| [Previsión](../lean/TEMO_v08/Prevision.lean) | ¿Cuándo obliga prever un conflicto a actuar a tiempo? |
-| [Mal menor](../lean/TEMO_v08/MalMenor.lean) | ¿Basta la posibilidad de empeorar y qué riesgo de error queda? |
-| [Imaginario](../lean/TEMO_v08/Imaginario.lean) | ¿Cambia algo contemplar lo que un acto enseña a los demás? |
-| [Raíz de v0.8](../lean/TEMO_v08.lean) | Importaciones y consultas de axiomas |
+| [Método](../lean/Estudio_v08/Metodo.lean) | ¿Qué forma comparten los resultados de alcance exacto y dónde dejan de aplicarse? |
+| [Instancias](../lean/Estudio_v08/Instancias.lean) | ¿Se reobtienen doce teoremas de v0.7 con esa forma común? |
+| [Paridad](../lean/Estudio_v08/Paridad.lean) | ¿Tiene la prudencia alguna ventaja formal sobre el altruismo? |
+| [Número](../lean/Estudio_v08/Numero.lean) | ¿Qué premisas hacen que cuente el número de personas rescatadas? |
+| [Urgencia](../lean/Estudio_v08/Urgencia.lean) | ¿Cuándo puede socorrerse a quien no puede consentir? |
+| [Silencio](../lean/Estudio_v08/Silencio.lean) | ¿Cuándo vale callar como aceptar? |
+| [Previsión](../lean/Estudio_v08/Prevision.lean) | ¿Cuándo obliga prever un conflicto a actuar a tiempo? |
+| [Mal menor](../lean/Estudio_v08/MalMenor.lean) | ¿Basta la posibilidad de empeorar y qué riesgo de error queda? |
+| [Imaginario](../lean/Estudio_v08/Imaginario.lean) | ¿Cambia algo contemplar lo que un acto enseña a los demás? |
+| [Raíz de v0.8](../lean/Estudio_v08.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.7
 
 | Archivo | Pregunta |
 |---|---|
-| [Fundamentos](../lean/TEMO_v07/Fundamentos.lean) | ¿Qué permite inferir un hecho descriptivo? |
-| [Simetría](../lean/TEMO_v07/Simetria.lean) | ¿Qué razones alcanzan a otras personas bajo permutación de identidades? |
-| [Aprendizaje](../lean/TEMO_v07/Aprendizaje.lean) | ¿Cuándo una señal basta para juzgar y cuándo converge la revisión? |
-| [Juegos](../lean/TEMO_v07/Juegos.lean) | ¿Quién gana y quién soporta las cargas de un equilibrio por etapas? |
-| [Ideales](../lean/TEMO_v07/Ideales.lean) | ¿Cuándo existe o se alcanza un perfil superior en todos los criterios? |
-| [Auxilio](../lean/TEMO_v07/Auxilio.lean) | ¿Cuándo debe el testigo prestar o procurar ayuda y cómo se resuelven dos rescates incompatibles? |
-| [Derecho](../lean/TEMO_v07/Derecho.lean) | ¿Qué se sigue del derecho a la vida, de una promesa y de un título de autoridad? |
-| [No agresión](../lean/TEMO_v07/NoAgresion.lean) | ¿Cuándo puede acreditarse una mejora y qué poder de decisión excluye la imposición unilateral? [Análisis de P1–P14 y C1–C7](TEMO_Tratado_v07.md#el-principio-de-no-agresión-y-la-autonomía-racional-finita) |
-| [Raíz de v0.7](../lean/TEMO_v07.lean) | Importaciones y consultas de axiomas |
+| [Fundamentos](../lean/Estudio_v07/Fundamentos.lean) | ¿Qué permite inferir un hecho descriptivo? |
+| [Simetría](../lean/Estudio_v07/Simetria.lean) | ¿Qué razones alcanzan a otras personas bajo permutación de identidades? |
+| [Aprendizaje](../lean/Estudio_v07/Aprendizaje.lean) | ¿Cuándo una señal basta para juzgar y cuándo converge la revisión? |
+| [Juegos](../lean/Estudio_v07/Juegos.lean) | ¿Quién gana y quién soporta las cargas de un equilibrio por etapas? |
+| [Ideales](../lean/Estudio_v07/Ideales.lean) | ¿Cuándo existe o se alcanza un perfil superior en todos los criterios? |
+| [Auxilio](../lean/Estudio_v07/Auxilio.lean) | ¿Cuándo debe el testigo prestar o procurar ayuda y cómo se resuelven dos rescates incompatibles? |
+| [Derecho](../lean/Estudio_v07/Derecho.lean) | ¿Qué se sigue del derecho a la vida, de una promesa y de un título de autoridad? |
+| [No agresión](../lean/Estudio_v07/NoAgresion.lean) | ¿Cuándo puede acreditarse una mejora y qué poder de decisión excluye la imposición unilateral? [Análisis de P1–P14 y C1–C7](estudio_v07.md#el-principio-de-no-agresión-y-la-autonomía-racional-finita) |
+| [Raíz de v0.7](../lean/Estudio_v07.lean) | Importaciones y consultas de axiomas |
 
 ## Fuentes formales de v0.6
 
 | Archivo | Contenido |
 |---|---|
-| [Razon](../lean/TEMO_v06/Razon.lean) | Coherencia, preferencias, renuncia voluntaria al bienestar propio y fundamento de una pretensión |
-| [Anticipacion](../lean/TEMO_v06/Anticipacion.lean) | Miedo presente, autoría y anticipación empática de las consecuencias de omitir el socorro |
-| [Prudencia](../lean/TEMO_v06/Prudencia.lean) | Dominancia bajo incertidumbre, política por señal, coste y corrección |
-| [Juegos](../lean/TEMO_v06/Juegos.lean) | Desviaciones, juegos condicionados, dinámica y daños por persona y periodo |
-| [Justicia](../lean/TEMO_v06/Justicia.lean) | Frontera admisible, consentimiento, deberes dirigidos, no agresión, auxilio restaurador, solidaridad y límites de la potestad sancionadora |
-| [Acuerdos](../lean/TEMO_v06/Acuerdos.lean) | Consentimiento bilateral, incentivos antes y después de contratar, deuda, salida con preaviso y juicio anticipado |
-| [Autoridad moral](../lean/TEMO_v06/AutoridadMoral.lean) | Integridad acreditada, confianza revisable y límites de la potestad |
-| [Raíz de la biblioteca](../lean/TEMO_v06.lean) | Importaciones y consultas de axiomas |
+| [Razon](../lean/Estudio_v06/Razon.lean) | Coherencia, preferencias, renuncia voluntaria al bienestar propio y fundamento de una pretensión |
+| [Anticipacion](../lean/Estudio_v06/Anticipacion.lean) | Miedo presente, autoría y anticipación empática de las consecuencias de omitir el socorro |
+| [Prudencia](../lean/Estudio_v06/Prudencia.lean) | Dominancia bajo incertidumbre, política por señal, coste y corrección |
+| [Juegos](../lean/Estudio_v06/Juegos.lean) | Desviaciones, juegos condicionados, dinámica y daños por persona y periodo |
+| [Justicia](../lean/Estudio_v06/Justicia.lean) | Frontera admisible, consentimiento, deberes dirigidos, no agresión, auxilio restaurador, solidaridad y límites de la potestad sancionadora |
+| [Acuerdos](../lean/Estudio_v06/Acuerdos.lean) | Consentimiento bilateral, incentivos antes y después de contratar, deuda, salida con preaviso y juicio anticipado |
+| [Autoridad moral](../lean/Estudio_v06/AutoridadMoral.lean) | Integridad acreditada, confianza revisable y límites de la potestad |
+| [Raíz de la biblioteca](../lean/Estudio_v06.lean) | Importaciones y consultas de axiomas |

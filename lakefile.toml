@@ -1,7 +1,7 @@
-name = "temo"
+name = "estudio"
 version = "0.44.0"
 srcDir = "lean"
-defaultTargets = ["TEMO_v06", "TEMO_v07", "TEMO_v08", "TEMO_v09", "TEMO_v10", "TEMO_v11", "TEMO_v12", "TEMO_v13", "TEMO_v14", "TEMO_v15", "TEMO_v16", "TEMO_v17", "TEMO_v18", "TEMO_v19", "TEMO_v20", "TEMO_v21", "TEMO_v22", "TEMO_v23", "TEMO_v24", "TEMO_v25", "TEMO_v26", "TEMO_v27", "TEMO_v28", "TEMO_v29", "TEMO_v30", "TEMO_v31", "TEMO_v32", "TEMO_v33", "TEMO_v34", "TEMO_v35", "TEMO_v36", "TEMO_v37", "TEMO_v38", "TEMO_v39", "TEMO_v40", "TEMO_v41", "TEMO_v42", "TEMO_v43", "TEMO_v44", "TEMO"]
+defaultTargets = ["Estudio_v06", "Estudio_v07", "Estudio_v08", "Estudio_v09", "Estudio_v10", "Estudio_v11", "Estudio_v12", "Estudio_v13", "Estudio_v14", "Estudio_v15", "Estudio_v16", "Estudio_v17", "Estudio_v18", "Estudio_v19", "Estudio_v20", "Estudio_v21", "Estudio_v22", "Estudio_v23", "Estudio_v24", "Estudio_v25", "Estudio_v26", "Estudio_v27", "Estudio_v28", "Estudio_v29", "Estudio_v30", "Estudio_v31", "Estudio_v32", "Estudio_v33", "Estudio_v34", "Estudio_v35", "Estudio_v36", "Estudio_v37", "Estudio_v38", "Estudio_v39", "Estudio_v40", "Estudio_v41", "Estudio_v42", "Estudio_v43", "Estudio_v44", "Estudio"]
 
 [[require]]
 name = "mathlib"
@@ -9,122 +9,122 @@ git = "https://github.com/leanprover-community/mathlib4.git"
 rev = "c44e0c8ee63ca166450922a373c7409c5d26b00b"
 
 [[lean_lib]]
-name = "TEMO_v06"
-roots = ["TEMO_v04", "TEMO_v05", "TEMO_v06"]
+name = "Estudio_v06"
+roots = ["Estudio_v04", "Estudio_v05", "Estudio_v06"]
 
 [[lean_lib]]
-name = "TEMO_v07"
+name = "Estudio_v07"
 
 [[lean_lib]]
-name = "TEMO_v08"
+name = "Estudio_v08"
 
 [[lean_lib]]
-name = "TEMO_v09"
+name = "Estudio_v09"
 
 [[lean_lib]]
-name = "TEMO_v10"
+name = "Estudio_v10"
 
 [[lean_lib]]
-name = "TEMO_v11"
+name = "Estudio_v11"
 
 [[lean_lib]]
-name = "TEMO_v12"
+name = "Estudio_v12"
 
 [[lean_lib]]
-name = "TEMO_v13"
+name = "Estudio_v13"
 
 [[lean_lib]]
-name = "TEMO_v14"
+name = "Estudio_v14"
 
 [[lean_lib]]
-name = "TEMO_v15"
+name = "Estudio_v15"
 
 [[lean_lib]]
-name = "TEMO_v16"
+name = "Estudio_v16"
 
 [[lean_lib]]
-name = "TEMO_v17"
+name = "Estudio_v17"
 
 [[lean_lib]]
-name = "TEMO_v18"
+name = "Estudio_v18"
 
 [[lean_lib]]
-name = "TEMO_v19"
+name = "Estudio_v19"
 
 [[lean_lib]]
-name = "TEMO_v20"
+name = "Estudio_v20"
 
 [[lean_lib]]
-name = "TEMO_v21"
+name = "Estudio_v21"
 
 [[lean_lib]]
-name = "TEMO_v22"
+name = "Estudio_v22"
 
 [[lean_lib]]
-name = "TEMO_v23"
+name = "Estudio_v23"
 
 [[lean_lib]]
-name = "TEMO_v24"
+name = "Estudio_v24"
 
 [[lean_lib]]
-name = "TEMO_v25"
+name = "Estudio_v25"
 
 [[lean_lib]]
-name = "TEMO_v26"
+name = "Estudio_v26"
 
 [[lean_lib]]
-name = "TEMO_v27"
+name = "Estudio_v27"
 
 [[lean_lib]]
-name = "TEMO_v28"
+name = "Estudio_v28"
 
 [[lean_lib]]
-name = "TEMO_v29"
+name = "Estudio_v29"
 
 [[lean_lib]]
-name = "TEMO_v30"
+name = "Estudio_v30"
 
 [[lean_lib]]
-name = "TEMO_v31"
+name = "Estudio_v31"
 
 [[lean_lib]]
-name = "TEMO_v32"
+name = "Estudio_v32"
 
 [[lean_lib]]
-name = "TEMO_v33"
+name = "Estudio_v33"
 
 [[lean_lib]]
-name = "TEMO_v34"
+name = "Estudio_v34"
 
 [[lean_lib]]
-name = "TEMO_v35"
+name = "Estudio_v35"
 
 [[lean_lib]]
-name = "TEMO_v36"
+name = "Estudio_v36"
 
 [[lean_lib]]
-name = "TEMO_v37"
+name = "Estudio_v37"
 
 [[lean_lib]]
-name = "TEMO_v38"
+name = "Estudio_v38"
 
 [[lean_lib]]
-name = "TEMO_v39"
+name = "Estudio_v39"
 
 [[lean_lib]]
-name = "TEMO_v40"
+name = "Estudio_v40"
 
 [[lean_lib]]
-name = "TEMO_v41"
+name = "Estudio_v41"
 
 [[lean_lib]]
-name = "TEMO_v42"
+name = "Estudio_v42"
 
 [[lean_lib]]
-name = "TEMO_v43"
+name = "Estudio_v43"
 
 [[lean_lib]]
-name = "TEMO_v44"
+name = "Estudio_v44"
 
 [[lean_lib]]
-name = "TEMO"
+name = "Estudio"

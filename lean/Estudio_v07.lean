@@ -1,0 +1,167 @@
+import Estudio_v07.Fundamentos
+import Estudio_v07.Simetria
+import Estudio_v07.Aprendizaje
+import Estudio_v07.Juegos
+import Estudio_v07.Ideales
+import Estudio_v07.Derecho
+import Estudio_v07.Auxilio
+import Estudio_v07.NoAgresion
+
+-- Fundamentos
+#print axioms Estudio07.orientar_sin_todas_las_facultades
+#print axioms Estudio07.prediccion_imposible
+#print axioms Estudio07.experiencia_sin_deseo_ni_acceso_ajeno
+#print axioms Estudio07.escalones_independientes
+#print axioms Estudio07.expansion_libre
+#print axioms Estudio07.puente_local_minimo
+#print axioms Estudio07.negacion_consciente_es_testigo
+#print axioms Estudio07.inscripcion_no_fija_vivencia
+#print axioms Estudio07.existencia_actual_no_fija_necesidad
+#print axioms Estudio07.testigo_moral_y_existencia_del_universo
+#print axioms Estudio07.sin_prueba_de_vivencia_no_fija_objetividad
+#print axioms Estudio07.testimonio_comprendido_no_identifica_objetividad
+#print axioms Estudio07.comprension_mutua_con_validez_subjetiva
+#print axioms Estudio07.minimo_sin_sufrimiento_iff
+#print axioms Estudio07.norma_y_preferencia_no_fijan_el_sufrimiento
+#print axioms Estudio07.negacion_sin_contradiccion
+#print axioms Estudio07.desaparicion_exige_un_paso
+
+-- Simetria
+#print axioms Estudio07.renombrados_componen
+#print axioms Estudio07.evaluacion_por_ficha
+#print axioms Estudio07.igualdad_en_el_mismo_mundo
+#print axioms Estudio07.anonimato_iff_sin_arbitrariedad
+#print axioms Estudio07.nombre_arbitrario_y_optimo
+#print axioms Estudio07.egoismo_anonimo
+#print axioms Estudio07.regla_de_oro_literal_y_reserva
+#print axioms Estudio07.crueldad_anonima
+#print axioms Estudio07.dano_general_preferido
+#print axioms Estudio07.alcance_exacto_de_las_anclas
+#print axioms Estudio07.atribucion_de_gratitud
+#print axioms Estudio07.benefactor_sin_identificar
+#print axioms Estudio07.alcance_de_corresponder_a_desconocidos
+#print axioms Estudio07.respeto_reciproco_y_auxilio
+#print axioms Estudio07.alcance_de_la_razon_invocada_por_ana
+#print axioms Estudio07.fundamentos_del_reproche_por_la_jarra
+#print axioms Estudio07.condiciones_para_salir_o_quedarse
+#print axioms Estudio07.limite_del_auxilio_por_favores
+
+#print axioms Estudio07.limite_del_interes_propio
+#print axioms Estudio07.lucidez_sin_imparcialidad
+
+-- Aprendizaje
+#print axioms Estudio07.conflicto_laguna_y_decision
+#print axioms Estudio07.compresion_exacta
+#print axioms Estudio07.contraste_de_dos_explicaciones
+#print axioms Estudio07.preguntar_distingue_las_dos_escenas
+#print axioms Estudio07.duda_reconocible
+#print axioms Estudio07.cuando_es_necesario_rectificar
+#print axioms Estudio07.dato_nuevo_sin_resolver_la_duda
+#print axioms Estudio07.continuacion_segun_lo_observado
+#print axioms Estudio07.rectificacion_antes_de_mostrar
+#print axioms Estudio07.prudencia_al_preparar_y_al_entregar
+#print axioms Estudio07.cuando_la_respuesta_final_identifica_el_acierto
+#print axioms Estudio07.dos_historias_de_una_rectificacion
+#print axioms Estudio07.error_minimo_por_indicio
+#print axioms Estudio07.convergencia_acotada
+#print axioms Estudio07.historia_y_error
+#print axioms Estudio07.correccion_parcial_rompe_simetria
+#print axioms Estudio07.desacuerdo_persistente
+#print axioms Estudio07.seleccion_contra_referencia
+#print axioms Estudio07.balance_del_ejemplo
+#print axioms Estudio07.imitar_ayuda_segun_el_contexto
+#print axioms Estudio07.acto_bueno_admite_dos_continuaciones
+#print axioms Estudio07.valor_de_descubrir_la_excepcion
+#print axioms Estudio07.suma_menor_por_alguna_rama
+#print axioms Estudio07.cuando_importa_conocer_la_senal
+#print axioms Estudio07.invertir_eleccion_no_identifica_la_razon
+
+-- Juegos
+#print axioms Estudio07.respuesta_unica
+#print axioms Estudio07.etapas_unicas
+#print axioms Estudio07.coste_a_terceros
+#print axioms Estudio07.equilibrio_y_titulo_independientes
+#print axioms Estudio07.estable_y_pareto_dominado
+
+-- Ideales
+#print axioms Estudio07.maximo_por_coordenadas
+#print axioms Estudio07.opciones_incomparables
+#print axioms Estudio07.dos_maximales_sin_maximo
+#print axioms Estudio07.ideal_solo_aproximable
+#print axioms Estudio07.optimo_local_estricto
+#print axioms Estudio07.mejora_para_toda_ponderacion
+#print axioms Estudio07.mejora_sin_suma_de_valores
+#print axioms Estudio07.deficit_estrictamente_menor
+#print axioms Estudio07.mejor_reparacion_con_igual_distancia
+#print axioms Estudio07.rectificacion_local_sin_ideal_unico
+
+-- Derecho
+#print axioms Estudio07.alcance_del_control_de_una_fuente
+#print axioms Estudio07.origen_compartido_y_veto
+#print axioms Estudio07.envio_seguro_con_la_informacion_disponible
+#print axioms Estudio07.consultar_o_renunciar_al_envio
+#print axioms Estudio07.cuando_importa_anunciar_el_reenvio
+#print axioms Estudio07.perdida_de_la_primera_divulgacion
+#print axioms Estudio07.alcance_de_la_proteccion_de_la_reserva
+#print axioms Estudio07.lectura_autorizada_y_duda_sobre_publicacion
+#print axioms Estudio07.efecto_sin_veto_no_basta_para_agresion
+#print axioms Estudio07.origen_causal_y_valor_no_identifican_permiso
+#print axioms Estudio07.reenvio_que_depende_de_ocultar_el_plan
+#print axioms Estudio07.limite_implicito_del_encargo
+#print axioms Estudio07.publicacion_sobrevenida
+#print axioms Estudio07.limite_reconocible_y_comprension
+#print axioms Estudio07.consulta_eficaz_antes_del_cierre
+#print axioms Estudio07.margen_al_decidir_publicar
+#print axioms Estudio07.aviso_unilateral_y_retirada
+#print axioms Estudio07.delegacion_necesita_base
+#print axioms Estudio07.cierre_minimo_del_titulo
+#print axioms Estudio07.circulo_de_delegacion
+#print axioms Estudio07.gratitud_y_alcance_del_pacto
+#print axioms Estudio07.honrar_promesas_no_resuelve_el_don
+#print axioms Estudio07.vivir_y_argumentar_no_fijan_el_derecho
+#print axioms Estudio07.alcance_del_derecho_a_la_vida
+#print axioms Estudio07.cese_de_amenaza
+#print axioms Estudio07.alternativa_eficaz_limita_defensa
+#print axioms Estudio07.competencia_para_juzgar_sin_titulo_capital
+#print axioms Estudio07.igualdad_no_decide_la_excepcion
+#print axioms Estudio07.pretension_independiente_da_deber
+#print axioms Estudio07.preestatal_no_basta_para_objetividad
+#print axioms Estudio07.un_deber_no_fija_todos
+#print axioms Estudio07.alternativa_licita_excluye_resultado_impuesto
+#print axioms Estudio07.eleccion_inmoral_con_o_sin_derecho
+#print axioms Estudio07.origen_y_auxilio_no_acreditan_respeto_previo
+
+-- Auxilio
+#print axioms Estudio07.Auxilio.debe_cubrir_alguna
+#print axioms Estudio07.Auxilio.cuando_es_obligatorio_avisar
+#print axioms Estudio07.Auxilio.decision_personal_de_perdonar
+#print axioms Estudio07.Auxilio.deber_de_aviso_no_fija_deber_de_perdonar
+#print axioms Estudio07.Auxilio.cuando_el_perdon_basta_para_inferir_virtud
+#print axioms Estudio07.Auxilio.cuando_el_retorno_inclina_la_eleccion
+#print axioms Estudio07.Auxilio.la_respuesta_al_retorno_no_identifica_el_motivo
+#print axioms Estudio07.Auxilio.juicio_sin_retorno_y_deber_de_aviso
+#print axioms Estudio07.Auxilio.rescates_incompatibles
+#print axioms Estudio07.Auxilio.supervivencia_y_deber
+#print axioms Estudio07.Auxilio.omision_factible_y_sin_sancion
+#print axioms Estudio07.Auxilio.auxilio_preferible_entre_opciones_permitidas
+#print axioms Estudio07.Auxilio.alcance_del_deber_reparador
+#print axioms Estudio07.Auxilio.nueva_via_de_reparacion
+#print axioms Estudio07.Auxilio.alcance_de_la_valoracion_reparadora
+#print axioms Estudio07.Auxilio.reparacion_sin_premisa_de_valor
+#print axioms Estudio07.Auxilio.omision_informada_con_y_sin_deber
+#print axioms Estudio07.Auxilio.toda_reparacion_factible_puede_ser_incompatible
+#print axioms Estudio07.Auxilio.alcance_de_la_solidaridad_entre_especies
+#print axioms Estudio07.Auxilio.alcance_de_la_prevencion
+#print axioms Estudio07.Auxilio.alcance_de_una_razon_favorable
+
+-- No agresión, información accesible y autonomía interpersonal
+#print axioms Estudio07.PNA.inaccesibilidad_exacta
+#print axioms Estudio07.PNA.alcance_de_la_excepcion
+#print axioms Estudio07.PNA.mejora_certificable_con_perdedor
+#print axioms Estudio07.PNA.duda_bilateral
+#print axioms Estudio07.PNA.veto_efectivo
+#print axioms Estudio07.PNA.control_excluye_imposicion
+#print axioms Estudio07.PNA.ausencia_de_imposicion_sin_control
+#print axioms Estudio07.PNA.juicio_y_ejecucion_separables
+#print axioms Estudio07.PNA.fines_sin_cota
+#print axioms Estudio07.PNA.atribuciones_simetricas

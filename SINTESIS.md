@@ -1,0 +1,215 @@
+# Lo objetivo y lo subjetivo en la moral · Síntesis
+
+**Estudio comprobable de la ética. Estado tras la v0.44, 12 de diciembre de 2026.**
+
+*Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
+
+Este documento resume, en lenguaje claro, qué ha comprobado esta investigación, con qué premisas vale cada resultado y qué preguntas siguen abiertas. Su objetivo es mostrar **qué principios se contradicen solos**, **qué actuaciones se sostienen una vez elegidas unas premisas explícitas** y **dónde cae la frontera —y dónde se solapan— lo objetivo y lo subjetivo en la moral**. Cada apartado enlaza con las versiones que guardan las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/Estudio.lean`](lean/Estudio.lean).
+
+## 1. La teoría
+
+**Ideas de partida.**
+- La conciencia es la capacidad de sentir y vivir experiencias. Mirarse a uno mismo es su parte reflexiva.
+- No todo ser que siente puede responder de sus actos como agente moral.
+- Tener voluntad propia exige poder elegir el propio rumbo, no tenerlo todo bajo control.
+- Poder hacer algo no da derecho a hacerlo.
+- Imaginar algo no es desearlo, aprobarlo ni hacerlo. Comprender el mal no exige vivirlo ni cometerlo.
+
+**El bien.** Incluye seguir existiendo como ser consciente, estar bien, decidir el propio rumbo y conservar la integridad. El estudio no reduce todo a una sola cifra ni suma el bien de unas personas para compensar el mal hecho a otras.
+
+**La justicia.** Exige trato imparcial y pone límite a los medios. Que algo beneficie a la mayoría, que alguien lo necesite o que sepa más no le da por sí solo autoridad sobre otro. Aquí se distinguen cosas que suelen mezclarse:
+- defenderse y someter a otro;
+- aceptar un acuerdo de verdad y ceder sin alternativa;
+- no dañar y estar obligado a ayudar;
+- tener un deber y que otro pueda exigírtelo por la fuerza.
+
+Elegir un mal menor no da derecho a imponérselo a nadie.
+
+**Las cinco normas propuestas.** La [v0.4](versiones/estudio_v04.md#22-núcleo-normativo-mínimo-propuesto) planteó cinco reglas revisables:
+
+- **N1. Importa quien siente.** El sufrimiento cuenta como razón para reducirlo, salvo razones de peso en contra. El bienestar y seguir viviendo cuando se desea cuentan a favor.
+- **N2. Sin privilegios por nombre.** Sufrimientos iguales reciben igual consideración: nadie vale más sólo por ser quien es.
+- **N3. No someter a otro.** Nadie puede usar la vida de otro para sus propios fines sin una justificación independiente. Que sume más para el grupo no basta.
+- **N4. Acuerdos válidos.** Un acuerdo sólo vale si quien acepta entiende, decide libremente, puede decir que no y no perjudica derechos de terceros.
+- **N5. Defensa limitada.** Cabe defenderse o defender a otro dentro de límites claros.
+
+Son propuestas explícitas, no verdades demostradas. Las personas reales saben poco y pueden poco; estas normas orientan, pero no garantizan que todos coincidan.
+
+**Qué no puede negarse (el núcleo) y qué sigue siendo propuesta.** La [v0.33](versiones/estudio_v33.md) separó lo que una moral coherente no puede negar sin mandar a alguien hacer algo y lo contrario a la vez:
+- poder hacer algo, necesitarlo, saber más, quererlo o verlo como mal menor no dan autoridad por sí solos cuando chocan dos personas;
+- un fin bueno no justifica cualquier medio;
+- nadie tiene deber de obedecer títulos enfrentados (primera mitad de N3);
+- un acuerdo impuesto o que pisa derechos de terceros no vale (N4);
+- imaginar no es aprobar.
+
+La [v0.34](versiones/estudio_v34.md) midió el alcance real de ese núcleo en cuatro pasos:
+- **No obedecer no basta para prohibir forzar:** pasar de «no debes obedecer» a «nadie puede obligarte» exige añadir la regla puente «no forzar a quien no debe». La lógica sola siempre deja caber una moral sin ningún deber.
+- **Sin privilegios por nombre:** cruzar coherencia con que los nombres no importen ([v0.7](versiones/estudio_v07.md)) elimina al tirano único y deja sin desempatar los choques totalmente simétricos, pero aún no obliga a la igualdad de fondo (N2 sigue aparte).
+- **Sólo obliga lo que se puede cumplir:** si nadie tiene deberes imposibles, un ser incapaz de seguir normas no es agente moral. Para cerrar dilemas y promesas incompatibles hace falta exigir además que dos deberes puedan cumplirse juntos.
+- **Choques entre personas distintas:** exigir que todos puedan cumplir sus deberes a la vez en el mismo mundo atrapa conflictos físicos —como cruzar a la vez un puente estrecho— que la v0.33 no veía.
+
+Todo lo demás sigue como propuesta explícita (qué cuenta como bien, N1, N2, N5, la regla de no forzar y el amor práctico de la [v0.36](versiones/estudio_v36.md)): negarlo no produce contradicción lógica, y sin un juez común ninguna propuesta puede declararse «la mejor conocida» con su propia vara.
+
+**Las tres zonas de la moral.** Comprobado como un único sistema en la [v0.42](versiones/estudio_v42.md), el mapa separa tres terrenos:
+- **Zona objetiva (no depende del gusto de nadie):** la lógica, que exista alguna verdad ([v0.27](versiones/estudio_v27.md)), los límites que impiden mandatos contradictorios o imposibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), y las consecuencias estructurales de cooperar, descentralizar, repartir riesgos, vigilar el poder, separar lo privado de los cargos comunes o usar precios bajo escasez cambiante ([v0.35](versiones/estudio_v35.md)–[v0.44](versiones/estudio_v44.md)).
+- **Zona de solapamiento (nace en sujetos, pero fija hechos o ataduras reales):** el sufrimiento y el bienestar ([v0.4](versiones/estudio_v04.md), [v0.7](versiones/estudio_v07.md)), que sólo existen vividos por alguien pero son reales te gusten o no; los acuerdos, la confianza y los vínculos nacidos de aceptación o dependencia creada ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.41](versiones/estudio_v41.md)); la prudencia con lo que cada uno sabe ([v0.22](versiones/estudio_v22.md), [v0.32](versiones/estudio_v32.md)); y la responsabilidad por daño, los fondos compartidos y la vigilancia ejercida por los afectados ([v0.38](versiones/estudio_v38.md)–[v0.40](versiones/estudio_v40.md)).
+- **Zona subjetiva (donde la lógica no decide ni debe entrar):** los proyectos de vida propios, a quién elegir querer y cuidar con los propios medios sin dañar a nadie ([v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)), dar más de lo debido, elegir entre bienes justos incompatibles ([v0.22](versiones/estudio_v22.md)) y comprometerse con las normas con contenido.
+
+## 2. El método
+
+No se busca dar la razón al estudio a cualquier precio, sino averiguar en qué condiciones funciona y dónde falla.
+
+- **Clasificar cada paso.** Se distingue qué es definición, qué es premisa elegida, qué es teorema, qué es contraejemplo y qué sigue abierto.
+- **Buscar contraejemplos.** Un contraejemplo cumple casi todas las premisas y aun así rompe la conclusión; así se ve qué premisa era indispensable.
+- **Comprobar con ordenador.** Lean 4 verifica cada demostración y Python repasa los modelos finitos caso por caso. Cada entrega guarda su auditoría y el registro de lo ejecutado.
+- **Llevar la cuenta de las premisas.** La [v0.9](versiones/estudio_v09.md#7-registro-de-supuestos) reunió todos los supuestos en una tabla, que cada entrega posterior amplía.
+
+## 3. De mis razones a las tuyas
+
+Darse cuenta de que otro sufre no obliga por sí solo a evitarlo: alguien puede saberlo y aun así elegir dañarlo. Y que una opción convenga al conjunto no dice quién tiene derecho a decidir por quién ([v0.6](versiones/estudio_v06.md)).
+
+Si alguien sólo parte de cuidar su propio sufrimiento, ni la lógica, ni buscar sus propios fines, ni cambiar los nombres le crean razones hacia otro ser. Pasar a preocuparse por los demás exige añadir una premisa más ([v0.7](versiones/estudio_v07.md)). La [v0.9](versiones/estudio_v09.md) analiza cuatro intentos clásicos de dar ese salto y fija exactamente qué premisa necesita cada uno.
+
+La [v0.8](versiones/estudio_v08.md) mostró además que cuidar de tu yo futuro y cuidar de otro exigen el mismo tipo de paso lógico, y precisó cuatro casos prácticos:
+- cuándo importa rescatar a más personas;
+- cuándo puede suponerse el permiso para ayudar a alguien inconsciente;
+- cuándo el silencio vale como aceptación;
+- cuándo prever un problema obliga a actuar antes.
+
+## 4. Daños de distinta gravedad
+
+¿Cómo comparar daños muy distintos sin sumar personas como si fueran números? Sin reglas extra, sólo está claro qué opción es peor cuando empeora algo sin mejorar nada. Si además se quiere impedir que bastantes molestias leves pesen más que una muerte, hay que pagar uno de tres precios ([v0.10](versiones/estudio_v10.md)):
+- aceptar que suficientes molestias leves acaban superando a un daño grave;
+- marcar un salto brusco entre daños de distinto tipo;
+- o aceptar que el orden de preferencias no siempre se encadena en línea recta.
+
+Ese salto entre tipos de daño funciona si se apoya en si el daño puede compensarse de verdad ([v0.11](versiones/estudio_v11.md), [v0.12](versiones/estudio_v12.md)), siempre que pague quien consiente ([v0.13](versiones/estudio_v13.md)). Pero tiene un límite: si una muerte se mide por los años de futuro que quita, las muertes van cambiando poco a poco y la frontera se deshace; sólo resiste si se mide por la voluntad de seguir viviendo ([v0.14](versiones/estudio_v14.md)).
+
+Por otro lado, que haya conciencia en el universo sólo vale a través de quienes la viven; darle un valor infinito aparte hace que lo que debes a alguien dependa de seres a los que tu acto ni toca ([v0.15](versiones/estudio_v15.md)). Y si sólo cuentan los daños cercanos en gravedad, siempre aparece algún menú donde tu elección cambia según qué otras opciones estén presentes ([v0.16](versiones/estudio_v16.md)).
+
+## 5. Pactos y terceros
+
+Si bastara con el acuerdo libre entre participantes, un cártel sin fuerza ni engaño sería válido. Para considerarlo injusto hace falta admitir que un pacto puede ser injusto aunque cada acto suelto sea libre. Las cuatro reglas clásicas que intentan frenarlo tienen todas un precio ([v0.17](versiones/estudio_v17.md)):
+- **No perjudicar a terceros** también prohibiría la competencia normal.
+- **Exigir el precio de la competencia** desincentiva inventar cosas caras de crear.
+- **El juego limpio** depende de qué reglas des por buenas de entrada.
+- **Prohibir pactos de precio** condena por igual a un cártel y a un sindicato.
+
+## 6. Saber, decir y cambiar de opinión
+
+**Qué puede saberse** ([v0.18](versiones/estudio_v18.md)):
+- Dar por cierto todo lo que nadie ha refutado lleva a aceptar a la vez una afirmación y su contraria cuando la experiencia no decide.
+- Una señal sólo sirve de pista si aparece más a menudo cuando algo es verdad que cuando es falso.
+- Cada uno sabe por experiencia que siente, pero ningún experimento demuestra con certeza si otro ser siente; tratar con precaución a quien la experiencia no descarta es la regla segura más prudente.
+
+**Contar lo que se sabe** ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)):
+- El conocimiento sirve al objetivo de quien lo recibe: ayuda a hacer el bien o a hacer daño.
+- Para quien decide, conocer toda la verdad nunca es peor que ser engañado (mentir es decidir en su lugar), pero una verdad suelta entre creencias falsas puede hacerle elegir peor, y decírsela a un agresor puede dañar a su víctima.
+- Para quien decide bien, recibir información gratis nunca empeora el resultado esperado, aunque pueda salir mal en un caso concreto.
+
+**Cambiar de opinión** ([v0.21](versiones/estudio_v21.md)): mantener una preferencia sólo va contra la razón cuando conoces toda la verdad, la otra opción sirve mejor a tu propio fin y ningún compromiso previo te ata.
+
+## 7. Más vidas
+
+Que existan más conciencias no hace mejor el mundo automáticamente. Que nazcan nuevas vidas mejora el mundo —sin sumar el bienestar de unas personas con el de otras— cuando la cooperación libre mejora a quienes ya viven, no empeora a nadie y las nuevas vidas merecen ser vividas.
+
+Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ahí, sólo sumar el bienestar de todos pide seguir añadiendo vidas incluso empobreciendo a cada persona. Y añadir a alguien que no cambia la vida de nadie no es mejor ni peor, pero esa neutralidad no puede tratarse como simple igualdad sin contradecirse ([v0.19](versiones/estudio_v19.md)).
+
+## 8. Deberes, cooperación, daño, poder y afectos
+
+**Lo mejor y lo debido** ([v0.22](versiones/estudio_v22.md), [v0.23](versiones/estudio_v23.md)):
+- Lo mejor en realidad puede no saberse: con diez mineros atrapados en uno de dos pozos sin saber cuál, lo debido es una acción segura que sabes que no es la mejor posible.
+- Tres reglas para ayudar dan resultados muy distintos: **no desperdiciar** sólo obliga si no te cuesta nada (no obliga a sacar a un niño de un estanque si te mojas); **hacer lo que más suma** obliga incluso a lanzarse sobre una granada y no deja espacio a la generosidad libre; **poner un umbral** obliga en el estanque y no en la granada, pero requiere elegir dónde cae el corte.
+- Si lo debido es coherente al añadir y quitar opciones, define un «mejor» único y ese «mejor» devuelve el mismo deber: la lógica sola no decide cuál va primero.
+
+**Confianza y deberes aceptados** ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md)):
+- Confiar en alguien no basta para exigirle algo por la fuerza si no se ve lo que recibe, pero crea un deber callado de cuidado que se vuelve exigible al aceptar; y quien hace que otro dependa de él debe cumplir o avisar a tiempo.
+- Aceptar que «existen deberes» sólo descarta que todo dé igual, pero no decide ningún caso. Lo que uno sólo se promete a sí mismo puede soltarlo; atan los compromisos aceptados ante otro.
+
+**Libertad personal frente a evitar desperdicios** ([v0.35](versiones/estudio_v35.md)):
+- Si dos personas se entrometen en lo que hace la otra, proteger su esfera privada (N3) choca con evitar resultados peores para ambos. Basta que una sea tolerante para que no haya bucle.
+- Un acuerdo voluntario (N4) permite cooperar sin imposiciones, pero se rompe si no hay compromiso real. Y si lo que cada uno quiere cambia al revés según lo que haga el otro, las propias esferas privadas chocan entre sí sin solución estable.
+
+**El amor práctico como propuesta** ([v0.36](versiones/estudio_v36.md)):
+- El estudio adopta el cuidado voluntario hacia toda conciencia como propuesta explícita, subordinada a la justicia (N3–N4) y no deducible por lógica.
+- El cuidado mutuo estabiliza la cooperación sin usar fuerza y mueve a ayudar más allá de lo obligatorio, pero cuidar en solitario ante un egoísta expone al abuso.
+- Ningún amor da derecho a imponer a alguien «su bien» por la fuerza, y nadie puede estar obligado a sentir un cariño involuntario, sólo a actuar con cuidado.
+
+**Decisiones en grupo y descentralización** ([v0.37](versiones/estudio_v37.md)):
+- Sin acuerdo de todos, dar veto a cualquiera privilegia no cambiar nada, mientras que votar por mayoría puede entrar en bucles donde decide quien fija el orden de votación y puede perjudicar a minorías.
+- Decidir en local funciona mejor en asuntos propios, aprovecha lo que se sabe de cerca y permite marcharse si algo va mal (N4).
+- Aun así, lo local falla solo ante tres casos: daños a vecinos sin voto (como contaminar un río), bienes compartidos y minorías atrapadas sin salida. Combinar autonomía local con un suelo común mínimo supera a ambos extremos, mientras ese suelo común no se corrompa.
+
+**Daño, reparación, previsibilidad y responsabilidad** ([v0.38](versiones/estudio_v38.md)):
+- Medir el daño por su coste de reparación a precio de mercado aporta objetividad en bienes sustituibles, pero falla si olvida el **daño moral** (que exige reconocimiento sincero, no sólo dinero), si tasa lesiones según el sueldo de la víctima (contra N2) o si pone un precio finito a la muerte.
+- Como una muerte no puede deshacerse, el deber no es lo imposible, sino mitigar y reconocer la falta.
+- Ninguna vara única puede medir a la vez lo que uno controlaba y el daño ocurrido por azar: separar **culpa** (agravada por la previsibilidad) y **deber de reparar** (atado al daño real) resuelve la paradoja.
+- Usar el daño como medio queda vetado (N3); un daño colateral previsto sólo cabe si no hay alternativa limpia y es proporcionado, y aun así deja un daño real que reparar. Si alguien entrega un medio a un tercero libre y el abuso era previsible, ambos responden sin eximir nunca al tercero.
+
+**Reparación social, accidentes sin culpa y riesgo compartido** ([v0.39](versiones/estudio_v39.md)):
+- En un accidente imprevisible grande hay dos inocentes (víctima y causante sin culpa): repartir el golpe sólo entre ellos arruina al menos a uno, mientras que un fondo común entre quienes participan en esa actividad repara el daño sin arruinar a nadie.
+- Esa contribución se legitima por compartir la actividad o un acuerdo previo (N4), sin cobrar a terceros ajenos (N3) ni culpar al grupo; ante infortunios sin ningún vínculo compartido, ayudar depende de las propuestas (N1 o v0.36).
+- El fondo debe cubrir sólo lo imprevisible: si paga igual las imprudencias evitables, premia el descuido y empeora a todos. Y cuando un culpable no puede pagar hoy, un fondo de respaldo que adelanta el pago a la víctima manteniendo la deuda del culpable protege a la víctima sin perdonar la falta ni sustituir el reconocimiento moral.
+
+**Control del árbitro y reciprocidad de la responsabilidad** ([v0.40](versiones/estudio_v40.md)):
+- En cualquier grupo finito, vigilar sólo de arriba abajo deja siempre una cima sin vigilancia; para que nadie se juzgue a sí mismo hace falta un ciclo de control recíproco (al menos dos instancias).
+- Si quien arbitra juzga sus propios abusos o queda fuera de la norma que exige a los ciudadanos, abusar le conviene siempre; la responsabilidad debe ser recíproca.
+- Los contrapesos mutuos frenan el abuso en solitario, pero permiten que los vigilantes pacten en secreto si hay opacidad o si los afectados no pueden revocarlos. Sólo cerrar el circuito con transparencia y revocación ciudadana deja la honestidad como única salida estable y devuelve su ventaja a la subsidiariedad —con el límite práctico de que apilar demasiada burocracia cuesta más que la corrupción evitada.
+
+**Vínculos cercanos frente a imparcialidad** ([v0.41](versiones/estudio_v41.md)):
+- Cuidar primero de los tuyos encaja con reglas iguales para todos: la regla «cada cual cuida especialmente de los suyos» no da privilegios por nombre propio.
+- La línea práctica separa la **esfera privada** (usar tu tiempo y recursos para los tuyos sin dañar a nadie es legítimo) del **cargo común** (favorecer a un allegado con menos mérito desde un puesto o fondo común es favoritismo injusto y obliga a apartarse del caso).
+- Ningún vínculo autoriza a dañar a un tercero inocente (N3). Al repartir ayuda ante urgencias extremas ajenas, conciliar cariño y urgencia exige elegir un umbral explícito. Y los deberes especiales legítimos nacen de la aceptación libre o de haber creado la dependencia, nunca de etiquetas grupales impuestas ni de complicidades dañinas.
+
+**Prueba conjunta unificada y mapa de las tres zonas** ([v0.42](versiones/estudio_v42.md)):
+- Los siete pilares de la v0.33 a la v0.41 se han comprobado juntos en un único modelo no vacío y sin sacrificar a nadie por la suma del grupo.
+- Ningún pilar sobra: en una prueba de estrés de `128` combinaciones, quitar cualquiera de los siete rompe un resultado concreto y sólo la combinación completa pasa todas las pruebas.
+- A la vez, existen múltiples sociedades igual de válidas que discrepan legítimamente en umbrales o acuerdos, dejando probada la separación entre zona objetiva, zona de solapamiento y zona subjetiva.
+
+**Dependencia inicial, interdependencia y tradiciones no occidentales** ([v0.43](versiones/estudio_v43.md)):
+- Nadie empieza la vida firmando contratos: exigir devolución inmediata abandona a niños pequeños y mayores vulnerables, mientras la obediencia jerárquica ciega avala órdenes dañinas contra terceros. La reciprocidad diferida acotada por justicia (en diálogo con la tradición confuciana y la ética comunitaria africana) sostiene a todas las generaciones sin exigir sometimiento ciego.
+- Restringir la protección a contratantes o cooperadores deja fuera a seres que sienten pero no pueden pactar ni cooperar (cerrando el hueco de la v0.19). Proteger por sintiencia (N1 y no dañar budista) cubre a todos los que sienten con protección pasiva sin imponer deberes imposibles a quien no puede seguir normas.
+- En bienes compartidos interdependientes, una regla bilateral aislada no ve el colapso por acumulación: un acto pequeño no rompe nada solo, pero bastantes actos idénticos derrumban el sistema, exigiendo cuotas sostenibles conjuntas.
+- El debate clásico chino entre Mozi (cuidado inclusivo) y Mencio (raíz familiar) converge con la v0.41: el cuidado gradual acotado por justicia evita a la vez la agresión tribal, el borrado de la familia y el nepotismo en cargos comunes.
+
+**Cálculo económico, dinero y sus límites** ([v0.44](versiones/estudio_v44.md)):
+- **Con reglas justas y en bienes materiales, perder capacidad de cálculo económico aumenta la incertidumbre y el desperdicio, y hace peor el mundo para quienes quieren evitar escasez y sufrimiento innecesarios.**
+- En bienes sustituibles con escasez cambiante, guiarse por señales de precio desperdicia estrictamente menos que cualquier plan fijo sin precios; cuando la escasez no cambia, esa ventaja desaparece.
+- Que haya menos desperdicio es un hecho descriptivo: para declarar peor o indeseable un mundo sin cálculo económico hace falta añadir explícitamente una premisa de valor (N1, «menos desperdicio de recursos útiles es mejor»); una vez añadida, la conclusión es objetiva para quienes la comparten.
+- El precio sin límites morales tiene tres cegueras: aprueba extracciones privadas que colapsan bienes comunes (v0.43), amplifica tanto el abuso como el bienestar según el fin de quien calcula (v0.20), y deja invisibles a seres sintientes sin dinero.
+- Poner precio de mercado a cargos públicos, impunidad legal, reconocimiento moral o vidas humanas rompe la imparcialidad (v0.41), la reciprocidad ante la ley (v0.40) y la dignidad (v0.38): el dinero funciona bien como herramienta acotada dentro de un suelo común justo, no como medida universal de todo valor.
+
+## 9. La intuición como indicio
+
+Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
+
+## 10. Dios, la verdad y el bien
+
+- **Sobre Dios** ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)): ni su existencia ni su imposibilidad están demostradas. El mal no contradice a un Dios bueno si criaturas libres pueden elegir mal; saberlo todo no exige meter todas las verdades en un solo conjunto; y pensar en un ser que no puede faltar no decide si existe o falta. No poder negar a Dios tampoco prueba que exista. Que haya bienes objetivos encaja mejor con Dios que con negar todo valor, pero no mejor que con un bien real sin Dios. **El estudio no afirma ni niega a Dios.**
+- **Verdad y deducción** ([v0.27](versiones/estudio_v27.md), [v0.28](versiones/estudio_v28.md)): negar que exista alguna verdad se contradice solo. Deducir saca consecuencias nuevas de lo que ya sabes, pero no fabrica las primeras premisas; pasar de un bien objetivo a un deber objetivo necesita un puente explícito (aquí, N1 a N5).
+- **Qué significa «bueno» y «lo mejor»** ([v0.29](versiones/estudio_v29.md)–[v0.32](versiones/estudio_v32.md)):
+  - Que lo bueno sea mejor que lo malo no convierte en bueno al mal menor ni asegura que exista una opción perfecta por encima de todas.
+  - Exigir que «todo lo mejor sea bueno» borra el mal menor y acaba llamando bueno a lo menos malo cuando sólo hay opciones malas.
+  - Conviene separar «el mejor bien conocido» (siempre bueno, aunque puede no existir si hay empates o bienes incomparables) de «lo menos malo entre lo conocido» (que cambia en cuanto conoces algo mejor). El juicio sigue siendo objetivo si usa la misma vara para todos, aunque cada persona conozca opciones distintas.
+
+## 11. Lo que queda abierto
+
+- Elegir entre el salto entre gravedades, la dependencia del menú o la suma al comparar daños distintos.
+- Justificar el paso de las razones propias a las ajenas sin añadir premisas discutibles.
+- El valor moral de las vidas futuras posibles y cómo repartir de forma justa cuotas sostenibles en bienes comunes cuando las necesidades son muy desiguales.
+- Cómo decidir con prudencia bajo incertidumbre y dónde fijar el umbral entre ayudar y sacrificarse.
+- Una vía hacia verdades morales distinta de la intuición.
+- Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
+- Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
+- Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
+- El límite de subsistencia y segunda oportunidad al recobrar deudas futuras de un culpable, cómo trazar en la práctica los casos dudosos entre imprevisible e imprudente, cómo internalizar daños externos en los precios sin captura regulatoria y la frontera práctica entre asunto local y efecto sobre terceros.
+
+## 12. Cómo leer el detalle
+
+Cada entrega, en [`versiones/`](versiones/README.md), incluye cuatro piezas:
+- el **desarrollo**, con la pregunta, los modelos, los resultados y sus fuentes;
+- la **auditoría**, con las premisas de cada resultado y qué falla al retirarlas;
+- las **pruebas** en Python;
+- y el **registro** de lo ejecutado.
+
+Las demostraciones en Lean están en [`lean/`](lean/Estudio.lean). El [README](README.md) recoge las fuentes principales.
