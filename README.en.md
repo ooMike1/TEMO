@@ -91,7 +91,7 @@ lake build
 
 The texts are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The code (Lean, Python, and scripts) is licensed under [Apache 2.0](LICENSE). Quotations from other authors remain under the rights of their respective holders.
 
-Research by Miquel Rodríguez Gámez (`ooMike1`), built on the work of the cited authors and developed in dialogue with AI assistants. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
+Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been possible without the essential contribution of artificial intelligence and the cumulative effort of all scientists, philosophers, and thinkers—cited or unnamed—who contributed or strove to contribute knowledge to humanity. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
 
 ## Main sources
 
