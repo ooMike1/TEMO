@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si utilizas o citas este estudio, puedes referenciarlo con estos datos."
+type: software
+title: "Ética comprobable: Dónde acaba la lógica y empieza la elección"
+abstract: "Estudio formal de ética y sociedad abierta verificado por ordenador en Lean 4 y Python."
+authors:
+  - family-names: "Rodríguez Gámez"
+    given-names: "Miquel"
+    alias: "ooMike1"
+version: "0.51"
+date-released: 2026-12-13
+url: "https://oomike1.github.io/etica-comprobable/"
+repository-code: "https://github.com/ooMike1/etica-comprobable"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - ethics
+  - formal verification
+  - lean4
+  - open society
+  - philosophy
