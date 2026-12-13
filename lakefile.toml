@@ -145,4 +145,7 @@ name = "Estudio_v49"
 name = "Estudio_v50"
 
 [[lean_lib]]
+name = "Estudio_v51"
+
+[[lean_lib]]
 name = "Estudio"

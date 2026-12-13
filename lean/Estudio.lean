@@ -43,6 +43,7 @@ import Estudio_v47
 import Estudio_v48
 import Estudio_v49
 import Estudio_v50
+import Estudio_v51
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -239,3 +240,9 @@ import Estudio_v50
 #print axioms Estudio50.cuotas_desiguales_y_regeneracion
 #print axioms Estudio50.sobrecarga_reparacion_y_supererogacion
 #print axioms Estudio50.sustitucion_limpia_y_frontera
+
+-- Reforma prudente, caducidad normativa, portabilidad y segunda oportunidad (v0.51)
+#print axioms Estudio51.reforma_gradual_y_reversibilidad
+#print axioms Estudio51.caducidad_y_poda_normativa
+#print axioms Estudio51.portabilidad_y_monopolio_de_red
+#print axioms Estudio51.segunda_oportunidad_y_frontera

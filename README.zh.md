@@ -1,12 +1,12 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.51** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**由计算机验证的形式化伦理学与开放社会研究**：Lean 4 中 548 条定理与 Python 中 47 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**由计算机验证的形式化伦理学与开放社会研究**：Lean 4 中 552 条定理与 Python 中 48 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 开放社会的最低规则框架
 
-在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，并让裁判者接受相互监督、可核验的公开透明、公民罢免与简洁规则约束。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助、自愿精神社群、数字支付工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.50](versiones/estudio_v50.md)）。
+在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断（借助轻量互操作与数据可携带）以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，让裁判者接受相互监督、可核验的公开透明、公民罢免与带定期日落精简的简洁规则，并借可逆试点与守住生存底线的重新出发机制随时间演进。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助、自愿精神社群、数字支付工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.51](versiones/estudio_v51.md)）。
 
 ## 适用于任何人的伦理原则
 
@@ -24,9 +24,9 @@
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
 - **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的具体模型中自洽并存；每根支柱都至关重要（撤掉任意一根即破一项检验），且多个合法社会可在门槛或协议上存在差异（[v0.42](versiones/estudio_v42.md)、[v0.43](versiones/estudio_v43.md)）。
-- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）、面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私人体验为政府赋权（[v0.48](versiones/estudio_v48.md)）、把现实世界纠纷交给无调解代码（[v0.49](versiones/estudio_v49.md)）以及放任污染或以牺牲基本生存为代价盲目压低足迹（[v0.50](versiones/estudio_v50.md)）各自在何处需要补充。
+- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）、面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私人体验为政府赋权（[v0.48](versiones/estudio_v48.md)）、把现实世界纠纷交给无调解代码（[v0.49](versiones/estudio_v49.md)）、放任污染或以牺牲基本生存为代价盲目压低足迹（[v0.50](versiones/estudio_v50.md)）以及一步到位的不可逆大改革、缺乏精简的法律堆叠与压垮生存底线的追债（[v0.51](versiones/estudio_v51.md)）各自在何处需要补充。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网、防卫开放社会免遭胁迫同时防范审查者俘获、要求政府基于可审计公共理由、划定无裁判数字验证与现实世界边界以及在生态上限内优先基本生存与清洁替代的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.50](versiones/estudio_v50.md)）。
+  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网、防卫开放社会免遭胁迫同时防范审查者俘获、要求政府基于可审计公共理由、划定无裁判数字验证与现实世界边界、在生态上限内优先基本生存与清洁替代，以及随时间通过可逆试点、守底线日落精简、轻量可携带与护底线追债稳步演进的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.51](versiones/estudio_v51.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -57,6 +57,7 @@
 - **神秘体验、相互矛盾的见证与政府合法性。** 若超验实在与意识改变状态产生完全相同的体验与口述，体验本身无从在两者间裁断，来自共同来源或频率持平的多重见证亦维持平局（[v0.18](versiones/estudio_v18.md)、[v0.26](versiones/estudio_v26.md)）。面对相互矛盾的神秘见证，至少一方必然出错，主观确信强弱无法定夺，私人体验本身也不能赋予权威（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）。以不可审计或不可罢免的神秘凭据为政府赋权，会让统治者自任裁判并维系暗箱串通（[v0.40](versiones/estudio_v40.md)）；其正当归宿在于私人生活及具备自愿加入、自由退出、不强迫第三方并与公职分离四条件的精神社群（[v0.48](versiones/estudio_v48.md)）。
 - **无单一裁判的开放账本（区块链与比特币）及其现实边界。** 在纯内部数字规则（防双花与发行上限）上，比特币与公开区块链以事实证明开放机械验证能去除单一裁判的任意性，并在金融滥权面前提供可信退出通道（[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)）。但有效签名无法区分自由履约与欺诈或胁迫（[v0.18](versiones/estudio_v18.md)），任何对接现实的外部预言机都会重现裁判监督问题，无国家安全仍依赖诚实多数以防固定成本集中或网络效应（[v0.45](versiones/estudio_v45.md)），协议本身亦对物理公共资源耗竭视而不见（[v0.43](versiones/estudio_v43.md)）：四项条件界定其独立适用范围，而在不可逆与可调解之间如何取舍留给多元社会选择（[v0.49](versiones/estudio_v49.md)）。
 - **生存足迹、差异需求与自愿再生。** 若维持生命必然伴随一定生态足迹，不惜代价最小化污染即便未触及崩溃也会牺牲基本福祉；而在本已洁净的环境中要求必然净负排放违背「应当蕴含能够」（[v0.34](versiones/estudio_v34.md)）并抹去义务与慷慨的界线（[v0.22](versiones/estudio_v22.md)）。由此回应 [v0.43](versiones/estudio_v43.md) 遗留问题：面对差异化的基本生存需求，生存优先于奢侈排放胜过机械均分限额，主动再生也能拓宽共同上限。清洁技术替代同时优于无上限污染与削减基本生存；弥补自身超额与在不拖垮无辜者前提下共担遗留超载（[v0.39](versiones/estudio_v39.md)）属于正义义务，而以净负足迹让世界更洁净则归于自由慷慨（[v0.50](versiones/estudio_v50.md)）。
+- **审慎改革、法规日落、数据可携带与重新出发。** 在不确定性下，先于单个社区开展可逆试点可封顶损失并避免一步到位改革引发的社会破产——改革有效时须付出明确延迟成本，且面对迫近的不可逆临界点不能拖延（[v0.43](versiones/estudio_v43.md)）。即便起点是精简透明的制度，若只增法不修剪，有限时间内必将突破公民审计上限并重开串通（[v0.40](versiones/estudio_v40.md)、[v0.46](versiones/estudio_v46.md)）；唯有守住最低法网的定期日落精简能长期兼顾两端。面对网络垄断（[v0.45](versiones/estudio_v45.md)），轻量互操作与可携带可无需定价监管者而恢复质量竞争。追偿赔偿债务时（[v0.39](versiones/estudio_v39.md)），保住债务人生存底线连同对受害者也能追回更多，有限期限的重新出发则在避免终身债役的同时防止盲目免责（[v0.51](versiones/estudio_v51.md)）。
 
 ## 研究范围与边界
 
@@ -67,9 +68,9 @@
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 548 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 139 项主要结果。
-- **Python：** 47 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 100 条命令（[验证日志](versiones/resultados_v50.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 552 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 143 项主要结果。
+- **Python：** 48 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 102 条命令（[验证日志](versiones/resultados_v51.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -82,7 +83,7 @@ lake build
 ## 仓库结构
 
 - [`SINTESIS.md`](SINTESIS.md)：通俗完整的综合综述（西班牙语）。
-- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.50）的正文、审计、Python 检验脚本、运行日志及演变历史。
+- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.51）的正文、审计、Python 检验脚本、运行日志及演变历史。
 - [`lean/`](lean/Estudio.lean)：按版本组织的 Lean 模块及统一入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：一键编译并核验全部内容。
 
@@ -127,6 +128,7 @@ lake build
 - Hayek, F. A. (1945). «The Use of Knowledge in Society». *American Economic Review* 35 (4): 519–530. 转引自 Schmidtz & Boettke (2025), «Friedrich Hayek», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). «Markets». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Heyd, D. (2024 [2002]). «Supererogation». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/supererogation/)
+- Hirschman, A. O. (1970). *Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States*. Cambridge, MA: Harvard University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Hobbes, T. (1651). *Leviathan*, chs. 14 & 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». 载于 R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. 转引自 Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
@@ -184,6 +186,7 @@ lake build
 - Steiner, H. (1994). *An Essay on Rights*. Oxford: Blackwell. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
 - Street, S. (2006). «A Darwinian Dilemma for Realist Theories of Value». *Philosophical Studies* 127 (1): 109–166. [DOI 10.1007/s11098-005-1726-6](https://doi.org/10.1007/s11098-005-1726-6)
 - Temkin, L. S. (1996). «A Continuum Argument for Intransitivity». *Philosophy & Public Affairs* 25: 175–210.
+- Thornton, S. (2026 [1997]). «Karl Popper». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/popper/)
 - Urmson, J. O. (1958). «Saints and Heroes». 载于 A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
 - Vallier, K. (2026 [2021]). «Neoliberalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mencius/)
