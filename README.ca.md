@@ -8,13 +8,13 @@
 
 **La lògica sola no fabrica una moral, però sí marca on ens contradiem.** La pura coherència descarta manar coses impossibles, ordres que xoquen entre si i privilegis per ser qui ets ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)). Però per si sola no diu què val la pena ni prohibeix fer servir la força.
 
-**Basten tres eleccions clares sobre la taula** —que importa qui sent, que ningú val més només pel seu nom i que ningú pot forçar qui no té deure d'obeir— perquè en surti un **sòl mínim de convivència en llibertat**: protegir tercers, vulnerables i recursos compartits, reparar el dany real, mantenir obertes les regles del mercat i vigilar qui mana, deixant tota la resta als acords lliures, la moral quotidiana i la iniciativa personal ([v0.42](versiones/estudio_v42.md), [v0.46](versiones/estudio_v46.md)).
+**Si hi afegim unes premisses clares de partida** —que importa qui sent, que ningú val més només pel seu nom i que ningú pot forçar qui no té deure d'obeir—, en surt un **sòl mínim de convivència en llibertat**: protegir tercers, vulnerables i recursos compartits, reparar el dany real, mantenir obertes les regles del mercat i vigilar qui mana, deixant tota la resta als acords lliures, la moral quotidiana i la iniciativa personal ([v0.42](versiones/estudio_v42.md), [v0.46](versiones/estudio_v46.md)).
 
 **La bona mida de les lleis i del poder no és un punt únic, sinó una franja sana.** Per sota d'un sòl mínim fallen les garanties bàsiques; per sobre d'un sostre de claredat, la gent corrent ja no pot entendre ni vigilar el sistema i el poder es captura sol. Dins aquesta franja hi caben diverses societats lliures diferents, que trien quanta precaució, ajuda o cultura prefereixen ([v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
 
 ## Set regles pràctiques per al dia a dia
 
-Si comparteixes aquestes tres eleccions de partida, aquestes set idees resumeixen com decidir en la vida diària:
+Partint d'aquesta base —valorar qui sent, tracte igual i no forçar sense motiu—, l'estudi es tradueix en set regles per decidir cada dia:
 
 1. **Demana raons legítimes per manar.** Més força, necessitat, majoria o saber-ne més no basten per si sols per manar sobre un altre ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
 2. **Sigues prudent davant el dubte i honest amb la veritat.** Si dubtes de si un altre ésser sent, protegeix-lo ([v0.18](versiones/estudio_v18.md)); no menteixis a qui decideix ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)) i tria l'opció segura amb allò que saps ([v0.22](versiones/estudio_v22.md)).
@@ -39,7 +39,7 @@ Tot l'estudi ordena aquestes regles en **tres zones** ([v0.42](versiones/estudio
 El mètode parteix de l'experiència conscient —sentir, viure bé, triar el propi rumb i conservar la integritat— i sotmet a proves i contraexemples cinc normes revisables (**N1–N5**: considerar sofriment i benestar, tracte igual sense privilegis per nom, respectar l'autonomia, exigir acords lliures respectuosos amb tercers i permetre la defensa limitada) per veure exactament on se sostenen i què falla en retirar cada premissa.
 
 ### 1. Lògica, veritat, dubte i gravetat dels danys
-- **Autoritat i primeres premisses:** veure patir un altre no obliga per lògica sola ([v0.6](versiones/estudio_v06.md)–[v0.9](versiones/estudio_v09.md)); coherència i compliment conjunt bloquegen títols enfrontats i privilegis per nom, però admeten la moral buida fins afegir les tres eleccions de partida ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
+- **Autoritat i primeres premisses:** veure patir un altre no obliga per lògica sola ([v0.6](versiones/estudio_v06.md)–[v0.9](versiones/estudio_v09.md)); coherència i compliment conjunt bloquegen títols enfrontats i privilegis per nom, però admeten la moral buida fins afegir premisses explícites amb contingut ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
 - **Veritat, dubte, intuïció i Déu:** negar tota veritat es contradiu, conèixer tota la veritat mai empitjora qui decideix davant mentir-li, davant el dubte sobre si un altre ésser sent mana la precaució, una intuïció val només si encerta més allà on alguna cosa és veritat, i la lògica deixa obert afirmar o descartar Déu ([v0.18](versiones/estudio_v18.md), [v0.20](versiones/estudio_v20.md), [v0.26](versiones/estudio_v26.md)–[v0.32](versiones/estudio_v32.md)).
 - **Danys diferents i deures sota incertesa:** valorar cada vida per separat davant milers de molèsties lleus obliga a un salt entre gravetats o a triar segons el menú ([v0.10](versiones/estudio_v10.md)–[v0.16](versiones/estudio_v16.md)); decidir amb dades incompletes separa allò segur d'allò òptim i distingir deure de generositat demana un llindar de cost ([v0.19](versiones/estudio_v19.md), [v0.22](versiones/estudio_v22.md), [v0.23](versiones/estudio_v23.md)).
 
