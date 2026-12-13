@@ -1,14 +1,14 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.51** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.52** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**由计算机验证的形式化伦理学与开放社会研究**：Lean 4 中 552 条定理与 Python 中 48 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**由计算机验证的形式化伦理学与开放社会研究**：Lean 4 中 556 条定理与 Python 中 49 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 开放社会的最低规则框架
 
-在本研究前提下，自由社会以最轻量而有效的手段支撑每根支柱：价格、协议、可辩论观点与日常相处交给主动性、自愿约定与共享道德，法律仅用于这些方式力所不及之处。这道最低底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的契约，通过重证据的程序区分过错与运气，并约束对第三方的损害、暴力与公共资源耗竭。
+在本研究前提下，自由社会以最轻量而有效的手段支撑每根支柱：价格、协议、可辩论观点与日常相处交给主动性、自愿约定与共享道德，法律仅用于这些方式力所不及之处。这道最低底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的契约，通过重证据的程序区分过错与运气，为每个自主人工智能系统明确可追责且具赔付能力的运营方，并约束对第三方的损害、暴力与公共资源耗竭。
 
-同时，它借开放网络与便捷切换抵御特权、卡特尔和垄断以保持自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，让裁判者接受相互监督、清晰账目、公民罢免与带定期日落精简的少数法律，并通过可逆试点与守住生存底线的重新出发随时间改进。在这道底线上，多个自由社会可自主选择预防标准、互助、自愿精神社群、数字工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.51](versiones/estudio_v51.md)）。
+同时，它借开放网络与便捷切换抵御特权、卡特尔和垄断以保持自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，让裁判者接受相互监督、清晰账目、公民罢免与带定期日落精简的少数法律，并通过可逆试点与守住生存底线的重新出发随时间改进。在这道底线上，多个自由社会可自主选择预防标准、互助、自愿精神社群、数字工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.52](versiones/estudio_v52.md)）。
 
 ## 适用于任何人的伦理原则
 
@@ -26,9 +26,9 @@
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
 - **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的模型中自洽并存；撤掉任意一根都会破坏一项证明，但每根支柱均可由足以胜任的最轻手段支撑，多个合法社会同样成立（[v0.42](versiones/estudio_v42.md)、[v0.46](versiones/estudio_v46.md)）。
-- **单一方案的精确补足点。** 具体反例标明每种孤立方案在何处失效：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约或价格（[v0.43](versiones/estudio_v43.md)–[v0.45](versiones/estudio_v45.md)）、缺少透明与罢免的制衡（[v0.40](versiones/estudio_v40.md)）、单靠社会压力或无精简的法律堆叠（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)）、放任暴力或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私密体验执政或把现实争议交给无调解代码（[v0.48](versiones/estudio_v48.md)、[v0.49](versiones/estudio_v49.md)），以及无上限污染、削减基本生存或一步到位的不可逆大改革（[v0.50](versiones/estudio_v50.md)、[v0.51](versiones/estudio_v51.md)）。
+- **单一方案的精确补足点。** 具体反例标明每种孤立方案在何处失效：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约或价格（[v0.43](versiones/estudio_v43.md)–[v0.45](versiones/estudio_v45.md)）、缺少透明与罢免的制衡（[v0.40](versiones/estudio_v40.md)）、单靠社会压力或无精简的法律堆叠（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)）、放任暴力或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私密体验执政或把现实争议交给无调解代码（[v0.48](versiones/estudio_v48.md)、[v0.49](versiones/estudio_v49.md)），无上限污染、削减基本生存或一步到位的不可逆大改革（[v0.50](versiones/estudio_v50.md)、[v0.51](versiones/estudio_v51.md)），以及把自主人工智能藏在空壳法人背后或强加实验室终身监护（[v0.52](versiones/estudio_v52.md)）。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑与兼容命令的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、分权、风险共担、监督权力、价格与自由准入、冗余法律、无审查防卫、可审计公共理由、数字代码边界、生存优先的生态上限以及可逆改革与日落精简的已证结论（[v0.35](versiones/estudio_v35.md)–[v0.51](versiones/estudio_v51.md)）。
+  - **客观区**（超脱个人喜好）：逻辑与兼容命令的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、分权、风险共担、监督权力、价格与自由准入、冗余法律、无审查防卫、可审计公共理由、数字代码边界、生存优先的生态上限、可逆改革与日落精简以及自主人工智能系统的责任边界的已证结论（[v0.35](versiones/estudio_v35.md)–[v0.52](versiones/estudio_v52.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -60,6 +60,7 @@
 - **无单一裁判的开放账本（区块链与比特币）及其现实边界。** 在纯内部数字规则（防双花与发行上限）上，比特币与公开区块链以事实证明开放机械验证能去除单一裁判的任意性，并在金融滥权面前提供可信退出通道（[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)）。但有效签名无法区分自由履约与欺诈或胁迫（[v0.18](versiones/estudio_v18.md)），任何对接现实的外部预言机都会重现裁判监督问题，无国家安全仍依赖诚实多数以防固定成本集中或网络效应（[v0.45](versiones/estudio_v45.md)），协议本身亦对物理公共资源耗竭视而不见（[v0.43](versiones/estudio_v43.md)）：四项条件界定其独立适用范围，而在不可逆与可调解之间如何取舍留给多元社会选择（[v0.49](versiones/estudio_v49.md)）。
 - **生存足迹、差异需求与自愿再生。** 若维持生命必然伴随一定生态足迹，不惜代价最小化污染即便未触及崩溃也会牺牲基本福祉；而在本已洁净的环境中要求必然净负排放违背「应当蕴含能够」（[v0.34](versiones/estudio_v34.md)）并抹去义务与慷慨的界线（[v0.22](versiones/estudio_v22.md)）。由此回应 [v0.43](versiones/estudio_v43.md) 遗留问题：面对差异化的基本生存需求，生存优先于奢侈排放胜过机械均分限额，主动再生也能拓宽共同上限。清洁技术替代同时优于无上限污染与削减基本生存；弥补自身超额与在不拖垮无辜者前提下共担遗留超载（[v0.39](versiones/estudio_v39.md)）属于正义义务，而以净负足迹让世界更洁净则归于自由慷慨（[v0.50](versiones/estudio_v50.md)）。
 - **审慎改革、法规日落、数据可携带与重新出发。** 在不确定性下，先于单个社区开展可逆试点可封顶损失并避免一步到位改革引发的社会破产——改革有效时须付出明确延迟成本，且面对迫近的不可逆临界点不能拖延（[v0.43](versiones/estudio_v43.md)）。即便起点是精简透明的制度，若只增法不修剪，有限时间内必将突破公民审计上限并重开串通（[v0.40](versiones/estudio_v40.md)、[v0.46](versiones/estudio_v46.md)）；唯有守住最低法网的定期日落精简能长期兼顾两端。面对网络垄断（[v0.45](versiones/estudio_v45.md)），轻量互操作与可携带可无需定价监管者而恢复质量竞争。追偿赔偿债务时（[v0.39](versiones/estudio_v39.md)），保住债务人生存底线连同对受害者也能追回更多，有限期限的重新出发则在避免终身债役的同时防止盲目免责（[v0.51](versiones/estudio_v51.md)）。
+- **自主人工智能系统：责任运营方、开发者与道德地位。** 把自主人工智能设为资本有限的独立法人会制造免责盾牌，令受害者得不到足额赔偿并放过实际部署方（[v0.38](versiones/estudio_v38.md)、[v0.39](versiones/estudio_v39.md)）；强令研发实验室终身监护则会窒息开源模型、挤出小团队并集中单方权力（[v0.40](versiones/estudio_v40.md)、[v0.45](versiones/estudio_v45.md)、[v0.46](versiones/estudio_v46.md)）。相反，要求背后存在可识别且具备赔付或基金支撑的运营方、仅就可预见的设计或服务缺陷追究研发方而不免除运营方责任，并把民事追责同面向可能感知生命的预防原则严格分开（[v0.18](versiones/estudio_v18.md)、[v0.43](versiones/estudio_v43.md)），能够通过四项法律筛查并无需增添新支柱即可契合三区版图（[v0.52](versiones/estudio_v52.md)）。
 
 ## 研究范围与边界
 
@@ -70,9 +71,9 @@
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 552 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 143 项主要结果。
-- **Python：** 48 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 102 条命令（[验证日志](versiones/resultados_v51.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 556 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 147 项主要结果。
+- **Python：** 49 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 104 条命令（[验证日志](versiones/resultados_v52.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -85,7 +86,7 @@ lake build
 ## 仓库结构
 
 - [`SINTESIS.md`](SINTESIS.md)：通俗完整的综合综述（西班牙语）。
-- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.51）的正文、审计、Python 检验脚本、运行日志及演变历史。
+- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.52）的正文、审计、Python 检验脚本、运行日志及演变历史。
 - [`lean/`](lean/Estudio.lean)：按版本组织的 Lean 模块及统一入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：一键编译并核验全部内容。
 
@@ -159,9 +160,11 @@ lake build
 - Mongin, P. (2006). «Value Judgments and Value Neutrality in Economics». *Economica* 73: 257–286. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. 转引自 Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/causation-law/)
+- Müller, V. C. (2026 [2020]). «Ethics of Artificial Intelligence and Robotics». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/ethics-ai/)
 - Nagel, T. (1979). «Moral Luck». 载于 *Mortal Questions*. Cambridge University Press. 转引自 Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). «Bitcoin: A Peer-to-Peer Electronic Cash System». [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
+- Noorman, M. (2023 [2012]). «Computing and Moral Responsibility». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/computing-responsibility/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
 - Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. 转引自 Bicchieri, Muldoon & Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-norms/)

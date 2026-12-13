@@ -1,14 +1,14 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.51** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.52** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
-**コンピュータで検証した形式倫理学と開かれた社会の研究**（Lean 4 で 552 件の定理、Python で 48 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
+**コンピュータで検証した形式倫理学と開かれた社会の研究**（Lean 4 で 556 件の定理、Python で 49 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
 
 ## 開かれた社会のための最小限のルール枠組み
 
-本研究の前提のもと、自由な社会は各柱を機能する最も軽い手段で支えます。価格・合意・議論できる考え・日々の暮らしを創意と自発的な取り決め、共有道徳に委ね、法はそれだけでは届かない部分だけに絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの明確な契約、証拠に基づき過失と偶然を分ける裁き、第三者への被害・暴力・共有資源の枯渇への歯止めを確保します。
+本研究の前提のもと、自由な社会は各柱を機能する最も軽い手段で支えます。価格・合意・議論できる考え・日々の暮らしを創意と自発的な取り決め、共有道徳に委ね、法はそれだけでは届かない部分だけに絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの明確な契約、証拠に基づき過失と偶然を分ける裁き、自律 AI システムの背後に賠償力ある特定可能な運用者を置くこと、第三者への被害・暴力・共有資源の枯渇への歯止めを確保します。
 
-同時に、開かれたネットワークと乗り換えやすさで特権・カルテル・独占から自由参入を守り、公職・司法・人命・契約外の感覚ある存在を市場の外に保ち、裁定者を相互監視・分かりやすい会計・市民解任権・時限見直し付きの少ない法のもとに置き、時間の中で可逆な小規模試行と最低生活を守る再出発によって改善を重ねます。この土台の上で、複数の自由な社会が予防基準・助け合い・自発的な精神共同体・デジタル道具・文化を自由に選べます（[v0.37](versiones/estudio_v37.md)–[v0.51](versiones/estudio_v51.md)）。
+同時に、開かれたネットワークと乗り換えやすさで特権・カルテル・独占から自由参入を守り、公職・司法・人命・契約外の感覚ある存在を市場の外に保ち、裁定者を相互監視・分かりやすい会計・市民解任権・時限見直し付きの少ない法のもとに置き、時間の中で可逆な小規模試行と最低生活を守る再出発によって改善を重ねます。この土台の上で、複数の自由な社会が予防基準・助け合い・自発的な精神共同体・デジタル道具・文化を自由に選べます（[v0.37](versiones/estudio_v37.md)–[v0.52](versiones/estudio_v52.md)）。
 
 ## 誰にでも適用できる倫理原則
 
@@ -26,9 +26,9 @@
 
 - **論理と選択の正確な切り分け。** 論理だけでも確かな真理は定まります——客観的真理は存在し（[v0.27](versiones/estudio_v27.md)）、一貫した命令は両立し同時に実行できることが要ります（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）。同時に、善の定義や他者の自由を守る義務は選ぶ前提として残ります。
 - **七つの柱の調和。** 上記七つの指針は集団合計より一人ひとりを優先するモデルで首尾一貫して両立します。どの柱も欠けると証明が破れますが、各柱は十分機能する最も軽い手段で支えることができ、複数の正当な社会が並び立ちます（[v0.42](versiones/estudio_v42.md)・[v0.46](versiones/estudio_v46.md)）。
-- **単一処方箋に補いが要る正確な地点。** 反例モデルにより各処方箋が単独で破綻する地点が示されます：すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約や価格のみに頼る形（[v0.43](versiones/estudio_v43.md)–[v0.45](versiones/estudio_v45.md)）、透明性や解任権を欠く監視（[v0.40](versiones/estudio_v40.md)）、社会的圧力のみの形と整理なき法の堆積（[v0.46](versiones/estudio_v46.md)・[v0.51](versiones/estudio_v51.md)）、暴力の放任と曖昧なレッテル検閲（[v0.47](versiones/estudio_v47.md)）、検証できない私的体験による統治や現実紛争の調停なきコード任せ（[v0.48](versiones/estudio_v48.md)・[v0.49](versiones/estudio_v49.md)）、そして無制限な汚染・生存の削減・後戻りできない一括改革（[v0.50](versiones/estudio_v50.md)・[v0.51](versiones/estudio_v51.md)）です。
+- **単一処方箋に補いが要る正確な地点。** 反例モデルにより各処方箋が単独で破綻する地点が示されます：すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約や価格のみに頼る形（[v0.43](versiones/estudio_v43.md)–[v0.45](versiones/estudio_v45.md)）、透明性や解任権を欠く監視（[v0.40](versiones/estudio_v40.md)）、社会的圧力のみの形と整理なき法の堆積（[v0.46](versiones/estudio_v46.md)・[v0.51](versiones/estudio_v51.md)）、暴力の放任と曖昧なレッテル検閲（[v0.47](versiones/estudio_v47.md)）、検証できない私的体験による統治や現実紛争の調停なきコード任せ（[v0.48](versiones/estudio_v48.md)・[v0.49](versiones/estudio_v49.md)）、無制限な汚染・生存の削減・後戻りできない一括改革（[v0.50](versiones/estudio_v50.md)・[v0.51](versiones/estudio_v51.md)）、そして自律 AI を資本不足の法人格の陰に隠す形や開発元への永続的な後見義務（[v0.52](versiones/estudio_v52.md)）です。
 - **一体検証された三つの領域**（[v0.42](versiones/estudio_v42.md)）：
-  - **客観**（好みを超える）：論理と両立命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、ならびに協力・分権・リスク共有・権力監視・価格と自由参入・過剰な法・検閲なき防衛・検証可能な公共的理由・デジタルコードの境界・生存優先の環境上限・時限整理を伴う可逆改革に関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.51](versiones/estudio_v51.md)）。
+  - **客観**（好みを超える）：論理と両立命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、ならびに協力・分権・リスク共有・権力監視・価格と自由参入・過剰な法・検閲なき防衛・検証可能な公共的理由・デジタルコードの境界・生存優先の環境上限・時限整理を伴う可逆改革・自律 AI システムの責任配分に関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.52](versiones/estudio_v52.md)）。
   - **重複**（人や合意から生まれ現実の事実・拘束を生む）：苦痛と幸福、約束、信頼、受諾や自ら生んだ依存による結びつき、手元の知識に基づく慎重判断、共同活動基金、当事者監視（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.32](versiones/estudio_v32.md)・[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主観**（論理の外の自由選択）：人生計画、第三者を尊重しつつ自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある規範を最初に受け入れる決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
 
@@ -60,6 +60,7 @@
 - **単一裁定者なき公開台帳（ブロックチェーンとビットコイン）と物理世界の限界。** 純粋に内部のデジタル規則（二重支払い防止と発行上限）では、ビットコインと公開ブロックチェーンは開かれた機械検証が単一裁定者の恣意を排し金融的濫用からの現実的な退出路を開くことを事実で示しました（[v0.37](versiones/estudio_v37.md)・[v0.40](versiones/estudio_v40.md)）。しかし有効な署名だけでは自由な履行と詐欺・強制を見分けられず（[v0.18](versiones/estudio_v18.md)）、現実と結ぶ外部オラクルは裁定者問題を再導入し、無国家の安全性も固定費集中やネットワーク効果に抗う誠実多数に依存し（[v0.45](versiones/estudio_v45.md)）、物理的な共有資源の枯渇には盲目のままです（[v0.43](versiones/estudio_v43.md)）。四つの条件が自律利用の範囲を区切り、不可逆性と調停の選択は多様性に委ねられます（[v0.49](versiones/estudio_v49.md)）。
 - **生存の負荷・異なる必要・自発的な再生。** 生きることに避けられない環境負荷が伴うなら、崩壊がないのに負荷の極小化だけを優先すると基本的生活を損ないます。すでに清浄な環境で常に負の収支を義務づけることは「当為は可能を含意する」に反し（[v0.34](versiones/estudio_v34.md)）、義務と寛大さの境目を消します（[v0.22](versiones/estudio_v22.md)）。[v0.43](versiones/estudio_v43.md) の課題に応え、基本必要が異なる場面では奢侈排出より生存を優先する配分が一律均等枠を上回り、能動的再生は共有の上限を広げます。クリーンな置換は無制限な汚染にも必需削減にも勝り、自己超過の償いと無辜を破綻させない継承負債の分担（[v0.39](versiones/estudio_v39.md)）が正義の義務である一方、純負負荷で世界をさらに清らかにすることは自由な寛大さに属します（[v0.50](versiones/estudio_v50.md)）。
 - **慎重な改革・時限整理・移行性と再出発。** 不確実性のもとでは、一つの地域で試して元に戻せる小規模試行が一括改革による社会破綻を防ぎ損失を抑えます（良い改革だった場合の遅れの代償は明示され、差し迫った不可逆の限界点では先送りできません、[v0.43](versiones/estudio_v43.md)）。簡潔で透明な最小枠組みから始めても、整理なしに法を足し続けると有限時間で透明性が消え密約が戻ります（[v0.40](versiones/estudio_v40.md)・[v0.46](versiones/estudio_v46.md)）。最低法基盤を割らない定期的な時限整理だけが両立を保ちます。ネットワーク独占（[v0.45](versiones/estudio_v45.md)）には軽量な相互運用性と移行性が価格規制なしで品質競争を回復します。賠償債務の回収（[v0.39](versiones/estudio_v39.md)）では最低生活を守る方が差し押さえ尽くすより被害者側の回収額まで増え、有限期限の再出発が無条件免除に陥らず永続債務を防ぎます（[v0.51](versiones/estudio_v51.md)）。
+- **自律 AI システム：責任運用者・開発元・道徳的地位。** 自律 AI を資本上限付きの独立法人にすると被害者を未賠償のまま残し運用者を免責する盾になり（[v0.38](versiones/estudio_v38.md)・[v0.39](versiones/estudio_v39.md)）、開発元ラボへの永続的後見義務はオープンモデルを阻み小規模チームを締め出して一方的権力を集中させます（[v0.40](versiones/estudio_v40.md)・[v0.45](versiones/estudio_v45.md)・[v0.46](versiones/estudio_v46.md)）。代わりに、賠償力や共同基金を備えた特定可能な運用者を求め、開発元は運用者を免責せずに予見可能な設計・提供上の欠陥のみを負い、民事責任と将来の感覚可能性への予防原則（[v0.18](versiones/estudio_v18.md)・[v0.43](versiones/estudio_v43.md)）を厳密に切り分ける枠組みは四つの法基準を満たし、新たな柱を足さず三領域図に整合します（[v0.52](versiones/estudio_v52.md)）。
 
 ## 射程と限界
 
@@ -70,9 +71,9 @@
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 552 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 143 件を集約。
-- **Python：** 標準ライブラリのみを使う 48 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 102 件のコマンドが成功（[ログ](versiones/resultados_v51.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 556 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 147 件を集約。
+- **Python：** 標準ライブラリのみを使う 49 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 104 件のコマンドが成功（[ログ](versiones/resultados_v52.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -85,7 +86,7 @@ lake build
 ## 構成
 
 - [`SINTESIS.md`](SINTESIS.md)：平易な言葉による総合まとめ（スペイン語）。
-- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.51）の本編・監査・テスト・実行ログおよび履歴。
+- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.52）の本編・監査・テスト・実行ログおよび履歴。
 - [`lean/`](lean/Estudio.lean)：版ごとのモジュールと共通入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：全体をビルド・検証するスクリプト。
 
@@ -159,9 +160,11 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Mongin, P. (2006). "Value Judgments and Value Neutrality in Economics." *Economica* 73: 257–286. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. Bok (2014), "Baron de Montesquieu, Charles-Louis de Secondat," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). "Causation in the Law." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/causation-law/)
+- Müller, V. C. (2026 [2020]). "Ethics of Artificial Intelligence and Robotics." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/ethics-ai/)
 - Nagel, T. (1979). "Moral Luck." *Mortal Questions*. Cambridge University Press. Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). "Bitcoin: A Peer-to-Peer Electronic Cash System." [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). "Moral Luck." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/moral-luck/)
+- Noorman, M. (2023 [2012]). "Computing and Moral Responsibility." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/computing-responsibility/)
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rights/)
 - Ostrom, E. (2000). "Collective Action and The Evolution of Social Norms." *Journal of Economic Perspectives* 14 (3): 137–158. Bicchieri, Muldoon, & Sontuoso (2023), "Social Norms," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-norms/)

@@ -44,6 +44,7 @@ import Estudio_v48
 import Estudio_v49
 import Estudio_v50
 import Estudio_v51
+import Estudio_v52
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -246,3 +247,9 @@ import Estudio_v51
 #print axioms Estudio51.caducidad_y_poda_normativa
 #print axioms Estudio51.portabilidad_y_monopolio_de_red
 #print axioms Estudio51.segunda_oportunidad_y_frontera
+
+-- Sistemas autónomos de IA: responsabilidad del operador, creador y estatuto moral (v0.52)
+#print axioms Estudio52.escudo_persona_juridica_y_operador
+#print axioms Estudio52.creador_operador_y_tutela
+#print axioms Estudio52.responsabilidad_civil_y_estatuto_moral
+#print axioms Estudio52.encaje_marco_y_frontera_ia
