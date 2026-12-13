@@ -6,27 +6,29 @@
 
 ## 开放社会的最低规则框架
 
-在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断（借助轻量互操作与数据可携带）以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，让裁判者接受相互监督、可核验的公开透明、公民罢免与带定期日落精简的简洁规则，并借可逆试点与守住生存底线的重新出发机制随时间演进。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助、自愿精神社群、数字支付工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.51](versiones/estudio_v51.md)）。
+在本研究前提下，自由社会以最轻量而有效的手段支撑每根支柱：价格、协议、可辩论观点与日常相处交给主动性、自愿约定与共享道德，法律仅用于这些方式力所不及之处。这道最低底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的契约，通过重证据的程序区分过错与运气，并约束对第三方的损害、暴力与公共资源耗竭。
+
+同时，它借开放网络与便捷切换抵御特权、卡特尔和垄断以保持自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，让裁判者接受相互监督、清晰账目、公民罢免与带定期日落精简的少数法律，并通过可逆试点与守住生存底线的重新出发随时间改进。在这道底线上，多个自由社会可自主选择预防标准、互助、自愿精神社群、数字工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.51](versiones/estudio_v51.md)）。
 
 ## 适用于任何人的伦理原则
 
 在本研究明示的前提下——珍视感知生命的福祉并尊重每个人的自主权——以下七条准则可用于指引日常选择：
 
-1. **要求支配他人的正当依据。** 强力、需要、多数人受益或知道更多，均须有额外根据才能构成对他人的权威（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）。
-2. **怀审慎之心，求完整真相。** 存疑其他生命能否感受时采用预防原则（[v0.18](versiones/estudio_v18.md)）；做决定前尽量掌握完整真相（[v0.20](versiones/estudio_v20.md)、[v0.29](versiones/estudio_v29.md)），并依手头信息选择稳妥方案（[v0.22](versiones/estudio_v22.md)）。
-3. **订清晰协议，守当面诺言。** 坚持自由、透明且尊重第三方的协议（[v0.17](versiones/estudio_v17.md)）；信守向他人许下的承诺，或在他人依赖你时及时提前告知（[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)）。
-4. **分清私情与公职。** 在尊重他人前提下用自身时间与资源优先照料亲友（[v0.36](versiones/estudio_v36.md)）；身处公职或管理公共基金时按能力选拔，遇亲近者参与主动回避（[v0.41](versiones/estudio_v41.md)）。
-5. **弥补实损，共担意外。** 区分过错与赔偿，面对道德伤害给予真诚承认（[v0.38](versiones/estudio_v38.md)），并由共同参与同一活动的人通过分担基金覆盖重大意外（[v0.39](versiones/estudio_v39.md)）。
-6. **就近决策、监督裁判、精简法律并守护公开辩论。** 本地事务贴近当事方决定，同时以共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)），让裁判者接受相互监督、公开透明与公民罢免（[v0.40](versiones/estudio_v40.md)），在共享道德已足以维系之处保持少数清晰法律（[v0.46](versiones/estudio_v46.md)），并用论辩回应不容忍观点、将法律强制限定于有公开证据与受监督裁判把关的胁迫或迫在眉睫的危险（[v0.47](versiones/estudio_v47.md)）。
-7. **护弱者、守公地、明市场边界。** 保护处于契约之外的感知生命，对共享资源遵守可持续限额（[v0.43](versiones/estudio_v43.md)），并把价格与自由准入结合以节约资源、消解陈旧租金，同时把公职、法治责任与人的生命留在市场之外（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）。
+1. **要求支配他人的正当依据。** 强力、需要、多数或知道更多，单靠自身都不足以赋予支配他人的权威（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）。
+2. **怀审慎之心，求完整真相。** 存疑其他生命能否感受时采用预防原则（[v0.18](versiones/estudio_v18.md)）；力求掌握完整真相（[v0.20](versiones/estudio_v20.md)、[v0.29](versiones/estudio_v29.md)），并依所知选择稳妥方案（[v0.22](versiones/estudio_v22.md)）。
+3. **订清晰协议，守当面诺言。** 坚持自由、清晰且尊重第三方的协议（[v0.17](versiones/estudio_v17.md)）；信守诺言，或在他人依赖你时及时提前告知（[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)）。
+4. **分清私情与公职。** 在不伤害他人的前提下用自身资源优先照料亲友（[v0.36](versiones/estudio_v36.md)）；身处公职或公共基金时按能力选拔，遇亲近者主动回避（[v0.41](versiones/estudio_v41.md)）。
+5. **弥补实损，共担意外。** 区分过错与赔偿并真诚承认道德伤害（[v0.38](versiones/estudio_v38.md)），用参与者基金共担重大意外且不纵容疏忽，追债时守住基本生存底线（[v0.39](versiones/estudio_v39.md)、[v0.51](versiones/estudio_v51.md)）。
+6. **就近决策、监督裁判并精简法律。** 本地事务就近解决并配共同底线保护邻居与少数群体（[v0.37](versiones/estudio_v37.md)）；要求相互监督、透明与罢免（[v0.40](versiones/estudio_v40.md)）；把共享道德已能维系之处留给道德，用日落条款精简法律（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)），用辩论回应不容忍观点而将法律强制限于胁迫或迫近危险（[v0.47](versiones/estudio_v47.md)）。
+7. **护弱者、守公地、明市场边界。** 保护契约之外的感知生命并在可持续限额内优先保障基本生存（[v0.43](versiones/estudio_v43.md)、[v0.50](versiones/estudio_v50.md)）；结合价格、自由准入与便捷切换，同时把公职、司法与人的生命留在市场之外（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)、[v0.51](versiones/estudio_v51.md)）。
 
 ## 本研究的核心发现
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
-- **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的具体模型中自洽并存；每根支柱都至关重要（撤掉任意一根即破一项检验），且多个合法社会可在门槛或协议上存在差异（[v0.42](versiones/estudio_v42.md)、[v0.43](versiones/estudio_v43.md)）。
-- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）、面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私人体验为政府赋权（[v0.48](versiones/estudio_v48.md)）、把现实世界纠纷交给无调解代码（[v0.49](versiones/estudio_v49.md)）、放任污染或以牺牲基本生存为代价盲目压低足迹（[v0.50](versiones/estudio_v50.md)）以及一步到位的不可逆大改革、缺乏精简的法律堆叠与压垮生存底线的追债（[v0.51](versiones/estudio_v51.md)）各自在何处需要补充。
+- **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的模型中自洽并存；撤掉任意一根都会破坏一项证明，但每根支柱均可由足以胜任的最轻手段支撑，多个合法社会同样成立（[v0.42](versiones/estudio_v42.md)、[v0.46](versiones/estudio_v46.md)）。
+- **单一方案的精确补足点。** 具体反例标明每种孤立方案在何处失效：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约或价格（[v0.43](versiones/estudio_v43.md)–[v0.45](versiones/estudio_v45.md)）、缺少透明与罢免的制衡（[v0.40](versiones/estudio_v40.md)）、单靠社会压力或无精简的法律堆叠（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)）、放任暴力或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）、以不可审计的私密体验执政或把现实争议交给无调解代码（[v0.48](versiones/estudio_v48.md)、[v0.49](versiones/estudio_v49.md)），以及无上限污染、削减基本生存或一步到位的不可逆大改革（[v0.50](versiones/estudio_v50.md)、[v0.51](versiones/estudio_v51.md)）。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网、防卫开放社会免遭胁迫同时防范审查者俘获、要求政府基于可审计公共理由、划定无裁判数字验证与现实世界边界、在生态上限内优先基本生存与清洁替代，以及随时间通过可逆试点、守底线日落精简、轻量可携带与护底线追债稳步演进的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.51](versiones/estudio_v51.md)）。
+  - **客观区**（超脱个人喜好）：逻辑与兼容命令的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、分权、风险共担、监督权力、价格与自由准入、冗余法律、无审查防卫、可审计公共理由、数字代码边界、生存优先的生态上限以及可逆改革与日落精简的已证结论（[v0.35](versiones/estudio_v35.md)–[v0.51](versiones/estudio_v51.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
