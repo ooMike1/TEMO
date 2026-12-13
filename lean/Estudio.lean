@@ -42,6 +42,7 @@ import Estudio_v46
 import Estudio_v47
 import Estudio_v48
 import Estudio_v49
+import Estudio_v50
 
 -- Estudio · Lo objetivo y lo subjetivo en la moral.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -232,3 +233,9 @@ import Estudio_v49
 #print axioms Estudio49.frontera_fisica_y_oraculo
 #print axioms Estudio49.concentracion_y_bienes_comunes
 #print axioms Estudio49.herramienta_digital_y_frontera
+
+-- Huella vital, techo sostenible, necesidades desiguales y regeneración voluntaria (v0.50)
+#print axioms Estudio50.limites_minimizacion_extrema
+#print axioms Estudio50.cuotas_desiguales_y_regeneracion
+#print axioms Estudio50.sobrecarga_reparacion_y_supererogacion
+#print axioms Estudio50.sustitucion_limpia_y_frontera

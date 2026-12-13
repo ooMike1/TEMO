@@ -1,12 +1,12 @@
 # 道徳における客観と主観 · コンピュータ検証研究
 
-**v0.49** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
-**コンピュータ検証による形式倫理学研究**として、論理が届く範囲と道徳的選択の起点を機械証明で描き出します（Lean 4 で 544 件の定理、Python で 46 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
+**コンピュータ検証による形式倫理学研究**として、論理が届く範囲と道徳的選択の起点を機械証明で描き出します（Lean 4 で 548 件の定理、Python で 47 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
 
 ## 開かれた社会のための最小限のルール枠組み
 
-本研究の前提のもと、自由で豊かな社会は価格・合意・議論できる考え・日々の暮らしを創意と共有道徳に委ね、法を七つの最小保障に絞ります。暴力・盗み・詐欺の賠償、初対面の相手どうしの明確な所有権と契約、証拠と弁明に基づき過失と偶然を分ける裁き、第三者への被害制限・強制的な不寛容の抑止と共有資源の保全を確保します。同時に、特権・カルテル・自然独占やネットワーク独占から自由参入を守り、公職・司法・人命および契約の枠外にいる存在を市場の外に保ち、裁定者を相互監視・検証可能な透明性・市民解任権と簡潔な規則のもとに置きます。この共通基盤の上で、複数の正当な社会が予防基準・助け合い・自発的な精神共同体・デジタル決済手段・文化を自由に選べます（[v0.37](versiones/estudio_v37.md)–[v0.49](versiones/estudio_v49.md)）。
+本研究の前提のもと、自由で豊かな社会は価格・合意・議論できる考え・日々の暮らしを創意と共有道徳に委ね、法を七つの最小保障に絞ります。暴力・盗み・詐欺の賠償、初対面の相手どうしの明確な所有権と契約、証拠と弁明に基づき過失と偶然を分ける裁き、第三者への被害制限・強制的な不寛容の抑止と共有資源の保全を確保します。同時に、特権・カルテル・自然独占やネットワーク独占から自由参入を守り、公職・司法・人命および契約の枠外にいる存在を市場の外に保ち、裁定者を相互監視・検証可能な透明性・市民解任権と簡潔な規則のもとに置きます。この共通基盤の上で、複数の正当な社会が予防基準・助け合い・自発的な精神共同体・デジタル決済手段・文化を自由に選べます（[v0.37](versiones/estudio_v37.md)–[v0.50](versiones/estudio_v50.md)）。
 
 ## 誰にでも適用できる倫理原則
 
@@ -24,9 +24,9 @@
 
 - **論理と選択の正確な切り分け。** 論理だけでも確かな真理は定まります——客観的真理は存在し（[v0.27](versiones/estudio_v27.md)）、一貫した命令は両立し同時に実行できることが要ります（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）。同時に、善の定義や他者の自由を守る義務は選ぶ前提として残ります。
 - **七つの柱の調和。** 上記七つの指針は、集団合計より一人ひとりを優先する具体的モデルの中で首尾一貫して両立します。各柱はいずれも必須で（外すと検証が破れる）、しきい値や合意の異なる複数の正当な社会が並び立ちます（[v0.42](versiones/estudio_v42.md)・[v0.43](versiones/estudio_v43.md)）。
-- **単一処方箋に補いが要る正確な地点。** 反例モデルにより、すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約のみに頼る形（[v0.43](versiones/estudio_v43.md)）、透明性や解任権を欠く牽制（[v0.40](versiones/estudio_v40.md)）、孤立した価格や市場のみの形（[v0.44](versiones/estudio_v44.md)・[v0.45](versiones/estudio_v45.md)）、社会的圧力のみの形と過剰な法規制（[v0.46](versiones/estudio_v46.md)）、強制行為への無制限な寛容と曖昧なレッテルによる検閲（[v0.47](versiones/estudio_v47.md)）、さらに検証できない私的体験による統治の正当化（[v0.48](versiones/estudio_v48.md)）や現実世界の紛争を調停なきコードへ丸投げする形（[v0.49](versiones/estudio_v49.md)）の補完点が明確になります。
+- **単一処方箋に補いが要る正確な地点。** 反例モデルにより、すべてを地域で決める形（[v0.37](versiones/estudio_v37.md)）、契約のみに頼る形（[v0.43](versiones/estudio_v43.md)）、透明性や解任権を欠く牽制（[v0.40](versiones/estudio_v40.md)）、孤立した価格や市場のみの形（[v0.44](versiones/estudio_v44.md)・[v0.45](versiones/estudio_v45.md)）、社会的圧力のみの形と過剰な法規制（[v0.46](versiones/estudio_v46.md)）、強制行為への無制限な寛容と曖昧なレッテルによる検閲（[v0.47](versiones/estudio_v47.md)）、検証できない私的体験による統治の正当化（[v0.48](versiones/estudio_v48.md)）、現実世界の紛争を調停なきコードへ丸投げする形（[v0.49](versiones/estudio_v49.md)）、さらに無制限な汚染と生命の必需を削ってまで環境負荷を最小化する極端（[v0.50](versiones/estudio_v50.md)）の補完点が明確になります。
 - **一体検証された三つの領域**（[v0.42](versiones/estudio_v42.md)）：
-  - **客観**（好みを超える）：論理、両立し実行できる命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、および協力・分権・リスク共有・権力監視・私的領域と公職の分離・変化する希少性のもとでの価格利用と開放競争・共有道徳と過剰な法および最小法基盤の区別・強制行為から開かれた社会を守りつつ検閲者の暴走を防ぐ帰結・統治における検証可能な公共的理由の要請・裁定者なきデジタル検証と現実世界との境界（[v0.35](versiones/estudio_v35.md)–[v0.49](versiones/estudio_v49.md)）。
+  - **客観**（好みを超える）：論理、両立し実行できる命令の限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、および協力・分権・リスク共有・権力監視・私的領域と公職の分離・変化する希少性のもとでの価格利用と開放競争・共有道徳と過剰な法および最小法基盤の区別・強制行為から開かれた社会を守りつつ検閲者の暴走を防ぐ帰結・統治における検証可能な公共的理由の要請・裁定者なきデジタル検証と現実世界との境界・環境上限内での生存優先とクリーン技術への置換（[v0.35](versiones/estudio_v35.md)–[v0.50](versiones/estudio_v50.md)）。
   - **重複**（人や合意から生まれ現実の事実・拘束を生む）：苦痛と幸福、約束、信頼、受諾や自ら生んだ依存による結びつき、手元の知識に基づく慎重判断、共同活動基金、当事者監視（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.32](versiones/estudio_v32.md)・[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主観**（論理の外の自由選択）：人生計画、第三者を尊重しつつ自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある規範を最初に受け入れる決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
 
@@ -56,6 +56,7 @@
 - **寛容のパラドックス・意見と強制の線引き・検閲者の虜。** 寛容を平等で両立可能な自由として捉えると論理的矛盾は解消されます（[v0.34](versiones/estudio_v34.md)）。支配の阻止は自由な共存を守る一方、持続的な強制への無制限な寛容は有限時間で開かれた社会を崩壊させ、防衛を名目に平和的自由を削る弾圧も同様です。反論と世論が誤った考えを抑えられる限り、議論可能な意見の禁止は過剰な法であり（[v0.46](versiones/estudio_v46.md)）、法的介入は強制や反論の余地がない差し迫った危険に限られます。同時に、免責された検閲者は拒否権を濫用し、曖昧なレッテルは透明性を消して密約を再開させ（[v0.40](versiones/estudio_v40.md)）、無証拠の制裁は平和な批判者を沈黙させます。強制・切迫行為、明確な公開証拠、解任可能な相互監視、比例性という四つの独立要件が正当防衛と濫用を分け、制度の堅牢さに応じた予防の余裕は各社会の多様性に委ねられます（[v0.47](versiones/estudio_v47.md)）。
 - **神秘体験・食い違う証言・政府の正当化。** 超越的原因と意識変容状態が同じ内的体験と語りを生むなら、体験だけではどちらとも決まらず、共通の由来や同率の頻度をもつ証言を重ねても引き分けは崩れません（[v0.18](versiones/estudio_v18.md)・[v0.26](versiones/estudio_v26.md)）。相反する神秘証言では少なくとも一方が誤り、主観的確信の強さは優劣を決めず、私的体験単独では権威を基礎づけられません（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）。監査不能または解任不能な神秘的資格で政府を正当化すると統治者が自己裁定者となり密約が残ります（[v0.40](versiones/estudio_v40.md)）。正当な居場所は私生活と、自発的参加・自由な脱退・第三者への不強制・公職との分離を満たす精神共同体にあります（[v0.48](versiones/estudio_v48.md)）。
 - **単一裁定者なき公開台帳（ブロックチェーンとビットコイン）と物理世界の限界。** 純粋に内部のデジタル規則（二重支払い防止と発行上限）では、ビットコインと公開ブロックチェーンは開かれた機械検証が単一裁定者の恣意を排し金融的濫用からの現実的な退出路を開くことを事実で示しました（[v0.37](versiones/estudio_v37.md)・[v0.40](versiones/estudio_v40.md)）。しかし有効な署名だけでは自由な履行と詐欺・強制を見分けられず（[v0.18](versiones/estudio_v18.md)）、現実と結ぶ外部オラクルは裁定者問題を再導入し、無国家の安全性も固定費集中やネットワーク効果に抗う誠実多数に依存し（[v0.45](versiones/estudio_v45.md)）、物理的な共有資源の枯渇には盲目のままです（[v0.43](versiones/estudio_v43.md)）。四つの条件が自律利用の範囲を区切り、不可逆性と調停の選択は多様性に委ねられます（[v0.49](versiones/estudio_v49.md)）。
+- **生存の負荷・異なる必要・自発的な再生。** 生きることに避けられない環境負荷が伴うなら、崩壊がないのに負荷の極小化だけを優先すると基本的生活を損ないます。すでに清浄な環境で常に負の収支を義務づけることは「当為は可能を含意する」に反し（[v0.34](versiones/estudio_v34.md)）、義務と寛大さの境目を消します（[v0.22](versiones/estudio_v22.md)）。[v0.43](versiones/estudio_v43.md) の課題に応え、基本必要が異なる場面では奢侈排出より生存を優先する配分が一律均等枠を上回り、能動的再生は共有の上限を広げます。クリーンな置換は無制限な汚染にも必需削減にも勝り、自己超過の償いと無辜を破綻させない継承負債の分担（[v0.39](versiones/estudio_v39.md)）が正義の義務である一方、純負負荷で世界をさらに清らかにすることは自由な寛大さに属します（[v0.50](versiones/estudio_v50.md)）。
 
 ## 射程と限界
 
@@ -66,9 +67,9 @@
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 544 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 135 件を集約。
-- **Python：** 標準ライブラリのみを使う 46 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 98 件のコマンドが成功（[ログ](versiones/resultados_v49.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 548 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 139 件を集約。
+- **Python：** 標準ライブラリのみを使う 47 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 100 件のコマンドが成功（[ログ](versiones/resultados_v50.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -81,7 +82,7 @@ lake build
 ## 構成
 
 - [`SINTESIS.md`](SINTESIS.md)：平易な言葉による総合まとめ（スペイン語）。
-- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.49）の本編・監査・テスト・実行ログおよび履歴。
+- [`versiones/`](versiones/README.md)：各版（v0.4〜v0.50）の本編・監査・テスト・実行ログおよび履歴。
 - [`lean/`](lean/Estudio.lean)：版ごとのモジュールと共通入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：全体をビルド・検証するスクリプト。
 
@@ -103,6 +104,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Buchanan, J. M., & Tullock, G. (1962). *The Calculus of Consent*. Vallier (2026), "Neoliberalism," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/neoliberalism/)
 - Calabresi, G. (1965). "The Decision for Accidents: An Approach to Nonfault Allocation of Costs." *Harvard Law Review* 78 (4): 713–745. Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/tort-theories/)
+- Caney, S. (2020). "Climate Justice." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/justice-climate/)
 - Chisholm, R. M., & Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-choice/)
@@ -124,6 +126,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Hart, H. L. A., & Honoré, T. (1985 [1959]). *Causation in the Law*, 2nd ed. Oxford University Press. Moore (2024), "Causation in the Law," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/causation-law/)
 - Hayek, F. A. (1945). "The Use of Knowledge in Society." *American Economic Review* 35 (4): 519–530. Schmidtz & Boettke (2025), "Friedrich Hayek," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/friedrich-hayek/)
 - Herzog, L. (2025 [2013]). "Markets." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/markets/)
+- Heyd, D. (2024 [2002]). "Supererogation." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/supererogation/)
 - Hobbes, T. (1651). *Leviathan*, chs. 14 & 26. [Project Gutenberg](https://www.gutenberg.org/ebooks/3207)
 - Hodges, W. (2020 [2001]). "Model Theory." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). "Egoism, Partiality, and Impartiality." R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/impartiality/)
@@ -145,6 +148,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
 - Marcus, R. B. (1980). "Moral Dilemmas and Consistency." *The Journal of Philosophy* 77: 121–136.
 - McIntyre, A. (2023). "Doctrine of Double Effect." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/double-effect/)
+- Meyer, L. (2026 [2003]). "Intergenerational Justice." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/justice-intergenerational/)
 - Mill, J. S. (1859). *On Liberty*, ch. 3. Dworkin (2020), "Paternalism," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/paternalism/)
 - Mill, J. S. (1863). *Utilitarianism*, ch. 1. 7th ed., London, Longmans, Green, and Co., 1879. [Project Gutenberg](https://www.gutenberg.org/ebooks/11224)
 - Mises, L. v. (1949). *Human Action: A Treatise on Economics*. New Haven: Yale University Press. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
@@ -171,6 +175,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究であり、引用した�
 - Scheffler, S. (1997). "Relationships and Responsibilities." *Philosophy & Public Affairs* 26: 189–209. Jeske (2026), "Special Obligations," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/special-obligations/)
 - Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.
+- Shue, H. (2014 [1993]). *Climate Justice: Vulnerability and Protection*, ch. 2. Oxford University Press. Caney (2020), "Climate Justice," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/justice-climate/)
 - Sidgwick, H. (1907). *The Methods of Ethics*, 7th ed., Book III, ch. XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/46743)
 - Singer, P. (1972). "Famine, Affluence, and Morality." *Philosophy & Public Affairs* 1: 229–243.
 - Smiley, M. (2022). "Collective Responsibility." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/collective-responsibility/)
