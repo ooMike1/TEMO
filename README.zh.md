@@ -1,12 +1,12 @@
 # 道德中的客观与主观 · 可验证伦理学研究
 
-**v0.47** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.49** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 536 条定理与 Python 中 44 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 544 条定理与 Python 中 46 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 开放社会的最低规则框架
 
-在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，并让裁判者接受相互监督、公开透明、公民罢免与简洁规则约束。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助与文化（[v0.37](versiones/estudio_v37.md)–[v0.47](versiones/estudio_v47.md)）。
+在本研究前提下，自由繁荣的社会把价格、协议、可辩论观点与日常相处交由主动性与共享道德，将法律集中于七项最低保障。它确保暴力、盗窃与欺诈得到赔偿，明确陌生人之间的产权与契约，通过重证据、保申辩且区分过错与运气的程序裁断争议，并约束对第三方的损害、强制性不容忍与公共资源耗竭。同时，它抵御特权、卡特尔以及自然垄断或网络垄断以守护自由准入，把公职、司法、人的生命与契约之外的生命留在市场之外，并让裁判者接受相互监督、可核验的公开透明、公民罢免与简洁规则约束。在这道底线之上，多个合法社会可自由选择各自的预防标准、互助、自愿精神社群、数字支付工具与文化（[v0.37](versiones/estudio_v37.md)–[v0.49](versiones/estudio_v49.md)）。
 
 ## 适用于任何人的伦理原则
 
@@ -24,9 +24,9 @@
 
 - **逻辑与选择的精确分界。** 单靠逻辑即可确立坚实真理——存在客观真理（[v0.27](versiones/estudio_v27.md)），一切自洽命令都须彼此兼容且可共同履行（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）——同时把何为善与尊重他人自由的义务留作选定前提。
 - **七大支柱协调共存。** 上述七条准则在一个把每个人置于集体总和之上的具体模型中自洽并存；每根支柱都至关重要（撤掉任意一根即破一项检验），且多个合法社会可在门槛或协议上存在差异（[v0.42](versiones/estudio_v42.md)、[v0.43](versiones/estudio_v43.md)）。
-- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）以及面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)）各自在何处需要补充。
+- **单一方案的精确补足点。** 具体反例标明：凡事由地方决定（[v0.37](versiones/estudio_v37.md)）、一切仅靠契约（[v0.43](versiones/estudio_v43.md)）、封闭且脱离罢免的制衡（[v0.40](versiones/estudio_v40.md)）、孤立价格或裸市场（[v0.44](versiones/estudio_v44.md)、[v0.45](versiones/estudio_v45.md)）、单靠社会压力或过度立法（[v0.46](versiones/estudio_v46.md)）、面对暴力无限宽容或借模糊标签审查（[v0.47](versiones/estudio_v47.md)），以及以不可审计的私人体验为政府赋权（[v0.48](versiones/estudio_v48.md)）或把现实世界纠纷交给无调解代码（[v0.49](versiones/estudio_v49.md)）各自在何处需要补充。
 - **整体检验的三区版图**（[v0.42](versiones/estudio_v42.md)）：
-  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网以及防卫开放社会免遭胁迫同时防范审查者俘获的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.47](versiones/estudio_v47.md)）。
+  - **客观区**（超脱个人喜好）：逻辑、确保命令兼容可行的界限（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及合作、分权、风险共担、监督权力、区分私域公职、在稀缺性变化时用价格和开放竞争、界定日常道德、冗余法律与最低法网、防卫开放社会免遭胁迫同时防范审查者俘获、要求政府基于可审计公共理由并划定无裁判数字验证与现实世界边界的必然结果（[v0.35](versiones/estudio_v35.md)–[v0.49](versiones/estudio_v49.md)）。
   - **重叠区**（源于人与协议、形成真实事实或约束）：痛苦与福祉、承诺、信任、因接受或制造依赖产生的义务、基于所知的审慎、活动基金与受影响者监督（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.32](versiones/estudio_v32.md)、[v0.38](versiones/estudio_v38.md)–[v0.41](versiones/estudio_v41.md)）。
   - **主观区**（逻辑之外的自由选择）：人生计划、在尊重他人前提下用自身资源爱与优先照顾谁、超出义务的慷慨，以及最初接受实质性规范的承诺（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -54,6 +54,8 @@
 - **自由竞争、零利润边际、垄断与俘获。** 在可复制且自由准入的商品上，价格竞争把超额利润推向零并扩大可及性；但单看零均值会误导，因为垄断（`+m`）配亏损（`-m`）均值同样为零。此外，即便在国家之外也会出现垄断（高固定成本、网络效应与自愿卡特尔），而高成本创新要么需要阶段性利润随后迅速模仿——在可及性上胜过强行零利润与永久垄断——要么需要另行预先筹资。最后，免责裁判者会使花钱筑起垄断壁垒对双方有利，而孤立市场会耗竭公共资源：把自由准入与受相互监督、公开透明及公民罢免约束的共同底线结合起来，就能同时化解两种风险（[v0.45](versiones/estudio_v45.md)）。
 - **共享道德、社会压力与冗余法律。** 在彼此可见的社群中，只要声誉与道德自律胜过诱惑，共同规范就能以零强制成本维系合作；相反，匿名状态、个人抵制的高昂代价、脱离证据的流言、受困少数群体与公共资源需要最低保障。在道德本已奏效之处引入轻罚，会把责任变成标价并恶化结果，而重复重罚则徒增管理开销。法律复杂度一旦超出普通公民的审视能力，有效透明便告失效，暗箱串通重新抬头（[v0.40](versiones/estudio_v40.md)），固定合规文书成本也会挤出小竞争者、护住巨头（[v0.45](versiones/estudio_v45.md)）。四项独立筛查——保护第三方或公共资源、补足单靠道德尚待补位之处、避免的损害大于总成本、保持清晰度与平等准入——能够客观识别冗余法律并确立必要最低法网，而中间程度的预防风险则留给各社会自主多元抉择（[v0.46](versiones/estudio_v46.md)）。
 - **宽容悖论、观点与强制的界线以及审查者俘获。** 把宽容界定为平等且兼容的自由即可化解逻辑矛盾（[v0.34](versiones/estudio_v34.md)）：阻挡奴役守护自由共处，而对持续胁迫无限宽容会在有限时间内摧毁开放社会，以防卫为名削减和平自由亦然。只要反驳论证与公共舆论能够遏制错误观念，禁止可辩论意见便属冗余法律（[v0.46](versiones/estudio_v46.md)），法律强制仅应介入暴力胁迫或来不及辩论的迫近危险。同时，免责审查者必有动机滥用否决权，模糊标签会熄灭透明并重开暗箱串通（[v0.40](versiones/estudio_v40.md)），无证据惩处会迫使和平批评者噤声：四项独立条件——胁迫或迫近危险行为、清晰公开证据、可罢免的相互监督与合比例性——将正当防卫同滥权审查区分开来，而依据制度稳固度划定的预防缓冲区间则留给各社会多元选择（[v0.47](versiones/estudio_v47.md)）。
+- **神秘体验、相互矛盾的见证与政府合法性。** 若超验实在与意识改变状态产生完全相同的体验与口述，体验本身无从在两者间裁断，来自共同来源或频率持平的多重见证亦维持平局（[v0.18](versiones/estudio_v18.md)、[v0.26](versiones/estudio_v26.md)）。面对相互矛盾的神秘见证，至少一方必然出错，主观确信强弱无法定夺，私人体验本身也不能赋予权威（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）。以不可审计或不可罢免的神秘凭据为政府赋权，会让统治者自任裁判并维系暗箱串通（[v0.40](versiones/estudio_v40.md)）；其正当归宿在于私人生活及具备自愿加入、自由退出、不强迫第三方并与公职分离四条件的精神社群（[v0.48](versiones/estudio_v48.md)）。
+- **无单一裁判的开放账本（区块链与比特币）及其现实边界。** 在纯内部数字规则（防双花与发行上限）上，比特币与公开区块链以事实证明开放机械验证能去除单一裁判的任意性，并在金融滥权面前提供可信退出通道（[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)）。但有效签名无法区分自由履约与欺诈或胁迫（[v0.18](versiones/estudio_v18.md)），任何对接现实的外部预言机都会重现裁判监督问题，无国家安全仍依赖诚实多数以防固定成本集中或网络效应（[v0.45](versiones/estudio_v45.md)），协议本身亦对物理公共资源耗竭视而不见（[v0.43](versiones/estudio_v43.md)）：四项条件界定其独立适用范围，而在不可逆与可调解之间如何取舍留给多元社会选择（[v0.49](versiones/estudio_v49.md)）。
 
 ## 研究范围与边界
 
@@ -64,9 +66,9 @@
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 536 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 127 项主要结果。
-- **Python：** 44 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 94 条命令（[验证日志](versiones/resultados_v47.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 544 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 135 项主要结果。
+- **Python：** 46 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 98 条命令（[验证日志](versiones/resultados_v49.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -79,7 +81,7 @@ lake build
 ## 仓库结构
 
 - [`SINTESIS.md`](SINTESIS.md)：通俗完整的综合综述（西班牙语）。
-- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.47）的正文、审计、Python 检验脚本、运行日志及演变历史。
+- [`versiones/`](versiones/README.md)：各版本（v0.4 至 v0.49）的正文、审计、Python 检验脚本、运行日志及演变历史。
 - [`lean/`](lean/Estudio.lean)：按版本组织的 Lean 模块及统一入口 `Estudio.lean`。
 - [`verificar.sh`](verificar.sh)：一键编译并核验全部内容。
 
@@ -104,6 +106,7 @@ lake build
 - Chisholm, R. M. & Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. 转引自 Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. 转引自 List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-choice/)
+- de Bruin, B., Herzog, L., O'Neill, M., & Sandberg, J. (2023 [2018]). «Philosophy of Money and Finance». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/money-finance/)
 - Draper, P. (1989). «Pain and Pleasure: An Evidential Problem for Theists». *Noûs* 23 (3): 331–350. [DOI 10.2307/2215486](https://doi.org/10.2307/2215486)
 - Dworkin, R. (2000). *Sovereign Virtue*. Cambridge, MA: Harvard University Press. 转引自 Lippert-Rasmussen (2023), «Justice and Bad Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Follesdal, A. (2022). «Federalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/federalism/)
@@ -128,12 +131,14 @@ lake build
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/special-obligations/)
 - Jollimore, T. (2026 [2002]). «Impartiality». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
+- Jones, R., & Gellman, J. (2026 [2004]). «Mysticism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mysticism/)
 - Kant, I. (1785). *Grundlegung zur Metaphysik der Sitten*, Section I. Akademie-Ausgabe IV, 399. [korpora.org](https://korpora.org/kant/aa04/399.html)
 - Kant, I. (1793). *Die Religion innerhalb der Grenzen der bloßen Vernunft*, Part I. Akademie-Ausgabe VI, 50. [korpora.org](https://korpora.org/kant/aa06/050.html)
 - Kant, I. (1797). *Die Metaphysik der Sitten*, Einleitung. Akademie-Ausgabe VI, 224. [korpora.org](https://korpora.org/kant/aa06/224.html)
 - Kolodny, N. & MacFarlane, J. (2010). «Ifs and Oughts». *The Journal of Philosophy* 107: 115–143.
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). «Justice and Bad Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-bad-luck/)
+- Locke, J. (1689). *An Essay Concerning Human Understanding*, Book IV, ch. XIX, & *A Letter Concerning Toleration*. [Wikisource](https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration)
 - Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg & R. Stern. Oxford University Press.
 - Mack, E. (2026 [2014]). «Robert Nozick's Political Philosophy». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/nozick-political/)
@@ -147,6 +152,7 @@ lake build
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. 转引自 Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/causation-law/)
 - Nagel, T. (1979). «Moral Luck». 载于 *Mortal Questions*. Cambridge University Press. 转引自 Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
+- Nakamoto, S. (2008). «Bitcoin: A Peer-to-Peer Electronic Cash System». [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
@@ -154,6 +160,7 @@ lake build
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie，转引自 *Internet Encyclopedia of Philosophy*：[«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/)。
 - Popper, K. R. (1945). *The Open Society and Its Enemies*, vol. 1, ch. 7, note 4. London: Routledge.
+- Quong, J. (2022 [2013]). «Public Reason». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/public-reason/)
 - Rawls, J. (1971). *A Theory of Justice*, § 35. Cambridge, MA: Harvard University Press.
 - Rawls, J. (1993). *Political Liberalism*. New York: Columbia University Press. 转引自 Wenar (2025), «John Rawls», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rawls/)
 - Ripstein, A. (2026 [2022]). «Theories of the Common Law of Torts». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)

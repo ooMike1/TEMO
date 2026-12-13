@@ -40,6 +40,8 @@ import Estudio_v44
 import Estudio_v45
 import Estudio_v46
 import Estudio_v47
+import Estudio_v48
+import Estudio_v49
 
 -- Estudio · Lo objetivo y lo subjetivo en la moral.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -218,3 +220,15 @@ import Estudio_v47
 #print axioms Estudio47.corte_entre_ideas_y_fuerza
 #print axioms Estudio47.captura_del_censor
 #print axioms Estudio47.frontera_defensa_tolerancia
+
+-- Experiencias místicas, testigos contradictorios y legitimación de gobiernos (v0.48)
+#print axioms Estudio48.causa_y_estado_alterado
+#print axioms Estudio48.testigos_contradictorios_y_autoridad
+#print axioms Estudio48.legitimacion_mistica_rompe_control
+#print axioms Estudio48.esfera_espiritual_y_frontera
+
+-- Registros abiertos sin árbitro único y sus límites frente al mundo físico (v0.49)
+#print axioms Estudio49.verificacion_abierta_sin_arbitro
+#print axioms Estudio49.frontera_fisica_y_oraculo
+#print axioms Estudio49.concentracion_y_bienes_comunes
+#print axioms Estudio49.herramienta_digital_y_frontera
