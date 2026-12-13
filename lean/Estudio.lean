@@ -45,6 +45,8 @@ import Estudio_v49
 import Estudio_v50
 import Estudio_v51
 import Estudio_v52
+import Estudio_v53
+import Estudio_v54
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -253,3 +255,15 @@ import Estudio_v52
 #print axioms Estudio52.creador_operador_y_tutela
 #print axioms Estudio52.responsabilidad_civil_y_estatuto_moral
 #print axioms Estudio52.encaje_marco_y_frontera_ia
+
+-- Auditoría crítica y endurecimiento de supuestos (v0.53)
+#print axioms Estudio53.control_parametrico_y_apatia
+#print axioms Estudio53.cuidado_sin_sumar_personas
+#print axioms Estudio53.precios_con_ruido_y_plan_adaptativo
+#print axioms Estudio53.tension_entre_pilares_y_limites
+
+-- Frenos mínimos al crecimiento del poder y sus límites (v0.54)
+#print axioms Estudio54.efecto_trinquete_emergencias
+#print axioms Estudio54.privilegios_concentrados_y_frenos
+#print axioms Estudio54.rotacion_y_desgaste_del_poder
+#print axioms Estudio54.presupuesto_y_franja_sana
