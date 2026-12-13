@@ -1,8 +1,8 @@
-# L'objectiu i el subjectiu en la moral · Estudi comprovable
+# Ètica comprovable · On acaba la lògica i comença l'elecció
 
 **v0.50** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudi formal i comprovable de l'ètica** que traça per ordinador on acaba la lògica i on comença l'elecció moral: 548 teoremes en Lean 4 i 47 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
+**Estudi formal d'ètica i societat oberta comprovat per ordinador**: 548 teoremes en Lean 4 i 47 comprovacions finites en Python. La [síntesi](SINTESIS.md) detalla el conjunt i [`versiones/`](versiones/README.md) guarda cada lliurament (en castellà).
 
 ## Marc mínim de regles per a una societat oberta
 

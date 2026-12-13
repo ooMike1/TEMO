@@ -1,8 +1,8 @@
-# Objektivität und Subjektivität in der Moral · Eine rechnergeprüfte Untersuchung
+# Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
 **v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
 
-**Formale, rechnergeprüfte Untersuchung der Ethik**, die per Computerbeweis absteckt, wo Logik endet und moralische Wahl beginnt: 548 Theoreme in Lean 4 und 47 endliche Prüfungen in Python. Die [Gesamtsynthese](SINTESIS.md) fasst alles im Detail zusammen, [`versiones/`](versiones/README.md) bewahrt jede Version (auf Spanisch).
+**Formale, rechnergeprüfte Untersuchung von Ethik und offener Gesellschaft**: 548 Theoreme in Lean 4 und 47 endliche Prüfungen in Python. Die [Gesamtsynthese](SINTESIS.md) fasst alles im Detail zusammen, [`versiones/`](versiones/README.md) bewahrt jede Version (auf Spanisch).
 
 ## Minimaler Regelrahmen für eine offene Gesellschaft
 

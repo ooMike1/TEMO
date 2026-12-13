@@ -1,5 +1,5 @@
 ---
-title: "Lo objetivo y lo subjetivo en la moral"
+title: "Ética comprobable"
 subtitle: "Fundamentos de la conciencia, el bien, la justicia y la autonomía"
 date: "Versión 0.4 · 6 de diciembre de 2026"
 lang: es-ES

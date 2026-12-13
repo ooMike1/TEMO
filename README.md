@@ -1,8 +1,8 @@
-# Lo objetivo y lo subjetivo en la moral · Estudio comprobable
+# Ética comprobable · Dónde acaba la lógica y empieza la elección
 
 **v0.50** · **Español** · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudio formal y comprobable de la ética** que traza por ordenador dónde acaba la lógica y dónde empieza la elección moral: 548 teoremas en Lean 4 y 47 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
+**Estudio formal de ética y sociedad abierta comprobado por ordenador**: 548 teoremas en Lean 4 y 47 comprobaciones finitas en Python. La [síntesis](SINTESIS.md) detalla el conjunto y [`versiones/`](versiones/README.md) guarda cada entrega.
 
 ## Marco mínimo de reglas para una sociedad abierta
 

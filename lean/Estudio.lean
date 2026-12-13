@@ -44,7 +44,7 @@ import Estudio_v48
 import Estudio_v49
 import Estudio_v50
 
--- Estudio · Lo objetivo y lo subjetivo en la moral.
+-- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
 -- Cada versión conserva su raíz, lean/Estudio_vX.lean, con la consulta de todos sus teoremas, y su
 -- desarrollo, versiones/estudio_vX.md, explica qué dice cada uno y con qué premisas.

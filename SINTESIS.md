@@ -1,6 +1,6 @@
-# Lo objetivo y lo subjetivo en la moral · Síntesis
+# Ética comprobable · Síntesis
 
-**Estudio comprobable de la ética. Estado tras la v0.50, 13 de diciembre de 2026.**
+**Dónde acaba la lógica y empieza la elección. Estado tras la v0.50, 13 de diciembre de 2026.**
 
 *Autoría: Miquel Rodríguez Gámez (`ooMike1`), investigación construida sobre la obra de los autores citados y desarrollada en diálogo con asistentes de IA.*
 

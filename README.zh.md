@@ -1,8 +1,8 @@
-# 道德中的客观与主观 · 可验证伦理学研究
+# 可验证伦理学 · 逻辑止于何处，选择始于何方
 
 **v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**可由计算机验证的形式化伦理学研究**，用机器证明标出逻辑边界与道德选择的起点：Lean 4 中 548 条定理与 Python 中 47 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
+**由计算机验证的形式化伦理学与开放社会研究**：Lean 4 中 548 条定理与 Python 中 47 个有限模型检验。[综合综述](SINTESIS.md)汇总细节，[`versiones/`](versiones/README.md) 保存每版记录（正文为西班牙语）。
 
 ## 开放社会的最低规则框架
 

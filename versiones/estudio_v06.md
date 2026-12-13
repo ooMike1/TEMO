@@ -1,4 +1,4 @@
-# Lo objetivo y lo subjetivo en la moral · v0.6
+# Ética comprobable · v0.6
 
 **Actualizado el 7 de diciembre de 2026.** ¿Qué tendría que ser verdad para que una voluntad, al razonar plenamente, dejara de escoger una injusticia evitable? La investigación encuentra una condición precisa sobre las alternativas que el agente juzga mejores. También encuentra un agente que reconoce un perjuicio, lo toma en cuenta y aun así prefiere la acción que lo causa. La prioridad de la razón moral en ese conflicto sigue necesitando fundamento. Un resultado más favorable para el conjunto tampoco establece quién está autorizado a decidir por quién.
 

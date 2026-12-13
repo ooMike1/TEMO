@@ -1,4 +1,4 @@
-# Historial de versiones · Lo objetivo y lo subjetivo en la moral
+# Historial de versiones · Ética comprobable
 
 Resumen de cada entrega de este estudio formal y comprobable de la ética, de la más reciente a la más antigua. La [síntesis](../SINTESIS.md) reúne el estado actual, y el [README](../README.md) explica cómo comprobarlo todo.
 

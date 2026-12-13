@@ -1,8 +1,8 @@
-# 道徳における客観と主観 · コンピュータ検証研究
+# 検証可能な倫理学 · 論理の果てと選択の起点
 
 **v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
-**コンピュータ検証による形式倫理学研究**として、論理が届く範囲と道徳的選択の起点を機械証明で描き出します（Lean 4 で 548 件の定理、Python で 47 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
+**コンピュータで検証した形式倫理学と開かれた社会の研究**（Lean 4 で 548 件の定理、Python で 47 本の有限モデル確認）。詳細は[総合まとめ](SINTESIS.md)に整理し、各版は [`versiones/`](versiones/README.md) に保存しています（本文はスペイン語）。
 
 ## 開かれた社会のための最小限のルール枠組み
 

@@ -1,8 +1,8 @@
-# Objective and Subjective in Morality · A Machine-Verified Study
+# Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
 **v0.50** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-A **formal, machine-verified study of ethics** mapping where logic ends and moral choice begins: 548 theorems in Lean 4 and 47 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
+A **formal, computer-checked study of ethics and the open society**: 548 theorems in Lean 4 and 47 exhaustive finite-model checks in Python. The [synthesis](SINTESIS.md) details the whole study and [`versiones/`](versiones/README.md) keeps each release (in Spanish).
 
 ## Minimal rule framework for an open society
 

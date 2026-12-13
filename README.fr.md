@@ -1,8 +1,8 @@
-# L'objectif et le subjectif en morale · Étude vérifiable
+# Éthique vérifiable · Où finit la logique et où commence le choix
 
 **v0.50** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Étude formelle et vérifiable de l'éthique** qui trace par ordinateur où finit la logique et où commence le choix moral : 548 théorèmes en Lean 4 et 47 vérifications finies en Python. La [synthèse](SINTESIS.md) détaille l'ensemble et [`versiones/`](versiones/README.md) conserve chaque livraison (en espagnol).
+**Étude formelle d'éthique et de société ouverte vérifiée par ordinateur** : 548 théorèmes en Lean 4 et 47 vérifications finies en Python. La [synthèse](SINTESIS.md) détaille l'ensemble et [`versiones/`](versiones/README.md) conserve chaque livraison (en espagnol).
 
 ## Cadre minimal de règles pour une société ouverte
 
