@@ -49,6 +49,7 @@ import Estudio_v53
 import Estudio_v54
 import Estudio_v55
 import Estudio_v56
+import Estudio_v57
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -281,3 +282,9 @@ import Estudio_v56
 #print axioms Estudio56.provisos_escasez_y_subsistencia
 #print axioms Estudio56.valor_anadido_renta_y_valuador
 #print axioms Estudio56.regimenes_propiedad_y_tres_zonas
+
+-- Contraste de las premisas con datos: fuerza de cada afirmación, vigilancia de todo el sistema, confianza sin promesa y daño gradual (v0.57)
+#print axioms Estudio57.fuerza_de_la_afirmacion_y_datos
+#print axioms Estudio57.vigilancia_de_todo_el_sistema
+#print axioms Estudio57.confiar_sin_promesa
+#print axioms Estudio57.dano_gradual_y_umbral

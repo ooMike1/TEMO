@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.56** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.57** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -8,7 +8,7 @@
 
 它并不试图发现新理论，也不是一套「经计算机证明」的终极社会蓝图。计算机只能检查结论是否从前提推出，无法检验前提是否符合现实；尤其是后半部分，是将广为人知的开放社会主张转写成简化的模型。
 
-它的实际用处更为具体：**把每条隐含假设摆上台面以防自欺**（如 [v0.53](versiones/estudio_v53.md) 的自我审查）、**在一张清晰的导图里串联经典伦理困境**，以及**让分歧不再模糊**——反对者可以直接指明拒绝哪条出发点，而不必在含糊的文字里兜圈。
+它的实际用处更为具体：**把每条隐含假设摆上台面以防自欺**（如 [v0.53](versiones/estudio_v53.md) 的自我审查，以及 [v0.57](versiones/study_v57.md) 用数据对照前提）、**在一张清晰的导图里串联经典伦理困境**，以及**让分歧不再模糊**——反对者可以直接指明拒绝哪条出发点，而不必在含糊的文字里兜圈。
 
 ## 30 秒看懂最终结论
 
@@ -16,7 +16,7 @@
 
 **只要把清晰的前提摆在桌面上**——珍视感知生命、不因身份高看任何人、无服从义务便不得强迫——就会推出一道**自由共处的最低底线**：保护第三方、弱者与公共资源，赔偿真实损害，保持市场开放，并监督掌权者；其余一切留给自愿协议、日常道德与个人主动性（[v0.42](versiones/estudio_v42.md)、[v0.46](versiones/estudio_v46.md)）。
 
-**法律与权力的合适规模不是唯一死点，而是一段健康区间。** 低于最低底线，基本保障失守；高过清晰上限，普通人再也看不懂也管不住，权力便会遭俘获。在这段区间内，多个不同的自由社会都能成立，各自选择偏好的预防、互助与文化（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+**法律与权力的合适规模不是唯一死点，而是一段健康区间。** 低于最低底线，基本保障失守；高过清晰上限，普通人单靠自己再也监督不了；除非独立的新闻媒体、审计者和法院代为监督，否则权力可能遭俘获（[v0.57](versiones/study_v57.md)）。在这段区间内，多个不同的自由社会都能成立，各自选择偏好的预防、互助与文化（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
 
 ## 适用于日常生活的七条准则
 
@@ -32,11 +32,11 @@
 
 ## 开放社会如何在这些规则下运转
 
-核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.56](versiones/study_v56.md)）。
+核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.57](versiones/study_v57.md)）。
 
 整个研究把所有问题归入**三个区域**（[v0.42](versiones/estudio_v42.md)）：
 
-- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则和自然资源原始占有的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.56](versiones/study_v56.md)）。
+- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有，以及数据能否裁定某条前提的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.57](versiones/study_v57.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -52,7 +52,7 @@
 
 诸如全球共有资源、跨国界环境损害与基本生存底线等跨境问题表明，孤立的国家无法独自化解每一项风险；然而在本研究的模型下，建立单一世界政府却恰恰与保障权力可审计的关键护栏相冲突（[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)、[v0.43](versiones/estudio_v43.md)、[v0.50](versiones/estudio_v50.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
 
-- **为何需要跨境协调：** 即使没有哪个国家单独造成崩溃，相互依存的公共品也会因累积而垮塌（[v0.43](versiones/estudio_v43.md)），没有代表权的远方邻国承受外溢损害（[v0.37](versiones/estudio_v37.md)），在共同上限内基本生存优先于奢侈消费（[v0.50](versiones/estudio_v50.md)），而在迫近不可逆转的临界点前，缓慢试错也会失效（[v0.51](versiones/estudio_v51.md)）。
+- **为何需要跨境协调：** 即使没有哪个国家单独造成，相互依存的公共品也可能因累积而垮塌或逐渐损耗（[v0.43](versiones/estudio_v43.md)、[v0.57](versiones/study_v57.md)），没有代表权的远方邻国承受外溢损害（[v0.37](versiones/estudio_v37.md)），在共同上限内基本生存优先于奢侈消费（[v0.50](versiones/estudio_v50.md)），而在迫近不可逆转的临界点前，缓慢试错也会失效（[v0.51](versiones/estudio_v51.md)）。
 - **为何本研究的证明反对单一世界政府：** 将所有司法管辖权统一于单一权威之下，会消除可信的退出通道与规则之间的横向比较（[v0.37](versiones/estudio_v37.md)、[v0.54](versiones/estudio_v54.md)），只是把无人监督的顶端再往上挪一层而未能消除它（[v0.40](versiones/estudio_v40.md)），会随人口激增放大公民冷漠与监督成本（[v0.53](versiones/estudio_v53.md)），会丧失地方知识与安全可逆的小范围试点并放大全面改革失误的代价（[v0.37](versiones/estudio_v37.md)、[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)），还会挤压正当的多元空间（[v0.42](versiones/estudio_v42.md)、[v0.54](versiones/estudio_v54.md)）。
 - **作为既有平台的联合国——优势与结构性批评：** 在不取消各自独立管辖权的前提下协调几乎所有国家、共享技术数据、维持外交沟通并输送紧急援助，契合本研究“无世界政府的最小协调”逻辑（[v0.37](versiones/estudio_v37.md)、[v0.50](versiones/estudio_v50.md)）。与此同时，其现行设计也显露出本研究指出的几处张力：安理会常任理事国否决权构成按名字划分的特权、锁定现状并让当事方在自身争端中兼任裁判（[v0.7](versiones/estudio_v07.md)、[v0.34](versiones/estudio_v34.md)、[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)）——尽管辩护者指出该安排在1945年是为了把大国留在谈判桌内；决策远离受影响的普通公民且缺乏直接罢免（[v0.40](versiones/estudio_v40.md)、[v0.53](versiones/estudio_v53.md)）；机构与项目不断叠加，却少有定期精简或便捷的公众审计（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.54](versiones/estudio_v54.md)）；气候与共有资源承诺在违约时极少伴随可强制执行的后果（[v0.43](versiones/estudio_v43.md)、[v0.50](versiones/estudio_v50.md)）；而大会“一国一票”在保护小国与威权政体进入人权等机构引发的张力之间也存在权衡。
 - **与本研究相一致的改革方向：** 与其把联合国变成世界超级国家，本研究的护栏指向另一条路——当成员国自身是争端当事方时限制其否决权，将授权严格收缩到真正跨国界的问题，对各机构和项目实施清晰公开的账目并配套自动失效条款与定期精简，同时把面向所有国家的普遍外交平台与意愿执行共同上限、并对违约施以真实后果的可核查条约结合起来（[v0.40](versiones/estudio_v40.md)、[v0.43](versiones/estudio_v43.md)、[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.54](versiones/estudio_v54.md)）。
@@ -72,30 +72,31 @@
 - **过错、赔偿、意外与重新出发：** 道德伤害须真诚承认，生命高于有限价格；分开过错（可控与可预见）与赔偿（实损）化解道德运气难题（[v0.38](versiones/estudio_v38.md)）；活动基金共担重大意外且不鼓励疏忽（[v0.39](versiones/estudio_v39.md)），追债护住生存底线连同对受害者也能追回更多并避免终身债役（[v0.51](versiones/estudio_v51.md)）。
 
 ### 3. 权力、法律与扩张刹车
-- **地方与共同底线：** 否决冻结现状，多数投票会循环；地方自治结合共同底线仅在中央观察有成本且共同底线轻于所避免损害时胜过两极（[v0.37](versiones/estudio_v37.md)、[v0.53](versiones/estudio_v53.md)）。
-- **监督监督者与公民冷漠：** 自上而下的有限层级总留盲区，须靠相互监督、透明与罢免（[v0.40](versiones/estudio_v40.md)）；但当滥权代价分散到众人头上时，暗箱串通仍会复燃，直到有效降低公民监督门槛（[v0.53](versiones/estudio_v53.md)）。
-- **冗余法律、定期日落与可逆试点：** 共享道德在熟人社群零强制成本，盲目轻罚反会恶化结果；四项筛查识别冗余法律（[v0.46](versiones/estudio_v46.md)）；只增不剪会熄灭透明，整合法规与提升公民审计能力可重启健康区间 `Lmin ≤ L ≤ K`，可逆试点能封顶改革风险（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)）。
+- **地方与共同底线：** 否决冻结现状，多数投票可能循环，但在真实选举中几乎从不发生（[v0.57](versiones/study_v57.md)）；地方自治结合共同底线仅在中央观察有成本且共同底线轻于所避免损害时胜过两极（[v0.37](versiones/estudio_v37.md)、[v0.53](versiones/estudio_v53.md)）。
+- **监督监督者与公民冷漠：** 自上而下的有限层级总留盲区，须靠相互监督、透明与罢免（[v0.40](versiones/estudio_v40.md)）；但当滥权代价分散到众人头上时，暗箱串通仍可能复燃，直到有效降低公民监督门槛（[v0.53](versiones/estudio_v53.md)）；独立监督者能审查公民无力审查的法律，只要俘获某一个所有者不会让他们全部噤声（[v0.57](versiones/study_v57.md)）。
+- **冗余法律、定期日落与可逆试点：** 共享道德在熟人社群中可以零强制成本奏效，轻罚反而可能恶化结果；四项筛查识别冗余法律（[v0.46](versiones/estudio_v46.md)）；只增不剪会熄灭透明，整合法规与提升公民审计能力可重启健康区间 `Lmin ≤ L ≤ K`，可逆试点能封顶改革风险（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)）。
 - **约束权力扩张的最低刹车及其边界：** 无需假定恶意或「国家意志」，四股机制会推动权力或预算扩张（回退不全的应急扩权、收益集中成本分散的特权、无任期限制的职位固化、缺替代方案的垄断预算冗余），各自配有经证明的刹车及其僵化失效反例（[v0.54](versiones/estudio_v54.md)）。
 - **无审查的宽容与政教分离：** 制止暴力或迫近危险守护开放社会，禁止可辩论观点或滥用模糊标签则引来审查滥权（[v0.47](versiones/estudio_v47.md)）；私人神秘体验不能为政府赋权，其正当位置在个人生活与自由退出的自愿社群（[v0.48](versiones/estudio_v48.md)）。
 
 ### 4. 经济、生态与当代技术
 - **价格、竞争与市场边界：** 价格恰在稀缺误判更少或管理成本更低时胜过适应性计划，失真严重时会落败（[v0.44](versiones/estudio_v44.md)、[v0.53](versiones/estudio_v53.md)）；国家之外的垄断（高固定成本、网络效应、卡特尔）须靠自由准入与轻量互操作可携带破解（[v0.45](versiones/estudio_v45.md)、[v0.51](versiones/estudio_v51.md)），公职、司法与人命留在市场之外（[v0.44](versiones/estudio_v44.md)）。
 - **生存足迹与生态：** 牺牲基本生存的零污染或洁净环境下的净负义务自相矛盾；基本需求不等时生存优先于奢侈，清洁替代优于无上限污染与削减生存，超出义务的再生属于自由慷慨（[v0.50](versiones/estudio_v50.md)）。
-- **自然资源上的原始私有财产权：** 无条件单方排他无法共同实现也不满足 `NoForzarSinDeber`，先占与清白转让既不能压过后来者的基本生存需要也不能洗白不正当起源，洛克限制条件在有限存量上必然饱和，仅对自然稀缺收取租金保持改进激励不变而过度估价与不透明或不受问责的评估者会重启串通，有边界的私有产权、带自然资源租金的私人使用以及地方共有管理同样满足正当底线（[v0.56](versiones/study_v56.md)）。
+- **自然资源上的原始私有财产权：** 无条件单方排他无法共同实现也不满足 `NoForzarSinDeber`，先占与清白转让既不能压过后来者的基本生存需要也不能洗白不正当起源，洛克限制条件在有限存量上必然饱和，仅对自然稀缺收取租金保持改进激励不变而过度估价与不透明或不受问责的评估者可能重启串通，有边界的私有产权、带自然资源租金的私人使用以及地方共有管理同样满足正当底线（[v0.56](versiones/study_v56.md)）。
 - **区块链、比特币与自主人工智能：** 公开数字账本在纯内部数字规则上消除单一裁判任意性，但对接现实、欺诈与物理公地时边界仍在（[v0.49](versiones/estudio_v49.md)）；面对自主人工智能，明确具赔付力的运营方并仅就可预见设计缺陷追究研发方，优于空壳法人盾牌与实验室终身监护，并与面向可能感知生命的预防原则严格分开（[v0.52](versiones/estudio_v52.md)）；修订预防原则后，研究弥合了「未被证伪」与跨越语言、行为及基质独立内部线索的正向迹象之间的鸿沟，把当下复杂人工智能诚实地置于怀疑区，并按证据稳固程度分级施以照料而不给任何存在赋予数值化的道德分值（[v0.55](versiones/study_v55.md)）。
 
 ## 研究范围与边界
 
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
+- **前提有几分真：** [v0.57](versiones/study_v57.md) 用已发表的数据对照了 30 条事实前提：10 条成立，16 条部分成立，4 条作为普遍规律不成立。数据能推翻前提，却推翻不了由前提推出的定理；四项新证明说明去掉这四条规律后还剩下什么。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
-- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md) 与 [v0.56](versiones/study_v56.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
+- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md) 与 [v0.57](versiones/study_v57.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 572 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 163 项主要结果。
-- **Python：** 53 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 112 条命令（[验证日志](versiones/results_v56.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 576 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 167 项主要结果。
+- **Python：** 54 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 114 条命令（[验证日志](versiones/results_v57.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -120,6 +121,8 @@ lake build
 本研究由 Miquel Rodríguez Gámez（`ooMike1`）主导。这项工作离不开人工智能不可或缺的贡献，也离不开所有曾为人类贡献或努力贡献知识的科学家、哲学家与思想者（无论留名与否）的长期积累。Lean 核验逻辑推理本身；前提是否可取以及对各家作者的解读，交由读者自行判断。
 
 ## 主要文献
+
+用来对照前提的 70 条文献列在 [v0.57 研究正文](versiones/study_v57.md#sources)中。
 
 - Acton, J. E. E. Dalberg-Acton (1887). 致 Mandell Creighton 的信，1887 年 4 月 5 日。
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
