@@ -50,6 +50,7 @@ import Estudio_v54
 import Estudio_v55
 import Estudio_v56
 import Estudio_v57
+import Estudio_v58
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -288,3 +289,10 @@ import Estudio_v57
 #print axioms Estudio57.vigilancia_de_todo_el_sistema
 #print axioms Estudio57.confiar_sin_promesa
 #print axioms Estudio57.dano_gradual_y_umbral
+
+-- Cuándo hace falta un poder obligatorio: hueco, reputación y tamaño, bienes públicos, jueces sin Estado y control del poder (v0.58)
+#print axioms Estudio58.hueco_y_poder_necesario
+#print axioms Estudio58.reputacion_y_tamano
+#print axioms Estudio58.bienes_publicos_voluntarios
+#print axioms Estudio58.jueces_sin_estado
+#print axioms Estudio58.poder_y_su_guardian
