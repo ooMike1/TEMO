@@ -2,7 +2,13 @@
 
 **v0.54** · [Español](README.md) · [Català](README.ca.md) · **English** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**An open, computer-checked study of ethics and living together**: 564 theorems in Lean 4 and 51 checks in Python. Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SINTESIS.md) · [all releases](versiones/README.md), in Spanish).
+**An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SINTESIS.md) · [all releases](versiones/README.md), in Spanish).
+
+## Why this repository exists
+
+It does not claim to discover new ideas or deliver a definitive, "computer-proven" blueprint for society. A computer checks whether a conclusion follows from given premises, not whether those premises capture the real world; in particular, the second half translates well-known open-society proposals into simplified models.
+
+Its practical purpose is more modest: **putting every assumption on the table to avoid self-deception** (as in the [v0.53](versiones/estudio_v53.md) self-audit), **gathering classic ethical dilemmas into one clear map**, and **making disagreement concrete**—so anyone can point to the exact starting premise they reject instead of arguing over vague prose.
 
 ## The conclusion in 30 seconds
 

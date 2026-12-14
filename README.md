@@ -2,7 +2,13 @@
 
 **v0.54** · **Español** · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudio abierto de ética y convivencia comprobado por ordenador**: 564 teoremas en Lean 4 y 51 comprobaciones en Python. Empieza por la conclusión en medio minuto y baja hasta el nivel de detalle que quieras ([síntesis completa](SINTESIS.md) · [todas las entregas](versiones/README.md)).
+**Cuaderno abierto y mapa en lenguaje claro sobre ética y convivencia, con los supuestos a la vista y comprobados por ordenador.** Empieza por la conclusión en medio minuto y baja hasta el nivel de detalle que quieras ([síntesis completa](SINTESIS.md) · [todas las entregas](versiones/README.md)).
+
+## Para qué existe este repositorio
+
+No pretende descubrir ideas nuevas ni presentar un sistema definitivo «demostrado por ordenador» sobre cómo organizar la sociedad. El ordenador revisa si una conclusión se sigue de unas premisas, no si esas premisas retratan el mundo real; en especial, la segunda mitad traduce propuestas conocidas de sociedad abierta a modelos simplificados.
+
+Su utilidad práctica es más concreta: **poner cada supuesto sobre la mesa para no engañarse** (como en la autocrítica de la [v0.53](versiones/estudio_v53.md)), **reunir en un solo mapa claro dilemas clásicos de la ética** y **permitir discrepar sin niebla**, señalando exactamente qué punto de partida se rechaza en lugar de discutir sobre frases vagas.
 
 ## La conclusión en 30 segundos
 

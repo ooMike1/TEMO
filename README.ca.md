@@ -2,7 +2,13 @@
 
 **v0.54** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Estudi obert d'ètica i convivència comprovat per ordinador**: 564 teoremes en Lean 4 i 51 comprovacions en Python. Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SINTESIS.md) · [tots els lliuraments](versiones/README.md), en castellà).
+**Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SINTESIS.md) · [tots els lliuraments](versiones/README.md), en castellà).
+
+## Per a què existeix aquest repositori
+
+No pretén descobrir idees noves ni presentar un sistema definitiu «demostrat per ordinador» sobre com organitzar la societat. L'ordinador revisa si una conclusió se segueix d'unes premisses, no pas si aquestes premisses retraten el món real; en especial, la segona meitat tradueix propostes conegudes de societat oberta a models simplificats.
+
+La seva utilitat pràctica és més concreta: **posar cada supòsit sobre la taula per no enganyar-se** (com a l'autocrítica de la [v0.53](versiones/estudio_v53.md)), **reunir en un sol mapa clar dilemes clàssics de l'ètica** i **permetre discrepar sense boira**, assenyalant exactament quin punt de partida es rebutja en lloc de discutir sobre frases vagues.
 
 ## La conclusió en 30 segons
 

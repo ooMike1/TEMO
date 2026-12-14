@@ -2,7 +2,13 @@
 
 **v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Étude ouverte d'éthique et de vie commune vérifiée par ordinateur** : 564 théorèmes en Lean 4 et 51 vérifications en Python. Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SINTESIS.md) · [toutes les versions](versiones/README.md), en espagnol).
+**Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SINTESIS.md) · [toutes les versions](versiones/README.md), en espagnol).
+
+## Pourquoi ce dépôt existe
+
+Il ne prétend ni découvrir des idées nouvelles ni livrer un modèle définitif « prouvé par ordinateur » pour organiser la société. L'ordinateur vérifie si une conclusion découle de prémisses données, non si ces prémisses reflètent le monde réel ; en particulier, la seconde moitié traduit des propositions connues de société ouverte en modèles simplifiés.
+
+Son utilité pratique est plus précise : **poser chaque hypothèse sur la table pour éviter de se tromper soi-même** (comme dans l'autocritique de la [v0.53](versiones/estudio_v53.md)), **rassembler des dilemmes éthiques classiques sur une seule carte lisible** et **permettre le désaccord sans brouillard**, en désignant exactement quel point de départ on rejette plutôt que de débattre sur des phrases vagues.
 
 ## La conclusion en 30 secondes
 

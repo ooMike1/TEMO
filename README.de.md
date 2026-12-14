@@ -2,7 +2,13 @@
 
 **v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
 
-**Offene, rechnergeprüfte Untersuchung von Ethik und Zusammenleben**: 564 Theoreme in Lean 4 und 51 Prüfungen in Python. Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SINTESIS.md) · [alle Versionen](versiones/README.md), auf Spanisch).
+**Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben, mit offen gelegten und rechnergeprüften Prämissen.** Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SINTESIS.md) · [alle Versionen](versiones/README.md), auf Spanisch).
+
+## Wozu dieses Repository dient
+
+Es beansprucht weder neue Entdeckungen noch ein endgültiges, „rechnerbewiesenes“ Rezept für die Gesellschaft. Der Rechner prüft, ob eine Folgerung aus bestimmten Prämissen folgt, nicht ob diese Prämissen die Wirklichkeit treffen; insbesondere übersetzt die zweite Hälfte bekannte Vorschläge zur offenen Gesellschaft in vereinfachte Modelle.
+
+Sein praktischer Nutzen ist konkreter: **jede Annahme offen auf den Tisch legen, um Selbsttäuschung zu vermeiden** (wie in der Selbstprüfung von [v0.53](versiones/estudio_v53.md)), **klassische ethische Dilemmata auf einer klaren Karte vereinen** und **Widerspruch greifbar machen** — damit jeder genau den Ausgangspunkt benennen kann, den er ablehnt, statt über vage Formulierungen zu streiten.
 
 ## Das Fazit in 30 Sekunden
 
