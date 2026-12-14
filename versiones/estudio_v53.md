@@ -6,7 +6,7 @@ La [v0.52](estudio_v52.md) se conserva íntegra.
 
 ## 1. El problema
 
-Al llegar a la v0.52, el estudio acumulaba 556 teoremas y un mapa detallado de diseño institucional. Una auditoría exigente hacia dentro obliga a preguntar con la misma severidad que hacia fuera ([CLAUDE.md](../CLAUDE.md)): **¿dónde hay teoremas generales con supuestos mínimos y dónde se habían colado definiciones que ya incluían la conclusión, números puestos a mano o ejemplos demasiado cómodos?**
+Al llegar a la v0.52, el estudio acumulaba 556 teoremas y un mapa detallado de diseño institucional. Una auditoría exigente hacia dentro obliga a preguntar con la misma severidad que hacia fuera: **¿dónde hay teoremas generales con supuestos mínimos y dónde se habían colado definiciones que ya incluían la conclusión, números puestos a mano o ejemplos demasiado cómodos?**
 
 La revisión de los módulos de `v0.36` a `v0.52` aisló cinco puntos concretos:
 
