@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.55** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.56** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -32,13 +32,30 @@
 
 ## 开放社会如何在这些规则下运转
 
-核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)）。
+核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.56](versiones/study_v56.md)）。
 
 整个研究把所有问题归入**三个区域**（[v0.42](versiones/estudio_v42.md)）：
 
-- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车与面向不确定心智的无基质偏见预防准则的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)）。
+- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则和自然资源原始占有的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.56](versiones/study_v56.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
+
+## 无国家社会与定期精简的最小国家
+
+在本研究的模型中，这两种方案在任何情境下都不存在绝对优劣：每一种都会压低一项真实危险，同时因群体规模、监督成本以及人们更忌惮哪类风险而留下另一项敞口（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+
+- **无国家社会：** 从根源上断绝向掌权者购买的法律特权和法规堆砌；在彼此相熟的小型社群中依靠共享道德与声誉运转良好（[v0.46](versiones/estudio_v46.md)），也适用于纯数字且人人可核验的规则（[v0.49](versiones/estudio_v49.md)）。但在大规模陌生人社会中，面对无投票权邻居承受的外溢损害、公共资源枯竭、非国家垄断、难以退出的少数群体、无证据谣言惩罚以及物理世界中的欺诈与暴力时，往往力有不逮（[v0.37](versiones/estudio_v37.md)、[v0.43](versiones/estudio_v43.md)、[v0.45](versiones/estudio_v45.md)、[v0.46](versiones/estudio_v46.md)、[v0.49](versiones/estudio_v49.md)）。
+- **定期精简的受限国家：** 能以可执行的共同底线补上大规模社会中的上述缺口，但只把它一次性设计得很小远远不够；要使它留在公民可审计的区间内，必须配套自动失效条款、不击穿最低底线的定期精简、任期限制与卸任追责、低门槛公民监督，以及不同辖区间可信的比较与退出通道（[v0.40](versiones/estudio_v40.md)、[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。它的风险同样长期存在：少数利益集团比分散的数百万公民更容易动员，理性冷漠会削弱监督，危机往往留下未能彻底收回的权力，而在真实危机正酣时盲目冻结或一刀切削减反而会加重损害（[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+- **逻辑止步之处：** 无国家安排更契合退出容易的小型自愿社群和纯数字规则；而在大规模陌生人社会中，选择定期精简的最小国家还是无国家的自愿安排，取决于单靠逻辑无法裁决的经验判断——制度刹车与定期精简能否在时间推移中保持有效，抑或终将遭到俘获。
+
+## 跨境协调、世界政府与联合国改革
+
+诸如全球共有资源、跨国界环境损害与基本生存底线等跨境问题表明，孤立的国家无法独自化解每一项风险；然而在本研究的模型下，建立单一世界政府却恰恰与保障权力可审计的关键护栏相冲突（[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)、[v0.43](versiones/estudio_v43.md)、[v0.50](versiones/estudio_v50.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+
+- **为何需要跨境协调：** 即使没有哪个国家单独造成崩溃，相互依存的公共品也会因累积而垮塌（[v0.43](versiones/estudio_v43.md)），没有代表权的远方邻国承受外溢损害（[v0.37](versiones/estudio_v37.md)），在共同上限内基本生存优先于奢侈消费（[v0.50](versiones/estudio_v50.md)），而在迫近不可逆转的临界点前，缓慢试错也会失效（[v0.51](versiones/estudio_v51.md)）。
+- **为何本研究的证明反对单一世界政府：** 将所有司法管辖权统一于单一权威之下，会消除可信的退出通道与规则之间的横向比较（[v0.37](versiones/estudio_v37.md)、[v0.54](versiones/estudio_v54.md)），只是把无人监督的顶端再往上挪一层而未能消除它（[v0.40](versiones/estudio_v40.md)），会随人口激增放大公民冷漠与监督成本（[v0.53](versiones/estudio_v53.md)），会丧失地方知识与安全可逆的小范围试点并放大全面改革失误的代价（[v0.37](versiones/estudio_v37.md)、[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)），还会挤压正当的多元空间（[v0.42](versiones/estudio_v42.md)、[v0.54](versiones/estudio_v54.md)）。
+- **作为既有平台的联合国——优势与结构性批评：** 在不取消各自独立管辖权的前提下协调几乎所有国家、共享技术数据、维持外交沟通并输送紧急援助，契合本研究“无世界政府的最小协调”逻辑（[v0.37](versiones/estudio_v37.md)、[v0.50](versiones/estudio_v50.md)）。与此同时，其现行设计也显露出本研究指出的几处张力：安理会常任理事国否决权构成按名字划分的特权、锁定现状并让当事方在自身争端中兼任裁判（[v0.7](versiones/estudio_v07.md)、[v0.34](versiones/estudio_v34.md)、[v0.37](versiones/estudio_v37.md)、[v0.40](versiones/estudio_v40.md)）——尽管辩护者指出该安排在1945年是为了把大国留在谈判桌内；决策远离受影响的普通公民且缺乏直接罢免（[v0.40](versiones/estudio_v40.md)、[v0.53](versiones/estudio_v53.md)）；机构与项目不断叠加，却少有定期精简或便捷的公众审计（[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.54](versiones/estudio_v54.md)）；气候与共有资源承诺在违约时极少伴随可强制执行的后果（[v0.43](versiones/estudio_v43.md)、[v0.50](versiones/estudio_v50.md)）；而大会“一国一票”在保护小国与威权政体进入人权等机构引发的张力之间也存在权衡。
+- **与本研究相一致的改革方向：** 与其把联合国变成世界超级国家，本研究的护栏指向另一条路——当成员国自身是争端当事方时限制其否决权，将授权严格收缩到真正跨国界的问题，对各机构和项目实施清晰公开的账目并配套自动失效条款与定期精简，同时把面向所有国家的普遍外交平台与意愿执行共同上限、并对违约施以真实后果的可核查条约结合起来（[v0.40](versiones/estudio_v40.md)、[v0.43](versiones/estudio_v43.md)、[v0.46](versiones/estudio_v46.md)、[v0.51](versiones/estudio_v51.md)、[v0.54](versiones/estudio_v54.md)）。
 
 ## 深入阅读：各部分证明了什么
 
@@ -64,20 +81,21 @@
 ### 4. 经济、生态与当代技术
 - **价格、竞争与市场边界：** 价格恰在稀缺误判更少或管理成本更低时胜过适应性计划，失真严重时会落败（[v0.44](versiones/estudio_v44.md)、[v0.53](versiones/estudio_v53.md)）；国家之外的垄断（高固定成本、网络效应、卡特尔）须靠自由准入与轻量互操作可携带破解（[v0.45](versiones/estudio_v45.md)、[v0.51](versiones/estudio_v51.md)），公职、司法与人命留在市场之外（[v0.44](versiones/estudio_v44.md)）。
 - **生存足迹与生态：** 牺牲基本生存的零污染或洁净环境下的净负义务自相矛盾；基本需求不等时生存优先于奢侈，清洁替代优于无上限污染与削减生存，超出义务的再生属于自由慷慨（[v0.50](versiones/estudio_v50.md)）。
+- **自然资源上的原始私有财产权：** 无条件单方排他无法共同实现也不满足 `NoForzarSinDeber`，先占与清白转让既不能压过后来者的基本生存需要也不能洗白不正当起源，洛克限制条件在有限存量上必然饱和，仅对自然稀缺收取租金保持改进激励不变而过度估价与不透明或不受问责的评估者会重启串通，有边界的私有产权、带自然资源租金的私人使用以及地方共有管理同样满足正当底线（[v0.56](versiones/study_v56.md)）。
 - **区块链、比特币与自主人工智能：** 公开数字账本在纯内部数字规则上消除单一裁判任意性，但对接现实、欺诈与物理公地时边界仍在（[v0.49](versiones/estudio_v49.md)）；面对自主人工智能，明确具赔付力的运营方并仅就可预见设计缺陷追究研发方，优于空壳法人盾牌与实验室终身监护，并与面向可能感知生命的预防原则严格分开（[v0.52](versiones/estudio_v52.md)）；修订预防原则后，研究弥合了「未被证伪」与跨越语言、行为及基质独立内部线索的正向迹象之间的鸿沟，把当下复杂人工智能诚实地置于怀疑区，并按证据稳固程度分级施以照料而不给任何存在赋予数值化的道德分值（[v0.55](versiones/study_v55.md)）。
 
 ## 研究范围与边界
 
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
-- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md) 与 [v0.55](versiones/study_v55.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
+- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md) 与 [v0.56](versiones/study_v56.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 568 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 159 项主要结果。
-- **Python：** 52 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 110 条命令（[验证日志](versiones/results_v55.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 572 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 163 项主要结果。
+- **Python：** 53 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 112 条命令（[验证日志](versiones/results_v56.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -128,6 +146,7 @@ lake build
 - Frankfurt, H. (1999). «Autonomy, Necessity, and Love». 载于 *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. 转引自 Helm (2021), «Love», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). «Mohism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mohism/)
 - Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. 转引自 Rundle & Waldron (2026), «The Rule of Law», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rule-of-law/)
+- George, H. (1879). *Progress and Poverty*. San Francisco: Wm. M. Hinton & Co.
 - Gibbard, A. (1974). «A Pareto-Consistent Libertarian Claim». *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). «On the Principle of Total Evidence». *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). «Ethics in Indian and Tibetan Buddhism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
@@ -145,6 +164,7 @@ lake build
 - Hodges, W. (2020 [2001]). «Model Theory». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). «Egoism, Partiality, and Impartiality». 载于 R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. 转引自 Jollimore (2026), «Impartiality», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
 - Howard, J. W. (2024). «Freedom of Speech». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/freedom-speech/)
+- Hume, D. (1739–1740). *A Treatise of Human Nature*, Book III, Part II.
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). «Special Obligations». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/special-obligations/)
 - Jollimore, T. (2026 [2002]). «Impartiality». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/impartiality/)
@@ -156,7 +176,7 @@ lake build
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). «Justice and Bad Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *An Essay Concerning Human Understanding*, Book IV, ch. XIX, & *A Letter Concerning Toleration*. [Wikisource](https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration)
-- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
+- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13, & ch. V. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg & R. Stern. Oxford University Press.
 - Mack, E. (2026 [2014]). «Robert Nozick's Political Philosophy». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
@@ -179,6 +199,7 @@ lake build
 - Norcross, A. (1997). «Comparing Harms: Headaches and Human Lives». *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. 转引自 Wenar (2025), «Rights», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rights/)
 - Olson, M. (1965). *The Logic of Collective Action: Public Goods and the Theory of Groups*. Cambridge, MA: Harvard University Press.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - Ostrom, E. (2000). «Collective Action and The Evolution of Social Norms». *Journal of Economic Perspectives* 14 (3): 137–158. 转引自 Bicchieri, Muldoon & Sontuoso (2023), «Social Norms», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie，转引自 *Internet Encyclopedia of Philosophy*：[«The Logical Problem of Evil»](https://iep.utm.edu/evil-log/)。
@@ -209,9 +230,11 @@ lake build
 - Thornton, S. (2026 [1997]). «Karl Popper». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/popper/)
 - Tiebout, C. M. (1956). «A Pure Theory of Local Expenditures». *Journal of Political Economy* 64 (5): 416–424.
 - Urmson, J. O. (1958). «Saints and Heroes». 载于 A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallentyne, P. & van der Vossen, B. (2023 [2002]). «Libertarianism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). «Neoliberalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). «How Should We Aggregate Competing Claims?». *Ethics* 125 (1): 64–87.
+- Waldron, J. (2023 [2004]). «Property and Ownership». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/property/)
 - Wenar, L. (2025 [2008]). «John Rawls». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). «Ethical Consistency». *Proceedings of the Aristotelian Society*, suppl. vol. 39: 103–124. 转引自 McConnell (2022), «Moral Dilemmas», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-dilemmas/)
 - Williams, B. (1976). «Moral Luck». *Proceedings of the Aristotelian Society*, suppl. vol. 50: 115–135. 转引自 Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)

@@ -1,6 +1,6 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.55** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.56** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
 **倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SYNTHESIS.ja.md)・[全バージョン](versiones/README.md)）。
 
@@ -32,13 +32,30 @@
 
 ## これらの規則で動く開かれた社会
 
-基本方針は常に**機能する最も軽い手段を選ぶこと**です。価格・合意・議論できる考え・自発的な精神生活・日々の暮らしは創意と共有道徳に委ね、法はそれだけでは届かない領域に絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの契約と証拠裁判、自律 AI の背後の責任運用者、独占を防ぐ開かれたネットワーク、共有資源の枯渇防止を担保します（[v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)）。
+基本方針は常に**機能する最も軽い手段を選ぶこと**です。価格・合意・議論できる考え・自発的な精神生活・日々の暮らしは創意と共有道徳に委ね、法はそれだけでは届かない領域に絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの契約と証拠裁判、自律 AI の背後の責任運用者、独占を防ぐ開かれたネットワーク、生存基盤と共有資源を守る上限を担保します（[v0.37](versiones/estudio_v37.md)–[v0.56](versiones/study_v56.md)）。
 
 本研究は全体を**三つの領域**に整理します（[v0.42](versiones/estudio_v42.md)）。
 
-- **客観領域（好みに左右されない）：** 論理、矛盾や不可能な命令を退ける限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、協力・リスク・市場・権力監視・拡大への歯止め、および不確かな心への基質に偏らない予防原則に関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)）。
+- **客観領域（好みに左右されない）：** 論理、矛盾や不可能な命令を退ける限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、協力・リスク・市場・権力監視・拡大への歯止め、不確かな心への基質に偏らない予防原則、および天然資源の原始的領有の限界に関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.56](versiones/study_v56.md)）。
 - **共有・重複領域（人や合意から生まれ現実の事実を作る）：** 苦痛と幸福、約束、信頼、合意された絆、共同基金、そして健全帯の中で各共同体が選ぶ具体ルール（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主観領域（論理の外の自由選択）：** 人生計画、他者を傷つけず自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある価値を選ぶ最初の決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
+
+## 国家のない社会と、定期的に整理される最小国家
+
+本研究のモデルでは、あらゆる状況で一方だけが無条件に優れているとは言えません。集団の大きさ、監視にかかる負担、そしてどの危険をより重く見るかによって、一方が現実の危険を抑える代わりに他方の弱みが開くためです（[v0.51](versiones/estudio_v51.md)・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)）。
+
+- **国家のない社会：** 権力者から買う法的特権や法令の積み上げを根元から断ちます。互いの顔が見える小さな共同体では共有道徳と評判によってうまく働き（[v0.46](versiones/estudio_v46.md)）、誰もが検証できる純粋にデジタルな規則にも適しています（[v0.49](versiones/estudio_v49.md)）。しかし見知らぬ人どうしの大きな社会では、投票権のない隣人への害、共有資源の枯渇、国家外の独占、抜け出しにくい少数派の固定化、証拠なき噂による制裁、物理世界での詐欺や暴力に対して綻びが出ます（[v0.37](versiones/estudio_v37.md)・[v0.43](versiones/estudio_v43.md)・[v0.45](versiones/estudio_v45.md)・[v0.46](versiones/estudio_v46.md)・[v0.49](versiones/estudio_v49.md)）。
+- **定期的に整理される最小限の国家：** 実行力のある共通基盤によって大規模社会でのそうした隙間を補えますが、一度小さく設計するだけでは決して足りません。市民が監査できる帯の内側に保ち続けるには、自動失効条項、最小基盤を割り込まない定期整理、任期制限と退任後の責任追及、負担の軽い市民監視、そして管轄間の現実的な比較と退出の道が必要です（[v0.40](versiones/estudio_v40.md)・[v0.51](versiones/estudio_v51.md)・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)）。危険もまた常につきまといます。少数の圧力団体は分散した多数の市民より組織化しやすく、合理的な無関心が監視を弱め、危機のたびに権限の残り滓が生じ、本物の危機の真っ最中に闇雲に凍結や削減をすればかえって害が悪化します（[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)）。
+- **論理が止まる地点：** 国家のない仕組みは、退出が容易な小さな自発的共同体や純粋にデジタルな規則によく合います。一方で、見知らぬ人どうしの大きな社会で「定期的に整理される最小国家」と「国家のない自発的な取り決め」のどちらを取るかは、論理だけでは決着しない経験的な見立て——制度的な歯止めと定期整理を時間の中で生かし続けられるのか、それともやがて乗っ取られてしまうのか——に委ねられます。
+
+## 国境を越える協調・世界国家・国連改革
+
+地球規模の共有資源、遠方に及ぶ環境被害、生存に不可欠なしきい値といった国境を越える課題は、一国だけではあらゆる危険を防げないことを示しています。しかし本研究のモデルでは、単一の世界国家を作ることは、権力を監査可能に保つための安全装置そのものと衝突します（[v0.37](versiones/estudio_v37.md)・[v0.40](versiones/estudio_v40.md)・[v0.43](versiones/estudio_v43.md)・[v0.50](versiones/estudio_v50.md)・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)）。
+
+- **なぜ国境を越える協調が要るのか：** 互いに結びついた共有財は、どの国も単独で崩壊させていなくても積み重なって崩れます（[v0.43](versiones/estudio_v43.md)）。発言権のない遠方の隣人が越境の害をかぶり（[v0.37](versiones/estudio_v37.md)）、共通上限のもとではぜいたくより生存維持が優先され（[v0.50](versiones/estudio_v50.md)）、差し迫った取り返しのつかない臨界点の前では緩やかな試行錯誤も間に合いません（[v0.51](versiones/estudio_v51.md)）。
+- **なぜ本研究の証明は単一の世界国家に反対するのか：** すべての管轄権を一つの権威にまとめると、現実的な退出とルールどうしの比較が失われます（[v0.37](versiones/estudio_v37.md)・[v0.54](versiones/estudio_v54.md)）。監視されない頂点をなくすのではなく一段上に移すだけになり（[v0.40](versiones/estudio_v40.md)）、人口が増えるほど市民の無関心と監視コストが膨らみます（[v0.53](versiones/estudio_v53.md)）。現地の知見ややり直せる小規模試験を失う一方で全面改革の失敗被害が拡大し（[v0.37](versiones/estudio_v37.md)・[v0.46](versiones/estudio_v46.md)・[v0.51](versiones/estudio_v51.md)・[v0.53](versiones/estudio_v53.md)）、正当な多様性も狭まります（[v0.42](versiones/estudio_v42.md)・[v0.54](versiones/estudio_v54.md)）。
+- **既存の場としての国連——強みと構造的な批判：** 別々の管轄権を廃止せずにほぼすべての国を調整し、技術データを共有し、外交を維持し、緊急援助を届ける働きは、「世界国家なき最小限の協調」という本研究の筋道に合致します（[v0.37](versiones/estudio_v37.md)・[v0.50](versiones/estudio_v50.md)）。同時に、現在の設計には本研究が指摘する緊張も見えます。安保理常任理事国の拒否権は名前による特権として働き、現状を固定し、当事者が自らの争いで裁判官を兼ねることを許します（[v0.7](versiones/estudio_v07.md)・[v0.34](versiones/estudio_v34.md)・[v0.37](versiones/estudio_v37.md)・[v0.40](versiones/estudio_v40.md)）——もっとも擁護論は大国を議論の場に留めるため1945年に設けられた点を挙げます。さらに決定は影響を受ける市民から遠く直接の解任手段がなく（[v0.40](versiones/estudio_v40.md)・[v0.53](versiones/estudio_v53.md)）、機関や計画は定期整理や手軽な市民監査が少ないまま積み上がり（[v0.46](versiones/estudio_v46.md)・[v0.51](versiones/estudio_v51.md)・[v0.54](versiones/estudio_v54.md)）、気候や共有資源の約束には違反時の実効ある制裁がほとんど伴いません（[v0.43](versiones/estudio_v43.md)・[v0.50](versiones/estudio_v50.md)）。また総会の「一国一票」には、小国を守る利点と権威主義体制が人権関連機関に加わる緊張との兼ね合いがあります。
+- **本研究と整合する改革の方向性：** 国連を世界の超国家に変えるのではなく、加盟国自身が紛争当事者である場合の拒否権制限、真に国境を越える課題への任務限定、各機関・計画に対する明快な公開会計と自動失効条項・定期整理の導入、そして普遍的な外交の場と、違反に実際の結果が伴う共通上限を執行する意志のある国どうしの検証可能な条約との組み合わせが、本研究の歯止めに沿います（[v0.40](versiones/estudio_v40.md)・[v0.43](versiones/estudio_v43.md)・[v0.46](versiones/estudio_v46.md)・[v0.51](versiones/estudio_v51.md)・[v0.54](versiones/estudio_v54.md)）。
 
 ## さらに深く読む：各部が証明していること
 
@@ -64,20 +81,21 @@
 ### 4. 経済・環境・現代技術
 - **価格・競争・市場の境界：** 価格は希少性の誤りや管理費が少ないときに限って適応型計画に勝ち、歪めば敗れます（[v0.44](versiones/estudio_v44.md)・[v0.53](versiones/estudio_v53.md)）。国家外の独占（固定費・ネットワーク効果・カルテル）には自由参入と軽量な相互運用・移行性が効き（[v0.45](versiones/estudio_v45.md)・[v0.51](versiones/estudio_v51.md)）、公職・司法・人命は市場の外に保ちます（[v0.44](versiones/estudio_v44.md)）。
 - **生存の負荷と環境：** 生存を削る負荷ゼロや清浄環境での負負荷義務は矛盾します。必要が異なる場合は生存が奢侈に優先し、クリーンな置換が汚染にも必需削減にも勝ち、義務を超えた再生は自由な寛大さです（[v0.50](versiones/estudio_v50.md)）。
+- **天然資源に対する原始的私的所有権：** 無条件の一方的排除は両立可能性（`Composible`）と `NoForzarSinDeber` に反し、先着と清浄な譲渡の連鎖は後発者の生存上の必要にも不正な起源の浄化にも届かず、ロックの但し書きは有限の資源で必ず飽和し、純粋な資源希少性への負担は労働意欲を不変に保つ一方、過大評価や不透明・無責任な評価者は癒着を再開させ、境界付き私有・自然資源地代を伴う私的使用・地域の共有管理が同じ正当性基盤を満たします（[v0.56](versiones/study_v56.md)）。
 - **ブロックチェーン・ビットコイン・自律 AI：** 公開デジタル台帳は純粋に内部の規則で単一裁定者を除きますが、物理事実・詐欺・共有資源には限界が残ります（[v0.49](versiones/estudio_v49.md)）。自律 AI では賠償力ある運用者と予見可能な欠陥に限る開発元責任が、空の法人格にも永続後見にも勝り、将来の感覚可能性への予防原則とも切り分けられます（[v0.52](versiones/estudio_v52.md)）。さらに予防原則の見直しにより、反証されていないことと発話・行動・基質独立な内部指標にわたる肯定的な手がかりとの隙間を埋め、現在の複雑な AI を誠実な疑いの領域に位置づけるとともに、どの存在にも数値の価値点を付けず証拠の強さに応じた段階的な配慮を定めました（[v0.55](versiones/study_v55.md)）。
 
 ## 射程と限界
 
 - **条件付き妥当性：** 各定理は明示前提のもとで成り立ち、各監査に前提と外した変化を記載。
 - **哲学の根幹：** 大半の着想は著名な哲学者に由来し、本プロジェクト独自の貢献は全前提を見える形で一体検証した点にあります。
-- **一般定理と図式モデル：** 論理の核（[v0.4](versiones/estudio_v04.md)〜[v0.35](versiones/estudio_v35.md)）といくつかの構造証明（相互監視の輪・累積崩壊・過失と偶然の分離・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)・[v0.55](versiones/study_v55.md) のパラメータ条件）は固定数値に頼らない一般定理です。一方、制度設計の一部モデル（`v0.37`〜`v0.52`）は図式的な例や例示チェックリストを用いており、その簡略化は [v0.53](versiones/estudio_v53.md) で明示的に監査しています。
+- **一般定理と図式モデル：** 論理の核（[v0.4](versiones/estudio_v04.md)〜[v0.35](versiones/estudio_v35.md)）といくつかの構造証明（相互監視の輪・累積崩壊・過失と偶然の分離・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)・[v0.55](versiones/study_v55.md)・[v0.56](versiones/study_v56.md) のパラメータ条件）は固定数値に頼らない一般定理です。一方、制度設計の一部モデル（`v0.37`〜`v0.52`）は図式的な例や例示チェックリストを用いており、その簡略化は [v0.53](versiones/estudio_v53.md) で明示的に監査しています。
 - **開かれた文献：** v0.4〜v0.42 は主に欧州・英語圏文献に依拠し、[v0.43](versiones/estudio_v43.md) 以降に中国・仏教・アフリカ伝統の形式検証を取り入れ、他文化の批判にも開かれています。
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 568 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 159 件を集約。
-- **Python：** 標準ライブラリのみを使う 52 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 110 件のコマンドが成功（[ログ](versiones/results_v55.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 572 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 163 件を集約。
+- **Python：** 標準ライブラリのみを使う 53 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 112 件のコマンドが成功（[ログ](versiones/results_v56.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -128,6 +146,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Frankfurt, H. (1999). "Autonomy, Necessity, and Love." *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Helm (2021), "Love," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). "Mohism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/mohism/)
 - Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. Rundle & Waldron (2026), "The Rule of Law," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rule-of-law/)
+- George, H. (1879). *Progress and Poverty*. San Francisco: Wm. M. Hinton & Co.
 - Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). "Ethics in Indian and Tibetan Buddhism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
@@ -145,6 +164,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Hodges, W. (2020 [2001]). "Model Theory." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). "Egoism, Partiality, and Impartiality." R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/impartiality/)
 - Howard, J. W. (2024). "Freedom of Speech." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/freedom-speech/)
+- Hume, D. (1739–1740). *A Treatise of Human Nature*, Book III, Part II.
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). "Special Obligations." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/special-obligations/)
 - Jollimore, T. (2026 [2002]). "Impartiality." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/impartiality/)
@@ -156,7 +176,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). "Justice and Bad Luck." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *An Essay Concerning Human Understanding*, Book IV, ch. XIX, & *A Letter Concerning Toleration*. [Wikisource](https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration)
-- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
+- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13, & ch. V. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg & R. Stern. Oxford University Press.
 - Mack, E. (2026 [2014]). "Robert Nozick's Political Philosophy." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
@@ -179,6 +199,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/rights/)
 - Olson, M. (1965). *The Logic of Collective Action: Public Goods and the Theory of Groups*. Cambridge, MA: Harvard University Press.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - Ostrom, E. (2000). "Collective Action and The Evolution of Social Norms." *Journal of Economic Perspectives* 14 (3): 137–158. Bicchieri, Muldoon, & Sontuoso (2023), "Social Norms," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga & Mackie、*Internet Encyclopedia of Philosophy* より引用：["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/)。
@@ -209,9 +230,11 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Thornton, S. (2026 [1997]). "Karl Popper." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/popper/)
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Urmson, J. O. (1958). "Saints and Heroes." A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallentyne, P., & van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
+- Waldron, J. (2023 [2004]). "Property and Ownership." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/property/)
 - Wenar, L. (2025 [2008]). "John Rawls." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). "Ethical Consistency." *Proceedings of the Aristotelian Society*, suppl. vol. 39: 103–124. McConnell (2022), "Moral Dilemmas," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/moral-dilemmas/)
 - Williams, B. (1976). "Moral Luck." *Proceedings of the Aristotelian Society*, suppl. vol. 50: 115–135. Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/moral-luck/)

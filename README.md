@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.55** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.56** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SYNTHESIS.md) · [all releases](versiones/README.md)).
 
@@ -32,13 +32,30 @@ Starting from that base—valuing sentient beings, equal regard, and not forcing
 
 ## How an open society works under these rules
 
-The guiding rule is always **the lightest tool that works**: leave prices, deals, debatable ideas, voluntary spirituality, and everyday life to personal initiative and shared morality, reserving law only for what those cannot handle. That minimal floor ensures repair for force, theft, and fraud, clear contracts among strangers, evidence-based trials, an identifiable backed operator behind every autonomous AI system, open networks against monopolies, and limits against exhausting shared resources ([v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)).
+The guiding rule is always **the lightest tool that works**: leave prices, deals, debatable ideas, voluntary spirituality, and everyday life to personal initiative and shared morality, reserving law only for what those cannot handle. That minimal floor ensures repair for force, theft, and fraud, clear contracts among strangers, evidence-based trials, an identifiable backed operator behind every autonomous AI system, open networks against monopolies, and limits protecting vital needs and shared resources ([v0.37](versiones/estudio_v37.md)–[v0.56](versiones/study_v56.md)).
 
 The study organizes all results into **three zones** ([v0.42](versiones/estudio_v42.md)):
 
-- **Objective zone (independent of taste):** logic, limits barring contradictory or impossible commands ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), and proven consequences on cooperation, risks, markets, checking power, brakes on its growth, and substrate-fair precaution for uncertain minds ([v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)).
+- **Objective zone (independent of taste):** logic, limits barring contradictory or impossible commands ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), and proven consequences on cooperation, risks, markets, checking power, brakes on its growth, substrate-fair precaution for uncertain minds, and bounded original claims over natural resources ([v0.35](versiones/estudio_v35.md)–[v0.56](versiones/study_v56.md)).
 - **Shared zone (born in people and pacts, creating real facts):** suffering and well-being, promises, trust, accepted bonds, shared funds, and the specific rules each community picks inside the healthy band ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Subjective zone (free choice beyond logic):** life plans, whom to love and prioritize with your own means without harming others, generosity beyond duty, and the initial commitment to substantive values ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## Stateless societies vs. a periodically pruned minimal state
+
+Under the study's models, neither option is universally superior in every setting: each reduces one real danger while leaving another open depending on group size, oversight costs, and which risk weighs more heavily ([v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
+
+- **Stateless societies:** eliminate centralized legal privilege and accumulated legislation; they work well in visible communities through shared morality and reputation ([v0.46](versiones/estudio_v46.md)) and on purely digital verifiable rules ([v0.49](versiones/estudio_v49.md)). Yet in large societies of strangers they struggle with distant third-party harms, depleted shared resources, non-state monopolies, trapped minorities, rumor-based punishment without proof, and physical-world fraud or coercion ([v0.37](versiones/estudio_v37.md), [v0.43](versiones/estudio_v43.md), [v0.45](versiones/estudio_v45.md), [v0.46](versiones/estudio_v46.md), [v0.49](versiones/estudio_v49.md)).
+- **Bounded state with periodic pruning:** covers those large-scale gaps under a common floor, yet designing a minimal state once is never enough—keeping it inside the auditable band requires automatic sunset clauses, floor-bounded pruning, term limits with post-office accountability, cheap civic oversight, and credible exit or comparison across jurisdictions ([v0.40](versiones/estudio_v40.md), [v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)). Its risks are persistent: concentrated lobbying out-organizes dispersed citizens, rational apathy erodes oversight, crises leave residual powers, and blind freezes or cuts during real emergencies worsen harm ([v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
+- **Where logic stops:** stateless arrangements fit small voluntary communities with easy exit and purely digital rules; in large societies of strangers, choosing between a periodically pruned minimal state and stateless voluntary arrangements turns on an empirical judgment logic alone does not settle—whether institutional brakes and periodic pruning can stay alive over time, or whether they will inevitably be captured.
+
+## Cross-border coordination, a world state, and UN reform
+
+Cross-border problems—such as shared global resources, distant environmental harms, and vital subsistence thresholds—show why isolated countries cannot solve every risk alone, yet under the study's models creating a single world state clashes with the very safeguards that keep power auditable ([v0.37](versiones/estudio_v37.md), [v0.40](versiones/estudio_v40.md), [v0.43](versiones/estudio_v43.md), [v0.50](versiones/estudio_v50.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
+
+- **Why cross-border coordination is needed:** interdependent goods collapse by accumulation even when no single country causes collapse alone ([v0.43](versiones/estudio_v43.md)), unrepresented distant neighbors bear spillover harms ([v0.37](versiones/estudio_v37.md)), vital subsistence takes priority over luxury under shared limits ([v0.50](versiones/estudio_v50.md)), and slow trial-and-error fails before imminent irreversible thresholds ([v0.51](versiones/estudio_v51.md)).
+- **Why the study's proofs argue against a single world state:** unifying every jurisdiction under one authority removes credible exit and comparison between rules ([v0.37](versiones/estudio_v37.md), [v0.54](versiones/estudio_v54.md)), moves the unwatched top one floor higher without eliminating it ([v0.40](versiones/estudio_v40.md)), magnifies citizen apathy and oversight cost as population grows ([v0.53](versiones/estudio_v53.md)), loses local knowledge and safe reversible pilots while amplifying total-reform errors ([v0.37](versiones/estudio_v37.md), [v0.46](versiones/estudio_v46.md), [v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md)), and compresses legitimate pluralism ([v0.42](versiones/estudio_v42.md), [v0.54](versiones/estudio_v54.md)).
+- **The UN as an existing forum — strengths and structural critiques:** coordinating almost all countries without abolishing separate jurisdictions, sharing technical data, sustaining diplomacy, and channeling emergency aid fits the study's logic of minimal coordination without a world state ([v0.37](versiones/estudio_v37.md), [v0.50](versiones/estudio_v50.md)). At the same time, its current design shows tensions identified in the study: the permanent Security Council veto acts as a privilege by name, locks in the status quo, and lets a party sit as judge in its own cause ([v0.7](versiones/estudio_v07.md), [v0.34](versiones/estudio_v34.md), [v0.37](versiones/estudio_v37.md), [v0.40](versiones/estudio_v40.md))—though defenders note it was introduced in 1945 to keep major powers inside the forum; decisions sit far from affected citizens with no direct recall ([v0.40](versiones/estudio_v40.md), [v0.53](versiones/estudio_v53.md)); agencies and programs accumulate with little periodic pruning or easy public audit ([v0.46](versiones/estudio_v46.md), [v0.51](versiones/estudio_v51.md), [v0.54](versiones/estudio_v54.md)); climate and shared-resource pledges rarely carry enforceable consequences for breach ([v0.43](versiones/estudio_v43.md), [v0.50](versiones/estudio_v50.md)); and the "one state, one vote" assembly balances protecting small nations against the tension of authoritarian regimes sitting on rights bodies.
+- **Reform direction coherent with the study:** rather than turning the UN into a world super-state, the study's safeguards point toward restricting any veto when a member is a party to the dispute, narrowing the mandate strictly to genuinely cross-border issues, applying clear public accounting with automatic sunset clauses and periodic pruning to agencies and programs, and pairing universal diplomatic forums with verifiable treaties among countries willing to enforce shared limits with real consequences for breach ([v0.40](versiones/estudio_v40.md), [v0.43](versiones/estudio_v43.md), [v0.46](versiones/estudio_v46.md), [v0.51](versiones/estudio_v51.md), [v0.54](versiones/estudio_v54.md)).
 
 ## Going deeper: what each part proves
 
@@ -64,20 +81,21 @@ The method starts from conscious experience—feeling, living well, steering one
 ### 4. Economics, ecology, and modern technology
 - **Prices, competition, and market limits:** prices beat an adaptive plan precisely when they make fewer scarcity errors or cost less to administer, and lose when distorted ([v0.44](versiones/estudio_v44.md), [v0.53](versiones/estudio_v53.md)); non-state monopolies (fixed costs, network effects, cartels) call for open entry, lightweight interoperability, and portability ([v0.45](versiones/estudio_v45.md), [v0.51](versiones/estudio_v51.md)), keeping public offices, justice, and human lives off the market ([v0.44](versiones/estudio_v44.md)).
 - **Vital footprint and ecology:** demanding zero footprint at the expense of life or a negative balance in an already clean environment contradicts itself; under unequal vital needs subsistence outranks luxury, clean substitution beats both unchecked pollution and cutting vital needs, and regenerating beyond duty is free generosity ([v0.50](versiones/estudio_v50.md)).
+- **Original private property over natural resources:** unconditional unilateral exclusion fails compossibility and `NoForzarSinDeber`, first arrival and clean transfers neither override latecomers' vital needs nor cleanse unjust origins, Locke's proviso saturates on finite stocks, pure raw-scarcity rent leaves improvement incentives invariant while over-assessment and opaque or unaccountable assessors trigger collusion, and bounded ownership, private use with natural-resource rent, and local commons all satisfy the same legitimacy floor ([v0.56](versiones/study_v56.md)).
 - **Blockchain, Bitcoin, and autonomous AI:** open digital ledgers remove single-referee discretion on purely internal digital rules yet hit real limits when bridged to physical facts, fraud, and physical commons ([v0.49](versiones/estudio_v49.md)); for autonomous AI, requiring an identifiable backed operator and holding creators liable only for foreseeable design flaws beats both empty corporate shields and perpetual lab guardianship, kept strictly separate from precautionary moral status for possible sentience ([v0.52](versiones/estudio_v52.md)); and revising precaution closes the gap between non-refutation and positive cues across speech, behavior, and substrate-independent internal indicators, placing current complex AI in an honest doubt zone and grading care by strength of evidence without assigning numerical worth scores to any being ([v0.55](versiones/study_v55.md)).
 
 ## Scope and limits
 
 - **Conditional validity:** every theorem holds under explicit premises; each audit states them and what changes when dropped.
 - **Philosophical roots:** almost all ideas come from known philosophers; the project's own contribution is verifying them together by computer with every premise visible.
-- **General theorems vs. schematic models:** the logical core ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) and several structural proofs (reciprocal oversight cycles, cumulative commons collapse, blame vs. luck, and the parametric conditions of [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), and [v0.55](versiones/study_v55.md)) are general results without hardcoded numbers; by contrast, several social-design models (`v0.37`–`v0.52`) use schematic examples or illustrative criteria checklists whose simplifications are audited explicitly in [v0.53](versiones/estudio_v53.md).
+- **General theorems vs. schematic models:** the logical core ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) and several structural proofs (reciprocal oversight cycles, cumulative commons collapse, blame vs. luck, and the parametric conditions of [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), and [v0.56](versiones/study_v56.md)) are general results without hardcoded numbers; by contrast, several social-design models (`v0.37`–`v0.52`) use schematic examples or illustrative criteria checklists whose simplifications are audited explicitly in [v0.53](versiones/estudio_v53.md).
 - **Open sources:** v0.4–v0.42 draw mainly on European and English literature; from [v0.43](versiones/estudio_v43.md) direct formal tests from Chinese, Buddhist, and African traditions join, open to criticism from other cultures.
 
 ## Verification
 
-- **Lean 4:** 568 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 159 main results.
-- **Python:** 52 programs (standard library only) testing each finite model case by case.
-- **Log:** latest verification completed all 110 commands successfully ([log](versiones/results_v55.txt)).
+- **Lean 4:** 572 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 163 main results.
+- **Python:** 53 programs (standard library only) testing each finite model case by case.
+- **Log:** latest verification completed all 112 commands successfully ([log](versiones/results_v56.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -128,6 +146,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been 
 - Frankfurt, H. (1999). "Autonomy, Necessity, and Love." In *Necessity, Volition, and Love*, pp. 129–141. Cambridge University Press. Cited via Helm (2021), "Love," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/love/)
 - Fraser, C. (2024 [2002]). "Mohism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mohism/)
 - Fuller, L. L. (1969 [1964]). *The Morality of Law*, rev. ed. New Haven: Yale University Press. Cited via Rundle and Waldron (2026), "The Rule of Law," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rule-of-law/)
+- George, H. (1879). *Progress and Poverty*. San Francisco: Wm. M. Hinton & Co.
 - Gibbard, A. (1974). "A Pareto-Consistent Libertarian Claim." *Journal of Economic Theory* 7 (4): 388–410.
 - Good, I. J. (1967). "On the Principle of Total Evidence." *The British Journal for the Philosophy of Science* 17 (4): 319–321. [DOI 10.1093/bjps/17.4.319](https://doi.org/10.1093/bjps/17.4.319)
 - Goodman, C. (2024 [2010]). "Ethics in Indian and Tibetan Buddhism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/ethics-indian-buddhism/)
@@ -145,6 +164,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been 
 - Hodges, W. (2020 [2001]). "Model Theory." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/model-theory/)
 - Hooker, B. (2013). "Egoism, Partiality, and Impartiality." In R. Crisp (ed.), *The Oxford Handbook of the History of Ethics*, pp. 719–728. Oxford University Press. Cited via Jollimore (2026), "Impartiality," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/impartiality/)
 - Howard, J. W. (2024). "Freedom of Speech." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/freedom-speech/)
+- Hume, D. (1739–1740). *A Treatise of Human Nature*, Book III, Part II.
 - Hume, D. (1779). *Dialogues Concerning Natural Religion*, Part XI. [Project Gutenberg](https://www.gutenberg.org/ebooks/4583)
 - Jeske, D. (2026 [2002]). "Special Obligations." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/special-obligations/)
 - Jollimore, T. (2026 [2002]). "Impartiality." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/impartiality/)
@@ -156,7 +176,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been 
 - Leibniz, G. W. (1710). *Theodicy*, Part I, § 8. Trans. E. M. Huggard. [Project Gutenberg](https://www.gutenberg.org/ebooks/17147)
 - Lippert-Rasmussen, K. (2023). "Justice and Bad Luck." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/justice-bad-luck/)
 - Locke, J. (1689). *An Essay Concerning Human Understanding*, Book IV, ch. XIX, and *A Letter Concerning Toleration*. [Wikisource](https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration)
-- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
+- Locke, J. (1689). *Second Treatise of Government*, ch. II, § 13, and ch. V. [Project Gutenberg](https://www.gutenberg.org/ebooks/7370)
 - Løgstrup, K. E. (2020 [1956]). *The Ethical Demand*. Trans. B. Rabjerg and R. Stern. Oxford University Press.
 - Mack, E. (2026 [2014]). "Robert Nozick's Political Philosophy." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/nozick-political/)
 - Madison, J. (1788). *The Federalist*, No. 51. [Project Gutenberg](https://www.gutenberg.org/ebooks/1404)
@@ -179,6 +199,7 @@ Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been 
 - Norcross, A. (1997). "Comparing Harms: Headaches and Human Lives." *Philosophy & Public Affairs* 26 (2): 135–167.
 - Nozick, R. (1974). *Anarchy, State, and Utopia*. New York: Basic Books. Cited via Wenar (2025), "Rights," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rights/)
 - Olson, M. (1965). *The Logic of Collective Action: Public Goods and the Theory of Groups*. Cambridge, MA: Harvard University Press.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press.
 - Ostrom, E. (2000). "Collective Action and The Evolution of Social Norms." *Journal of Economic Perspectives* 14 (3): 137–158. Cited via Bicchieri, Muldoon, and Sontuoso (2023), "Social Norms," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/social-norms/)
 - Parfit, D. (1984). *Reasons and Persons*. Oxford: Clarendon Press.
 - Plantinga and Mackie, via the *Internet Encyclopedia of Philosophy*: ["The Logical Problem of Evil"](https://iep.utm.edu/evil-log/).
@@ -209,9 +230,11 @@ Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been 
 - Thornton, S. (2026 [1997]). "Karl Popper." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/popper/)
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)
 - Voorhoeve, A. (2014). "How Should We Aggregate Competing Claims?" *Ethics* 125 (1): 64–87.
+- Waldron, J. (2023 [2004]). "Property and Ownership." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/property/)
 - Wenar, L. (2025 [2008]). "John Rawls." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/rawls/)
 - Williams, B. (1965). "Ethical Consistency." *Proceedings of the Aristotelian Society*, suppl. vol. 39: 103–124. Cited via McConnell (2022), "Moral Dilemmas," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-dilemmas/)
 - Williams, B. (1976). "Moral Luck." *Proceedings of the Aristotelian Society*, suppl. vol. 50: 115–135. Cited via Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/moral-luck/)

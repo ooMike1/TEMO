@@ -48,6 +48,7 @@ import Estudio_v52
 import Estudio_v53
 import Estudio_v54
 import Estudio_v55
+import Estudio_v56
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -274,3 +275,9 @@ import Estudio_v55
 #print axioms Estudio55.pistas_independientes_del_sustrato
 #print axioms Estudio55.precaucion_escalonada_y_capacidades
 #print axioms Estudio55.estatuto_ia_y_tres_zonas
+
+-- Propiedad privada originaria sobre recursos naturales: exclusión unilateral, escasez, valor añadido y pluralismo justo (v0.56)
+#print axioms Estudio56.exclusion_unilateral_y_llegada
+#print axioms Estudio56.provisos_escasez_y_subsistencia
+#print axioms Estudio56.valor_anadido_renta_y_valuador
+#print axioms Estudio56.regimenes_propiedad_y_tres_zonas
