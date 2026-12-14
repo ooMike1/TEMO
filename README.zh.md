@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.59** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -16,7 +16,7 @@
 
 **只要把清晰的前提摆在桌面上**——珍视感知生命、不因身份高看任何人、无服从义务便不得强迫——就会推出一道**自由共处的最低底线**：保护第三方、弱者与公共资源，赔偿真实损害，保持市场开放，并监督掌权者；其余一切留给自愿协议、日常道德与个人主动性（[v0.42](versiones/estudio_v42.md)、[v0.46](versiones/estudio_v46.md)）。
 
-**法律与权力的合适规模不是唯一死点，而是一段健康区间。** 最低底线就是自愿手段覆盖不到的部分（[v0.58](versiones/study_v58.md)），低于它，基本保障失守；高过清晰上限，普通人单靠自己再也监督不了；除非独立的新闻媒体、审计者和法院代为监督，否则权力可能遭俘获（[v0.57](versiones/study_v57.md)）。在这段区间内，多个不同的自由社会都能成立，各自选择偏好的预防、互助与文化（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+**法律与权力的合适规模不是唯一死点，而是一段健康区间。** 最低底线就是自愿手段覆盖不到的部分（[v0.58](versiones/study_v58.md)），低于它，基本保障失守；高过清晰上限，普通人单靠自己再也监督不了；除非独立的新闻媒体、审计者和法院代为监督，否则权力可能遭俘获（[v0.57](versiones/study_v57.md)）。在这段区间内，多个不同的自由社会都能成立，各自选择偏好的预防、互助与文化（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。没有哪种规模对所有人都是最好的，除非一切重要的目标都要求同一规模；能够证明的，是可以排除什么（[v0.60](versiones/study_v60.md)）。
 
 ## 适用于日常生活的七条准则
 
@@ -32,11 +32,11 @@
 
 ## 开放社会如何在这些规则下运转
 
-核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.59](versiones/study_v59.md)）。
+核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.60](versiones/study_v60.md)）。
 
 整个研究把所有问题归入**三个区域**（[v0.42](versiones/estudio_v42.md)）：
 
-- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有、数据能否裁定某条前提、何时需要强制权力，以及每种优先次序会通向哪种国家的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.59](versiones/study_v59.md)）。
+- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有、数据能否裁定某条前提、何时需要强制权力、每种优先次序会通向哪种国家，以及可以排除哪些规模的国家的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -74,6 +74,7 @@
 ### 3. 权力、法律与扩张刹车
 - **何时需要强制权力：** 只在自愿手段留下缺口的地方。只要消息能传开，声誉在任何规模下都有效；只在签署人数足够时才收款的承诺可以资助公共品，但最多只筹到最低人数，也可能有人不付费而受益；双方接受的裁判者无需武力就能终结报复；而在足够用的权力中，最小的那个最安全——前提是它确实能受到控制（[v0.58](versiones/study_v58.md)）。
 - **哪种国家、谁来付费、哪些竞争者：** 除非强迫毫无用处或并无必要，否则没有哪种国家对所有价值观都是最好的。不同价值观可以共享的，是任何国家应当如何行事。在一个确切的上限之内，可以不强迫任何人就付清费用：损害赔偿、自然稀缺、人人至少得到的好处，以及出于良知的给予。希望受害者更少，是禁止有害行为的理由，而不是禁止无害竞争者的理由。同一部法律由多方执行，能承受单独一方承受不了的失误：三方可以承受一方失误（[v0.59](versiones/study_v59.md)）。
+- **多大规模：** 每个目标都有自己的最佳规模，因此在其中最小与最大之间如何选择，取决于价值观。即使只有一个目标，也只有在同一个国家试过紧邻的规模，数据才会只留下一种规模。如果各项职能互不依赖，对所有人都可以排除的是：不去履行能帮助某人而不强迫任何人的职能，保留强迫某人却帮不到任何人的职能，或者有更好的职能却选了别的。此外，只限制支出或只限制法律，并不能限制其余部分：只有不留出路的限制才有效（[v0.60](versiones/study_v60.md)）。
 - **地方与共同底线：** 否决冻结现状，多数投票可能循环，但在真实选举中几乎从不发生（[v0.57](versiones/study_v57.md)）；地方自治结合共同底线仅在中央观察有成本且共同底线轻于所避免损害时胜过两极（[v0.37](versiones/estudio_v37.md)、[v0.53](versiones/estudio_v53.md)）。
 - **监督监督者与公民冷漠：** 自上而下的有限层级总留盲区，须靠相互监督、透明与罢免（[v0.40](versiones/estudio_v40.md)）；但当滥权代价分散到众人头上时，暗箱串通仍可能复燃，直到有效降低公民监督门槛（[v0.53](versiones/estudio_v53.md)）；独立监督者能审查公民无力审查的法律，只要俘获某一个所有者不会让他们全部噤声（[v0.57](versiones/study_v57.md)）。
 - **冗余法律、定期日落与可逆试点：** 共享道德在熟人社群中可以零强制成本奏效，轻罚反而可能恶化结果；四项筛查识别冗余法律（[v0.46](versiones/estudio_v46.md)）；只增不剪会熄灭透明，整合法规与提升公民审计能力可重启健康区间 `Lmin ≤ L ≤ K`，可逆试点能封顶改革风险（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)）。
@@ -91,14 +92,14 @@
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
 - **前提有几分真：** [v0.57](versiones/study_v57.md) 用已发表的数据对照了 30 条事实前提：10 条成立，16 条部分成立，4 条作为普遍规律不成立。数据能推翻前提，却推翻不了由前提推出的定理；四项新证明说明去掉这四条规律后还剩下什么。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
-- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md)、[v0.57](versiones/study_v57.md)、[v0.58](versiones/study_v58.md) 与 [v0.59](versiones/study_v59.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
+- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md)、[v0.57](versiones/study_v57.md)、[v0.58](versiones/study_v58.md)、[v0.59](versiones/study_v59.md) 与 [v0.60](versiones/study_v60.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 586 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 177 项主要结果。
-- **Python：** 56 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 118 条命令（[验证日志](versiones/results_v59.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 591 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 182 项主要结果。
+- **Python：** 57 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 120 条命令（[验证日志](versiones/results_v60.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -125,7 +126,7 @@ lake build
 
 ## 主要文献
 
-用来对照前提的 70 条文献列在 [v0.57 研究正文](versiones/study_v57.md#sources)中；关于何时需要国家的 61 条文献列在 [v0.58 研究正文](versiones/study_v58.md#sources)中；关于哪种国家的 61 条文献列在 [v0.59 研究正文](versiones/study_v59.md#sources)中。
+用来对照前提的 70 条文献列在 [v0.57 研究正文](versiones/study_v57.md#sources)中；关于何时需要国家的 61 条文献列在 [v0.58 研究正文](versiones/study_v58.md#sources)中；关于哪种国家的 61 条文献列在 [v0.59 研究正文](versiones/study_v59.md#sources)中；关于国家规模的 72 条文献列在 [v0.60 研究正文](versiones/study_v60.md#sources)中。
 
 - Acton, J. E. E. Dalberg-Acton (1887). 致 Mandell Creighton 的信，1887 年 4 月 5 日。
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)

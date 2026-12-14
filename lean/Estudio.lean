@@ -52,6 +52,7 @@ import Estudio_v56
 import Estudio_v57
 import Estudio_v58
 import Estudio_v59
+import Estudio_v60
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -304,3 +305,10 @@ import Estudio_v59
 #print axioms Estudio59.fuentes_sin_forzar
 #print axioms Estudio59.rivales_y_conducta
 #print axioms Estudio59.una_ley_varias_manos
+
+-- Qué tamaños de Estado se pueden descartar: fines, datos, funciones, gasto y límites (v0.60)
+#print axioms Estudio60.fines_y_franja
+#print axioms Estudio60.lo_que_descartan_los_datos
+#print axioms Estudio60.cuantas_funciones
+#print axioms Estudio60.poblacion_y_paquetes
+#print axioms Estudio60.topes_y_salidas
