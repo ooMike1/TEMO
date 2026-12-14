@@ -119,11 +119,13 @@ lake build
 - **[`verificar.sh`](verificar.sh):** builds and verifies the entire repository.
 - **[`CONTRIBUTING.md`](CONTRIBUTING.md):** the process for collaborating: objections, countermodels, new releases, translations.
 
-## License and authorship
-
-The texts are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The code (Lean, Python, and scripts) is licensed under [Apache 2.0](LICENSE). Quotations from other authors remain under the rights of their respective holders.
+## Credits
 
 Research by Miquel Rodríguez Gámez (`ooMike1`). This work would not have been possible without the essential contribution of artificial intelligence and the cumulative effort of all scientists, philosophers, and thinkers—cited or unnamed—who contributed or strove to contribute knowledge to humanity. Lean verifies the proofs; the premises and the reading of the authors are left to the reader's judgment.
+
+## License
+
+The texts are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0.txt). The code (Lean, Python, and scripts) is licensed under [Apache 2.0](LICENSE). Quotations from other authors remain under the rights of their respective holders.
 
 ## Main sources
 

@@ -6,6 +6,7 @@ from __future__ import annotations
 import html
 import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 import cairo
@@ -158,8 +159,14 @@ def render_emphasis(text: str) -> str:
     return escaped
 
 
+def heading_id(text: str) -> str:
+    """Name a section as GitHub does, so that links to it work in both places."""
+    return re.sub(r"[^\w-]", "", strip_markdown(text).lower().replace(" ", "-"))
+
+
 def render_markdown(md: str, rel_prefix: str) -> str:
     lines = md.splitlines()
+    ids: Counter[str] = Counter()
     out: list[str] = []
     i = 0
     n = len(lines)
@@ -182,8 +189,11 @@ def render_markdown(md: str, rel_prefix: str) -> str:
 
         hm = re.match(r"^(#{1,3})\s+(.*)$", line)
         if hm:
-            lvl = len(hm.group(1))
-            out.append(f"<h{lvl}>{render_inline(hm.group(2).strip(), rel_prefix)}</h{lvl}>")
+            lvl, text = len(hm.group(1)), hm.group(2).strip()
+            name = heading_id(text)
+            anchor = f"{name}-{ids[name]}" if ids[name] else name
+            ids[name] += 1
+            out.append(f'<h{lvl} id="{anchor}">{render_inline(text, rel_prefix)}</h{lvl}>')
             i += 1
             continue
 

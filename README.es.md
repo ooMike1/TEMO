@@ -119,11 +119,13 @@ lake build
 - **[`verificar.sh`](verificar.sh):** compila y comprueba todo el repositorio.
 - **[`CONTRIBUTING.es.md`](CONTRIBUTING.es.md):** el proceso para colaborar: objeciones, contraejemplos, entregas nuevas, traducciones.
 
-## Licencia y autoría
-
-Los textos están bajo [CC BY 4.0](LICENSE-CC-BY-4.0.txt). El código (Lean, Python y scripts) está bajo [Apache 2.0](LICENSE). Las citas de otros autores conservan los derechos de sus respectivos titulares.
+## Créditos
 
 Investigación de Miquel Rodríguez Gámez (`ooMike1`). Este trabajo no habría sido posible sin la aportación necesaria de la inteligencia artificial ni sin el esfuerzo acumulado de todos los científicos, filósofos y pensadores —citados o anónimos— que aportaron o intentaron aportar conocimiento a la humanidad. Lean comprueba las demostraciones; las premisas y la lectura de los autores quedan a juicio del lector.
+
+## Licencia
+
+Los textos están bajo [CC BY 4.0](LICENSE-CC-BY-4.0.txt). El código (Lean, Python y scripts) está bajo [Apache 2.0](LICENSE). Las citas de otros autores conservan los derechos de sus respectivos titulares.
 
 ## Fuentes principales
 

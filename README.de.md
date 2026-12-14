@@ -119,11 +119,13 @@ lake build
 - **[`verificar.sh`](verificar.sh):** baut und prüft das gesamte Projekt.
 - **[`CONTRIBUTING.de.md`](CONTRIBUTING.de.md):** der Prozess für Mitarbeit: Einwände, Gegenmodelle, neue Fassungen, Übersetzungen.
 
-## Lizenz und Autorschaft
-
-Die Texte stehen unter [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Der Code (Lean, Python und Skripte) steht unter [Apache 2.0](LICENSE). Zitate anderer Autoren bleiben den Rechten ihrer jeweiligen Urheber vorbehalten.
+## Autorschaft und Dank
 
 Forschung von Miquel Rodríguez Gámez (`ooMike1`). Diese Arbeit wäre ohne den unverzichtbaren Beitrag künstlicher Intelligenz ebenso wenig möglich gewesen wie ohne die gesammelte Mühe aller Wissenschaftlerinnen, Wissenschaftler, Philosophinnen, Philosophen und Denkenden — genannt oder ungenannt —, die der Menschheit Wissen gebracht oder zu bringen versucht haben. Lean prüft die Beweise; die Bewertung der Prämissen und die Deutung der Quellen bleiben dem Urteil der Leserschaft überlassen.
+
+## Lizenz
+
+Die Texte stehen unter [CC BY 4.0](LICENSE-CC-BY-4.0.txt). Der Code (Lean, Python und Skripte) steht unter [Apache 2.0](LICENSE). Zitate anderer Autoren bleiben den Rechten ihrer jeweiligen Urheber vorbehalten.
 
 ## Hauptquellen
 

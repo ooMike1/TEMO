@@ -119,11 +119,13 @@ lake build
 - **[`verificar.sh`](verificar.sh)：** 一键编译并核验全部内容。
 - **[`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md)：** 协作流程：异议、反例、新版本、翻译。
 
-## 许可与署名
-
-文本内容采用 [CC BY 4.0](LICENSE-CC-BY-4.0.txt) 许可；代码（Lean、Python 与脚本）采用 [Apache 2.0](LICENSE) 许可。引用他人的原文仍归各原作者享有相应权利。
+## 署名与致谢
 
 本研究由 Miquel Rodríguez Gámez（`ooMike1`）主导。这项工作离不开人工智能不可或缺的贡献，也离不开所有曾为人类贡献或努力贡献知识的科学家、哲学家与思想者（无论留名与否）的长期积累。Lean 核验逻辑推理本身；前提是否可取以及对各家作者的解读，交由读者自行判断。
+
+## 许可
+
+文本内容采用 [CC BY 4.0](LICENSE-CC-BY-4.0.txt) 许可；代码（Lean、Python 与脚本）采用 [Apache 2.0](LICENSE) 许可。引用他人的原文仍归各原作者享有相应权利。
 
 ## 主要文献
 

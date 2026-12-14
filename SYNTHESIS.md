@@ -4,7 +4,7 @@
 
 **Where logic ends and choice begins. Status after v0.60, December 14, 2026.**
 
-*Authorship and acknowledgments: research by Miquel Rodríguez Gámez (`ooMike1`), made possible by the essential contribution of artificial intelligence and the effort of all scientists, philosophers, and thinkers who contributed or strove to contribute knowledge to humanity.*
+Miquel Rodríguez Gámez · [Credits](README.md#credits)
 
 This document summarizes, in plain language, what this research has verified, under which premises each result holds, and which questions remain open. Its goal is to show **which principles contradict themselves**, **which actions hold up once explicit premises are chosen**, and **where the border falls—and where they overlap—between the objective and the subjective in morality**. Each section links to the releases that hold the proofs, audits, and sources. The main results are checked together in [`lean/Estudio.lean`](lean/Estudio.lean).
 

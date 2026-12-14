@@ -4,7 +4,7 @@
 
 **On acaba la lògica i comença l'elecció. Estat després de la v0.60, 14 de desembre de 2026.**
 
-*Autoria i reconeixement: recerca de Miquel Rodríguez Gámez (`ooMike1`), possible gràcies a l'aportació necessària de la intel·ligència artificial i a l'esforç de tots els científics, filòsofs i pensadors que van aportar o van intentar aportar coneixement a la humanitat.*
+Miquel Rodríguez Gámez · [Crèdits](README.ca.md#crèdits)
 
 Aquest document resumeix, en llenguatge clar, què ha comprovat aquesta recerca, amb quines premisses val cada resultat i quines preguntes continuen obertes. El seu objectiu és mostrar **quins principis es contradiuen sols**, **quines actuacions se sostenen un cop triades unes premisses explícites** i **on cau la frontera —i on se solapen— allò objectiu i allò subjectiu en la moral**. Cada apartat enllaça amb les versions que guarden les demostracions, les auditories i les fonts. Els resultats principals es comproven junts a [`lean/Estudio.lean`](lean/Estudio.lean).
 

@@ -4,7 +4,7 @@
 
 **Où finit la logique et où commence le choix. État après la v0.60, 14 décembre 2026.**
 
-*Paternité et reconnaissance : recherche de Miquel Rodríguez Gámez (`ooMike1`), rendue possible grâce à l'apport indispensable de l'intelligence artificielle et à l'effort de tous les scientifiques, philosophes et penseurs qui ont apporté ou tenté d'apporter de la connaissance à l'humanité.*
+Miquel Rodríguez Gámez · [Crédits](README.fr.md#crédits)
 
 Ce document résume, en langage clair, ce que cette recherche a vérifié, sous quelles prémisses chaque résultat vaut et quelles questions restent ouvertes. Son objectif est de montrer **quels principes se contredisent eux-mêmes**, **quelles actions tiennent debout une fois choisies des prémisses explicites** et **où passe la frontière — et où se chevauchent — l'objectif et le subjectif dans la morale**. Chaque section renvoie aux versions qui conservent les démonstrations, les audits et les sources. Les résultats principaux sont vérifiés ensemble dans [`lean/Estudio.lean`](lean/Estudio.lean).
 

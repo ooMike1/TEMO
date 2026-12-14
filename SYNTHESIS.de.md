@@ -4,7 +4,7 @@
 
 **Wo Logik endet und Wahl beginnt. Stand nach v0.60, 14. Dezember 2026.**
 
-*Urheberschaft und Dank: Forschung von Miquel Rodríguez Gámez (`ooMike1`), ermöglicht durch den unverzichtbaren Beitrag künstlicher Intelligenz sowie durch die Mühe aller Wissenschaftlerinnen, Wissenschaftler, Philosophinnen, Philosophen und Denkenden, die der Menschheit Wissen gebracht oder zu bringen versucht haben.*
+Miquel Rodríguez Gámez · [Autorschaft und Dank](README.de.md#autorschaft-und-dank)
 
 Dieses Dokument fasst in klarer Sprache zusammen, was diese Untersuchung geprüft hat, unter welchen Prämissen jedes Ergebnis gilt und welche Fragen offen bleiben. Sein Ziel ist es zu zeigen, **welche Prinzipien sich selbst widersprechen**, **welche Handlungen nach der Wahl ausdrücklicher Prämissen standhalten** und **wo in der Moral die Grenze zwischen Objektivem und Subjektivem verläuft — und wo sich beide überschneiden**. Jeder Abschnitt verlinkt auf die Versionen, die die Beweise, Prüfungen und Quellen enthalten. Die Hauptergebnisse werden gemeinsam in [`lean/Estudio.lean`](lean/Estudio.lean) geprüft.
 

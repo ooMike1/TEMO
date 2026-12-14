@@ -4,7 +4,7 @@
 
 **Dónde acaba la lógica y empieza la elección. Estado tras la v0.60, 14 de diciembre de 2026.**
 
-*Autoría y reconocimiento: investigación de Miquel Rodríguez Gámez (`ooMike1`), posible gracias a la aportación necesaria de la inteligencia artificial y al esfuerzo de todos los científicos, filósofos y pensadores que aportaron o intentaron aportar conocimiento a la humanidad.*
+Miquel Rodríguez Gámez · [Créditos](README.es.md#créditos)
 
 Este documento resume, en lenguaje claro, qué ha comprobado esta investigación, con qué premisas vale cada resultado y qué preguntas siguen abiertas. Su objetivo es mostrar **qué principios se contradicen solos**, **qué actuaciones se sostienen una vez elegidas unas premisas explícitas** y **dónde cae la frontera —y dónde se solapan— lo objetivo y lo subjetivo en la moral**. Cada apartado enlaza con las versiones que guardan las demostraciones, las auditorías y las fuentes. Los resultados principales se comprueban juntos en [`lean/Estudio.lean`](lean/Estudio.lean).
 
