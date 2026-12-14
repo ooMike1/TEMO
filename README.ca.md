@@ -113,6 +113,7 @@ lake build
 - **[`versiones/`](versiones/README.md):** índex dels lliuraments (en anglès), lliuraments històrics v0.4–v0.54 (conservats en castellà) i lliuraments nous des de la v0.55 en endavant (en anglès), cadascun amb desenvolupament, auditoria, proves en Python i registre de verificació.
 - **[`lean/`](lean/Estudio.lean):** demostracions en Lean 4 per versió i fitxer comú `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** compila i comprova tot el repositori.
+- **[`CONTRIBUTING.ca.md`](CONTRIBUTING.ca.md):** el procés per col·laborar: objeccions, contraexemples, lliuraments nous, traduccions.
 
 ## Llicència i autoria
 

@@ -113,6 +113,7 @@ lake build
 - **[`versiones/`](versiones/README.md)：** 版本索引（英文），历史版本 v0.4–v0.54（保留为西班牙语），以及自 v0.55 起的新版本（英文），每期均含正文、审计、Python 检验脚本与运行记录。
 - **[`lean/`](lean/Estudio.lean)：** 按版本组织的 Lean 4 证明及统一入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 一键编译并核验全部内容。
+- **[`CONTRIBUTING.zh.md`](CONTRIBUTING.zh.md)：** 协作流程：异议、反例、新版本、翻译。
 
 ## 许可与署名
 

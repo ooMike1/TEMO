@@ -113,6 +113,7 @@ lake build
 - **[`versiones/`](versiones/README.md):** release index (in English), historical releases v0.4–v0.54 (preserved in Spanish), and new releases from v0.55 onward (in English), each with write-up, audit, Python checks, and verification log.
 - **[`lean/`](lean/Estudio.lean):** Lean 4 proofs by version and the common entry point `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** builds and verifies the entire repository.
+- **[`CONTRIBUTING.md`](CONTRIBUTING.md):** the process for collaborating: objections, countermodels, new releases, translations.
 
 ## License and authorship
 

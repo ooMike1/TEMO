@@ -113,6 +113,7 @@ lake build
 - **[`versiones/`](versiones/README.md)：** バージョン一覧（英語）、v0.4〜v0.54 の歴史的各版（スペイン語のまま保存）、および v0.55 以降の新版（英語）——それぞれ本編・監査・Python テスト・検証ログを含みます。
 - **[`lean/`](lean/Estudio.lean)：** 版ごとの Lean 4 証明と共通入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 全体をビルド・検証するスクリプト。
+- **[`CONTRIBUTING.ja.md`](CONTRIBUTING.ja.md)：** 貢献の手順：異論・反例、新しい研究、新版、翻訳。
 
 ## ライセンスと著者
 

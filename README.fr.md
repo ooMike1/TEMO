@@ -113,6 +113,7 @@ lake build
 - **[`versiones/`](versiones/README.md) :** index des versions (en anglais), versions historiques v0.4–v0.54 (conservées en espagnol) et nouvelles livraisons à partir de la v0.55 (en anglais), chacune avec développement, audit, tests Python et journal de vérification.
 - **[`lean/`](lean/Estudio.lean) :** démonstrations en Lean 4 par version et point d'entrée commun `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh) :** compile et vérifie l'ensemble du dépôt.
+- **[`CONTRIBUTING.fr.md`](CONTRIBUTING.fr.md) :** le processus pour contribuer : objections, contre-modèles, nouvelles versions, traductions.
 
 ## Licence et paternité
 
