@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build localized static pages and social preview cards from README*.md."""
+"""Build localized static pages and social preview cards from the files listed in PAGES."""
 
 from __future__ import annotations
 
@@ -18,17 +18,27 @@ from gi.repository import Pango, PangoCairo  # noqa: E402
 REPO_URL = "https://github.com/ooMike1/etica-comprobable"
 SITE_URL = "https://oomike1.github.io/etica-comprobable"
 
+# Language code, Open Graph locale, and Pango language.
 LANGS = [
-    ("en", "README.md", "SYNTHESIS.md", "en_US", "en"),
-    ("es", "README.es.md", "SYNTHESIS.es.md", "es_ES", "es"),
-    ("ca", "README.ca.md", "SYNTHESIS.ca.md", "ca_ES", "ca"),
-    ("zh", "README.zh.md", "SYNTHESIS.zh.md", "zh_CN", "zh-cn"),
-    ("fr", "README.fr.md", "SYNTHESIS.fr.md", "fr_FR", "fr"),
-    ("de", "README.de.md", "SYNTHESIS.de.md", "de_DE", "de"),
-    ("ja", "README.ja.md", "SYNTHESIS.ja.md", "ja_JP", "ja"),
+    ("en", "en_US", "en"),
+    ("es", "es_ES", "es"),
+    ("ca", "ca_ES", "ca"),
+    ("zh", "zh_CN", "zh-cn"),
+    ("fr", "fr_FR", "fr"),
+    ("de", "de_DE", "de"),
+    ("ja", "ja_JP", "ja"),
 ]
-README_TO_LANG = {readme: code for code, readme, _, _, _ in LANGS}
-SYNTHESIS_TO_LANG = {syn: code for code, _, syn, _, _ in LANGS}
+# Source file, without its language, and folder where it is published.
+PAGES = [("README", ""), ("SYNTHESIS", "synthesis/"), ("STATE", "state/")]
+
+
+def source(stem: str, lang: str) -> str:
+    return f"{stem}.md" if lang == "en" else f"{stem}.{lang}.md"
+
+
+PUBLISHED = {
+    source(stem, lang): f"{lang}/{folder}" for stem, folder in PAGES for lang, _, _ in LANGS
+}
 
 CSS = """\
 :root {
@@ -112,10 +122,8 @@ def rewrite_url(href: str, rel_prefix: str) -> str:
     if href.startswith(("http://", "https://", "#")):
         return href
     base, sep, frag = href.partition("#")
-    if base in README_TO_LANG:
-        return f"{rel_prefix}{README_TO_LANG[base]}/{sep}{frag}"
-    if base in SYNTHESIS_TO_LANG:
-        return f"{rel_prefix}{SYNTHESIS_TO_LANG[base]}/synthesis/{sep}{frag}"
+    if base in PUBLISHED:
+        return f"{rel_prefix}{PUBLISHED[base]}{sep}{frag}"
     return f"{REPO_URL}/blob/main/{href.lstrip('./')}"
 
 
@@ -396,14 +404,14 @@ def build_page(
     body_html: str,
     page_url: str,
     image_url: str,
-    suffix: str = "",
+    folder: str,
 ) -> None:
     alternates = [
-        f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/{suffix}">'
-        for c, _, _, _, _ in LANGS
+        f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/{folder}">'
+        for c, _, _ in LANGS
     ]
     alternates.append(
-        f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/{suffix}">'
+        f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/{folder}">'
     )
     gh_url = REPO_URL if filename == "README.md" else f"{REPO_URL}/blob/main/{filename}"
     t = esc_attr(h1)
@@ -460,56 +468,32 @@ def main() -> None:
     out_root.mkdir(parents=True, exist_ok=True)
     (out_root / ".nojekyll").write_text("", encoding="utf-8")
 
-    for lang, filename, syn_filename, locale, pango_lang in LANGS:
-        md = (repo_root / filename).read_text(encoding="utf-8")
-        h1, title, subtitle, version, summary = parse_meta(md)
-        lang_dir = out_root / lang
-        render_card(lang_dir / "card.png", title, subtitle, version, summary, pango_lang)
-
-        page_url = f"{SITE_URL}/{lang}/"
-        image_url = f"{SITE_URL}/{lang}/card.png"
-        body_html = render_markdown(md, "../")
-        build_page(
-            lang_dir, lang, locale, filename, h1, title, summary, body_html, page_url, image_url
-        )
-
-        syn_md = (repo_root / syn_filename).read_text(encoding="utf-8")
-        syn_h1, syn_title, _, _, syn_summary = parse_meta(syn_md)
-        syn_dir = lang_dir / "synthesis"
-        syn_body = render_markdown(syn_md, "../../")
-        build_page(
-            syn_dir,
-            lang,
-            locale,
-            syn_filename,
-            syn_h1,
-            syn_title,
-            syn_summary,
-            syn_body,
-            f"{SITE_URL}/{lang}/synthesis/",
-            image_url,
-            suffix="synthesis/",
-        )
-
-        if lang == "en":
-            root_body = render_markdown(md, "")
-            build_page(
-                out_root, lang, locale, filename, h1, title, summary, root_body, f"{SITE_URL}/", image_url
+    for lang, locale, pango_lang in LANGS:
+        for stem, folder in PAGES:
+            filename = source(stem, lang)
+            md = (repo_root / filename).read_text(encoding="utf-8")
+            h1, title, subtitle, version, summary = parse_meta(md)
+            if not folder:
+                site_name = title
+            page = PUBLISHED[filename]
+            render_card(
+                out_root / page / "card.png", title, subtitle, version, summary, pango_lang
             )
-            root_syn_body = render_markdown(syn_md, "../")
-            build_page(
-                out_root / "synthesis",
-                lang,
-                locale,
-                syn_filename,
-                syn_h1,
-                syn_title,
-                syn_summary,
-                root_syn_body,
-                f"{SITE_URL}/synthesis/",
-                image_url,
-                suffix="synthesis/",
-            )
+            # English is also published at the root of the site.
+            for path in (page, folder) if lang == "en" else (page,):
+                build_page(
+                    out_root / path,
+                    lang,
+                    locale,
+                    filename,
+                    h1,
+                    site_name,
+                    summary,
+                    render_markdown(md, "../" * path.count("/")),
+                    f"{SITE_URL}/{path}",
+                    f"{SITE_URL}/{page}card.png",
+                    folder,
+                )
 
 
 if __name__ == "__main__":

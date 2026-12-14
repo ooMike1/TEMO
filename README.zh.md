@@ -2,7 +2,7 @@
 
 **v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
+**一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [全部版本](versiones/README.md)）。
 
 ## 这个仓库为何存在
 
@@ -42,7 +42,7 @@
 
 ## 无国家社会与定期精简的最小国家
 
-在本研究的模型中，这两种方案在任何情境下都不存在绝对优劣。如果目标是让任何人都不能靠伤害他人获利，那么只有当自愿手段留下的缺口超出社会愿意接受的程度时，才需要强制权力；而且只有这种权力本身也能受到控制时，它才是安全的（[v0.58](versiones/study_v58.md)）。如果填补这一缺口必须强迫没有伤害任何人的人，答案还取决于以什么为先：把不强迫任何人放在首位的人会坚持自愿手段，把保护所有人或保障最低限度放在首位的人则会接受国家（[v0.59](versiones/study_v59.md)）。每一种方案都会压低一项真实危险，同时因这个缺口的大小、监督成本以及人们更忌惮哪类风险而留下另一项敞口（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+在本研究的模型中，这两种方案在任何情境下都不存在绝对优劣。如果目标是让任何人都不能靠伤害他人获利，那么只有当自愿手段留下的缺口超出社会愿意接受的程度时，才需要强制权力；而且只有这种权力本身也能受到控制时，它才是安全的（[v0.58](versiones/study_v58.md)）。如果填补这一缺口必须强迫没有伤害任何人的人，答案还取决于以什么为先：把不强迫任何人放在首位的人会坚持自愿手段，把保护所有人或保障最低限度放在首位的人则会接受国家（[v0.59](versiones/study_v59.md)）。每一种方案都会压低一项真实危险，同时因这个缺口的大小、监督成本以及人们更忌惮哪类风险而留下另一项敞口（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。[我们需要国家吗？](STATE.zh.md)一页把这些合成了一个简短的回答。
 
 - **无国家社会：** 从根源上断绝向掌权者购买的法律特权和法规堆砌；无论规模大小，只要谁欺诈会传开、交易会持续、一次背叛的收益不至于过大，就能运转良好（[v0.46](versiones/estudio_v46.md)、[v0.58](versiones/study_v58.md)），也适用于纯数字且人人可核验的规则（[v0.49](versiones/estudio_v49.md)）。但一旦缺少这些条件（陌生人之间常常如此），面对无投票权邻居承受的外溢损害、公共资源枯竭、非国家垄断、难以退出的少数群体、无证据谣言惩罚以及物理世界中的欺诈与暴力时，往往力有不逮（[v0.37](versiones/estudio_v37.md)、[v0.43](versiones/estudio_v43.md)、[v0.45](versiones/estudio_v45.md)、[v0.46](versiones/estudio_v46.md)、[v0.49](versiones/estudio_v49.md)）。
 - **定期精简的受限国家：** 能以可执行的共同底线补上大规模社会中的上述缺口，但只把它一次性设计得很小远远不够；要使它留在公民可审计的区间内，必须配套自动失效条款、不击穿最低底线的定期精简、任期限制与卸任追责、低门槛公民监督，以及不同辖区间可信的比较与退出通道（[v0.40](versiones/estudio_v40.md)、[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。它的风险同样长期存在：少数利益集团比分散的数百万公民更容易动员，理性冷漠会削弱监督，危机往往留下未能彻底收回的权力，而在真实危机正酣时盲目冻结或一刀切削减反而会加重损害（[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
@@ -113,6 +113,7 @@ lake build
 
 - **本页导览：** 从最简结论逐层进入细节。
 - **[`SYNTHESIS.zh.md`](SYNTHESIS.zh.md)：** 循序渐进的完整通俗综述。
+- **[`STATE.zh.md`](STATE.zh.md)：** 关于国家的简短回答：何时需要、需要哪种、多大规模。
 - **[`versiones/`](versiones/README.md)：** 版本索引（英文），历史版本 v0.4–v0.54（保留为西班牙语），以及自 v0.55 起的新版本（英文），每期均含正文、审计、Python 检验脚本与运行记录。
 - **[`lean/`](lean/Estudio.lean)：** 按版本组织的 Lean 4 证明及统一入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 一键编译并核验全部内容。

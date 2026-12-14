@@ -282,6 +282,8 @@ Dieser Weg stößt an seine Grenze, sobald mehr Menschen weniger für jeden einz
 - Eine Begrenzung der Größe wirkt nur, wenn sie keinen Ausweg lässt: Mit einer Obergrenze nur für die Ausgaben kann dieselbe Aufgabe als Anordnung an andere, als Schuld oder außerhalb des Haushalts weiterlaufen. Eine Obergrenze für das, was die Menschen insgesamt zahlen, gleich wer zahlt, begrenzt sie tatsächlich.
 - Von 20 mit veröffentlichten Studien abgeglichenen Tatsachenfragen werden 5 mit Ja und 5 mit Nein beantwortet, und 10 hängen von Bedingungen ab. Hochentwickelte Länder geben über den Staat zwischen 21 % und 58 % des BIP aus, und die Studien sind sich über den besten Wert nicht einig. Keine gefundene Quelle beweist eine optimale Größe für einen ganzen Staat.
 
+Die Seite [Brauchen wir einen Staat?](STATE.de.md) fasst diese drei Teile in einer kurzen Antwort zusammen.
+
 ## 9. Die Intuition als Hinweis
 
 Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häufiger trifft, wo diese Wahrheit gilt. Entspringt sie allein der Evolution oder Kultur, ohne der Wahrheit zu folgen, zählt sie nicht als Beleg, wie viele Menschen auch immer übereinstimmen mögen. Sie hilft nur dann weiter, wenn ihr Ursprung der Wahrheit folgt, wenn sie unabhängig von ihrem Ursprung auf die Wahrheit reagiert oder wenn unabhängige Quellen übereinstimmen — und nichts davon lässt sich allein mit weiteren Intuitionen prüfen ([v0.26](versiones/estudio_v26.md)).

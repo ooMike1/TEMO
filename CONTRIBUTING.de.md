@@ -7,9 +7,9 @@ Dieses Repository ist eine offene, maschinell verifizierte philosophische Studie
 ## Welche Beiträge willkommen sind
 
 1. **Einwände und Gegenmodelle.** Konkrete Kritik, die die genaue Prämisse benennt, die sie zurückweist, und nach Möglichkeit ein Gegenmodell vorlegt, das die beibehaltenen Prämissen erfüllt und die Schlussfolgerung falsifiziert.
-2. **Neue Studien.** Vorschläge für Fassungen ab v0.59. Zuerst einen Vorschlag als Issue öffnen; die Prämissen werden besprochen, bevor etwas formalisiert wird.
+2. **Neue Studien.** Vorschläge für neue Fassungen. Zuerst einen Vorschlag als Issue öffnen; die Prämissen werden besprochen, bevor etwas formalisiert wird.
 3. **Korrekturen.** Tippfehler, defekte Links, Zitierfehler, Übersetzungsfehler und Kompilierungsfehler. Diese können direkt per Pull Request eingereicht werden.
-4. **Übersetzungen.** Die sieben Sprachen der [README](README.de.md)- und [SYNTHESIS](SYNTHESIS.de.md)-Dateien. Neue Studieninhalte werden zuerst auf Englisch verfasst; Übersetzungen folgen.
+4. **Übersetzungen.** Die sieben Sprachen der [README](README.de.md)-, [SYNTHESIS](SYNTHESIS.de.md)- und [STATE](STATE.de.md)-Dateien. Neue Studieninhalte werden zuerst auf Englisch verfasst; Übersetzungen folgen.
 5. **Werkzeuge und Verifikation.** Skripte, CI, endliche Modelle und alles, was die Prüfungen erleichtert.
 
 ## Grundregeln
@@ -56,7 +56,7 @@ Jede Fassung bleibt getrennt und bewahrt die früheren. Eine Fassung enthält:
 
 - [ ] Module in `lean/Estudio_vX/` und die Hauptdatei `lean/Estudio_vX.lean` mit `#print axioms` für jedes neue Theorem; die Bibliothek ist in [`lakefile.toml`](lakefile.toml) registriert (`defaultTargets` und `[[lean_lib]]`).
 - [ ] In `versiones/`: die Studie (`study_vX.md`, auf Englisch für neue Fassungen), das Audit (`audit_vX.md`), die Python-Prüfungen (`pruebas_vX.py`) und das Verifikationsprotokoll (`results_vX.txt`).
-- [ ] Aktualisiertes [`versiones/README.md`](versiones/README.md), die sieben README und die sieben SYNTHESIS-Dateien; [`lean/Estudio.lean`](lean/Estudio.lean), wenn die Fassung Hauptergebnisse hinzufügt.
+- [ ] Aktualisiertes [`versiones/README.md`](versiones/README.md), die sieben README und die sieben SYNTHESIS-Dateien; die sieben STATE-Dateien, wenn die Fassung die Antwort zum Staat ändert; [`lean/Estudio.lean`](lean/Estudio.lean), wenn die Fassung Hauptergebnisse hinzufügt.
 - [ ] Das Audit inventarisiert die Axiome und enthält die Tabelle „Ergebnis und Klasse · Prämissen oder Darstellungsentscheidungen · was das Weglassen oder Variieren einer Bedingung zeigt“.
 - [ ] Fertig erst, wenn alle obigen Pflichtprüfungen bestanden sind.
 

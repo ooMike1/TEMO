@@ -7,9 +7,9 @@
 ## 受け入れられる貢献
 
 1. **異論と反例。** どの前提を否定するのかを正確に示す具体的な批判。可能なときは、保たれた前提を満たし結論を反証する反例を提示する。
-2. **新しい研究。** v0.59 以降のリリースの提案。まず issue で提案を開く。形式化の前に前提を話し合う。
+2. **新しい研究。** 新しいリリースの提案。まず issue で提案を開く。形式化の前に前提を話し合う。
 3. **訂正。** 誤字、壊れたリンク、引用の誤り、コンパイルエラー、翻訳の修正。これらは直接 pull request でもよい。
-4. **翻訳。** [README](README.ja.md) と [SYNTHESIS](SYNTHESIS.ja.md) の七言語。新しい研究内容はまず英語で書く。翻訳はその後。
+4. **翻訳。** [README](README.ja.md)、[SYNTHESIS](SYNTHESIS.ja.md)、[STATE](STATE.ja.md) の七言語。新しい研究内容はまず英語で書く。翻訳はその後。
 5. **道具と検証。** スクリプト、CI、有限モデル、検査を実行しやすくするものすべて。
 
 ## 基本ルール
@@ -56,7 +56,7 @@
 
 - [ ] `lean/Estudio_vX/` のモジュールとルートファイル `lean/Estudio_vX.lean`。すべての新しい定理に `#print axioms`。ライブラリは [`lakefile.toml`](lakefile.toml) に登録（`defaultTargets` と `[[lean_lib]]`）。
 - [ ] `versiones/` に: 研究（`study_vX.md`、新しいリリースは英語）、監査（`audit_vX.md`）、Python の検査（`pruebas_vX.py`）、検証記録（`results_vX.txt`）。
-- [ ] 更新された [`versiones/README.md`](versiones/README.md)、七つの README、七つの SYNTHESIS。リリースが主要な結果を追加するとき [`lean/Estudio.lean`](lean/Estudio.lean)。
+- [ ] 更新された [`versiones/README.md`](versiones/README.md)、七つの README、七つの SYNTHESIS。リリースが国家についての答えを変えるとき七つの STATE。リリースが主要な結果を追加するとき [`lean/Estudio.lean`](lean/Estudio.lean)。
 - [ ] 監査は公理を目録化し、表「結果と分類 · 前提または表現の選択 · 条件を捨てたり変えると何が示されるか」を含む。
 - [ ] 上の必須の検証がすべて通ったときにだけ、完成とみなす。
 

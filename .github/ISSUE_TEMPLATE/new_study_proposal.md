@@ -1,6 +1,6 @@
 ---
 name: New study proposal
-about: Propose a new release (v0.59 onward) with its question and premises
+about: Propose a new release with its question and premises
 title: "[proposal] "
 ---
 

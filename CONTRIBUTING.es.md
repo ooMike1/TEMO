@@ -7,9 +7,9 @@ Este repositorio es un estudio filosófico abierto comprobado por máquina: cada
 ## Qué colaboraciones se aceptan
 
 1. **Objeciones y contraejemplos.** Crítica concreta que señala la premisa exacta que rechaza y, cuando es posible, aporta un contraejemplo que cumple las premisas que se conservan y hace falsa la conclusión.
-2. **Estudios nuevos.** Propuestas de entregas a partir de la v0.59. Abre primero una propuesta en un issue; las premisas se discuten antes de formalizar nada.
+2. **Estudios nuevos.** Propuestas de nuevas entregas. Abre primero una propuesta en un issue; las premisas se discuten antes de formalizar nada.
 3. **Correcciones.** Erratas, enlaces rotos, citas erróneas, errores de compilación y arreglos de traducción. Estas pueden ir directamente a una pull request.
-4. **Traducciones.** Los siete idiomas de los ficheros [README](README.es.md) y [SYNTHESIS](SYNTHESIS.es.md). El contenido nuevo del estudio se escribe primero en inglés; las traducciones siguen después.
+4. **Traducciones.** Los siete idiomas de los ficheros [README](README.es.md), [SYNTHESIS](SYNTHESIS.es.md) y [STATE](STATE.es.md). El contenido nuevo del estudio se escribe primero en inglés; las traducciones siguen después.
 5. **Herramientas y verificación.** Scripts, CI, modelos finitos y todo lo que facilite ejecutar las comprobaciones.
 
 ## Reglas de fondo
@@ -56,7 +56,7 @@ Cada entrega queda separada y conserva las anteriores. Una entrega contiene:
 
 - [ ] Módulos en `lean/Estudio_vX/` y el fichero raíz `lean/Estudio_vX.lean` con `#print axioms` para cada teorema nuevo; la biblioteca queda registrada en [`lakefile.toml`](lakefile.toml) (`defaultTargets` y `[[lean_lib]]`).
 - [ ] En `versiones/`: el estudio (`study_vX.md`, en inglés para las entregas nuevas), la auditoría (`audit_vX.md`), las comprobaciones en Python (`pruebas_vX.py`) y el registro de verificación (`results_vX.txt`).
-- [ ] [`versiones/README.md`](versiones/README.md) actualizado, los siete README y los siete SYNTHESIS; [`lean/Estudio.lean`](lean/Estudio.lean) cuando la entrega añade resultados principales.
+- [ ] [`versiones/README.md`](versiones/README.md) actualizado, los siete README y los siete SYNTHESIS; los siete STATE cuando la entrega cambia la respuesta sobre el Estado; [`lean/Estudio.lean`](lean/Estudio.lean) cuando la entrega añade resultados principales.
 - [ ] La auditoría inventaría los axiomas e incluye la tabla «resultado y clase · premisas o decisiones de representación · qué muestra abandonar o variar una condición».
 - [ ] Listo solo cuando pasan todas las comprobaciones obligatorias de arriba.
 

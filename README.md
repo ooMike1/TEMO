@@ -2,7 +2,7 @@
 
 **v0.60** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SYNTHESIS.md) · [all releases](versiones/README.md)).
+**An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [all releases](versiones/README.md)).
 
 ## Why this repository exists
 
@@ -42,7 +42,7 @@ The study organizes all results into **three zones** ([v0.42](versiones/estudio_
 
 ## Stateless societies vs. a periodically pruned minimal state
 
-Under the study's models, neither option is universally superior. If the goal is that nobody gains by harming another, compulsory power is needed only where voluntary means leave a gap larger than a society is willing to accept, and it is safe only if it can be controlled too ([v0.58](versiones/study_v58.md)). Where closing that gap means forcing someone who harms nobody, the answer also depends on what comes first: whoever puts not forcing first keeps to voluntary means, and whoever puts protecting everyone or guaranteeing a minimum first accepts a state ([v0.59](versiones/study_v59.md)). Each option reduces one real danger while leaving another open, depending on that gap, on oversight costs, and on which risk weighs more heavily ([v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
+Under the study's models, neither option is universally superior. If the goal is that nobody gains by harming another, compulsory power is needed only where voluntary means leave a gap larger than a society is willing to accept, and it is safe only if it can be controlled too ([v0.58](versiones/study_v58.md)). Where closing that gap means forcing someone who harms nobody, the answer also depends on what comes first: whoever puts not forcing first keeps to voluntary means, and whoever puts protecting everyone or guaranteeing a minimum first accepts a state ([v0.59](versiones/study_v59.md)). Each option reduces one real danger while leaving another open, depending on that gap, on oversight costs, and on which risk weighs more heavily ([v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)). The page [Do We Need a State?](STATE.md) joins all this into one short answer.
 
 - **Stateless societies:** eliminate centralized legal privilege and accumulated legislation; whatever their size, they work well where news of who cheats travels, dealings continue, and nobody gains too much from a single blow ([v0.46](versiones/estudio_v46.md), [v0.58](versiones/study_v58.md)), and on purely digital verifiable rules ([v0.49](versiones/estudio_v49.md)). Where that fails, as often happens among strangers, they struggle with distant third-party harms, depleted shared resources, non-state monopolies, trapped minorities, rumor-based punishment without proof, and physical-world fraud or coercion ([v0.37](versiones/estudio_v37.md), [v0.43](versiones/estudio_v43.md), [v0.45](versiones/estudio_v45.md), [v0.46](versiones/estudio_v46.md), [v0.49](versiones/estudio_v49.md)).
 - **Bounded state with periodic pruning:** covers those large-scale gaps under a common floor, yet designing a minimal state once is never enough—keeping it inside the auditable band requires automatic sunset clauses, floor-bounded pruning, term limits with post-office accountability, cheap civic oversight, and credible exit or comparison across jurisdictions ([v0.40](versiones/estudio_v40.md), [v0.51](versiones/estudio_v51.md), [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)). Its risks are persistent: concentrated lobbying out-organizes dispersed citizens, rational apathy erodes oversight, crises leave residual powers, and blind freezes or cuts during real emergencies worsen harm ([v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md)).
@@ -113,6 +113,7 @@ lake build
 
 - **This overview:** big picture from simplest takeaway to deeper layers.
 - **[`SYNTHESIS.md`](SYNTHESIS.md):** full plain-language synthesis step by step.
+- **[`STATE.md`](STATE.md):** a short answer about the state: when one is needed, which one, and what size.
 - **[`versiones/`](versiones/README.md):** release index (in English), historical releases v0.4–v0.54 (preserved in Spanish), and new releases from v0.55 onward (in English), each with write-up, audit, Python checks, and verification log.
 - **[`lean/`](lean/Estudio.lean):** Lean 4 proofs by version and the common entry point `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** builds and verifies the entire repository.

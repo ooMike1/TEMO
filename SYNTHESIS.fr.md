@@ -282,6 +282,8 @@ Cette voie s'arrête lorsque davantage de monde laisse moins pour chacun. À par
 - Une limite à la taille ne fonctionne que si elle ne laisse aucune issue : avec un plafond sur les seules dépenses, la même fonction peut continuer sous forme d'ordre donné à d'autres, de dette ou hors budget. Un plafond sur ce que les gens paient en tout, quel que soit celui qui paie, la limite bel et bien.
 - Sur 20 questions factuelles confrontées à des études publiées, 5 reçoivent un oui, 5 un non et 10 dépendent des conditions. Les pays très développés dépensent par l'État entre 21 % et 58 % du PIB, et les études ne s'accordent pas sur le meilleur chiffre. Aucune source trouvée ne démontre une taille optimale pour un État entier.
 
+La page [Faut-il un État ?](STATE.fr.md) réunit ces trois parties en une réponse courte.
+
 ## 9. L'intuition comme indice
 
 Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souvent là où cette vérité est vraie. Si elle ne jaillit que de l'évolution ou de la culture sans suivre la vérité, elle ne compte pas comme preuve quel que soit le nombre de personnes qui s'accordent. Elle ne sert que si son origine suit la vérité, si elle y répond indépendamment de son origine ou si des sources indépendantes coïncident — et rien de tout cela ne se vérifie en utilisant seulement davantage d'intuitions ([v0.26](versiones/estudio_v26.md)).

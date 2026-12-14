@@ -282,6 +282,8 @@ That path stops when more people leave less for each person. Beyond that point, 
 - A limit on size works only if it leaves no way out: with a cap on spending alone, the same function can go on as an order to others, as debt, or outside the budget. A cap on what people pay in all, whoever pays, does limit it.
 - Of 20 factual questions compared with published studies, 5 are answered yes, 5 no, and 10 depend on conditions. Highly developed countries spend between 21% and 58% of GDP through the State, and studies do not agree on the best figure. No source found proves a best size for a whole State.
 
+The page [Do We Need a State?](STATE.md) joins these three parts into one short answer.
+
 ## 9. Intuition as a clue
 
 An intuition serves as a clue to a truth only if it gets things right more often where that truth holds. If it springs solely from evolution or culture without tracking the truth, it does not count as evidence no matter how many people agree. It works only if its origin tracks the truth, if it responds to the truth apart from its origin, or if independent sources agree—and none of that is checked using only more intuitions ([v0.26](versiones/estudio_v26.md)).

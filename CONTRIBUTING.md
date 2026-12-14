@@ -7,9 +7,9 @@ This repository is an open philosophical study verified by machine: every premis
 ## What contributions are welcome
 
 1. **Objections and countermodels.** Concrete criticism that points to the exact premise it rejects and, when possible, exhibits a countermodel that satisfies the retained premises and falsifies the conclusion.
-2. **New studies.** Proposals for releases from v0.59 onward. Open a proposal issue first; the premises are discussed before anything is formalized.
+2. **New studies.** Proposals for new releases. Open a proposal issue first; the premises are discussed before anything is formalized.
 3. **Corrections.** Typos, broken links, citation errors, compile errors, and translation fixes. These may go straight to a pull request.
-4. **Translations.** The seven languages of the [README](README.md) and [SYNTHESIS](SYNTHESIS.md) files. New study content is written in English first; translations follow.
+4. **Translations.** The seven languages of the [README](README.md), [SYNTHESIS](SYNTHESIS.md), and [STATE](STATE.md) files. New study content is written in English first; translations follow.
 5. **Tooling and verification.** Scripts, CI, finite models, and anything that makes the checks easier to run.
 
 ## Ground rules
@@ -56,7 +56,7 @@ Each release stays separate and preserves earlier ones. A release contains:
 
 - [ ] `lean/Estudio_vX/` modules and the root `lean/Estudio_vX.lean` with `#print axioms` for every new theorem; the library is registered in [`lakefile.toml`](lakefile.toml) (`defaultTargets` and `[[lean_lib]]`).
 - [ ] In `versiones/`: the study (`study_vX.md`, in English for new releases), the audit (`audit_vX.md`), the Python checks (`pruebas_vX.py`), and the verification log (`results_vX.txt`).
-- [ ] Updated [`versiones/README.md`](versiones/README.md), the seven READMEs, and the seven SYNTHESIS files; [`lean/Estudio.lean`](lean/Estudio.lean) when the release adds main results.
+- [ ] Updated [`versiones/README.md`](versiones/README.md), the seven READMEs, and the seven SYNTHESIS files; the seven STATE files when the release changes the answer about the State; [`lean/Estudio.lean`](lean/Estudio.lean) when the release adds main results.
 - [ ] The audit inventories the axioms and contains the table "result and class · premises or representation choices · what dropping or varying a condition shows".
 - [ ] Ready only when all the verification gates above pass.
 

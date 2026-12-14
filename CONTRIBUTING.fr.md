@@ -7,9 +7,9 @@ Ce dépôt est une étude philosophique ouverte vérifiée par machine : chaque 
 ## Contributions bienvenues
 
 1. **Objections et contre-modèles.** Une critique concrète qui désigne la prémisse exacte qu'elle rejette et, si possible, exhibe un contre-modèle qui satisfait les prémisses retenues et infirme la conclusion.
-2. **Nouvelles études.** Propositions de versions à partir de la v0.59. Ouvrez d'abord une issue de proposition ; les prémisses sont discutées avant toute formalisation.
+2. **Nouvelles études.** Propositions de nouvelles versions. Ouvrez d'abord une issue de proposition ; les prémisses sont discutées avant toute formalisation.
 3. **Corrections.** Coquilles, liens cassés, erreurs de citation, erreurs de compilation et corrections de traduction. Celles-ci peuvent aller directement en pull request.
-4. **Traductions.** Les sept langues des fichiers [README](README.fr.md) et [SYNTHESIS](SYNTHESIS.fr.md). Le nouveau contenu d'étude est d'abord écrit en anglais ; les traductions suivent.
+4. **Traductions.** Les sept langues des fichiers [README](README.fr.md), [SYNTHESIS](SYNTHESIS.fr.md) et [STATE](STATE.fr.md). Le nouveau contenu d'étude est d'abord écrit en anglais ; les traductions suivent.
 5. **Outillage et vérification.** Scripts, CI, modèles finis, et tout ce qui facilite l'exécution des vérifications.
 
 ## Règles de fond
@@ -56,7 +56,7 @@ Chaque version reste séparée et préserve les précédentes. Une version conti
 
 - [ ] Des modules dans `lean/Estudio_vX/` et le fichier racine `lean/Estudio_vX.lean` avec `#print axioms` pour chaque nouveau théorème ; la bibliothèque est enregistrée dans [`lakefile.toml`](lakefile.toml) (`defaultTargets` et `[[lean_lib]]`).
 - [ ] Dans `versiones/` : l'étude (`study_vX.md`, en anglais pour les nouvelles versions), l'audit (`audit_vX.md`), les vérifications Python (`pruebas_vX.py`) et le journal de vérification (`results_vX.txt`).
-- [ ] [`versiones/README.md`](versiones/README.md) mis à jour, les sept README et les sept SYNTHESIS ; [`lean/Estudio.lean`](lean/Estudio.lean) lorsque la version ajoute des résultats principaux.
+- [ ] [`versiones/README.md`](versiones/README.md) mis à jour, les sept README et les sept SYNTHESIS ; les sept STATE lorsque la version change la réponse sur l'État ; [`lean/Estudio.lean`](lean/Estudio.lean) lorsque la version ajoute des résultats principaux.
 - [ ] L'audit inventorie les axiomes et contient le tableau « résultat et classe · prémisses ou choix de représentation · ce que montre l'abandon ou la variation d'une condition ».
 - [ ] Prêt uniquement lorsque toutes les vérifications obligatoires ci-dessus passent.
 

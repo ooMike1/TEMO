@@ -282,6 +282,8 @@ Aquest camí s'atura quan més gent deixa menys per a cadascú. A partir d'aquí
 - Un límit a la mida només funciona si no deixa sortida: amb un topall només a la despesa, la mateixa funció pot continuar com una ordre a altres, com a deute o fora del pressupost. Un topall al que la gent paga en total, pagui qui pagui, sí que la limita.
 - De 20 preguntes de fet contrastades amb estudis publicats, 5 es responen que sí, 5 que no i 10 depenen de les condicions. Els països molt desenvolupats gasten a través de l'Estat entre el 21 % i el 58 % del PIB, i els estudis no es posen d'acord en la millor xifra. Cap font trobada no demostra una mida òptima per a un Estat sencer.
 
+La pàgina [Cal un Estat?](STATE.ca.md) uneix aquestes tres parts en una resposta curta.
+
 ## 9. La intuïció com a indici
 
 Una intuïció només serveix com a pista d'una veritat si encerta més allà on aquesta veritat es compleix. Si brolla només de l'evolució o la cultura sense seguir la veritat, no compta com a prova per molta gent que coincideixi. Només serveix si el seu origen segueix la veritat, si hi respon a part del seu origen o si coincideixen fonts independents —i res d'això es comprova fent servir només més intuïcions ([v0.26](versiones/estudio_v26.md)).

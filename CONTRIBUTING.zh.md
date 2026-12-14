@@ -7,9 +7,9 @@
 ## 欢迎哪些贡献
 
 1. **异议与反例。** 具体的批评，指出其所反驳的确切前提，并在可能时给出一个满足保留前提、证伪结论的反例。
-2. **新研究。** 关于 v0.59 及之后版本的提案。先在 issue 中提出提案；在形式化任何内容之前先讨论前提。
+2. **新研究。** 关于新版本的提案。先在 issue 中提出提案；在形式化任何内容之前先讨论前提。
 3. **更正。** 笔误、失效链接、引文错误、编译错误和翻译修正。这些可以直接通过 pull request 提交。
-4. **翻译。** [README](README.zh.md) 与 [SYNTHESIS](SYNTHESIS.zh.md) 文件的七种语言。新的研究内容先以英文撰写；翻译随后进行。
+4. **翻译。** [README](README.zh.md)、[SYNTHESIS](SYNTHESIS.zh.md) 与 [STATE](STATE.zh.md) 文件的七种语言。新的研究内容先以英文撰写；翻译随后进行。
 5. **工具与验证。** 脚本、CI、有限模型，以及任何使检验更易运行的内容。
 
 ## 基本规则
@@ -56,7 +56,7 @@
 
 - [ ] `lean/Estudio_vX/` 模块与根文件 `lean/Estudio_vX.lean`，每个新定理附 `#print axioms`；库在 [`lakefile.toml`](lakefile.toml) 中登记（`defaultTargets` 与 `[[lean_lib]]`）。
 - [ ] 在 `versiones/` 中：研究（`study_vX.md`，新发布用英文）、审计（`audit_vX.md`）、Python 检验（`pruebas_vX.py`）和验证日志（`results_vX.txt`）。
-- [ ] 更新的 [`versiones/README.md`](versiones/README.md)、七个 README 和七个 SYNTHESIS 文件；当发布增加主要结果时更新 [`lean/Estudio.lean`](lean/Estudio.lean)。
+- [ ] 更新的 [`versiones/README.md`](versiones/README.md)、七个 README 和七个 SYNTHESIS 文件；当发布改变关于国家的回答时更新七个 STATE 文件；当发布增加主要结果时更新 [`lean/Estudio.lean`](lean/Estudio.lean)。
 - [ ] 审计盘点公理，并包含表格“结果与类别 · 前提或表示选择 · 放弃或改变一个条件表明什么”。
 - [ ] 仅当上述所有验证关卡通过时才就绪。
 

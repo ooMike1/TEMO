@@ -282,6 +282,8 @@ Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ah
 - Un límite al tamaño sólo funciona si no deja salida: con un tope sólo al gasto, la misma función puede seguir como una orden a otros, como deuda o fuera del presupuesto. Un tope a lo que la gente paga en total, pague quien pague, sí lo limita.
 - De 20 preguntas de hecho contrastadas con estudios publicados, 5 se responden que sí, 5 que no y 10 dependen de las condiciones. Los países muy desarrollados gastan a través del Estado entre el 21 % y el 58 % del PIB, y los estudios no se ponen de acuerdo en la mejor cifra. Ninguna fuente encontrada demuestra un tamaño óptimo para un Estado entero.
 
+La página [¿Hace falta un Estado?](STATE.es.md) une estas tres partes en una respuesta corta.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
