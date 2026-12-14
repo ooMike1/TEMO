@@ -4,7 +4,7 @@ about: Challenge a premise, result, or proof with a concrete countermodel
 title: "[objection] "
 ---
 
-You may write in any of the seven repository languages. The process is defined in [CONTRIBUTING.md](../../CONTRIBUTING.md).
+You may write in any of the seven repository languages. The process is defined in [CONTRIBUTING.md](https://github.com/ooMike1/etica-comprobable/blob/main/CONTRIBUTING.md).
 
 ### Which result or premise does this target?
 

@@ -1,4 +1,4 @@
-Study verification 2026-12-14T10:49:29+01:00
+Study verification 2026-12-14T12:08:59+01:00
 
 $ elan --version
 elan 4.5.0 (36ddaff58 2026-11-30)
@@ -16,7 +16,7 @@ Lake version 5.0.0-6caaee8 (Lean version 4.19.0)
 exit = 0
 
 $ lake build
-ℹ [1/573] Replayed Estudio_v04
+ℹ [2/844] Replayed Estudio_v04
 info: ././lean/./Estudio_v04.lean:199:0: 'Estudio.grounded_iff_invariant' does not depend on any axioms
 info: ././lean/./Estudio_v04.lean:200:0: 'Estudio.desire_not_complete' does not depend on any axioms
 info: ././lean/./Estudio_v04.lean:201:0: 'Estudio.improves_transitive' does not depend on any axioms
@@ -26,7 +26,7 @@ info: ././lean/./Estudio_v04.lean:204:0: 'Estudio.claim_not_force' does not depe
 info: ././lean/./Estudio_v04.lean:205:0: 'Estudio.voluntary_is_constrained_optimum' depends on axioms: [propext]
 info: ././lean/./Estudio_v04.lean:206:0: 'Estudio.facts_do_not_fix_duties' does not depend on any axioms
 info: ././lean/./Estudio_v04.lean:207:0: 'Estudio.knowledge_not_motivation' does not depend on any axioms
-ℹ [2/573] Replayed Estudio_v05
+ℹ [3/844] Replayed Estudio_v05
 info: ././lean/./Estudio_v05.lean:189:0: 'Estudio05.will_requires_volitional_autonomy' does not depend on any axioms
 info: ././lean/./Estudio_v05.lean:190:0: 'Estudio05.anticipation_consistent' does not depend on any axioms
 info: ././lean/./Estudio_v05.lean:191:0: 'Estudio05.integration_not_necessarily_distress_or_motivation' does not depend on any axioms
@@ -37,7 +37,7 @@ info: ././lean/./Estudio_v05.lean:195:0: 'Estudio05.empty_admissible_no_optimum'
 info: ././lean/./Estudio_v05.lean:196:0: 'Estudio05.unavoidable_loss_compatible_with_optimum' does not depend on any axioms
 info: ././lean/./Estudio_v05.lean:197:0: 'Estudio05.no_imposition_without_ground' does not depend on any axioms
 info: ././lean/./Estudio_v05.lean:198:0: 'Estudio05.adversity_not_sufficient_in_bare_model' does not depend on any axioms
-ℹ [10/573] Replayed Estudio_v06
+ℹ [11/844] Replayed Estudio_v06
 info: ././lean/./Estudio_v06.lean:12:0: 'Estudio.grounded_iff_invariant' does not depend on any axioms
 info: ././lean/./Estudio_v06.lean:13:0: 'Estudio.different_judgment_requires_different_profile' does not depend on any axioms
 info: ././lean/./Estudio_v06.lean:14:0: 'Estudio.desire_not_complete' does not depend on any axioms
@@ -135,7 +135,7 @@ info: ././lean/./Estudio_v06.lean:113:0: 'Estudio06.AutoridadMoral.atender_sin_p
 info: ././lean/./Estudio_v06.lean:114:0: 'Estudio06.AutoridadMoral.criterio_de_credito' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v06.lean:115:0: 'Estudio06.AutoridadMoral.credito_revisable' does not depend on any axioms
 info: ././lean/./Estudio_v06.lean:116:0: 'Estudio06.AutoridadMoral.integridad_sin_ventaja_informativa' does not depend on any axioms
-ℹ [545/573] Replayed Estudio_v07
+ℹ [546/844] Replayed Estudio_v07
 info: ././lean/./Estudio_v07.lean:11:0: 'Estudio07.orientar_sin_todas_las_facultades' depends on axioms: [propext]
 info: ././lean/./Estudio_v07.lean:12:0: 'Estudio07.prediccion_imposible' does not depend on any axioms
 info: ././lean/./Estudio_v07.lean:13:0: 'Estudio07.experiencia_sin_deseo_ni_acceso_ajeno' depends on axioms: [propext]
@@ -278,7 +278,7 @@ info: ././lean/./Estudio_v07.lean:164:0: 'Estudio07.PNA.ausencia_de_imposicion_s
 info: ././lean/./Estudio_v07.lean:165:0: 'Estudio07.PNA.juicio_y_ejecucion_separables' does not depend on any axioms
 info: ././lean/./Estudio_v07.lean:166:0: 'Estudio07.PNA.fines_sin_cota' does not depend on any axioms
 info: ././lean/./Estudio_v07.lean:167:0: 'Estudio07.PNA.atribuciones_simetricas' does not depend on any axioms
-ℹ [556/573] Replayed Estudio_v08
+ℹ [557/844] Replayed Estudio_v08
 info: ././lean/./Estudio_v08.lean:12:0: 'Estudio08.alcance_por_regimen_extremo' does not depend on any axioms
 info: ././lean/./Estudio_v08.lean:13:0: 'Estudio08.alcance_por_regimen_minimo' does not depend on any axioms
 info: ././lean/./Estudio_v08.lean:14:0: 'Estudio08.lo_forzado_es_admisible' does not depend on any axioms
@@ -332,7 +332,7 @@ info: ././lean/./Estudio_v08.lean:77:0: 'Estudio08.el_eco_no_impone' does not de
 info: ././lean/./Estudio_v08.lean:78:0: 'Estudio08.el_eco_deshace_empates' does not depend on any axioms
 info: ././lean/./Estudio_v08.lean:79:0: 'Estudio08.el_eco_disuelve_y_la_suma_impone' does not depend on any axioms
 info: ././lean/./Estudio_v08.lean:80:0: 'Estudio08.imputar_no_es_acreditar' does not depend on any axioms
-ℹ [562/573] Replayed Estudio_v09
+ℹ [563/844] Replayed Estudio_v09
 info: ././lean/./Estudio_v09.lean:7:0: 'Estudio09.alcance_de_la_ruta_de_parfit' does not depend on any axioms
 info: ././lean/./Estudio_v09.lean:8:0: 'Estudio09.egoismo_y_frontera' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v09.lean:9:0: 'Estudio09.dos_salidas_del_egoista' depends on axioms: [propext]
@@ -342,7 +342,7 @@ info: ././lean/./Estudio_v09.lean:14:0: 'Estudio09.alcance_de_la_interpelacion' 
 info: ././lean/./Estudio_v09.lean:17:0: 'Estudio09.alcance_de_la_exigencia' does not depend on any axioms
 info: ././lean/./Estudio_v09.lean:18:0: 'Estudio09.limites_de_la_exigencia' depends on axioms: [propext]
 info: ././lean/./Estudio_v09.lean:21:0: 'Estudio09.el_animal_queda_fuera' depends on axioms: [propext]
-ℹ [567/573] Replayed Estudio_v10
+ℹ [568/844] Replayed Estudio_v10
 info: ././lean/./Estudio_v10.lean:6:0: 'Estudio10.sin_intercambios_solo_dominancia' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v10.lean:7:0: 'Estudio10.alcance_de_la_relevancia' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v10.lean:10:0: 'Estudio10.pequenos_pasos_llevan_a_agregar' depends on axioms: [propext, Quot.sound]
@@ -354,7 +354,7 @@ info: ././lean/./Estudio_v10.lean:17:0: 'Estudio10.porClave_transitiva' depends 
 info: ././lean/./Estudio_v10.lean:18:0: 'Estudio10.el_escalon_puede_estar_en_cualquier_nivel' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v10.lean:21:0: 'Estudio10.ciclo_sin_eleccion_consistente' does not depend on any axioms
 info: ././lean/./Estudio_v10.lean:22:0: 'Estudio10.rescate_en_ciclo' does not depend on any axioms
-ℹ [571/573] Replayed Estudio_v11
+ℹ [572/844] Replayed Estudio_v11
 info: ././lean/./Estudio_v11.lean:5:0: 'Estudio11.separacion_necesaria' does not depend on any axioms
 info: ././lean/./Estudio_v11.lean:6:0: 'Estudio11.alcance_de_la_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v11.lean:9:0: 'Estudio11.la_clase_no_bloquea_por_si_sola' depends on axioms: [propext, Quot.sound]
@@ -363,7 +363,7 @@ info: ././lean/./Estudio_v11.lean:11:0: 'Estudio11.la_mayor_clase_separada' depe
 info: ././lean/./Estudio_v11.lean:14:0: 'Estudio11.el_bien_afectado_no_basta' depends on axioms: [propext]
 info: ././lean/./Estudio_v11.lean:15:0: 'Estudio11.con_gravedad_parcial' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v11.lean:16:0: 'Estudio11.dos_juicios_sin_ciclo' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [576/836] Replayed Estudio_v12
+ℹ [576/844] Replayed Estudio_v12
 info: ././lean/./Estudio_v12.lean:5:0: 'Estudio12.lex_transitiva' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v12.lean:6:0: 'Estudio12.compensacion_exige_monotonia' does not depend on any axioms
 info: ././lean/./Estudio_v12.lean:7:0: 'Estudio12.compensarPrimero_cumple' depends on axioms: [propext, Quot.sound]
@@ -371,12 +371,12 @@ info: ././lean/./Estudio_v12.lean:8:0: 'Estudio12.alcance_de_la_compensacion' de
 info: ././lean/./Estudio_v12.lean:11:0: 'Estudio12.alcance_de_la_reparacion' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v12.lean:12:0: 'Estudio12.la_compensacion_no_decide_la_clase' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v12.lean:15:0: 'Estudio12.el_ejemplo_con_medios' depends on axioms: [propext, Quot.sound]
-ℹ [580/836] Replayed Estudio_v13
+ℹ [580/844] Replayed Estudio_v13
 info: ././lean/./Estudio_v13.lean:5:0: 'Estudio13.unanimidad_finita' depends on axioms: [propext]
 info: ././lean/./Estudio_v13.lean:6:0: 'Estudio13.pareto_ex_ante_y_clase' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v13.lean:9:0: 'Estudio13.la_mas_reacia_fija_el_numero' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v13.lean:12:0: 'Estudio13.el_ejemplo_del_riesgo' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [584/836] Replayed Estudio_v14
+ℹ [584/844] Replayed Estudio_v14
 info: ././lean/./Estudio_v14.lean:5:0: 'Estudio14.el_puente_de_las_muertes' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v14.lean:6:0: 'Estudio14.la_clase_contiene_todas_las_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v14.lean:7:0: 'Estudio14.alcance_de_la_clase_con_muertes' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -385,7 +385,7 @@ info: ././lean/./Estudio_v14.lean:11:0: 'Estudio14.graveEj_transitiva' does not 
 info: ././lean/./Estudio_v14.lean:12:0: 'Estudio14.privacionEj' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v14.lean:13:0: 'Estudio14.el_ejemplo_de_la_privacion' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v14.lean:14:0: 'Estudio14.el_ejemplo_de_la_interrupcion' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [588/836] Replayed Estudio_v15
+ℹ [588/844] Replayed Estudio_v15
 info: ././lean/./Estudio_v15.lean:5:0: 'Estudio15.solo_cuenta_quedarse_sin_nadie' depends on axioms: [propext]
 info: ././lean/./Estudio_v15.lean:6:0: 'Estudio15.la_prima_depende_de_ajenos' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v15.lean:7:0: 'Estudio15.la_prima_contra_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -396,20 +396,20 @@ info: ././lean/./Estudio_v15.lean:15:0: 'Estudio15.ser_infinito_exige_separar' d
 info: ././lean/./Estudio_v15.lean:18:0: 'Estudio15.hay_iff' depends on axioms: [propext]
 info: ././lean/./Estudio_v15.lean:19:0: 'Estudio15.conPrima_cumple' depends on axioms: [propext]
 info: ././lean/./Estudio_v15.lean:20:0: 'Estudio15.el_ejemplo_del_ser_lejano' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [593/836] Replayed Estudio_v16
+ℹ [593/844] Replayed Estudio_v16
 info: ././lean/./Estudio_v16.lean:6:0: 'Estudio16.la_clase_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v16.lean:7:0: 'Estudio16.alcance_sin_transitividad' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v16.lean:10:0: 'Estudio16.sin_maximo_no_hay_eleccion' does not depend on any axioms
 info: ././lean/./Estudio_v16.lean:11:0: 'Estudio16.el_precio_de_la_prioridad' depends on axioms: [propext]
 info: ././lean/./Estudio_v16.lean:14:0: 'Estudio16.el_ejemplo_local' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v16.lean:17:0: 'Estudio16.la_prima_contra_quien_puede_ser_el_ultimo' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [597/836] Replayed Estudio_v17
+ℹ [597/844] Replayed Estudio_v17
 info: ././lean/./Estudio_v17.lean:5:0: 'Estudio17.el_cruce_maximiza_las_ventas' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v17.lean:6:0: 'Estudio17.el_cartel_imita_al_vendedor_unico' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v17.lean:7:0: 'Estudio17.el_precio_que_impide_inventar' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v17.lean:10:0: 'Estudio17.el_juego_limpio_depende_de_la_regla' does not depend on any axioms
 info: ././lean/./Estudio_v17.lean:11:0: 'Estudio17.los_casos' does not depend on any axioms
-ℹ [602/836] Replayed Estudio_v18
+ℹ [602/844] Replayed Estudio_v18
 info: ././lean/./Estudio_v18.lean:6:0: 'Estudio18.lo_no_refutado_admite_contrarios' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v18.lean:7:0: 'Estudio18.superar_una_prueba_no_basta' depends on axioms: [propext]
 info: ././lean/./Estudio_v18.lean:8:0: 'Estudio18.el_indicio_exige_diferencia' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -417,7 +417,7 @@ info: ././lean/./Estudio_v18.lean:11:0: 'Estudio18.la_asimetria_de_la_conciencia
 info: ././lean/./Estudio_v18.lean:12:0: 'Estudio18.creer_sin_sentir' does not depend on any axioms
 info: ././lean/./Estudio_v18.lean:15:0: 'Estudio18.la_precaucion_es_la_regla_segura_mas_estrecha' does not depend on any axioms
 info: ././lean/./Estudio_v18.lean:16:0: 'Estudio18.los_casos' does not depend on any axioms
-ℹ [607/836] Replayed Estudio_v19
+ℹ [607/844] Replayed Estudio_v19
 info: ././lean/./Estudio_v19.lean:6:0: 'Estudio19.si_nadie_pierde' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v19.lean:7:0: 'Estudio19.si_merecen_vivirse' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v19.lean:8:0: 'Estudio19.la_cooperacion_basta_sin_sumar' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -427,7 +427,7 @@ info: ././lean/./Estudio_v19.lean:13:0: 'Estudio19.crecer_de_uno_en_uno' depends
 info: ././lean/./Estudio_v19.lean:14:0: 'Estudio19.la_cooperacion_tiene_un_limite' does not depend on any axioms
 info: ././lean/./Estudio_v19.lean:15:0: 'Estudio19.la_suma_llega_a_la_conclusion_de_parfit' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v19.lean:18:0: 'Estudio19.la_neutralidad_no_es_igualdad' does not depend on any axioms
-ℹ [612/836] Replayed Estudio_v20
+ℹ [612/844] Replayed Estudio_v20
 info: ././lean/./Estudio_v20.lean:6:0: 'Estudio20.el_saber_sirve_a_quien_lo_tiene' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v20.lean:7:0: 'Estudio20.una_verdad_suelta_puede_empeorar' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v20.lean:10:0: 'Estudio20.la_mentira_decide_por_el_otro' depends on axioms: [propext, Quot.sound]
@@ -435,7 +435,7 @@ info: ././lean/./Estudio_v20.lean:11:0: 'Estudio20.la_verdad_al_agresor' depends
 info: ././lean/./Estudio_v20.lean:14:0: 'Estudio20.suma_de_efectos' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v20.lean:15:0: 'Estudio20.el_saldo_depende_de_quien_recibe' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v20.lean:16:0: 'Estudio20.la_voluntad_no_se_ve' depends on axioms: [propext, Quot.sound]
-ℹ [618/836] Replayed Estudio_v21
+ℹ [618/844] Replayed Estudio_v21
 info: ././lean/./Estudio_v21.lean:7:0: 'Estudio21.mantener_con_toda_la_verdad' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v21.lean:8:0: 'Estudio21.solo_obliga_lo_mejor_en_todo' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v21.lean:11:0: 'Estudio21.cambiar_a_peor_exige_un_error' depends on axioms: [propext, Quot.sound]
@@ -443,7 +443,7 @@ info: ././lean/./Estudio_v21.lean:12:0: 'Estudio21.el_error_comun_no_da_razon_pa
 info: ././lean/./Estudio_v21.lean:13:0: 'Estudio21.ni_cambiar_ni_mantener_ganan_siempre' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v21.lean:16:0: 'Estudio21.la_tentacion_no_se_ve' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v21.lean:19:0: 'Estudio21.romper_pagando' depends on axioms: [propext, Quot.sound]
-ℹ [624/836] Replayed Estudio_v22
+ℹ [624/844] Replayed Estudio_v22
 info: ././lean/./Estudio_v22.lean:7:0: 'Estudio22.lo_debido_no_es_lo_mejor' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v22.lean:8:0: 'Estudio22.no_desperdiciar_no_decide_los_mineros' does not depend on any axioms
 info: ././lean/./Estudio_v22.lean:11:0: 'Estudio22.hay_maximo' depends on axioms: [propext, Quot.sound]
@@ -453,7 +453,7 @@ info: ././lean/./Estudio_v22.lean:16:0: 'Estudio22.cuando_obliga_ayudar' depends
 info: ././lean/./Estudio_v22.lean:17:0: 'Estudio22.la_suma_no_deja_merito' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v22.lean:20:0: 'Estudio22.el_estanque_y_la_granada' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v22.lean:21:0: 'Estudio22.tres_reglas_una_familia' depends on axioms: [propext, Quot.sound]
-ℹ [629/836] Replayed Estudio_v23
+ℹ [629/844] Replayed Estudio_v23
 info: ././lean/./Estudio_v23.lean:6:0: 'Estudio23.par_dentro' depends on axioms: [propext]
 info: ././lean/./Estudio_v23.lean:7:0: 'Estudio23.hay_mejor_si_alfa_y_gamma' depends on axioms: [propext]
 info: ././lean/./Estudio_v23.lean:8:0: 'Estudio23.el_mejor_es_el_revelado' depends on axioms: [propext]
@@ -467,7 +467,7 @@ info: ././lean/./Estudio_v23.lean:17:0: 'Estudio23.lo_que_se_lee_sin_saber' depe
 info: ././lean/./Estudio_v23.lean:20:0: 'Estudio23.sin_mejor_detras' depends on axioms: [propext]
 info: ././lean/./Estudio_v23.lean:21:0: 'Estudio23.la_prioridad_no_deja_mejor' depends on axioms: [propext]
 info: ././lean/./Estudio_v23.lean:22:0: 'Estudio23.la_cortesia_no_tiene_mejor' depends on axioms: [propext]
-ℹ [634/836] Replayed Estudio_v24
+ℹ [634/844] Replayed Estudio_v24
 info: ././lean/./Estudio_v24.lean:6:0: 'Estudio24.las_reglas_no_ven_la_devolucion' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v24.lean:9:0: 'Estudio24.exigir_lo_que_se_ve' depends on axioms: [propext]
 info: ././lean/./Estudio_v24.lean:10:0: 'Estudio24.en_especie_y_en_dinero' depends on axioms: [propext, Quot.sound]
@@ -477,7 +477,7 @@ info: ././lean/./Estudio_v24.lean:13:0: 'Estudio24.aprovechar_sabiendo_el_precio
 info: ././lean/./Estudio_v24.lean:16:0: 'Estudio24.el_deber_va_antes' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v24.lean:17:0: 'Estudio24.cumplir_o_avisar' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v24.lean:18:0: 'Estudio24.la_urgencia_segun_lo_sabido' depends on axioms: [propext, Quot.sound]
-ℹ [641/836] Replayed Estudio_v25
+ℹ [641/844] Replayed Estudio_v25
 info: ././lean/./Estudio_v25.lean:8:0: 'Estudio25.hay_deberes_no_decide' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v25.lean:11:0: 'Estudio25.primero_elige' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v25.lean:12:0: 'Estudio25.el_primer_principio' depends on axioms: [propext, Quot.sound]
@@ -488,7 +488,7 @@ info: ././lean/./Estudio_v25.lean:20:0: 'Estudio25.quitar_deja' depends on axiom
 info: ././lean/./Estudio_v25.lean:21:0: 'Estudio25.cabe' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v25.lean:22:0: 'Estudio25.el_primer_deber' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v25.lean:25:0: 'Estudio25.el_nihilismo_segun_como_se_cuente' depends on axioms: [propext, Quot.sound]
-ℹ [647/836] Replayed Estudio_v26
+ℹ [647/844] Replayed Estudio_v26
 info: ././lean/./Estudio_v26.lean:7:0: 'Estudio26.suma_igual' depends on axioms: [propext]
 info: ././lean/./Estudio_v26.lean:8:0: 'Estudio26.suma_mayor' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v26.lean:9:0: 'Estudio26.el_dilema_del_origen' depends on axioms: [propext, Quot.sound]
@@ -496,7 +496,7 @@ info: ././lean/./Estudio_v26.lean:10:0: 'Estudio26.si_la_intuicion_responde_a_la
 info: ././lean/./Estudio_v26.lean:13:0: 'Estudio26.el_acuerdo_segun_el_origen' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v26.lean:16:0: 'Estudio26.lo_que_se_impone' does not depend on any axioms
 info: ././lean/./Estudio_v26.lean:19:0: 'Estudio26.el_relato_no_vale_mas_que_la_experiencia' depends on axioms: [propext, Quot.sound]
-ℹ [654/836] Replayed Estudio_v27
+ℹ [654/844] Replayed Estudio_v27
 info: ././lean/./Estudio_v27.lean:8:0: 'Estudio27.el_problema_del_mal' does not depend on any axioms
 info: ././lean/./Estudio_v27.lean:11:0: 'Estudio27.cantor' does not depend on any axioms
 info: ././lean/./Estudio_v27.lean:12:0: 'Estudio27.saber_todo_sin_conjunto' does not depend on any axioms
@@ -506,7 +506,7 @@ info: ././lean/./Estudio_v27.lean:19:0: 'Estudio27.lo_general_y_lo_primero' does
 info: ././lean/./Estudio_v27.lean:20:0: 'Estudio27.eutifron' does not depend on any axioms
 info: ././lean/./Estudio_v27.lean:23:0: 'Estudio27.negar_la_verdad' does not depend on any axioms
 info: ././lean/./Estudio_v27.lean:24:0: 'Estudio27.negar_el_bien' does not depend on any axioms
-ℹ [662/836] Replayed Estudio_v28
+ℹ [662/844] Replayed Estudio_v28
 info: ././lean/./Estudio_v28.lean:9:0: 'Estudio28.valido_no_es_verdadero' does not depend on any axioms
 info: ././lean/./Estudio_v28.lean:12:0: 'Estudio28.saber_lo_deducido' does not depend on any axioms
 info: ././lean/./Estudio_v28.lean:15:0: 'Estudio28.conocimiento_nuevo' does not depend on any axioms
@@ -515,33 +515,33 @@ info: ././lean/./Estudio_v28.lean:19:0: 'Estudio28.la_regla_no_es_premisa' does 
 info: ././lean/./Estudio_v28.lean:22:0: 'Estudio28.no_poder_negar' does not depend on any axioms
 info: ././lean/./Estudio_v28.lean:23:0: 'Estudio28.razonamiento_logico' does not depend on any axioms
 info: ././lean/./Estudio_v28.lean:26:0: 'Estudio28.del_bien_al_deber' does not depend on any axioms
-ℹ [668/836] Replayed Estudio_v29
+ℹ [668/844] Replayed Estudio_v29
 info: ././lean/./Estudio_v29.lean:7:0: 'Estudio29.axiomas_de_la_verdad' does not depend on any axioms
 info: ././lean/./Estudio_v29.lean:10:0: 'Estudio29.saber_no_empeora_en_promedio' does not depend on any axioms
 info: ././lean/./Estudio_v29.lean:13:0: 'Estudio29.imponer_la_verdad' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v29.lean:16:0: 'Estudio29.ninguna_explica_todo_mejor' does not depend on any axioms
 info: ././lean/./Estudio_v29.lean:17:0: 'Estudio29.el_bien_y_el_mal_como_indicios' does not depend on any axioms
-ℹ [674/836] Replayed Estudio_v30
+ℹ [674/844] Replayed Estudio_v30
 info: ././lean/./Estudio_v30.lean:7:0: 'Estudio30.bueno_es_mejor' does not depend on any axioms
 info: ././lean/./Estudio_v30.lean:10:0: 'Estudio30.mejor_que_su_ausencia' does not depend on any axioms
 info: ././lean/./Estudio_v30.lean:13:0: 'Estudio30.mejor_que_lo_indiferente' does not depend on any axioms
 info: ././lean/./Estudio_v30.lean:16:0: 'Estudio30.sin_bien_supremo' does not depend on any axioms
-ℹ [679/836] Replayed Estudio_v31
+ℹ [679/844] Replayed Estudio_v31
 info: ././lean/./Estudio_v31.lean:6:0: 'Estudio31.lo_mejor_es_bueno' does not depend on any axioms
 info: ././lean/./Estudio_v31.lean:9:0: 'Estudio31.bueno_mejor_que_malo' does not depend on any axioms
 info: ././lean/./Estudio_v31.lean:12:0: 'Estudio31.lo_mejor_absoluto' does not depend on any axioms
 info: ././lean/./Estudio_v31.lean:13:0: 'Estudio31.limites_de_lo_mejor_absoluto' does not depend on any axioms
-ℹ [684/836] Replayed Estudio_v32
+ℹ [684/844] Replayed Estudio_v32
 info: ././lean/./Estudio_v32.lean:6:0: 'Estudio32.mejor_bien_conocido' does not depend on any axioms
 info: ././lean/./Estudio_v32.lean:9:0: 'Estudio32.el_menos_malo' does not depend on any axioms
 info: ././lean/./Estudio_v32.lean:12:0: 'Estudio32.objetivo_y_conocido' does not depend on any axioms
-ℹ [690/836] Replayed Estudio_v33
+ℹ [690/844] Replayed Estudio_v33
 info: ././lean/./Estudio_v33.lean:7:0: 'Estudio33.sin_juez_comun' does not depend on any axioms
 info: ././lean/./Estudio_v33.lean:10:0: 'Estudio33.titulos_enfrentados' does not depend on any axioms
 info: ././lean/./Estudio_v33.lean:11:0: 'Estudio33.premisas_que_se_quedan' does not depend on any axioms
 info: ././lean/./Estudio_v33.lean:14:0: 'Estudio33.imaginar_y_conocer' does not depend on any axioms
 info: ././lean/./Estudio_v33.lean:17:0: 'Estudio33.lo_que_no_fija_la_logica' does not depend on any axioms
-ℹ [696/836] Replayed Estudio_v34
+ℹ [696/844] Replayed Estudio_v34
 info: ././lean/./Estudio_v34.lean:7:0: 'Estudio34.no_obedecer_no_prohibe_forzar' does not depend on any axioms
 info: ././lean/./Estudio_v34.lean:10:0: 'Estudio34.simetria_bloquea_mandato' does not depend on any axioms
 info: ././lean/./Estudio_v34.lean:11:0: 'Estudio34.tirano_y_desempate' does not depend on any axioms
@@ -549,129 +549,130 @@ info: ././lean/./Estudio_v34.lean:14:0: 'Estudio34.jerarquia_del_poder' does not
 info: ././lean/./Estudio_v34.lean:15:0: 'Estudio34.dilemas_y_promesas' does not depend on any axioms
 info: ././lean/./Estudio_v34.lean:16:0: 'Estudio34.puente_y_titulos_interpersonales' does not depend on any axioms
 info: ././lean/./Estudio_v34.lean:19:0: 'Estudio34.limites_del_nucleo_ampliado' does not depend on any axioms
-ℹ [702/836] Replayed Estudio_v35
+ℹ [702/844] Replayed Estudio_v35
 info: ././lean/./Estudio_v35.lean:7:0: 'Estudio35.choque_libertad_y_pareto' does not depend on any axioms
 info: ././lean/./Estudio_v35.lean:10:0: 'Estudio35.tolerancia_concilia' does not depend on any axioms
 info: ././lean/./Estudio_v35.lean:13:0: 'Estudio35.juego_y_pacto' does not depend on any axioms
 info: ././lean/./Estudio_v35.lean:16:0: 'Estudio35.choque_sin_pareto' does not depend on any axioms
-ℹ [708/836] Replayed Estudio_v36
+ℹ [708/844] Replayed Estudio_v36
 info: ././lean/./Estudio_v36.lean:7:0: 'Estudio36.alcance_del_cuidado' does not depend on any axioms
 info: ././lean/./Estudio_v36.lean:10:0: 'Estudio36.valUniversal_perm' does not depend on any axioms
 info: ././lean/./Estudio_v36.lean:11:0: 'Estudio36.selectivo_y_universal' does not depend on any axioms
 info: ././lean/./Estudio_v36.lean:14:0: 'Estudio36.limites_del_amor' does not depend on any axioms
 info: ././lean/./Estudio_v36.lean:17:0: 'Estudio36.amor_bajo_justicia' does not depend on any axioms
-ℹ [714/836] Replayed Estudio_v37
+ℹ [714/844] Replayed Estudio_v37
 info: ././lean/./Estudio_v37.lean:7:0: 'Estudio37.unanimidad_y_mayoria' does not depend on any axioms
 info: ././lean/./Estudio_v37.lean:10:0: 'Estudio37.ventaja_descentralizada' does not depend on any axioms
 info: ././lean/./Estudio_v37.lean:13:0: 'Estudio37.limites_descentralizacion' does not depend on any axioms
 info: ././lean/./Estudio_v37.lean:16:0: 'Estudio37.subsidiariedad_supera_extremos' does not depend on any axioms
-ℹ [720/836] Replayed Estudio_v38
+ℹ [720/844] Replayed Estudio_v38
 info: ././lean/./Estudio_v38.lean:7:0: 'Estudio38.alcance_de_la_reparacion' does not depend on any axioms
 info: ././lean/./Estudio_v38.lean:10:0: 'Estudio38.culpa_y_reparacion' does not depend on any axioms
 info: ././lean/./Estudio_v38.lean:13:0: 'Estudio38.medio_y_colateral' does not depend on any axioms
 info: ././lean/./Estudio_v38.lean:16:0: 'Estudio38.responsabilidad_en_cadena' does not depend on any axioms
-ℹ [726/836] Replayed Estudio_v39
+ℹ [726/844] Replayed Estudio_v39
 info: ././lean/./Estudio_v39.lean:7:0: 'Estudio39.empate_entre_inocentes' does not depend on any axioms
 info: ././lean/./Estudio_v39.lean:10:0: 'Estudio39.quien_responde_por_el_dano' does not depend on any axioms
 info: ././lean/./Estudio_v39.lean:13:0: 'Estudio39.limite_del_fondo_ante_imprudencia' depends on axioms: [propext]
 info: ././lean/./Estudio_v39.lean:16:0: 'Estudio39.respaldo_sin_perdon' depends on axioms: [propext]
-ℹ [732/836] Replayed Estudio_v40
+ℹ [732/844] Replayed Estudio_v40
 info: ././lean/./Estudio_v40.lean:7:0: 'Estudio40.jerarquia_exige_reciprocidad' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v40.lean:10:0: 'Estudio40.nadie_juez_en_propia_causa' does not depend on any axioms
 info: ././lean/./Estudio_v40.lean:13:0: 'Estudio40.contrapesos_y_colusion' does not depend on any axioms
 info: ././lean/./Estudio_v40.lean:16:0: 'Estudio40.reciprocidad_en_subsidiariedad' does not depend on any axioms
-ℹ [738/836] Replayed Estudio_v41
+ℹ [738/844] Replayed Estudio_v41
 info: ././lean/./Estudio_v41.lean:7:0: 'Estudio41.parcialidad_bajo_anonimato' does not depend on any axioms
 info: ././lean/./Estudio_v41.lean:10:0: 'Estudio41.esfera_privada_y_nepotismo' does not depend on any axioms
 info: ././lean/./Estudio_v41.lean:13:0: 'Estudio41.limites_frente_a_terceros' does not depend on any axioms
 info: ././lean/./Estudio_v41.lean:16:0: 'Estudio41.origen_de_los_vinculos' does not depend on any axioms
-ℹ [744/836] Replayed Estudio_v42
+ℹ [744/844] Replayed Estudio_v42
 info: ././lean/./Estudio_v42.lean:7:0: 'Estudio42.consistencia_unificada' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v42.lean:10:0: 'Estudio42.independencia_de_pilares' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v42.lean:13:0: 'Estudio42.pluralidad_y_fronteras' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v42.lean:16:0: 'Estudio42.mapa_de_las_tres_zonas' depends on axioms: [propext, Quot.sound]
-ℹ [750/836] Replayed Estudio_v43
+ℹ [750/844] Replayed Estudio_v43
 info: ././lean/./Estudio_v43.lean:7:0: 'Estudio43.reciprocidad_entre_generaciones' does not depend on any axioms
 info: ././lean/./Estudio_v43.lean:10:0: 'Estudio43.proteccion_de_no_cooperantes' does not depend on any axioms
 info: ././lean/./Estudio_v43.lean:13:0: 'Estudio43.danos_por_interdependencia' does not depend on any axioms
 info: ././lean/./Estudio_v43.lean:16:0: 'Estudio43.sintesis_mozi_y_mencio' does not depend on any axioms
-ℹ [756/836] Replayed Estudio_v44
+ℹ [756/844] Replayed Estudio_v44
 info: ././lean/./Estudio_v44.lean:7:0: 'Estudio44.ventaja_del_calculo_con_precios' does not depend on any axioms
 info: ././lean/./Estudio_v44.lean:10:0: 'Estudio44.hecho_no_basta_sin_premisa' does not depend on any axioms
 info: ././lean/./Estudio_v44.lean:13:0: 'Estudio44.cegueras_del_precio_solo' does not depend on any axioms
 info: ././lean/./Estudio_v44.lean:16:0: 'Estudio44.limites_morales_del_mercado' does not depend on any axioms
-ℹ [762/836] Replayed Estudio_v45
+ℹ [762/844] Replayed Estudio_v45
 info: ././lean/./Estudio_v45.lean:7:0: 'Estudio45.erosion_del_margen_y_limite_de_la_media' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v45.lean:10:0: 'Estudio45.monopolios_sin_estado' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v45.lean:13:0: 'Estudio45.margen_temporal_e_innovacion' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v45.lean:16:0: 'Estudio45.captura_regulatoria_y_libre_entrada' depends on axioms: [propext, Quot.sound]
-ℹ [768/836] Replayed Estudio_v46
+ℹ [768/844] Replayed Estudio_v46
 info: ././lean/./Estudio_v46.lean:12:0: 'Estudio46.presion_social_y_sus_limites' depends on axioms: [propext]
 info: ././lean/./Estudio_v46.lean:13:0: 'Estudio46.desplazamiento_moral_por_multa' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v46.lean:14:0: 'Estudio46.complejidad_legal_opacidad_y_barrera' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v46.lean:15:0: 'Estudio46.criterio_ley_sobrante_y_frontera' depends on axioms: [propext, Quot.sound]
-ℹ [774/836] Replayed Estudio_v47
+ℹ [774/844] Replayed Estudio_v47
 info: ././lean/./Estudio_v47.lean:12:0: 'Estudio47.asimetria_y_supervivencia_tolerancia' depends on axioms: [propext]
 info: ././lean/./Estudio_v47.lean:13:0: 'Estudio47.corte_entre_ideas_y_fuerza' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v47.lean:14:0: 'Estudio47.captura_del_censor' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v47.lean:15:0: 'Estudio47.frontera_defensa_tolerancia' depends on axioms: [propext, Quot.sound]
-ℹ [780/836] Replayed Estudio_v48
+ℹ [780/844] Replayed Estudio_v48
 info: ././lean/./Estudio_v48.lean:12:0: 'Estudio48.causa_y_estado_alterado' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v48.lean:13:0: 'Estudio48.testigos_contradictorios_y_autoridad' does not depend on any axioms
 info: ././lean/./Estudio_v48.lean:14:0: 'Estudio48.legitimacion_mistica_rompe_control' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v48.lean:15:0: 'Estudio48.esfera_espiritual_y_frontera' depends on axioms: [propext, Quot.sound]
-ℹ [786/836] Replayed Estudio_v49
+ℹ [786/844] Replayed Estudio_v49
 info: ././lean/./Estudio_v49.lean:12:0: 'Estudio49.verificacion_abierta_sin_arbitro' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v49.lean:13:0: 'Estudio49.frontera_fisica_y_oraculo' depends on axioms: [propext]
 info: ././lean/./Estudio_v49.lean:14:0: 'Estudio49.concentracion_y_bienes_comunes' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v49.lean:15:0: 'Estudio49.herramienta_digital_y_frontera' depends on axioms: [propext, Quot.sound]
-ℹ [792/836] Replayed Estudio_v50
+ℹ [792/844] Replayed Estudio_v50
 info: ././lean/./Estudio_v50.lean:12:0: 'Estudio50.limites_minimizacion_extrema' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v50.lean:13:0: 'Estudio50.cuotas_desiguales_y_regeneracion' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v50.lean:14:0: 'Estudio50.sobrecarga_reparacion_y_supererogacion' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v50.lean:15:0: 'Estudio50.sustitucion_limpia_y_frontera' depends on axioms: [propext, Quot.sound]
-ℹ [798/836] Replayed Estudio_v51
+ℹ [798/844] Replayed Estudio_v51
 info: ././lean/./Estudio_v51.lean:12:0: 'Estudio51.reforma_gradual_y_reversibilidad' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v51.lean:13:0: 'Estudio51.caducidad_y_poda_normativa' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v51.lean:14:0: 'Estudio51.portabilidad_y_monopolio_de_red' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v51.lean:15:0: 'Estudio51.segunda_oportunidad_y_frontera' depends on axioms: [propext, Quot.sound]
-ℹ [803/836] Replayed Estudio_v52
+ℹ [804/844] Replayed Estudio_v52
 info: ././lean/./Estudio_v52.lean:12:0: 'Estudio52.escudo_persona_juridica_y_operador' depends on axioms: [propext]
 info: ././lean/./Estudio_v52.lean:13:0: 'Estudio52.creador_operador_y_tutela' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v52.lean:14:0: 'Estudio52.responsabilidad_civil_y_estatuto_moral' does not depend on any axioms
 info: ././lean/./Estudio_v52.lean:15:0: 'Estudio52.encaje_marco_y_frontera_ia' depends on axioms: [propext, Quot.sound]
-ℹ [808/836] Replayed Estudio_v53
+ℹ [810/844] Replayed Estudio_v53
 info: ././lean/./Estudio_v53.lean:12:0: 'Estudio53.control_parametrico_y_apatia' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v53.lean:13:0: 'Estudio53.cuidado_sin_sumar_personas' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v53.lean:14:0: 'Estudio53.precios_con_ruido_y_plan_adaptativo' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v53.lean:15:0: 'Estudio53.tension_entre_pilares_y_limites' depends on axioms: [propext, Quot.sound]
-ℹ [813/836] Replayed Estudio_v54
+ℹ [816/844] Replayed Estudio_v54
 info: ././lean/./Estudio_v54.lean:12:0: 'Estudio54.efecto_trinquete_emergencias' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v54.lean:13:0: 'Estudio54.privilegios_concentrados_y_frenos' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v54.lean:14:0: 'Estudio54.rotacion_y_desgaste_del_poder' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v54.lean:15:0: 'Estudio54.presupuesto_y_franja_sana' depends on axioms: [propext, Quot.sound]
-ℹ [818/836] Replayed Estudio_v55
+ℹ [822/844] Replayed Estudio_v55
 info: ././lean/./Estudio_v55.lean:12:0: 'Estudio55.brecha_precaucion_y_origenes' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v55.lean:13:0: 'Estudio55.pistas_independientes_del_sustrato' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v55.lean:14:0: 'Estudio55.precaucion_escalonada_y_capacidades' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v55.lean:15:0: 'Estudio55.estatuto_ia_y_tres_zonas' depends on axioms: [propext, Quot.sound]
-ℹ [823/836] Replayed Estudio_v56
+ℹ [828/844] Replayed Estudio_v56
 info: ././lean/./Estudio_v56.lean:12:0: 'Estudio56.exclusion_unilateral_y_llegada' depends on axioms: [propext]
 info: ././lean/./Estudio_v56.lean:13:0: 'Estudio56.provisos_escasez_y_subsistencia' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v56.lean:14:0: 'Estudio56.valor_anadido_renta_y_valuador' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v56.lean:15:0: 'Estudio56.regimenes_propiedad_y_tres_zonas' depends on axioms: [propext, Quot.sound]
-ℹ [828/836] Replayed Estudio_v57
+ℹ [834/844] Replayed Estudio_v57
 info: ././lean/./Estudio_v57.lean:12:0: 'Estudio57.fuerza_de_la_afirmacion_y_datos' depends on axioms: [propext, Quot.sound]
 info: ././lean/./Estudio_v57.lean:13:0: 'Estudio57.vigilancia_de_todo_el_sistema' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v57.lean:14:0: 'Estudio57.confiar_sin_promesa' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v57.lean:15:0: 'Estudio57.dano_gradual_y_umbral' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [834/836] Replayed Estudio_v58
+✔ [840/844] Built Estudio_v58.JudgesWithoutState
+ℹ [841/844] Built Estudio_v58
 info: ././lean/./Estudio_v58.lean:13:0: 'Estudio58.hueco_y_poder_necesario' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v58.lean:14:0: 'Estudio58.reputacion_y_tamano' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v58.lean:15:0: 'Estudio58.bienes_publicos_voluntarios' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v58.lean:16:0: 'Estudio58.jueces_sin_estado' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: ././lean/./Estudio_v58.lean:17:0: 'Estudio58.poder_y_su_guardian' depends on axioms: [propext, Classical.choice, Quot.sound]
-ℹ [835/836] Built Estudio
+ℹ [843/844] Built Estudio
 info: ././lean/./Estudio.lean:61:0: 'Estudio.grounded_iff_invariant' does not depend on any axioms
 info: ././lean/./Estudio.lean:62:0: 'Estudio.facts_do_not_fix_duties' does not depend on any axioms
 info: ././lean/./Estudio.lean:63:0: 'Estudio.claim_not_force' does not depend on any axioms

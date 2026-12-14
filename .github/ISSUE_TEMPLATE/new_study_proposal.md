@@ -4,7 +4,7 @@ about: Propose a new release (v0.59 onward) with its question and premises
 title: "[proposal] "
 ---
 
-You may write in any of the seven repository languages. The process is defined in [CONTRIBUTING.md](../../CONTRIBUTING.md).
+You may write in any of the seven repository languages. The process is defined in [CONTRIBUTING.md](https://github.com/ooMike1/etica-comprobable/blob/main/CONTRIBUTING.md).
 
 ### Question the release would address
 

@@ -74,7 +74,7 @@ Locke listed what is missing without a government: an "established, settled, kno
 
 - **A common measure ends revenge.** If both measure exactly, or accept a judge who does, nothing is left to answer after the first return. No force is needed.
 - **Without it, revenge grows.** If everyone feels a blow as larger than it was, each one is larger than the last, without limit. The exchange ends if and only if the first excess is let go.
-- **Networks.** Keeping the peace always allows closing the market if and only if neither `gc` nor `ge` exceeds `ga`. Otherwise, some strength keeps the peace with an open market.
+- **Networks.** Keeping the peace always allows closing the market if and only if neither `gc` nor `ge` exceeds `ga`. If one of them does, and it is not negative, some strength keeps the peace with an open market.
 - **If arbitration suits each member** (`ga < 0`), peace needs no common force.
 
 [Judges without a State](../lean/Estudio_v58/JudgesWithoutState.lean)
@@ -201,7 +201,7 @@ The register from [v0.9](estudio_v09.md#7-registro-de-supuestos) and the additio
 
 ## 12. Balance
 
-Release v0.58 does not prove that the State is needed, nor that it is not. It proves what the answer depends on. **Compulsory power is needed exactly where voluntary means leave more victims than a society accepts. It is justified only as far as that gap goes, and it is safe only if it can be controlled. Size, public goods, and the need for a judge are not enough as arguments by themselves. Whoever defends a State must show the gap. Whoever rejects it must show how it is covered, or say openly which victims are left without cover.**
+Release v0.58 does not prove that the State is needed, nor that it is not. It proves what the answer depends on. **If the goal is that nobody gains by harming another, compulsory power is needed exactly where voluntary means leave more victims than a society accepts. Power beyond the largest gap adds nothing to that goal, and no power is safe unless it can be controlled. Size, public goods, and the need for a judge are not enough as arguments by themselves. Whoever defends a State must show the gap. Whoever rejects it must show how it is covered, or say openly which victims are left without cover.**
 
 ## Sources
 

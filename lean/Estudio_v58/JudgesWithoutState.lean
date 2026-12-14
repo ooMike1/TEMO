@@ -22,8 +22,8 @@ will gains `ge`. Cowen argues that a network able to keep the peace can also clo
 market and become a State. Caplan and Stringham deny it.
 
 4. **The dispute is about three numbers.** Every network that keeps the peace can also
-   close the market if and only if neither `gc` nor `ge` exceeds `ga`. Otherwise some
-   strength keeps the peace with an open market.
+   close the market if and only if neither `gc` nor `ge` exceeds `ga`. If one of them
+   does, and it is not negative, some strength keeps the peace with an open market.
 5. **If arbitration suits each member** (`ga < 0`), peace needs no common force.
 -/
 

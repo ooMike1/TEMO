@@ -39,3 +39,10 @@ The register is descriptive evidence, not proof. The following limits apply to i
 6. **What is not proved.** That a power is needed does not show who may hold it, that it must be a single one, that rivals may be banned, or that everyone may be made to pay for it. Those questions are left for the next release.
 7. **Quotations.** The verbatim quotes in the study were checked against their source: Weber in Kim (2022), Locke (§§ 13 and 124–126), and Hobbes (chs. 13 and 17). The quotes from Cowen (1992) are taken from Caplan and Stringham (2003), and the source list says so. All other references are stated in indirect prose.
 8. **Enumerations.** Python checks every case within the stated bounds. These are independent finite checks and do not replace the Lean proofs.
+
+## Corrections after publication
+
+The same day, a review of the published release found two sentences that said more than their theorems. No theorem, proof, or figure changes.
+
+1. Section 5 of the study and the comment that opens `JudgesWithoutState` said that, whenever `gc` or `ge` exceeds `ga`, some strength keeps the peace with an open market. With a strength that cannot be negative, this also requires that gain not to be negative, as part (4) of `jueces_sin_estado` states.
+2. The balance said that compulsory power "is justified only as far as that gap goes". Justification is a value judgment that no theorem proves. The sentence now says what is proved: for that goal, power beyond the largest gap adds nothing.
