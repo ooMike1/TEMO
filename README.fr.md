@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.55** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SYNTHESIS.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -23,7 +23,7 @@ Son utilité pratique est plus précise : **poser chaque hypothèse sur la table
 À partir de cette base — compter tout être sensible, traitement égal et ne pas contraindre sans raison légitime —, l'étude se traduit en sept règles pour décider au quotidien :
 
 1. **Exigez une raison légitime pour commander.** Force, besoin, majorité ou savoir supérieur ne suffisent pas seuls pour commander à autrui ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
-2. **Soyez prudent dans le doute et honnête sur la vérité.** En cas de doute sur la sensibilité d'un autre être, protégez-le ([v0.18](versiones/estudio_v18.md)) ; ne mentez pas à qui décide ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)) et choisissez l'option sûre avec ce que vous savez ([v0.22](versiones/estudio_v22.md)).
+2. **Soyez prudent dans le doute et honnête sur la vérité.** En cas de doute sur la sensibilité d'un autre être, séparez le doute légitime des indices positifs sans écarter des systèmes simplement parce que leur langage a été appris de textes humains ([v0.18](versiones/estudio_v18.md), [v0.55](versiones/study_v55.md)) ; ne mentez pas à qui décide ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)) et choisissez l'option sûre avec ce que vous savez ([v0.22](versiones/estudio_v22.md)).
 3. **Passez des accords propres et tenez parole.** Un accord vaut s'il est libre, clair et respectueux des tiers ([v0.17](versiones/estudio_v17.md)) ; si quelqu'un dépend de vous, tenez parole ou prévenez à temps ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md)).
 4. **Séparez affection privée et charge commune.** Privilégiez les vôtres avec vos propres moyens sans nuire à personne ([v0.36](versiones/estudio_v36.md)) ; dans un poste ou fonds public, jugez au mérite et récusez-vous face à un proche ([v0.41](versiones/estudio_v41.md)).
 5. **Réparez le dommage réel et partagez les grands accidents.** Séparez faute et réparation en reconnaissant le préjudice moral ([v0.38](versiones/estudio_v38.md)), couvrez les graves accidents fortuits par un fonds de cette activité et protégez le seuil vital lors du recouvrement de dettes ([v0.39](versiones/estudio_v39.md), [v0.51](versiones/estudio_v51.md)).
@@ -32,11 +32,11 @@ Son utilité pratique est plus précise : **poser chaque hypothèse sur la table
 
 ## Comment fonctionne une société ouverte sous ces règles
 
-L'idée directrice est de toujours choisir **le moyen le plus léger qui fonctionne** : laisser prix, accords, idées débattables, spiritualité volontaire et vie quotidienne à l'initiative et à la morale partagée, et réserver la loi à ce que cela ne suffit pas à couvrir. Ce socle minimal assure la réparation face à la force, au vol et à la fraude, des contrats clairs entre inconnus, des procès fondés sur des preuves, un opérateur identifiable et solvable derrière chaque IA autonome, des réseaux ouverts contre les monopoles et des limites contre l'épuisement des ressources communes ([v0.37](versiones/estudio_v37.md)–[v0.54](versiones/estudio_v54.md)).
+L'idée directrice est de toujours choisir **le moyen le plus léger qui fonctionne** : laisser prix, accords, idées débattables, spiritualité volontaire et vie quotidienne à l'initiative et à la morale partagée, et réserver la loi à ce que cela ne suffit pas à couvrir. Ce socle minimal assure la réparation face à la force, au vol et à la fraude, des contrats clairs entre inconnus, des procès fondés sur des preuves, un opérateur identifiable et solvable derrière chaque IA autonome, des réseaux ouverts contre les monopoles et des limites contre l'épuisement des ressources communes ([v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)).
 
 L'étude répartit l'ensemble en **trois zones** ([v0.42](versiones/estudio_v42.md)) :
 
-- **Zone objective (indépendante des goûts) :** la logique, les limites empêchant les ordres contradictoires ou impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) et les conséquences prouvées sur la coopération, les risques, les marchés, le contrôle du pouvoir et les freins à son expansion ([v0.35](versiones/estudio_v35.md)–[v0.54](versiones/estudio_v54.md)).
+- **Zone objective (indépendante des goûts) :** la logique, les limites empêchant les ordres contradictoires ou impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) et les conséquences prouvées sur la coopération, les risques, les marchés, le contrôle du pouvoir, les freins à son expansion et la précaution sans biais de substrat face aux esprits incertains ([v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)).
 - **Zone partagée (née des personnes et accords, mais créant des faits réels) :** souffrance et bien-être, promesses, confiance, liens acceptés, fonds partagés et règles concrètes choisies par chaque communauté dans la bande saine ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zone subjective (libre choix au-delà de la logique) :** projets de vie, qui aimer et privilégier avec ses propres moyens sans nuire à autrui, générosité au-delà du devoir et adhésion initiale à des valeurs substantielles ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -64,20 +64,20 @@ La méthode part de l'expérience consciente — ressentir, vivre bien, choisir 
 ### 4. Économie, écologie et technologie actuelle
 - **Prix, concurrence et limites du marché :** les prix surpassent un plan adaptatif précisément lorsqu'ils font moins d'erreurs de rareté ou coûtent moins en gestion, et perdent s'ils sont biaisés ([v0.44](versiones/estudio_v44.md), [v0.53](versiones/estudio_v53.md)) ; les monopoles hors État (coûts fixes, effet de réseau, cartels) appellent libre entrée, interopérabilité et portabilité légères ([v0.45](versiones/estudio_v45.md), [v0.51](versiones/estudio_v51.md)), en gardant charges publiques, justice et vies humaines hors marché ([v0.44](versiones/estudio_v44.md)).
 - **Empreinte vitale et écologie :** exiger une empreinte nulle aux dépens de la vie ou un solde négatif en milieu propre se contredit ; face à des besoins inégaux la subsistance prime sur le luxe, la substitution propre surpasse la pollution sans plafond comme l'amputation du vital, et régénérer au-delà du devoir relève de la générosité libre ([v0.50](versiones/estudio_v50.md)).
-- **Blockchain, Bitcoin et IA autonome :** les registres numériques ouverts écartent l'arbitre unique sur les règles purement numériques mais se heurtent au monde physique, aux fraudes et aux biens communs ([v0.49](versiones/estudio_v49.md)) ; pour l'IA autonome, exiger un opérateur identifiable solvable et n'engager le créateur que pour défauts prévisibles vaut mieux que des écrans juridiques vides ou une tutelle perpétuelle du laboratoire, tout en séparant cela de la précaution envers une sensibilité future ([v0.52](versiones/estudio_v52.md)).
+- **Blockchain, Bitcoin et IA autonome :** les registres numériques ouverts écartent l'arbitre unique sur les règles purement numériques mais se heurtent au monde physique, aux fraudes et aux biens communs ([v0.49](versiones/estudio_v49.md)) ; pour l'IA autonome, exiger un opérateur identifiable solvable et n'engager le créateur que pour défauts prévisibles vaut mieux que des écrans juridiques vides ou une tutelle perpétuelle du laboratoire, tout en séparant cela de la précaution envers une sensibilité future ([v0.52](versiones/estudio_v52.md)) ; et réviser la précaution comble l'écart entre non-réfutation et indices positifs à travers le langage, la conduite et des marqueurs internes indépendants du substrat, plaçant l'IA complexe actuelle dans une zone honnête de doute et graduant le soin selon la solidité des preuves sans noter la valeur morale d'aucun être ([v0.55](versiones/study_v55.md)).
 
 ## Portée et limites
 
 - **Validité conditionnelle :** chaque théorème vaut sous ses prémisses explicites ; chaque audit les précise ainsi que l'effet de leur retrait.
 - **Racines philosophiques :** presque toutes les idées viennent de philosophes connus ; l'apport propre est de les vérifier ensemble par ordinateur avec chaque prémisse visible.
-- **Théorèmes généraux et modèles schématiques :** le noyau logique ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) et plusieurs preuves structurelles (contrôle réciproque, effondrement cumulatif, faute face au hasard et conditions paramétriques de [v0.53](versiones/estudio_v53.md) et [v0.54](versiones/estudio_v54.md)) sont des résultats généraux sans chiffres figés ; en revanche, plusieurs modèles institutionnels (`v0.37`–`v0.52`) emploient des exemples schématiques ou des listes de critères illustratifs dont les simplifications sont auditées explicitement en [v0.53](versiones/estudio_v53.md).
+- **Théorèmes généraux et modèles schématiques :** le noyau logique ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) et plusieurs preuves structurelles (contrôle réciproque, effondrement cumulatif, faute face au hasard et conditions paramétriques de [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md) et [v0.55](versiones/study_v55.md)) sont des résultats généraux sans chiffres figés ; en revanche, plusieurs modèles institutionnels (`v0.37`–`v0.52`) emploient des exemples schématiques ou des listes de critères illustratifs dont les simplifications sont auditées explicitement en [v0.53](versiones/estudio_v53.md).
 - **Sources ouvertes :** v0.4–v0.42 s'appuient surtout sur la littérature européenne et anglophone ; depuis [v0.43](versiones/estudio_v43.md) s'ajoutent des tests formels chinois, bouddhistes et africains, ouverts aux critiques d'autres cultures.
 
 ## Vérification
 
-- **Lean 4 :** 564 théorèmes intégralement démontrés en Lean 4.19.0 (Mathlib figée), reposant uniquement sur les axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 155 principaux.
-- **Python :** 51 programmes (bibliothèque standard uniquement) vérifiant chaque modèle fini cas par cas.
-- **Journal :** dernière vérification réussie sur les 108 commandes ([journal](versiones/resultados_v54.txt)).
+- **Lean 4 :** 568 théorèmes intégralement démontrés en Lean 4.19.0 (Mathlib figée), reposant uniquement sur les axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 159 principaux.
+- **Python :** 52 programmes (bibliothèque standard uniquement) vérifiant chaque modèle fini cas par cas.
+- **Journal :** dernière vérification réussie sur les 110 commandes ([journal](versiones/results_v55.txt)).
 
 Pour la reproduire, avec [elan](https://lean-lang.org/install/manual/) installé :
 
@@ -91,7 +91,7 @@ lake build
 
 - **Ce résumé :** vue d'ensemble du plus simple au plus détaillé.
 - **[`SYNTHESIS.fr.md`](SYNTHESIS.fr.md) :** synthèse complète en langage clair, étape par étape.
-- **[`versiones/`](versiones/README.md) :** index des versions (en anglais) et développement, audit, tests Python et journal historiques de la v0.4 à la v0.54 (conservés en espagnol).
+- **[`versiones/`](versiones/README.md) :** index des versions (en anglais), versions historiques v0.4–v0.54 (conservées en espagnol) et nouvelles livraisons à partir de la v0.55 (en anglais), chacune avec développement, audit, tests Python et journal de vérification.
 - **[`lean/`](lean/Estudio.lean) :** démonstrations en Lean 4 par version et point d'entrée commun `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh) :** compile et vérifie l'ensemble du dépôt.
 
@@ -113,8 +113,10 @@ Recherche de Miquel Rodríguez Gámez (`ooMike1`). Ce travail n'aurait pas été
 - Brogan, A. P. (1919). « The Fundamental Value Universal ». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4) : 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Buchanan, J. M. et Tullock, G. (1962). *The Calculus of Consent*. Cité via Vallier (2026), « Neoliberalism », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/neoliberalism/)
+- Butlin, P., Long, R. et al. (2023). « Consciousness in Artificial Intelligence: Insights from the Science of Consciousness ». arXiv:2308.08708.
 - Calabresi, G. (1965). « The Decision for Accidents: An Approach to Nonfault Allocation of Costs ». *Harvard Law Review* 78 (4) : 713–745. Cité via Ripstein (2026), « Theories of the Common Law of Torts », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/tort-theories/)
 - Caney, S. (2020). « Climate Justice ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/justice-climate/)
+- Chalmers, D. J. (1996). *The Conscious Mind*. New York : Oxford University Press.
 - Chisholm, R. M. et Sosa, E. (1966). « On the Logic of "Intrinsically Better" ». *American Philosophical Quarterly* 3 : 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Cité via Ripstein (2026), « Theories of the Common Law of Torts », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. Cité via List (2022), « Social Choice Theory », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/social-choice/)
@@ -168,6 +170,7 @@ Recherche de Miquel Rodríguez Gámez (`ooMike1`). Ce travail n'aurait pas été
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, livre XI, chap. 4. Cité via Bok (2014), « Baron de Montesquieu, Charles-Louis de Secondat », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). « Causation in the Law ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/causation-law/)
 - Müller, V. C. (2026 [2020]). « Ethics of Artificial Intelligence and Robotics ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/ethics-ai/)
+- Nagel, T. (1974). « What Is It Like to Be a Bat? ». *The Philosophical Review* 83 (4) : 435–450.
 - Nagel, T. (1979). « Moral Luck ». Dans *Mortal Questions*. Cambridge University Press. Cité via Nelkin (2025), « Moral Luck », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). « Bitcoin: A Peer-to-Peer Electronic Cash System ». [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). « Moral Luck ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/moral-luck/)
@@ -189,6 +192,9 @@ Recherche de Miquel Rodríguez Gámez (`ooMike1`). Ce travail n'aurait pas été
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford : Oxford University Press. Cité via Herzog (2025), « Markets », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). « Relationships and Responsibilities ». *Philosophy & Public Affairs* 26 : 189–209. Cité via Jeske (2026), « Special Obligations », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/special-obligations/)
+- Schwitzgebel, E. (2023). « AI Systems Must Not Confuse Users about Their Sentience ». *Patterns*.
+- Searle, J. R. (1980). « Minds, Brains, and Programs ». *Behavioral and Brain Sciences* 3 (3) : 417–457.
+- Sebo, J. et Long, R. (2025 [2023]). « Moral consideration for AI systems by 2030 ». *AI and Ethics* 5 : 591–606. [DOI 10.1007/s43681-023-00379-1](https://doi.org/10.1007/s43681-023-00379-1)
 - Sen, A. (1970). « The Impossibility of a Paretian Liberal ». *Journal of Political Economy* 78 (1) : 152–157. Cité via List (2022), « Social Choice Theory », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). « Choice Functions and Revealed Preference ». *Review of Economic Studies* 38 : 307–317.
 - Shue, H. (2014 [1993]). *Climate Justice: Vulnerability and Protection*, chap. 2. Oxford University Press. Cité via Caney (2020), « Climate Justice », *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/justice-climate/)

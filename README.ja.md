@@ -1,6 +1,6 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.55** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
 **倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SYNTHESIS.ja.md)・[全バージョン](versiones/README.md)）。
 
@@ -23,7 +23,7 @@
 この土台——感じる存在を重んじること、平等に扱うこと、正当な理由なく強制しないこと——から、日々の判断は次の七つの原則にまとまります。
 
 1. **命令には正当な理由を求める。** 力・必要・多数・より多い知識だけでは他者を支配する根拠になりません（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）。
-2. **迷えば慎重に、真実には誠実に。** 他の存在が感じるか迷うときは守り（[v0.18](versiones/estudio_v18.md)）、判断する相手には嘘をつかず（[v0.20](versiones/estudio_v20.md)・[v0.29](versiones/estudio_v29.md)）、手元の知識で安全な選択を取ります（[v0.22](versiones/estudio_v22.md)）。
+2. **迷えば慎重に、真実には誠実に。** 他の存在が感じるか迷うときは、人間の文章から言語を学んだという理由だけで切り捨てず、正当な疑いと肯定的な手がかりを切り分け（[v0.18](versiones/estudio_v18.md)・[v0.55](versiones/study_v55.md)）、判断する相手には嘘をつかず（[v0.20](versiones/estudio_v20.md)・[v0.29](versiones/estudio_v29.md)）、手元の知識で安全な選択を取ります（[v0.22](versiones/estudio_v22.md)）。
 3. **公正な合意を結び、約束を守る。** 自由で明確かつ第三者を傷つけない合意を求め（[v0.17](versiones/estudio_v17.md)）、自分に頼る相手には守るか早めに知らせます（[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)）。
 4. **私的な愛着と公職を分ける。** 他者を傷つけずに自分の資源で身内を優先でき（[v0.36](versiones/estudio_v36.md)）、公職や共有資金では実力で選び身内案件から身を引きます（[v0.41](versiones/estudio_v41.md)）。
 5. **実損を償い、大きな偶発事故は分かち合う。** 過失と賠償を分け道徳的損害を誠実に認め（[v0.38](versiones/estudio_v38.md)）、無過失の大事故は活動参加者の基金で補い、債務回収でも最低生活を守ります（[v0.39](versiones/estudio_v39.md)・[v0.51](versiones/estudio_v51.md)）。
@@ -32,11 +32,11 @@
 
 ## これらの規則で動く開かれた社会
 
-基本方針は常に**機能する最も軽い手段を選ぶこと**です。価格・合意・議論できる考え・自発的な精神生活・日々の暮らしは創意と共有道徳に委ね、法はそれだけでは届かない領域に絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの契約と証拠裁判、自律 AI の背後の責任運用者、独占を防ぐ開かれたネットワーク、共有資源の枯渇防止を担保します（[v0.37](versiones/estudio_v37.md)–[v0.54](versiones/estudio_v54.md)）。
+基本方針は常に**機能する最も軽い手段を選ぶこと**です。価格・合意・議論できる考え・自発的な精神生活・日々の暮らしは創意と共有道徳に委ね、法はそれだけでは届かない領域に絞ります。この最小基盤は、暴力・盗み・詐欺の賠償、見知らぬ人どうしの契約と証拠裁判、自律 AI の背後の責任運用者、独占を防ぐ開かれたネットワーク、共有資源の枯渇防止を担保します（[v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)）。
 
 本研究は全体を**三つの領域**に整理します（[v0.42](versiones/estudio_v42.md)）。
 
-- **客観領域（好みに左右されない）：** 論理、矛盾や不可能な命令を退ける限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、協力・リスク・市場・権力監視・拡大への歯止めに関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.54](versiones/estudio_v54.md)）。
+- **客観領域（好みに左右されない）：** 論理、矛盾や不可能な命令を退ける限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、協力・リスク・市場・権力監視・拡大への歯止め、および不確かな心への基質に偏らない予防原則に関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)）。
 - **共有・重複領域（人や合意から生まれ現実の事実を作る）：** 苦痛と幸福、約束、信頼、合意された絆、共同基金、そして健全帯の中で各共同体が選ぶ具体ルール（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主観領域（論理の外の自由選択）：** 人生計画、他者を傷つけず自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある価値を選ぶ最初の決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
 
@@ -64,20 +64,20 @@
 ### 4. 経済・環境・現代技術
 - **価格・競争・市場の境界：** 価格は希少性の誤りや管理費が少ないときに限って適応型計画に勝ち、歪めば敗れます（[v0.44](versiones/estudio_v44.md)・[v0.53](versiones/estudio_v53.md)）。国家外の独占（固定費・ネットワーク効果・カルテル）には自由参入と軽量な相互運用・移行性が効き（[v0.45](versiones/estudio_v45.md)・[v0.51](versiones/estudio_v51.md)）、公職・司法・人命は市場の外に保ちます（[v0.44](versiones/estudio_v44.md)）。
 - **生存の負荷と環境：** 生存を削る負荷ゼロや清浄環境での負負荷義務は矛盾します。必要が異なる場合は生存が奢侈に優先し、クリーンな置換が汚染にも必需削減にも勝ち、義務を超えた再生は自由な寛大さです（[v0.50](versiones/estudio_v50.md)）。
-- **ブロックチェーン・ビットコイン・自律 AI：** 公開デジタル台帳は純粋に内部の規則で単一裁定者を除きますが、物理事実・詐欺・共有資源には限界が残ります（[v0.49](versiones/estudio_v49.md)）。自律 AI では賠償力ある運用者と予見可能な欠陥に限る開発元責任が、空の法人格にも永続後見にも勝り、将来の感覚可能性への予防原則とも切り分けられます（[v0.52](versiones/estudio_v52.md)）。
+- **ブロックチェーン・ビットコイン・自律 AI：** 公開デジタル台帳は純粋に内部の規則で単一裁定者を除きますが、物理事実・詐欺・共有資源には限界が残ります（[v0.49](versiones/estudio_v49.md)）。自律 AI では賠償力ある運用者と予見可能な欠陥に限る開発元責任が、空の法人格にも永続後見にも勝り、将来の感覚可能性への予防原則とも切り分けられます（[v0.52](versiones/estudio_v52.md)）。さらに予防原則の見直しにより、反証されていないことと発話・行動・基質独立な内部指標にわたる肯定的な手がかりとの隙間を埋め、現在の複雑な AI を誠実な疑いの領域に位置づけるとともに、どの存在にも数値の価値点を付けず証拠の強さに応じた段階的な配慮を定めました（[v0.55](versiones/study_v55.md)）。
 
 ## 射程と限界
 
 - **条件付き妥当性：** 各定理は明示前提のもとで成り立ち、各監査に前提と外した変化を記載。
 - **哲学の根幹：** 大半の着想は著名な哲学者に由来し、本プロジェクト独自の貢献は全前提を見える形で一体検証した点にあります。
-- **一般定理と図式モデル：** 論理の核（[v0.4](versiones/estudio_v04.md)〜[v0.35](versiones/estudio_v35.md)）といくつかの構造証明（相互監視の輪・累積崩壊・過失と偶然の分離・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md) のパラメータ条件）は固定数値に頼らない一般定理です。一方、制度設計の一部モデル（`v0.37`〜`v0.52`）は図式的な例や例示チェックリストを用いており、その簡略化は [v0.53](versiones/estudio_v53.md) で明示的に監査しています。
+- **一般定理と図式モデル：** 論理の核（[v0.4](versiones/estudio_v04.md)〜[v0.35](versiones/estudio_v35.md)）といくつかの構造証明（相互監視の輪・累積崩壊・過失と偶然の分離・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)・[v0.55](versiones/study_v55.md) のパラメータ条件）は固定数値に頼らない一般定理です。一方、制度設計の一部モデル（`v0.37`〜`v0.52`）は図式的な例や例示チェックリストを用いており、その簡略化は [v0.53](versiones/estudio_v53.md) で明示的に監査しています。
 - **開かれた文献：** v0.4〜v0.42 は主に欧州・英語圏文献に依拠し、[v0.43](versiones/estudio_v43.md) 以降に中国・仏教・アフリカ伝統の形式検証を取り入れ、他文化の批判にも開かれています。
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 564 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 155 件を集約。
-- **Python：** 標準ライブラリのみを使う 51 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 108 件のコマンドが成功（[ログ](versiones/resultados_v54.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 568 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 159 件を集約。
+- **Python：** 標準ライブラリのみを使う 52 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 110 件のコマンドが成功（[ログ](versiones/results_v55.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -91,7 +91,7 @@ lake build
 
 - **このページ：** いちばん簡単な結論から順に深掘りする案内。
 - **[`SYNTHESIS.ja.md`](SYNTHESIS.ja.md)：** 平易な言葉による段階的な総合まとめ。
-- **[`versiones/`](versiones/README.md)：** バージョン一覧（英語）および v0.4〜v0.54 の各版の本編・監査・Python テスト・実行ログ（スペイン語のまま保存）。
+- **[`versiones/`](versiones/README.md)：** バージョン一覧（英語）、v0.4〜v0.54 の歴史的各版（スペイン語のまま保存）、および v0.55 以降の新版（英語）——それぞれ本編・監査・Python テスト・検証ログを含みます。
 - **[`lean/`](lean/Estudio.lean)：** 版ごとの Lean 4 証明と共通入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 全体をビルド・検証するスクリプト。
 
@@ -113,8 +113,10 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Brogan, A. P. (1919). "The Fundamental Value Universal." *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Buchanan, J. M., & Tullock, G. (1962). *The Calculus of Consent*. Vallier (2026), "Neoliberalism," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/neoliberalism/)
+- Butlin, P., Long, R., et al. (2023). "Consciousness in Artificial Intelligence: Insights from the Science of Consciousness." arXiv:2308.08708.
 - Calabresi, G. (1965). "The Decision for Accidents: An Approach to Nonfault Allocation of Costs." *Harvard Law Review* 78 (4): 713–745. Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/tort-theories/)
 - Caney, S. (2020). "Climate Justice." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/justice-climate/)
+- Chalmers, D. J. (1996). *The Conscious Mind*. New York: Oxford University Press.
 - Chisholm, R. M., & Sosa, E. (1966). "On the Logic of 'Intrinsically Better'." *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Ripstein (2026), "Theories of the Common Law of Torts," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-choice/)
@@ -168,6 +170,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. Bok (2014), "Baron de Montesquieu, Charles-Louis de Secondat," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). "Causation in the Law." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/causation-law/)
 - Müller, V. C. (2026 [2020]). "Ethics of Artificial Intelligence and Robotics." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/ethics-ai/)
+- Nagel, T. (1974). "What Is It Like to Be a Bat?" *The Philosophical Review* 83 (4): 435–450.
 - Nagel, T. (1979). "Moral Luck." *Mortal Questions*. Cambridge University Press. Nelkin (2025), "Moral Luck," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). "Bitcoin: A Peer-to-Peer Electronic Cash System." [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). "Moral Luck." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/moral-luck/)
@@ -189,6 +192,9 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Herzog (2025), "Markets," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). "Relationships and Responsibilities." *Philosophy & Public Affairs* 26: 189–209. Jeske (2026), "Special Obligations," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/special-obligations/)
+- Schwitzgebel, E. (2023). "AI Systems Must Not Confuse Users about Their Sentience." *Patterns*.
+- Searle, J. R. (1980). "Minds, Brains, and Programs." *Behavioral and Brain Sciences* 3 (3): 417–457.
+- Sebo, J., & Long, R. (2025 [2023]). "Moral consideration for AI systems by 2030." *AI and Ethics* 5: 591–606. [DOI 10.1007/s43681-023-00379-1](https://doi.org/10.1007/s43681-023-00379-1)
 - Sen, A. (1970). "The Impossibility of a Paretian Liberal." *Journal of Political Economy* 78 (1): 152–157. List (2022), "Social Choice Theory," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). "Choice Functions and Revealed Preference." *Review of Economic Studies* 38: 307–317.
 - Shue, H. (2014 [1993]). *Climate Justice: Vulnerability and Protection*, ch. 2. Oxford University Press. Caney (2020), "Climate Justice," *Stanford Encyclopedia of Philosophy* より引用。[項目](https://plato.stanford.edu/entries/justice-climate/)

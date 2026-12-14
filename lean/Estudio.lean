@@ -47,6 +47,7 @@ import Estudio_v51
 import Estudio_v52
 import Estudio_v53
 import Estudio_v54
+import Estudio_v55
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -267,3 +268,9 @@ import Estudio_v54
 #print axioms Estudio54.privilegios_concentrados_y_frenos
 #print axioms Estudio54.rotacion_y_desgaste_del_poder
 #print axioms Estudio54.presupuesto_y_franja_sana
+
+-- Conciencia bajo incertidumbre: brecha de precaución, origen, marcadores y precaución escalonada (v0.55)
+#print axioms Estudio55.brecha_precaucion_y_origenes
+#print axioms Estudio55.pistas_independientes_del_sustrato
+#print axioms Estudio55.precaucion_escalonada_y_capacidades
+#print axioms Estudio55.estatuto_ia_y_tres_zonas

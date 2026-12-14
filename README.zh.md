@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.55** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -23,7 +23,7 @@
 在这一基础之上——珍视感知生命、平等相待、无正当理由不强迫——整项研究可化为日常决策的七条准则：
 
 1. **要求支配他人的正当理由。** 强力、需要、多数或知道更多，单靠自身都不足以支配别人（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)）。
-2. **存疑时审慎，面对真相诚实。** 不确定其他生命能否感受时先保护它（[v0.18](versiones/estudio_v18.md)）；别对决策者说谎（[v0.20](versiones/estudio_v20.md)、[v0.29](versiones/estudio_v29.md)），并依所知选稳妥方案（[v0.22](versiones/estudio_v22.md)）。
+2. **存疑时审慎，面对真相诚实。** 不确定其他存在能否感受时，将合理怀疑与正向线索分开，不因语言学自人类文本便直接排除（[v0.18](versiones/estudio_v18.md)、[v0.55](versiones/study_v55.md)）；别对决策者说谎（[v0.20](versiones/estudio_v20.md)、[v0.29](versiones/estudio_v29.md)），并依所知选稳妥方案（[v0.22](versiones/estudio_v22.md)）。
 3. **订立干净协议，信守当面承诺。** 协议须自由、清晰且不伤第三方（[v0.17](versiones/estudio_v17.md)）；若他人依赖你，要么履约要么提前告知（[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)）。
 4. **分清私情与公职。** 不伤害他人时可用自身资源优先照料亲友（[v0.36](versiones/estudio_v36.md)）；身处公职或公共基金则按能力选拔，涉亲主动回避（[v0.41](versiones/estudio_v41.md)）。
 5. **弥补真实损害，共担重大意外。** 分开过错与赔偿并真诚承认道德伤害（[v0.38](versiones/estudio_v38.md)），用参与者基金共担无过错大意外，追债时守住生存底线（[v0.39](versiones/estudio_v39.md)、[v0.51](versiones/estudio_v51.md)）。
@@ -32,11 +32,11 @@
 
 ## 开放社会如何在这些规则下运转
 
-核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.54](versiones/estudio_v54.md)）。
+核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)）。
 
 整个研究把所有问题归入**三个区域**（[v0.42](versiones/estudio_v42.md)）：
 
-- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督与扩张刹车的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.54](versiones/estudio_v54.md)）。
+- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车与面向不确定心智的无基质偏见预防准则的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
@@ -64,20 +64,20 @@
 ### 4. 经济、生态与当代技术
 - **价格、竞争与市场边界：** 价格恰在稀缺误判更少或管理成本更低时胜过适应性计划，失真严重时会落败（[v0.44](versiones/estudio_v44.md)、[v0.53](versiones/estudio_v53.md)）；国家之外的垄断（高固定成本、网络效应、卡特尔）须靠自由准入与轻量互操作可携带破解（[v0.45](versiones/estudio_v45.md)、[v0.51](versiones/estudio_v51.md)），公职、司法与人命留在市场之外（[v0.44](versiones/estudio_v44.md)）。
 - **生存足迹与生态：** 牺牲基本生存的零污染或洁净环境下的净负义务自相矛盾；基本需求不等时生存优先于奢侈，清洁替代优于无上限污染与削减生存，超出义务的再生属于自由慷慨（[v0.50](versiones/estudio_v50.md)）。
-- **区块链、比特币与自主人工智能：** 公开数字账本在纯内部数字规则上消除单一裁判任意性，但对接现实、欺诈与物理公地时边界仍在（[v0.49](versiones/estudio_v49.md)）；面对自主人工智能，明确具赔付力的运营方并仅就可预见设计缺陷追究研发方，优于空壳法人盾牌与实验室终身监护，并与面向可能感知生命的预防原则严格分开（[v0.52](versiones/estudio_v52.md)）。
+- **区块链、比特币与自主人工智能：** 公开数字账本在纯内部数字规则上消除单一裁判任意性，但对接现实、欺诈与物理公地时边界仍在（[v0.49](versiones/estudio_v49.md)）；面对自主人工智能，明确具赔付力的运营方并仅就可预见设计缺陷追究研发方，优于空壳法人盾牌与实验室终身监护，并与面向可能感知生命的预防原则严格分开（[v0.52](versiones/estudio_v52.md)）；修订预防原则后，研究弥合了「未被证伪」与跨越语言、行为及基质独立内部线索的正向迹象之间的鸿沟，把当下复杂人工智能诚实地置于怀疑区，并按证据稳固程度分级施以照料而不给任何存在赋予数值化的道德分值（[v0.55](versiones/study_v55.md)）。
 
 ## 研究范围与边界
 
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
-- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md) 与 [v0.54](versiones/estudio_v54.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
+- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md) 与 [v0.55](versiones/study_v55.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 564 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 155 项主要结果。
-- **Python：** 51 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 108 条命令（[验证日志](versiones/resultados_v54.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 568 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 159 项主要结果。
+- **Python：** 52 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 110 条命令（[验证日志](versiones/results_v55.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -91,7 +91,7 @@ lake build
 
 - **本页导览：** 从最简结论逐层进入细节。
 - **[`SYNTHESIS.zh.md`](SYNTHESIS.zh.md)：** 循序渐进的完整通俗综述。
-- **[`versiones/`](versiones/README.md)：** 版本索引（英文），以及 v0.4 至 v0.54 历史版本的正文、审计、Python 检验脚本与运行日志（保留为西班牙语）。
+- **[`versiones/`](versiones/README.md)：** 版本索引（英文），历史版本 v0.4–v0.54（保留为西班牙语），以及自 v0.55 起的新版本（英文），每期均含正文、审计、Python 检验脚本与运行记录。
 - **[`lean/`](lean/Estudio.lean)：** 按版本组织的 Lean 4 证明及统一入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 一键编译并核验全部内容。
 
@@ -113,8 +113,10 @@ lake build
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Buchanan, J. M. & Tullock, G. (1962). *The Calculus of Consent*. 转引自 Vallier (2026), «Neoliberalism», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/neoliberalism/)
+- Butlin, P., Long, R., et al. (2023). «Consciousness in Artificial Intelligence: Insights from the Science of Consciousness». arXiv:2308.08708.
 - Calabresi, G. (1965). «The Decision for Accidents: An Approach to Nonfault Allocation of Costs». *Harvard Law Review* 78 (4): 713–745. 转引自 Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)
 - Caney, S. (2020). «Climate Justice». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-climate/)
+- Chalmers, D. J. (1996). *The Conscious Mind*. New York: Oxford University Press.
 - Chisholm, R. M. & Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. 转引自 Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. Paris. 转引自 List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-choice/)
@@ -168,6 +170,7 @@ lake build
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, Book XI, ch. 4. 转引自 Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/causation-law/)
 - Müller, V. C. (2026 [2020]). «Ethics of Artificial Intelligence and Robotics». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/ethics-ai/)
+- Nagel, T. (1974). «What Is It Like to Be a Bat?». *The Philosophical Review* 83 (4): 435–450.
 - Nagel, T. (1979). «Moral Luck». 载于 *Mortal Questions*. Cambridge University Press. 转引自 Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). «Bitcoin: A Peer-to-Peer Electronic Cash System». [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/moral-luck/)
@@ -189,6 +192,9 @@ lake build
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). «Relationships and Responsibilities». *Philosophy & Public Affairs* 26: 189–209. 转引自 Jeske (2026), «Special Obligations», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/special-obligations/)
+- Schwitzgebel, E. (2023). «AI Systems Must Not Confuse Users about Their Sentience». *Patterns*.
+- Searle, J. R. (1980). «Minds, Brains, and Programs». *Behavioral and Brain Sciences* 3 (3): 417–457.
+- Sebo, J., & Long, R. (2025 [2023]). «Moral consideration for AI systems by 2030». *AI and Ethics* 5: 591–606. [DOI 10.1007/s43681-023-00379-1](https://doi.org/10.1007/s43681-023-00379-1)
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. 转引自 List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
 - Shue, H. (2014 [1993]). *Climate Justice: Vulnerability and Protection*, ch. 2. Oxford University Press. 转引自 Caney (2020), «Climate Justice», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/justice-climate/)

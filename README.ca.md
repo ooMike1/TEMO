@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.54** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.55** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -23,7 +23,7 @@ La seva utilitat pràctica és més concreta: **posar cada supòsit sobre la tau
 Partint d'aquesta base —valorar qui sent, tracte igual i no forçar sense motiu—, l'estudi es tradueix en set regles per decidir cada dia:
 
 1. **Demana raons legítimes per manar.** Més força, necessitat, majoria o saber-ne més no basten per si sols per manar sobre un altre ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)).
-2. **Sigues prudent davant el dubte i honest amb la veritat.** Si dubtes de si un altre ésser sent, protegeix-lo ([v0.18](versiones/estudio_v18.md)); no menteixis a qui decideix ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)) i tria l'opció segura amb allò que saps ([v0.22](versiones/estudio_v22.md)).
+2. **Sigues prudent davant el dubte i honest amb la veritat.** Quan dubtis de si un altre ésser sent, separa el dubte legítim de les pistes positives sense descartar sistemes només per haver après de textos humans ([v0.18](versiones/estudio_v18.md), [v0.55](versiones/study_v55.md)); no menteixis a qui decideix ([v0.20](versiones/estudio_v20.md), [v0.29](versiones/estudio_v29.md)) i tria l'opció segura amb allò que saps ([v0.22](versiones/estudio_v22.md)).
 3. **Fes acords nets i compleix la paraula.** Un tracte val si és lliure, clar i no perjudica tercers ([v0.17](versiones/estudio_v17.md)); si algú depèn de tu, compleix o avisa a temps ([v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md)).
 4. **Separa afecte privat i càrrec comú.** Cuida primer els teus amb els teus mitjans sense danyar ningú ([v0.36](versiones/estudio_v36.md)); en un lloc o fons públic decideix per mèrit i aparta't si afecta algú proper ([v0.41](versiones/estudio_v41.md)).
 5. **Repara el dany real i comparteix els grans accidents.** Separa culpa i reparació reconeixent el dany moral ([v0.38](versiones/estudio_v38.md)), cobreix accidents greus sense culpa amb fons d'aquesta activitat i protegeix allò bàsic per viure en cobrar deutes ([v0.39](versiones/estudio_v39.md), [v0.51](versiones/estudio_v51.md)).
@@ -32,11 +32,11 @@ Partint d'aquesta base —valorar qui sent, tracte igual i no forçar sense moti
 
 ## Com funciona una societat oberta sota aquestes regles
 
-La idea guia és fer servir sempre **el mitjà més lleuger que funcioni**: deixar preus, acords, idees debatibles, espiritualitat voluntària i convivència quotidiana a la iniciativa i a la moral compartida, i reservar la llei només per a allò que això no cobreix. Aquest sòl mínim assegura reparació davant força, robatori i engany, contractes clars entre desconeguts, judicis amb proves, un operador identificable i solvent darrere de cada IA autònoma, xarxes obertes davant monopolis i límits contra l'esgotament de recursos compartits ([v0.37](versiones/estudio_v37.md)–[v0.54](versiones/estudio_v54.md)).
+La idea guia és fer servir sempre **el mitjà més lleuger que funcioni**: deixar preus, acords, idees debatibles, espiritualitat voluntària i convivència quotidiana a la iniciativa i a la moral compartida, i reservar la llei només per a allò que això no cobreix. Aquest sòl mínim assegura reparació davant força, robatori i engany, contractes clars entre desconeguts, judicis amb proves, un operador identificable i solvent darrere de cada IA autònoma, xarxes obertes davant monopolis i límits contra l'esgotament de recursos compartits ([v0.37](versiones/estudio_v37.md)–[v0.55](versiones/study_v55.md)).
 
 Tot l'estudi ordena aquestes regles en **tres zones** ([v0.42](versiones/estudio_v42.md)):
 
-- **Zona objectiva (no depèn del gust):** la lògica, els límits que impedeixen ordres contradictòries o impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i les conseqüències comprovades sobre cooperació, riscos, mercats, control del poder i frens al seu creixement ([v0.35](versiones/estudio_v35.md)–[v0.54](versiones/estudio_v54.md)).
+- **Zona objectiva (no depèn del gust):** la lògica, els límits que impedeixen ordres contradictòries o impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i les conseqüències comprovades sobre cooperació, riscos, mercats, control del poder, frens al seu creixement i precaució justa sense biaix de substrat davant ments incertes ([v0.35](versiones/estudio_v35.md)–[v0.55](versiones/study_v55.md)).
 - **Zona compartida (neix de persones i acords, però crea fets reals):** el sofriment i el benestar, les promeses, la confiança, els vincles acceptats, els fons compartits i les regles concretes que tria cada comunitat dins la franja sana ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zona subjectiva (lliure elecció més enllà de la lògica):** projectes de vida, a qui estimar i prioritzar amb mitjans propis sense danyar ningú, la generositat per sobre del deure i el compromís inicial amb valors amb contingut ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
@@ -64,20 +64,20 @@ El mètode parteix de l'experiència conscient —sentir, viure bé, triar el pr
 ### 4. Economia, ecologia i tecnologia actual
 - **Preus, competència i límits del mercat:** els preus superen un pla adaptatiu exactament quan cometen menys errors d'escassetat o costen menys de gestionar, i perden si estan distorsionats ([v0.44](versiones/estudio_v44.md), [v0.53](versiones/estudio_v53.md)); existeixen monopolis sense Estat (costos fixos, efecte de xarxa, càrtels) que demanen lliure entrada, interoperabilitat i portabilitat lleugeres ([v0.45](versiones/estudio_v45.md), [v0.51](versiones/estudio_v51.md)), mantenint fora del mercat càrrecs públics, justícia i vides humanes ([v0.44](versiones/estudio_v44.md)).
 - **Petjada vital i ecologia:** exigir petjada zero a costa de la vida o saldo negatiu en un entorn net es contradiu; davant necessitats desiguals preval la subsistència sobre el luxe, la substitució neta domina contaminar o retallar allò vital, i regenerar més enllà del deure és generositat lliure ([v0.50](versiones/estudio_v50.md)).
-- **Blockchain, Bitcoin i intel·ligència artificial:** els registres digitals oberts eliminen l'àrbitre discrecional en regles purament digitals però xoquen en connectar amb el món físic, els enganys i els béns comuns ([v0.49](versiones/estudio_v49.md)); davant sistemes autònoms d'IA, exigir un operador identificable amb suport i responsabilitzar el creador només per fallades previsibles supera tant crear escuts jurídics buits com la tutela perpètua del laboratori, separant-ho de la precaució davant possible sintiència ([v0.52](versiones/estudio_v52.md)).
+- **Blockchain, Bitcoin i intel·ligència artificial:** els registres digitals oberts eliminen l'àrbitre discrecional en regles purament digitals però xoquen en connectar amb el món físic, els enganys i els béns comuns ([v0.49](versiones/estudio_v49.md)); davant sistemes autònoms d'IA, exigir un operador identificable amb suport i responsabilitzar el creador només per fallades previsibles supera tant crear escuts jurídics buits com la tutela perpètua del laboratori, separant-ho de la precaució davant possible sintiència ([v0.52](versiones/estudio_v52.md)); i revisar la precaució tanca l'escletxa entre no estar refutat i mostrar pistes positives entre parla, conducta i indicadors interns independents del substrat, situant la IA complexa actual en una zona honesta de dubte i graduant la cura per fermesa de l'evidència sense puntuar el valor moral de cap ésser ([v0.55](versiones/study_v55.md)).
 
 ## Abast i límits
 
 - **Validesa condicional:** cada teorema val sota les seves premisses explícites; cada auditoria detalla quines són i què canvia en retirar-les.
 - **Arrel filosòfica:** gairebé totes les idees vénen de filòsofs coneguts; l'aportació pròpia és comprovar-les juntes per ordinador amb cada premissa a la vista.
-- **Teoremes generals davant models esquemàtics:** el nucli lògic ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) i diverses proves estructurals (vigilància recíproca, col·lapse per acumulació, culpa davant atzar i les condicions paramètriques de [v0.53](versiones/estudio_v53.md) i [v0.54](versiones/estudio_v54.md)) són resultats generals sense números fixos; en canvi, diversos models de disseny social (`v0.37`–`v0.52`) usen exemples esquemàtics o llistes de criteris il·lustratius les simplificacions dels quals s'auditen explícitament a [v0.53](versiones/estudio_v53.md).
+- **Teoremes generals davant models esquemàtics:** el nucli lògic ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) i diverses proves estructurals (vigilància recíproca, col·lapse per acumulació, culpa davant atzar i les condicions paramètriques de [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md) i [v0.55](versiones/study_v55.md)) són resultats generals sense números fixos; en canvi, diversos models de disseny social (`v0.37`–`v0.52`) usen exemples esquemàtics o llistes de criteris il·lustratius les simplificacions dels quals s'auditen explícitament a [v0.53](versiones/estudio_v53.md).
 - **Fonts obertes:** v0.4–v0.42 parteixen sobretot de bibliografia europea i anglosaxona; des de [v0.43](versiones/estudio_v43.md) sumen proves directes de tradicions xinesa, budista i africana, obertes a crítica d'altres cultures.
 
 ## Comprovació
 
-- **Lean 4:** 564 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 155 principals.
-- **Python:** 51 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
-- **Registre:** última comprovació completada amb èxit en 108 ordres ([registre](versiones/resultados_v54.txt)).
+- **Lean 4:** 568 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 159 principals.
+- **Python:** 52 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
+- **Registre:** última comprovació completada amb èxit en 110 ordres ([registre](versiones/results_v55.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -91,7 +91,7 @@ lake build
 
 - **Aquest resum:** visió general de menys a més detall.
 - **[`SYNTHESIS.ca.md`](SYNTHESIS.ca.md):** síntesi completa en llenguatge clar, pas a pas.
-- **[`versiones/`](versiones/README.md):** índex dels lliuraments (en anglès) i desenvolupament, auditoria, proves en Python i registre històric de la v0.4 a la v0.54 (conservats en castellà).
+- **[`versiones/`](versiones/README.md):** índex dels lliuraments (en anglès), lliuraments històrics v0.4–v0.54 (conservats en castellà) i lliuraments nous des de la v0.55 en endavant (en anglès), cadascun amb desenvolupament, auditoria, proves en Python i registre de verificació.
 - **[`lean/`](lean/Estudio.lean):** demostracions en Lean 4 per versió i fitxer comú `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** compila i comprova tot el repositori.
 
@@ -113,8 +113,10 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`). Aquest treball no hauria estat 
 - Brogan, A. P. (1919). «The Fundamental Value Universal». *The Journal of Philosophy, Psychology and Scientific Methods* 16 (4): 96–104. [DOI 10.2307/2940361](https://doi.org/10.2307/2940361)
 - Broome, J. (2004). *Weighing Lives*. Oxford University Press.
 - Buchanan, J. M. i Tullock, G. (1962). *The Calculus of Consent*. Citat segons Vallier (2026), «Neoliberalism», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/neoliberalism/)
+- Butlin, P., Long, R. et al. (2023). «Consciousness in Artificial Intelligence: Insights from the Science of Consciousness». arXiv:2308.08708.
 - Calabresi, G. (1965). «The Decision for Accidents: An Approach to Nonfault Allocation of Costs». *Harvard Law Review* 78 (4): 713–745. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Caney, S. (2020). «Climate Justice». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-climate/)
+- Chalmers, D. J. (1996). *The Conscious Mind*. Nova York: Oxford University Press.
 - Chisholm, R. M. i Sosa, E. (1966). «On the Logic of "Intrinsically Better"». *American Philosophical Quarterly* 3: 244–249.
 - Coleman, J. L. (2001). *The Practice of Principle: In Defence of a Pragmatist Approach to Legal Theory*. Oxford University Press. Citat segons Ripstein (2026), «Theories of the Common Law of Torts», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/tort-theories/)
 - Condorcet, N. de (1785). *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix*. París. Citat segons List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
@@ -168,6 +170,7 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`). Aquest treball no hauria estat 
 - Montesquieu, C.-L. de Secondat (1748). *De l'esprit des lois*, llibre XI, cap. 4. Citat segons Bok (2014), «Baron de Montesquieu, Charles-Louis de Secondat», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/montesquieu/)
 - Moore, M. (2024). «Causation in the Law». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/causation-law/)
 - Müller, V. C. (2026 [2020]). «Ethics of Artificial Intelligence and Robotics». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/ethics-ai/)
+- Nagel, T. (1974). «What Is It Like to Be a Bat?». *The Philosophical Review* 83 (4): 435–450.
 - Nagel, T. (1979). «Moral Luck». A *Mortal Questions*. Cambridge University Press. Citat segons Nelkin (2025), «Moral Luck», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
 - Nakamoto, S. (2008). «Bitcoin: A Peer-to-Peer Electronic Cash System». [Nakamoto Institute](https://nakamotoinstitute.org/library/bitcoin/)
 - Nelkin, D. K. (2025). «Moral Luck». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/moral-luck/)
@@ -189,6 +192,9 @@ Recerca de Miquel Rodríguez Gámez (`ooMike1`). Aquest treball no hauria estat 
 - Satz, D. (2010). *Why Some Things Should Not Be for Sale: The Moral Limits of Markets*. Oxford: Oxford University Press. Citat segons Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/markets/)
 - Scanlon, T. M. (1998). *What We Owe to Each Other*. Harvard University Press.
 - Scheffler, S. (1997). «Relationships and Responsibilities». *Philosophy & Public Affairs* 26: 189–209. Citat segons Jeske (2026), «Special Obligations», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/special-obligations/)
+- Schwitzgebel, E. (2023). «AI Systems Must Not Confuse Users about Their Sentience». *Patterns*.
+- Searle, J. R. (1980). «Minds, Brains, and Programs». *Behavioral and Brain Sciences* 3 (3): 417–457.
+- Sebo, J. i Long, R. (2025 [2023]). «Moral consideration for AI systems by 2030». *AI and Ethics* 5: 591–606. [DOI 10.1007/s43681-023-00379-1](https://doi.org/10.1007/s43681-023-00379-1)
 - Sen, A. (1970). «The Impossibility of a Paretian Liberal». *Journal of Political Economy* 78 (1): 152–157. Citat segons List (2022), «Social Choice Theory», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/social-choice/)
 - Sen, A. (1971). «Choice Functions and Revealed Preference». *Review of Economic Studies* 38: 307–317.
 - Shue, H. (2014 [1993]). *Climate Justice: Vulnerability and Protection*, cap. 2. Oxford University Press. Citat segons Caney (2020), «Climate Justice», *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/justice-climate/)
