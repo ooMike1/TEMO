@@ -1,8 +1,8 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
+**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
 
-**Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben, mit offen gelegten und rechnergeprüften Prämissen.** Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SINTESIS.md) · [alle Versionen](versiones/README.md), auf Spanisch).
+**Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben, mit offen gelegten und rechnergeprüften Prämissen.** Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SYNTHESIS.de.md) · [alle Versionen](versiones/README.md)).
 
 ## Wozu dieses Repository dient
 
@@ -90,8 +90,8 @@ lake build
 ## Weiterlesen
 
 - **Dieser Überblick:** Einstieg vom einfachsten Fazit bis zu den Details.
-- **[`SINTESIS.md`](SINTESIS.md):** vollständige Synthese Schritt für Schritt in klarer Sprache (auf Spanisch).
-- **[`versiones/`](versiones/README.md):** Ausarbeitung, Prüfung, Python-Tests und Protokoll jeder Version (v0.4 bis v0.54) samt Verlauf.
+- **[`SYNTHESIS.de.md`](SYNTHESIS.de.md):** vollständige Synthese Schritt für Schritt in klarer Sprache.
+- **[`versiones/`](versiones/README.md):** Versionsindex (auf Englisch) sowie Ausarbeitung, Prüfung, Python-Tests und Protokoll der historischen Versionen v0.4 bis v0.54 (auf Spanisch erhalten).
 - **[`lean/`](lean/Estudio.lean):** Lean-4-Beweise nach Version und gemeinsamer Einstiegspunkt `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** baut und prüft das gesamte Projekt.
 

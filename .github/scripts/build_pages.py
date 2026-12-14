@@ -19,15 +19,16 @@ REPO_URL = "https://github.com/ooMike1/etica-comprobable"
 SITE_URL = "https://oomike1.github.io/etica-comprobable"
 
 LANGS = [
-    ("es", "README.md", "es_ES", "es"),
-    ("ca", "README.ca.md", "ca_ES", "ca"),
-    ("en", "README.en.md", "en_US", "en"),
-    ("zh", "README.zh.md", "zh_CN", "zh-cn"),
-    ("fr", "README.fr.md", "fr_FR", "fr"),
-    ("de", "README.de.md", "de_DE", "de"),
-    ("ja", "README.ja.md", "ja_JP", "ja"),
+    ("en", "README.md", "SYNTHESIS.md", "en_US", "en"),
+    ("es", "README.es.md", "SYNTHESIS.es.md", "es_ES", "es"),
+    ("ca", "README.ca.md", "SYNTHESIS.ca.md", "ca_ES", "ca"),
+    ("zh", "README.zh.md", "SYNTHESIS.zh.md", "zh_CN", "zh-cn"),
+    ("fr", "README.fr.md", "SYNTHESIS.fr.md", "fr_FR", "fr"),
+    ("de", "README.de.md", "SYNTHESIS.de.md", "de_DE", "de"),
+    ("ja", "README.ja.md", "SYNTHESIS.ja.md", "ja_JP", "ja"),
 ]
-README_TO_LANG = {filename: code for code, filename, _, _ in LANGS}
+README_TO_LANG = {readme: code for code, readme, _, _, _ in LANGS}
+SYNTHESIS_TO_LANG = {syn: code for code, _, syn, _, _ in LANGS}
 
 CSS = """\
 :root {
@@ -110,31 +111,36 @@ def parse_meta(md: str) -> tuple[str, str, str, str, str]:
 def rewrite_url(href: str, rel_prefix: str) -> str:
     if href.startswith(("http://", "https://", "#")):
         return href
-    if href in README_TO_LANG:
-        return f"{rel_prefix}{README_TO_LANG[href]}/"
+    base, sep, frag = href.partition("#")
+    if base in README_TO_LANG:
+        return f"{rel_prefix}{README_TO_LANG[base]}/{sep}{frag}"
+    if base in SYNTHESIS_TO_LANG:
+        return f"{rel_prefix}{SYNTHESIS_TO_LANG[base]}/synthesis/{sep}{frag}"
     return f"{REPO_URL}/blob/main/{href.lstrip('./')}"
 
 
 def render_inline(text: str, rel_prefix: str) -> str:
-    pattern = re.compile(r"(`[^`]+`|\[[^\]]+\]\([^)]+\))")
-    out: list[str] = []
-    pos = 0
-    for m in pattern.finditer(text):
-        if m.start() > pos:
-            out.append(render_emphasis(text[pos : m.start()]))
-        tok = m.group(0)
-        if tok.startswith("`"):
-            out.append(f"<code>{html.escape(tok[1:-1])}</code>")
-        else:
-            lm = re.match(r"^\[([^\]]+)\]\(([^)]+)\)$", tok)
-            assert lm is not None
-            label = render_inline(lm.group(1), rel_prefix)
-            href = html.escape(rewrite_url(lm.group(2), rel_prefix), quote=True)
-            out.append(f'<a href="{href}">{label}</a>')
-        pos = m.end()
-    if pos < len(text):
-        out.append(render_emphasis(text[pos:]))
-    return "".join(out)
+    codes: list[str] = []
+    links: list[str] = []
+
+    def save_code(m: re.Match[str]) -> str:
+        codes.append(f"<code>{html.escape(m.group(1))}</code>")
+        return f"\x00C{len(codes) - 1}\x00"
+
+    def save_link(m: re.Match[str]) -> str:
+        label = render_inline(m.group(1), rel_prefix)
+        href = html.escape(rewrite_url(m.group(2), rel_prefix), quote=True)
+        links.append(f'<a href="{href}">{label}</a>')
+        return f"\x00L{len(links) - 1}\x00"
+
+    masked = re.sub(r"`([^`]+)`", save_code, text)
+    masked = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", save_link, masked)
+    rendered = render_emphasis(masked)
+    for i, link_html in enumerate(links):
+        rendered = rendered.replace(f"\x00L{i}\x00", link_html)
+    for i, code_html in enumerate(codes):
+        rendered = rendered.replace(f"\x00C{i}\x00", code_html)
+    return rendered
 
 
 def render_emphasis(text: str) -> str:
@@ -390,13 +396,14 @@ def build_page(
     body_html: str,
     page_url: str,
     image_url: str,
+    suffix: str = "",
 ) -> None:
     alternates = [
-        f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/">'
-        for c, _, _, _ in LANGS
+        f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/{suffix}">'
+        for c, _, _, _, _ in LANGS
     ]
     alternates.append(
-        f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/">'
+        f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/{suffix}">'
     )
     gh_url = REPO_URL if filename == "README.md" else f"{REPO_URL}/blob/main/{filename}"
     t = esc_attr(h1)
@@ -453,7 +460,7 @@ def main() -> None:
     out_root.mkdir(parents=True, exist_ok=True)
     (out_root / ".nojekyll").write_text("", encoding="utf-8")
 
-    for lang, filename, locale, pango_lang in LANGS:
+    for lang, filename, syn_filename, locale, pango_lang in LANGS:
         md = (repo_root / filename).read_text(encoding="utf-8")
         h1, title, subtitle, version, summary = parse_meta(md)
         lang_dir = out_root / lang
@@ -466,10 +473,42 @@ def main() -> None:
             lang_dir, lang, locale, filename, h1, title, summary, body_html, page_url, image_url
         )
 
-        if lang == "es":
+        syn_md = (repo_root / syn_filename).read_text(encoding="utf-8")
+        syn_h1, syn_title, _, _, syn_summary = parse_meta(syn_md)
+        syn_dir = lang_dir / "synthesis"
+        syn_body = render_markdown(syn_md, "../../")
+        build_page(
+            syn_dir,
+            lang,
+            locale,
+            syn_filename,
+            syn_h1,
+            syn_title,
+            syn_summary,
+            syn_body,
+            f"{SITE_URL}/{lang}/synthesis/",
+            image_url,
+            suffix="synthesis/",
+        )
+
+        if lang == "en":
             root_body = render_markdown(md, "")
             build_page(
                 out_root, lang, locale, filename, h1, title, summary, root_body, f"{SITE_URL}/", image_url
+            )
+            root_syn_body = render_markdown(syn_md, "../")
+            build_page(
+                out_root / "synthesis",
+                lang,
+                locale,
+                syn_filename,
+                syn_h1,
+                syn_title,
+                syn_summary,
+                root_syn_body,
+                f"{SITE_URL}/synthesis/",
+                image_url,
+                suffix="synthesis/",
             )
 
 

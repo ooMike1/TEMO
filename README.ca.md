@@ -1,8 +1,8 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.54** · [Español](README.md) · **Català** · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.54** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SINTESIS.md) · [tots els lliuraments](versiones/README.md), en castellà).
+**Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [tots els lliuraments](versiones/README.md)).
 
 ## Per a què existeix aquest repositori
 
@@ -90,8 +90,8 @@ lake build
 ## Com seguir llegint
 
 - **Aquest resum:** visió general de menys a més detall.
-- **[`SINTESIS.md`](SINTESIS.md):** síntesi completa en llenguatge clar (en castellà).
-- **[`versiones/`](versiones/README.md):** desenvolupament, auditoria, proves en Python i registre de cada lliurament (de la v0.4 a la v0.54) i l'historial.
+- **[`SYNTHESIS.ca.md`](SYNTHESIS.ca.md):** síntesi completa en llenguatge clar, pas a pas.
+- **[`versiones/`](versiones/README.md):** índex dels lliuraments (en anglès) i desenvolupament, auditoria, proves en Python i registre històric de la v0.4 a la v0.54 (conservats en castellà).
 - **[`lean/`](lean/Estudio.lean):** demostracions en Lean 4 per versió i fitxer comú `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** compila i comprova tot el repositori.
 

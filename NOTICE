@@ -1,9 +1,9 @@
-Ética comprobable · Dónde acaba la lógica y empieza la elección
+Machine-Verified Ethics · Where Logic Ends and Choice Begins
 Copyright 2026 Miquel Rodríguez Gámez (ooMike1)
 
-Este proyecto incluye demostraciones en Lean 4, comprobaciones en Python y
-scripts bajo licencia Apache 2.0 (ver LICENSE), y textos de estudio bajo
-licencia Creative Commons Atribución 4.0 Internacional (ver LICENSE-CC-BY-4.0.txt).
+This project includes Lean 4 proofs, Python checks, and scripts licensed
+under Apache 2.0 (see LICENSE), and study texts licensed under Creative
+Commons Attribution 4.0 International (see LICENSE-CC-BY-4.0.txt).
 
-Repositorio oficial: https://github.com/ooMike1/etica-comprobable
-Portadas por idioma: https://oomike1.github.io/etica-comprobable/
+Official repository: https://github.com/ooMike1/etica-comprobable
+Localized pages: https://oomike1.github.io/etica-comprobable/

@@ -1,8 +1,8 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
 
-**倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SINTESIS.md)・[全バージョン](versiones/README.md)、本文はスペイン語）。
+**倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SYNTHESIS.ja.md)・[全バージョン](versiones/README.md)）。
 
 ## このリポジトリが存在する理由
 
@@ -90,8 +90,8 @@ lake build
 ## 読み進め方
 
 - **このページ：** いちばん簡単な結論から順に深掘りする案内。
-- **[`SINTESIS.md`](SINTESIS.md)：** 平易な言葉による段階的な総合まとめ（スペイン語）。
-- **[`versiones/`](versiones/README.md)：** 各版（v0.4〜v0.54）の本編・監査・Python テスト・実行ログおよび履歴。
+- **[`SYNTHESIS.ja.md`](SYNTHESIS.ja.md)：** 平易な言葉による段階的な総合まとめ。
+- **[`versiones/`](versiones/README.md)：** バージョン一覧（英語）および v0.4〜v0.54 の各版の本編・監査・Python テスト・実行ログ（スペイン語のまま保存）。
 - **[`lean/`](lean/Estudio.lean)：** 版ごとの Lean 4 証明と共通入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 全体をビルド・検証するスクリプト。
 

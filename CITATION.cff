@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Si utilizas o citas este estudio, puedes referenciarlo con estos datos."
+message: "If you use or cite this study, you may reference it with these details."
 type: software
-title: "Ética comprobable: Dónde acaba la lógica y empieza la elección"
-abstract: "Estudio formal de ética y sociedad abierta verificado por ordenador en Lean 4 y Python."
+title: "Machine-Verified Ethics: Where Logic Ends and Choice Begins"
+abstract: "An open notebook and plain-language map of ethics and living together, with premises laid out and checked by computer in Lean 4 and Python."
 authors:
   - family-names: "Rodríguez Gámez"
     given-names: "Miquel"

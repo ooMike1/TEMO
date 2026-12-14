@@ -1,8 +1,8 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SINTESIS.md) · [toutes les versions](versiones/README.md), en espagnol).
+**Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SYNTHESIS.fr.md) · [toutes les versions](versiones/README.md)).
 
 ## Pourquoi ce dépôt existe
 
@@ -90,8 +90,8 @@ lake build
 ## Comment poursuivre la lecture
 
 - **Ce résumé :** vue d'ensemble du plus simple au plus détaillé.
-- **[`SINTESIS.md`](SINTESIS.md) :** synthèse complète en langage clair, étape par étape (en espagnol).
-- **[`versiones/`](versiones/README.md) :** développement, audit, tests Python et journal de chaque version (de v0.4 à v0.54) et historique.
+- **[`SYNTHESIS.fr.md`](SYNTHESIS.fr.md) :** synthèse complète en langage clair, étape par étape.
+- **[`versiones/`](versiones/README.md) :** index des versions (en anglais) et développement, audit, tests Python et journal historiques de la v0.4 à la v0.54 (conservés en espagnol).
 - **[`lean/`](lean/Estudio.lean) :** démonstrations en Lean 4 par version et point d'entrée commun `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh) :** compile et vérifie l'ensemble du dépôt.
 

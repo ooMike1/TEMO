@@ -126,7 +126,7 @@ Las cinco primeras niegan que un título baste, y dependen de un hecho: que el t
 - **Se quedan**, porque negarlas lleva a contradicción: las seis de la sección 5. Forman un núcleo sobre los límites de la autoridad.
 - **Van aparte**, como propuestas, las siete de la sección 6.
 
-La prueba se aplicó a las premisas de la [síntesis](../SINTESIS.md#1-la-teoría): conceptos, bien, justicia y normas. No se aplicó a las elecciones de representación de cada versión.
+La prueba se aplicó a las premisas de la [síntesis](../SYNTHESIS.es.md#1-la-teoría): conceptos, bien, justicia y normas. No se aplicó a las elecciones de representación de cada versión.
 
 **Las normas N1 a N5.** La primera frase de la N3 y la parte de la N4 sobre aceptación libre, rechazo y derechos ajenos pasan al núcleo. La N1, la N2, la N5 y el resto de la N3 y de la N4 siguen como propuestas.
 

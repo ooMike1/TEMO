@@ -1,8 +1,8 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.54** · [Español](README.md) · [Català](README.ca.md) · [English](README.en.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.54** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
-**一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SINTESIS.md) · [全部版本](versiones/README.md)，正文为西班牙语）。
+**一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
 ## 这个仓库为何存在
 
@@ -90,8 +90,8 @@ lake build
 ## 继续阅读指南
 
 - **本页导览：** 从最简结论逐层进入细节。
-- **[`SINTESIS.md`](SINTESIS.md)：** 循序渐进的完整通俗综述（西班牙语）。
-- **[`versiones/`](versiones/README.md)：** 各版本（v0.4 至 v0.54）正文、审计、Python 检验脚本、运行日志与历史。
+- **[`SYNTHESIS.zh.md`](SYNTHESIS.zh.md)：** 循序渐进的完整通俗综述。
+- **[`versiones/`](versiones/README.md)：** 版本索引（英文），以及 v0.4 至 v0.54 历史版本的正文、审计、Python 检验脚本与运行日志（保留为西班牙语）。
 - **[`lean/`](lean/Estudio.lean)：** 按版本组织的 Lean 4 证明及统一入口 `Estudio.lean`。
 - **[`verificar.sh`](verificar.sh)：** 一键编译并核验全部内容。
 

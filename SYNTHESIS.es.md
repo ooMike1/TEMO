@@ -1,5 +1,7 @@
 # Ética comprobable · Síntesis
 
+**v0.54** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+
 **Dónde acaba la lógica y empieza la elección. Estado tras la v0.54, 13 de diciembre de 2026.**
 
 *Autoría y reconocimiento: investigación de Miquel Rodríguez Gámez (`ooMike1`), posible gracias a la aportación necesaria de la inteligencia artificial y al esfuerzo de todos los científicos, filósofos y pensadores que aportaron o intentaron aportar conocimiento a la humanidad.*
@@ -275,4 +277,4 @@ Cada entrega, en [`versiones/`](versiones/README.md), incluye cuatro piezas:
 - las **pruebas** en Python;
 - y el **registro** de lo ejecutado.
 
-Las demostraciones en Lean están en [`lean/`](lean/Estudio.lean). El [README](README.md) recoge las fuentes principales.
+Las demostraciones en Lean están en [`lean/`](lean/Estudio.lean). El [README](README.es.md) recoge las fuentes principales.
