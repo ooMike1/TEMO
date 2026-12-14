@@ -71,7 +71,7 @@ Esta versión cierra el principal bloque práctico pendiente desde la [v0.4](est
 
 [Responsabilidad en cadena](../lean/Estudio_v38/Cadena.lean)
 
-**Lectura.** Este módulo responde directamente a la pregunta abierta desde la [v0.20](estudio_v20.md#4-balance-de-la-v020) (transmisión de saberes de doble uso) y recoge la tensión estudiada por Hart y Honoré (1959, 1985) y la prueba de previsibilidad de la intervención de terceros analizada por Michael Moore (2024). Que un tercero actúe libremente le hace plenamente responsable, pero no borra la responsabilidad de quien le facilitó el daño de forma previsible.
+**Lectura.** Este módulo responde directamente a la pregunta abierta desde la [v0.20](estudio_v20.md#12-balance) (transmisión de saberes de doble uso) y recoge la tensión estudiada por Hart y Honoré (1959, 1985) y la prueba de previsibilidad de la intervención de terceros analizada por Michael Moore (2024). Que un tercero actúe libremente le hace plenamente responsable, pero no borra la responsabilidad de quien le facilitó el daño de forma previsible.
 
 ## 6. Enumeraciones
 

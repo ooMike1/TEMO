@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.58** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.59** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -32,21 +32,21 @@
 
 ## 开放社会如何在这些规则下运转
 
-核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.58](versiones/study_v58.md)）。
+核心思路始终是采用**足以奏效的最轻手段**：把价格、协议、可辩论观点、自愿精神生活与日常相处交给主动性和共享道德，法律只补足它们力所不及之处。这道底线确保暴力、盗窃与欺诈得到赔偿，明确陌生人契约与证据审判，要求每个自主人工智能背后有可追责且能赔付的运营方，以开放网络防范垄断，并守住基本生存与公共资源上限（[v0.37](versiones/estudio_v37.md)–[v0.59](versiones/study_v59.md)）。
 
 整个研究把所有问题归入**三个区域**（[v0.42](versiones/estudio_v42.md)）：
 
-- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有、数据能否裁定某条前提，以及何时需要强制权力的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.58](versiones/study_v58.md)）。
+- **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有、数据能否裁定某条前提、何时需要强制权力，以及每种优先次序会通向哪种国家的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.59](versiones/study_v59.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
 
 ## 无国家社会与定期精简的最小国家
 
-在本研究的模型中，这两种方案在任何情境下都不存在绝对优劣。如果目标是让任何人都不能靠伤害他人获利，那么只有当自愿手段留下的缺口超出社会愿意接受的程度时，才需要强制权力；而且只有这种权力本身也能受到控制时，它才是安全的（[v0.58](versiones/study_v58.md)）。每一种方案都会压低一项真实危险，同时因这个缺口的大小、监督成本以及人们更忌惮哪类风险而留下另一项敞口（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
+在本研究的模型中，这两种方案在任何情境下都不存在绝对优劣。如果目标是让任何人都不能靠伤害他人获利，那么只有当自愿手段留下的缺口超出社会愿意接受的程度时，才需要强制权力；而且只有这种权力本身也能受到控制时，它才是安全的（[v0.58](versiones/study_v58.md)）。如果填补这一缺口必须强迫没有伤害任何人的人，答案还取决于以什么为先：把不强迫任何人放在首位的人会坚持自愿手段，把保护所有人或保障最低限度放在首位的人则会接受国家（[v0.59](versiones/study_v59.md)）。每一种方案都会压低一项真实危险，同时因这个缺口的大小、监督成本以及人们更忌惮哪类风险而留下另一项敞口（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
 
 - **无国家社会：** 从根源上断绝向掌权者购买的法律特权和法规堆砌；无论规模大小，只要谁欺诈会传开、交易会持续、一次背叛的收益不至于过大，就能运转良好（[v0.46](versiones/estudio_v46.md)、[v0.58](versiones/study_v58.md)），也适用于纯数字且人人可核验的规则（[v0.49](versiones/estudio_v49.md)）。但一旦缺少这些条件（陌生人之间常常如此），面对无投票权邻居承受的外溢损害、公共资源枯竭、非国家垄断、难以退出的少数群体、无证据谣言惩罚以及物理世界中的欺诈与暴力时，往往力有不逮（[v0.37](versiones/estudio_v37.md)、[v0.43](versiones/estudio_v43.md)、[v0.45](versiones/estudio_v45.md)、[v0.46](versiones/estudio_v46.md)、[v0.49](versiones/estudio_v49.md)）。
 - **定期精简的受限国家：** 能以可执行的共同底线补上大规模社会中的上述缺口，但只把它一次性设计得很小远远不够；要使它留在公民可审计的区间内，必须配套自动失效条款、不击穿最低底线的定期精简、任期限制与卸任追责、低门槛公民监督，以及不同辖区间可信的比较与退出通道（[v0.40](versiones/estudio_v40.md)、[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。它的风险同样长期存在：少数利益集团比分散的数百万公民更容易动员，理性冷漠会削弱监督，危机往往留下未能彻底收回的权力，而在真实危机正酣时盲目冻结或一刀切削减反而会加重损害（[v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)）。
-- **逻辑止步之处：** 逻辑表明，单凭规模、公共品或对裁判者的需要，都不能证明国家是必要的；能够维持和平的裁判网络也不必然变成国家（[v0.58](versiones/study_v58.md)）。缺口实际有多大、填补缺口的权力能否受控，是需要查证的事实：在与已发表研究对照的 15 个问题中，2 个支持必要性，3 个不支持，10 个取决于条件。为了减少权力而愿意接受多少得不到保护的受害者，则是一种选择。
+- **逻辑止步之处：** 逻辑表明，单凭规模、公共品或对裁判者的需要，都不能证明国家是必要的；能够维持和平的裁判网络也不必然变成国家（[v0.58](versiones/study_v58.md)）。缺口实际有多大、填补缺口的权力能否受控，是需要查证的事实：在与已发表研究对照的 15 个问题中，2 个支持必要性，3 个不支持，10 个取决于条件。为了减少权力而愿意接受多少得不到保护的受害者，则是一种选择；不强迫、保护与保障最低限度三者以何为先，也是一种选择（[v0.59](versiones/study_v59.md)）。
 
 ## 跨境协调、世界政府与联合国改革
 
@@ -73,6 +73,7 @@
 
 ### 3. 权力、法律与扩张刹车
 - **何时需要强制权力：** 只在自愿手段留下缺口的地方。只要消息能传开，声誉在任何规模下都有效；只在签署人数足够时才收款的承诺可以资助公共品，但最多只筹到最低人数，也可能有人不付费而受益；双方接受的裁判者无需武力就能终结报复；而在足够用的权力中，最小的那个最安全——前提是它确实能受到控制（[v0.58](versiones/study_v58.md)）。
+- **哪种国家、谁来付费、哪些竞争者：** 除非强迫毫无用处或并无必要，否则没有哪种国家对所有价值观都是最好的。不同价值观可以共享的，是任何国家应当如何行事。在一个确切的上限之内，可以不强迫任何人就付清费用：损害赔偿、自然稀缺、人人至少得到的好处，以及出于良知的给予。希望受害者更少，是禁止有害行为的理由，而不是禁止无害竞争者的理由。同一部法律由多方执行，能承受单独一方承受不了的失误：三方可以承受一方失误（[v0.59](versiones/study_v59.md)）。
 - **地方与共同底线：** 否决冻结现状，多数投票可能循环，但在真实选举中几乎从不发生（[v0.57](versiones/study_v57.md)）；地方自治结合共同底线仅在中央观察有成本且共同底线轻于所避免损害时胜过两极（[v0.37](versiones/estudio_v37.md)、[v0.53](versiones/estudio_v53.md)）。
 - **监督监督者与公民冷漠：** 自上而下的有限层级总留盲区，须靠相互监督、透明与罢免（[v0.40](versiones/estudio_v40.md)）；但当滥权代价分散到众人头上时，暗箱串通仍可能复燃，直到有效降低公民监督门槛（[v0.53](versiones/estudio_v53.md)）；独立监督者能审查公民无力审查的法律，只要俘获某一个所有者不会让他们全部噤声（[v0.57](versiones/study_v57.md)）。
 - **冗余法律、定期日落与可逆试点：** 共享道德在熟人社群中可以零强制成本奏效，轻罚反而可能恶化结果；四项筛查识别冗余法律（[v0.46](versiones/estudio_v46.md)）；只增不剪会熄灭透明，整合法规与提升公民审计能力可重启健康区间 `Lmin ≤ L ≤ K`，可逆试点能封顶改革风险（[v0.51](versiones/estudio_v51.md)、[v0.53](versiones/estudio_v53.md)）。
@@ -90,14 +91,14 @@
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
 - **前提有几分真：** [v0.57](versiones/study_v57.md) 用已发表的数据对照了 30 条事实前提：10 条成立，16 条部分成立，4 条作为普遍规律不成立。数据能推翻前提，却推翻不了由前提推出的定理；四项新证明说明去掉这四条规律后还剩下什么。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
-- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md)、[v0.57](versiones/study_v57.md) 与 [v0.58](versiones/study_v58.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
+- **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md)、[v0.57](versiones/study_v57.md)、[v0.58](versiones/study_v58.md) 与 [v0.59](versiones/study_v59.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 581 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 172 项主要结果。
-- **Python：** 55 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 116 条命令（[验证日志](versiones/results_v58.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 586 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 177 项主要结果。
+- **Python：** 56 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 118 条命令（[验证日志](versiones/results_v59.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -124,7 +125,7 @@ lake build
 
 ## 主要文献
 
-用来对照前提的 70 条文献列在 [v0.57 研究正文](versiones/study_v57.md#sources)中；关于何时需要国家的 61 条文献列在 [v0.58 研究正文](versiones/study_v58.md#sources)中。
+用来对照前提的 70 条文献列在 [v0.57 研究正文](versiones/study_v57.md#sources)中；关于何时需要国家的 61 条文献列在 [v0.58 研究正文](versiones/study_v58.md#sources)中；关于哪种国家的 61 条文献列在 [v0.59 研究正文](versiones/study_v59.md#sources)中。
 
 - Acton, J. E. E. Dalberg-Acton (1887). 致 Mandell Creighton 的信，1887 年 4 月 5 日。
 - Anderson, E. (1993). *Values in Ethics and Economics*. Cambridge, MA: Harvard University Press. 转引自 Herzog (2025), «Markets», *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/markets/)

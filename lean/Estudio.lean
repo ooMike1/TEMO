@@ -51,6 +51,7 @@ import Estudio_v55
 import Estudio_v56
 import Estudio_v57
 import Estudio_v58
+import Estudio_v59
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -296,3 +297,10 @@ import Estudio_v58
 #print axioms Estudio58.bienes_publicos_voluntarios
 #print axioms Estudio58.jueces_sin_estado
 #print axioms Estudio58.poder_y_su_guardian
+
+-- Qué Estado, según lo que se ponga primero: valores, quién paga, fuentes que no fuerzan, rivales y una ley con varias manos (v0.59)
+#print axioms Estudio59.valores_y_frontera
+#print axioms Estudio59.pagar_sin_saber
+#print axioms Estudio59.fuentes_sin_forzar
+#print axioms Estudio59.rivales_y_conducta
+#print axioms Estudio59.una_ley_varias_manos
