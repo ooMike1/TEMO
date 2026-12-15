@@ -1,8 +1,8 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [tots els lliuraments](versiones/README.md)).
+**Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
 ## Per a què existeix aquest repositori
 
@@ -40,13 +40,13 @@ Tot l'estudi ordena aquestes regles en **tres zones** ([v0.42](versiones/estudio
 - **Zona compartida (neix de persones i acords, però crea fets reals):** el sofriment i el benestar, les promeses, la confiança, els vincles acceptats, els fons compartits i les regles concretes que tria cada comunitat dins la franja sana ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zona subjectiva (lliure elecció més enllà de la lògica):** projectes de vida, a qui estimar i prioritzar amb mitjans propis sense danyar ningú, la generositat per sobre del deure i el compromís inicial amb valors amb contingut ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
-## Una base comuna sense religió?
+## Ètica i religió
 
-Pot aquest coneixement ser la base d'una societat millor sense necessitar una religió? Com a base comuna per conviure, sí; com a substitut complet d'una religió, no. És una lectura de l'abast de l'estudi, no un teorema nou.
+Pot aquest coneixement ser la base d'una societat millor, amb religió o sense? Com a base comuna per a creients i no creients, sí; com a substitut complet d'una religió, no. És una lectura de l'abast de l'estudi, no un teorema nou; la pàgina [Ètica i religió](RELIGION.ca.md) aplega la resta.
 
 - **El que ofereix sense demanar fe:** un sòl mínim (N1–N5) i frens al poder. Cap dels dos depèn d'afirmar o negar Déu, i l'estudi no fa ni una cosa ni l'altra ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). El poden compartir creients i no creients. Les comunitats religioses hi caben si s'hi entra per voluntat pròpia, se'n pot sortir lliurement, no s'obliga ningú de fora i es mantenen separades dels càrrecs públics ([v0.48](versiones/estudio_v48.md)).
 - **El que no pot donar:** primer, els punts de partida. Deduir en treu conseqüències, però les primeres premisses no es dedueixen ([v0.28](versiones/estudio_v28.md)); per això N1–N5 continuen sent propostes que cadascú ha de triar, i aquí aquesta tria es fa a la vista i es pot revisar. Segon, les ganes d'obrar bé, la comunitat, els ritus, el consol davant la mort i el sentit d'una vida: queden fora del que decideix la lògica, a la zona subjectiva ([v0.42](versiones/estudio_v42.md)). Tercer, receptes tancades: de les 52 preguntes de fet contrastades amb estudis publicats a les [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), la meitat depenen de les condicions.
-- **El risc d'un dogma laic:** sense un jutge comú, cap proposta no es pot declarar la millor amb la seva pròpia vara de mesurar ([v0.33](versiones/estudio_v33.md)). Per això aquesta base comuna continua oberta a revisió.
+- **El risc del dogma:** sense un jutge comú, cap proposta, tampoc aquesta, no es pot declarar la millor amb la seva pròpia vara de mesurar ([v0.33](versiones/estudio_v33.md)). Per això aquesta base comuna continua oberta a revisió.
 
 ## Societats sense Estat davant d'un Estat mínim amb poda periòdica
 
@@ -122,6 +122,7 @@ lake build
 - **Aquest resum:** visió general de menys a més detall.
 - **[`SYNTHESIS.ca.md`](SYNTHESIS.ca.md):** síntesi completa en llenguatge clar, pas a pas.
 - **[`STATE.ca.md`](STATE.ca.md):** resposta curta sobre l'Estat: quan cal, quin i de quina mida.
+- **[`RELIGION.ca.md`](RELIGION.ca.md):** què diu la lògica sobre Déu i què poden compartir creients i no creients.
 - **[`versiones/`](versiones/README.md):** índex dels lliuraments (en anglès), lliuraments històrics v0.4–v0.54 (conservats en castellà) i lliuraments nous des de la v0.55 en endavant (en anglès), cadascun amb desenvolupament, auditoria, proves en Python i registre de verificació.
 - **[`lean/`](lean/Estudio.lean):** demostracions en Lean 4 per versió i fitxer comú `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** compila i comprova tot el repositori.

@@ -7,6 +7,7 @@ on:
       - "README*.md"
       - "SYNTHESIS*.md"
       - "STATE*.md"
+      - "RELIGION*.md"
       - "CITATION.cff"
       - ".github/scripts/*.py"
       - ".github/site/**"

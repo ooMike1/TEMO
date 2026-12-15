@@ -1,8 +1,8 @@
 # Maadili Yanayothibitishwa na Kompyuta · Mahali Mantiki Inapoishia na Uchaguzi Unapoanza
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Daftari wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja, ambapo kila dhana imewekwa wazi na kukaguliwa na kompyuta.** Anza na hitimisho la sekunde 30 hapa chini, kisha shuka hadi kina unachotaka ([muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md); kwa Kiingereza).
+**Daftari wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja, ambapo kila dhana imewekwa wazi na kukaguliwa na kompyuta.** Anza na hitimisho la sekunde 30 hapa chini, kisha shuka hadi kina unachotaka ([maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
 *Tafsiri hii imefanywa kwa msaada wa akili bandia na bado haijakaguliwa na mzungumzaji asilia wa Kiswahili. Masahihisho yanakaribishwa ([jinsi ya kuchangia](CONTRIBUTING.md)).*
 
@@ -42,13 +42,13 @@ Utafiti unapanga matokeo yote katika **kanda tatu** ([v0.42](versiones/estudio_v
 - **Kanda ya pamoja (inayozaliwa na watu na makubaliano, lakini inaunda ukweli halisi):** mateso na ustawi, ahadi, uaminifu, mahusiano yaliyokubaliwa, mifuko ya pamoja, na kanuni mahususi ambazo kila jamii inachagua ndani ya ukanda wenye afya ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Kanda ya kibinafsi (uchaguzi huru nje ya mantiki):** mipango ya maisha, nani wa kumpenda na kumpa kipaumbele kwa njia zako mwenyewe bila kuwadhuru wengine, ukarimu zaidi ya wajibu, na kujitoa kwa mara ya kwanza kwa maadili yenye maudhui ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
-## Msingi wa pamoja bila dini?
+## Maadili na dini
 
-Je, maarifa haya yanaweza kuwa msingi wa jamii bora bila kuhitaji dini? Kama msingi wa pamoja wa kuishi pamoja, ndiyo; kama mbadala kamili wa dini, hapana. Hii ni tafsiri ya upeo wa utafiti, si nadharia mpya.
+Je, maarifa haya yanaweza kuwa msingi wa jamii bora, pamoja na dini au bila dini? Kama msingi wa pamoja kwa waumini na wasio waumini, ndiyo; kama mbadala kamili wa dini, hapana. Hii ni tafsiri ya upeo wa utafiti, si nadharia mpya; ukurasa wa [Maadili na Dini](RELIGION.sw.md) unakusanya mengine.
 
 - **Kinachotolewa bila kudai imani:** kiwango cha chini (N1–N5) na breki kwa mamlaka. Hakuna kati ya hivyo kinachotegemea kuthibitisha au kukana kuwepo kwa Mungu, na utafiti haufanyi lolote kati ya hayo ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Waumini na wasio waumini wanaweza kukishiriki. Jumuiya za kidini zinapata nafasi ndani yake pale kujiunga ni kwa hiari, kutoka ni huru, hakuna mtu wa nje anayelazimishwa, na zinabaki mbali na vyeo vya umma ([v0.48](versiones/estudio_v48.md)).
 - **Kisichoweza kutolewa:** kwanza, mahali pa kuanzia. Mantiki hutoa matokeo kutoka kwa dhana, lakini dhana za kwanza zenyewe hazipatikani kwa njia hiyo ([v0.28](versiones/estudio_v28.md)); kwa hiyo N1–N5 zinabaki mapendekezo ambayo kila mtu lazima ayachague, na hapa uchaguzi huo unafanywa wazi na unaweza kurekebishwa. Pili, nia ya kutenda mema, jumuiya, ibada, faraja mbele ya kifo na maana ya maisha: hivyo viko nje ya kile ambacho mantiki inaamua, katika kanda ya kibinafsi ([v0.42](versiones/estudio_v42.md)). Tatu, majibu yaliyokamilika: kati ya maswali 52 ya ukweli yaliyolinganishwa na tafiti zilizochapishwa katika [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), nusu yanategemea mazingira.
-- **Hatari ya kuwa fundisho la kidunia lisilohojiwa:** bila mwamuzi wa pamoja, hakuna pendekezo linaloweza kujitangaza kuwa bora kwa kipimo chake lenyewe ([v0.33](versiones/estudio_v33.md)). Kwa hiyo msingi huu wa pamoja unabaki wazi kwa marekebisho.
+- **Hatari ya mafundisho yasiyohojiwa:** bila mwamuzi wa pamoja, hakuna pendekezo, hata hili, linaloweza kujitangaza kuwa bora kwa kipimo chake lenyewe ([v0.33](versiones/estudio_v33.md)). Kwa hiyo msingi huu wa pamoja unabaki wazi kwa marekebisho.
 
 ## Jamii zisizo na dola dhidi ya dola ndogo inayopogolewa mara kwa mara
 
@@ -124,6 +124,7 @@ lake build
 - **Muhtasari huu:** picha kuu kuanzia somo rahisi hadi tabaka za ndani zaidi.
 - **[`SYNTHESIS.md`](SYNTHESIS.md):** muhtasari kamili kwa lugha rahisi hatua kwa hatua (kwa Kiingereza).
 - **[`STATE.md`](STATE.md):** jibu fupi kuhusu dola: lini inahitajika, ipi, na ya ukubwa gani (kwa Kiingereza).
+- **[`RELIGION.sw.md`](RELIGION.sw.md):** mantiki inasema nini kuhusu Mungu, na kile ambacho waumini na wasio waumini wanaweza kushiriki.
 - **[`versiones/`](versiones/README.md):** orodha ya matoleo (kwa Kiingereza), matoleo ya kihistoria v0.4–v0.54 (yaliyohifadhiwa kwa Kihispania), na matoleo mapya kuanzia v0.55 (kwa Kiingereza), kila moja likiwa na maelezo, ukaguzi, majaribio ya Python na kumbukumbu ya uthibitishaji.
 - **[`lean/`](lean/Estudio.lean):** uthibitisho wa Lean 4 kwa kila toleo na faili ya pamoja `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** hujenga na kuthibitisha hifadhi nzima.

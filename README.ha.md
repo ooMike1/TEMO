@@ -1,8 +1,8 @@
 # Ɗabi'u da Kwamfuta ke Tabbatarwa · Inda Mantiƙi Ya Ƙare, Zaɓi Ya Fara
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
-**Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare, inda aka bayyana kowane ginshiƙin hujja kuma kwamfuta ta duba shi.** Fara da taƙaitaccen sakamakon daƙiƙa 30 da ke ƙasa, sannan ka zurfafa yadda kake so ([cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md); da Turanci).
+**Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare, inda aka bayyana kowane ginshiƙin hujja kuma kwamfuta ta duba shi.** Fara da taƙaitaccen sakamakon daƙiƙa 30 da ke ƙasa, sannan ka zurfafa yadda kake so ([ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
 *An yi wannan fassarar ne da taimakon ƙirƙirarriyar basira (AI), kuma har yanzu wani mai jin Hausa a matsayin harshen uwa bai duba ta ba. Ana maraba da gyare-gyare ([yadda ake bayar da gudummawa](CONTRIBUTING.md)).*
 
@@ -42,13 +42,13 @@ Nazarin yana tsara dukkan sakamakonsa a cikin **yankuna uku** ([v0.42](versiones
 - **Yankin gama-gari (yana tasowa daga mutane da yarjejeniyoyi, amma yana haifar da abubuwa na gaske):** wahala da walwala, alkawura, amana, dangantakar da aka karɓa, asusun gama-gari, da takamaiman ƙa'idodin da kowace al'umma ke zaɓa a cikin zango mai lafiya ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Yankin kai (zaɓi na 'yanci fiye da mantiƙi):** shirye-shiryen rayuwa, wanda za ka so kuma ka fifita da dukiyarka ba tare da cutar da kowa ba, kyauta fiye da wajibi, da riƙon farko na ƙimomi masu ma'ana ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
 
-## Tushe na gama-gari ba tare da addini ba?
+## Ɗabi'u da addini
 
-Shin wannan ilimin zai iya zama tushen al'umma mafi kyau ba tare da buƙatar addini ba? A matsayin tushe na gama-gari don zaman tare, eh; a matsayin cikakken madadin addini, a'a. Wannan fahimta ce ta iyakar nazarin, ba sabuwar ƙa'idar da aka tabbatar ba ce.
+Shin wannan ilimin zai iya zama tushen al'umma mafi kyau, da addini ko babu? A matsayin tushe na gama-gari ga masu imani da marasa imani, eh; a matsayin cikakken madadin addini, a'a. Wannan fahimta ce ta iyakar nazarin, ba sabuwar ƙa'idar da aka tabbatar ba ce; shafin [Ɗabi'u da Addini](RELIGION.ha.md) yana tattara sauran.
 
 - **Abin da yake bayarwa ba tare da neman imani ba:** ƙaramin tushe (N1–N5) da birki ga iko. Babu ɗaya daga cikinsu da ya dogara da tabbatar da samuwar Allah ko musanta shi, kuma nazarin ba ya yin ko ɗaya ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Saboda haka masu imani da marasa imani za su iya raba shi. Ƙungiyoyin addini suna da wuri a cikinsa idan shiga son rai ne, fita a buɗe take, ba a tilasta wa kowa daga waje ba, kuma sun kasance a ware daga muƙaman jama'a ([v0.48](versiones/estudio_v48.md)).
 - **Abin da ba zai iya bayarwa ba:** na farko, wuraren farawa. Mantiƙi yana fitar da sakamako daga ginshiƙai, amma ginshiƙan farko ba a fitar da su ta wannan hanyar ba ([v0.28](versiones/estudio_v28.md)). Don haka N1–N5 suna nan a matsayin shawarwari da kowa sai ya zaɓa, kuma a nan ana yin wannan zaɓin a fili, kuma za a iya sake duba shi. Na biyu, sha'awar aikata alheri, jama'a, ibadu, ta'aziyya a gaban mutuwa da ma'anar rayuwa: suna waje da abin da mantiƙi ke yankewa, a cikin yankin kai ([v0.42](versiones/estudio_v42.md)). Na uku, amsoshi da aka gama: daga cikin tambayoyi 52 na zahiri da aka kwatanta da nazarce-nazarcen da aka wallafa a [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), rabinsu sun dogara da yanayi.
-- **Haɗarin zama aƙida ta duniya da ba a tambaya:** ba tare da alƙali na gama-gari ba, babu shawarar da za ta iya ayyana kanta mafi kyau da ma'aunin kanta ([v0.33](versiones/estudio_v33.md)). Saboda haka wannan tushe na gama-gari yana nan a buɗe don a sake duba shi.
+- **Haɗarin aƙidar da ba a tambaya:** ba tare da alƙali na gama-gari ba, babu shawarar da za ta iya ayyana kanta mafi kyau da ma'aunin kanta, har da wannan ([v0.33](versiones/estudio_v33.md)). Saboda haka wannan tushe na gama-gari yana nan a buɗe don a sake duba shi.
 
 ## Al'ummomi marasa gwamnati da ƙaramar gwamnati da ake ragewa lokaci-lokaci
 
@@ -124,6 +124,7 @@ lake build
 - **Wannan bayani:** babban hoto daga mafi sauƙin darasi zuwa zurfafan matakai.
 - **[`SYNTHESIS.md`](SYNTHESIS.md):** cikakken taƙaitawa cikin sauƙaƙan harshe, mataki-mataki (da Turanci).
 - **[`STATE.md`](STATE.md):** gajeriyar amsa game da gwamnati: yaushe ake buƙatar ta, wace iri, kuma da wane girma (da Turanci).
+- **[`RELIGION.ha.md`](RELIGION.ha.md):** abin da mantiƙi ke cewa game da Allah, da abin da masu imani da marasa imani za su iya rabawa.
 - **[`versiones/`](versiones/README.md):** jerin sigogi (da Turanci), tsofaffin sigogi v0.4–v0.54 (an adana su da Sifaniyanci), da sababbin sigogi daga v0.55 (da Turanci), kowanne da bayani, bincike, gwaje-gwajen Python da rajistar tabbatarwa.
 - **[`lean/`](lean/Estudio.lean):** hujjojin Lean 4 na kowace siga da fayil ɗin gama-gari `Estudio.lean`.
 - **[`verificar.sh`](verificar.sh):** yana gina kuma yana tabbatar da dukkan ma'ajiyar.

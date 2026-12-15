@@ -9,6 +9,7 @@ import re
 import shutil
 import subprocess
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -41,6 +42,10 @@ LANGS = [
     ("fr", "fr_FR", "fr"),
     ("de", "de_DE", "de"),
     ("ja", "ja_JP", "ja"),
+    ("pt", "pt_BR", "pt"),
+    ("ru", "ru_RU", "ru"),
+    ("hi", "hi_IN", "hi"),
+    ("id", "id_ID", "id"),
     ("ar", "ar_AR", "ar"),
     ("sw", "sw_KE", "sw"),
     ("ha", "ha_NG", "ha"),
@@ -48,7 +53,12 @@ LANGS = [
 ]
 RTL = {"ar"}
 # Source file, without its language, and folder where it is published.
-PAGES = [("README", ""), ("SYNTHESIS", "synthesis/"), ("STATE", "state/")]
+PAGES = [
+    ("README", ""),
+    ("SYNTHESIS", "synthesis/"),
+    ("STATE", "state/"),
+    ("RELIGION", "religion/"),
+]
 
 
 def source(stem: str, lang: str) -> str:
@@ -165,7 +175,7 @@ def strip_markdown(text: str) -> str:
 
 
 def first_sentence(text: str) -> str:
-    m = re.search(r"^(.*?(?:\.(?=\s|$)|[。።]))", text)
+    m = re.search(r"^(.*?(?:\.(?=\s|$)|[。።।]))", text)
     return m.group(1).strip() if m else text.strip()
 
 
@@ -225,7 +235,8 @@ def render_emphasis(text: str) -> str:
 
 def heading_id(text: str) -> str:
     """Name a section as GitHub does, so that links to it work in both places."""
-    return re.sub(r"[^\w-]", "", strip_markdown(text).lower().replace(" ", "-"))
+    slug = strip_markdown(text).lower().replace(" ", "-")
+    return "".join(c for c in slug if c in "-_" or unicodedata.category(c)[0] in "LNM")
 
 
 def render_markdown(md: str, rel_prefix: str) -> str:

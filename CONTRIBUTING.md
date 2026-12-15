@@ -9,7 +9,7 @@ This repository is an open philosophical study verified by machine: every premis
 1. **Objections and countermodels.** Concrete criticism that points to the exact premise it rejects and, when possible, exhibits a countermodel that satisfies the retained premises and falsifies the conclusion.
 2. **New studies.** Proposals for new releases. Open a proposal issue first; the premises are discussed before anything is formalized.
 3. **Corrections.** Typos, broken links, citation errors, compile errors, and translation fixes. These may go straight to a pull request.
-4. **Translations.** The seven languages of the [README](README.md), [SYNTHESIS](SYNTHESIS.md), and [STATE](STATE.md) files. New study content is written in English first; translations follow. The [README](README.md) is also in Arabic, Swahili, Hausa, and Amharic; reviews by native speakers are especially welcome.
+4. **Translations.** The seven languages of the [README](README.md), [SYNTHESIS](SYNTHESIS.md), and [STATE](STATE.md) files. New study content is written in English first; translations follow. The [README](README.md) and the page on [ethics and religion](RELIGION.md) are also in Portuguese, Russian, Hindi, Indonesian, Arabic, Swahili, Hausa, and Amharic, and the page on ethics and religion is in all fifteen languages; reviews by native speakers are especially welcome.
 5. **Tooling and verification.** Scripts, CI, finite models, and anything that makes the checks easier to run.
 
 ## Ground rules

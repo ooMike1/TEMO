@@ -9,7 +9,7 @@ Aquest repositori és un estudi filosòfic obert comprovat per màquina: cada pr
 1. **Objeccions i contraexemples.** Crítica concreta que assenyala la premissa exacta que rebutja i, quan és possible, aporta un contraexemple que compleix les premisses que es conserven i fa falsa la conclusió.
 2. **Estudis nous.** Propostes de nous lliuraments. Obre primer una proposta en un issue; les premisses es discuteixen abans de formalitzar res.
 3. **Correccions.** Errates, enllaços trencats, cites errònies, errors de compilació i correccions de traducció. Aquestes poden anar directament a una pull request.
-4. **Traduccions.** Els set idiomes dels fitxers [README](README.ca.md), [SYNTHESIS](SYNTHESIS.ca.md) i [STATE](STATE.ca.md). El contingut nou de l'estudi s'escriu primer en anglès; les traduccions segueixen després. La [portada](README.md) també és en àrab, suahili, haussa i amhàric; les revisions de parlants nadius són especialment benvingudes.
+4. **Traduccions.** Els set idiomes dels fitxers [README](README.ca.md), [SYNTHESIS](SYNTHESIS.ca.md) i [STATE](STATE.ca.md). El contingut nou de l'estudi s'escriu primer en anglès; les traduccions segueixen després. La [portada](README.md) també és en portuguès, rus, hindi, indonesi, àrab, suahili, haussa i amhàric, i la pàgina sobre [ètica i religió](RELIGION.ca.md), en els quinze idiomes; les revisions de parlants nadius són especialment benvingudes.
 5. **Eines i verificació.** Scripts, CI, models finits i tot allò que faciliti executar les comprovacions.
 
 ## Regles de fons
