@@ -1,6 +1,6 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben, mit offen gelegten und rechnergeprüften Prämissen.** Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
 
@@ -100,14 +100,15 @@ Ausgangspunkt ist die bewusste Erfahrung — empfinden, gut leben, das eigene Le
 - **Bedingte Gültigkeit:** Jeder Satz gilt unter ausdrücklichen Prämissen; jede Prüfung nennt sie und die Folgen ihres Wegfalls.
 - **Was an den Prämissen wahr ist:** [v0.57](versiones/study_v57.md) gleicht 30 Tatsachenprämissen mit veröffentlichten Daten ab: 10 halten, 16 teilweise und 4 scheitern als allgemeine Regel. Daten können eine Prämisse widerlegen, nicht den Satz, der auf ihr beruht, und vier neue Beweise zeigen, was ohne diese vier Regeln bestehen bleibt.
 - **Philosophische Wurzeln:** Fast alle Ideen stammen von bekannten Philosophen; der eigene Beitrag prüft sie gemeinsam per Computer mit offenen Prämissen.
+- **Ändert die Sprache die Schlussfolgerungen?** Die Studie legt fest, was ihre Schlüsselwörter bedeuten, doch zehn davon haben andere gewöhnliche Bedeutungen, die sich von Sprache zu Sprache unterscheiden. Liest man jeden Satz mit allen Bedeutungen seines Wortes, ändern sich drei Ergebnisse: „Sollen setzt Können voraus“ schließt in fünf der sieben Sprachen keine unmöglichen Pflichten mehr aus (im Spanischen und Chinesischen weiterhin), die freiwillige Fürsorge gegenüber jedem Wesen „mit Bewusstsein“ reicht im Spanischen, Katalanischen und Französischen auch zu Wesen, die nur Normen befolgen, und gegensätzliche Titel der „Autorität“ machen eine Moral nicht mehr widersprüchlich (im Deutschen in keiner Lesart). Im Alltag drückt das spanische *poder* auch eine Erlaubnis aus, doch das Wörterbuch der Real Academia führt diese Bedeutung beim Verb nicht auf; zählt man sie mit, schließt sich das Spanische den anderen fünf an ([v0.61](versiones/study_v61.md)).
 - **Allgemeine Sätze vs. schematische Modelle:** Der logische Kern ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) und mehrere Strukturbeweise (wechselseitige Aufsicht, kumulativer Gemeingutkollaps, Schuld gegen Zufall sowie die parametrischen Bedingungen in [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) und [v0.60](versiones/study_v60.md)) sind allgemeine Sätze ohne feste Zahlen; demgegenüber nutzen etliche Sozialdesign-Modelle (`v0.37`–`v0.52`) schematische Beispiele oder veranschaulichende Kriterienlisten, deren Vereinfachungen in [v0.53](versiones/estudio_v53.md) ausdrücklich geprüft werden.
 - **Offene Quellen:** v0.4–v0.42 stützen sich überwiegend auf europäische und englischsprachige Literatur; ab [v0.43](versiones/estudio_v43.md) kommen direkte formale Prüfungen aus chinesischer, buddhistischer und afrikanischer Tradition hinzu, offen für Kritik weiterer Kulturen.
 
 ## Überprüfung
 
-- **Lean 4:** 591 vollständig bewiesene Theoreme in Lean 4.19.0 (festgeschriebene Mathlib), allein auf Standard-Logikaxiomen (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 182 Hauptergebnisse.
-- **Python:** 57 Programme (nur Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
-- **Protokoll:** Letzter Gesamtlauf erfolgreich mit allen 120 Befehlen ([Protokoll](versiones/results_v60.txt)).
+- **Lean 4:** 596 vollständig bewiesene Theoreme in Lean 4.19.0 (festgeschriebene Mathlib), allein auf Standard-Logikaxiomen (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 187 Hauptergebnisse.
+- **Python:** 58 Programme (nur Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
+- **Protokoll:** Letzter Gesamtlauf erfolgreich mit allen 122 Befehlen ([Protokoll](versiones/results_v61.txt)).
 
 Zum Nachvollziehen mit installiertem [elan](https://lean-lang.org/install/manual/):
 

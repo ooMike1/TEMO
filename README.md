@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.60** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
 
@@ -100,14 +100,15 @@ The method starts from conscious experience—feeling, living well, steering one
 - **Conditional validity:** every theorem holds under explicit premises; each audit states them and what changes when dropped.
 - **How true the premises are:** [v0.57](versiones/study_v57.md) compares 30 factual premises with published data: 10 hold, 16 hold in part, and 4 fail as general rules. Data can refute a premise, not the theorem that rests on it, and four new proofs show what remains without those four rules.
 - **Philosophical roots:** almost all ideas come from known philosophers; the project's own contribution is verifying them together by computer with every premise visible.
+- **Does the language change the conclusions?** The study fixes what its key words mean, but ten of them have other ordinary senses that differ from one language to another. Read with every sense of the word each sentence uses, three results change: "ought implies can" no longer rules out impossible duties in five of the seven languages (Spanish and Chinese keep it), voluntary care toward every being "with consciousness" also reaches beings that only follow norms in Spanish, Catalan, and French, and clashing titles of "authority" no longer make a morality incoherent (in German, under any reading). In everyday Spanish *poder* also gives permission, but the Real Academia's dictionary does not list that sense for the verb; counting it, Spanish would join the other five ([v0.61](versiones/study_v61.md)).
 - **General theorems vs. schematic models:** the logical core ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) and several structural proofs (reciprocal oversight cycles, cumulative commons collapse, blame vs. luck, and the parametric conditions of [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md), and [v0.60](versiones/study_v60.md)) are general results without hardcoded numbers; by contrast, several social-design models (`v0.37`–`v0.52`) use schematic examples or illustrative criteria checklists whose simplifications are audited explicitly in [v0.53](versiones/estudio_v53.md).
 - **Open sources:** v0.4–v0.42 draw mainly on European and English literature; from [v0.43](versiones/estudio_v43.md) direct formal tests from Chinese, Buddhist, and African traditions join, open to criticism from other cultures.
 
 ## Verification
 
-- **Lean 4:** 591 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 182 main results.
-- **Python:** 57 programs (standard library only) testing each finite model case by case.
-- **Log:** latest verification completed all 120 commands successfully ([log](versiones/results_v60.txt)).
+- **Lean 4:** 596 fully proved theorems in Lean 4.19.0 (pinned Mathlib), relying solely on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 187 main results.
+- **Python:** 58 programs (standard library only) testing each finite model case by case.
+- **Log:** latest verification completed all 122 commands successfully ([log](versiones/results_v61.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 

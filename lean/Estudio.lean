@@ -53,6 +53,7 @@ import Estudio_v57
 import Estudio_v58
 import Estudio_v59
 import Estudio_v60
+import Estudio_v61
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -312,3 +313,10 @@ import Estudio_v60
 #print axioms Estudio60.cuantas_funciones
 #print axioms Estudio60.poblacion_y_paquetes
 #print axioms Estudio60.topes_y_salidas
+
+-- Las premisas leídas con el diccionario de cada idioma (v0.61)
+#print axioms Estudio61.palabras_con_varios_sentidos
+#print axioms Estudio61.poder_por_sentido
+#print axioms Estudio61.conciencia_por_sentido
+#print axioms Estudio61.consentimiento_por_sentido
+#print axioms Estudio61.autoridad_por_sentido

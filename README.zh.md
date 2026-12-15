@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [伦理与宗教](RELIGION.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -100,14 +100,15 @@
 - **条件有效：** 每条定理在明示前提下成立；每份审计写明前提及撤除后的变化。
 - **前提有几分真：** [v0.57](versiones/study_v57.md) 用已发表的数据对照了 30 条事实前提：10 条成立，16 条部分成立，4 条作为普遍规律不成立。数据能推翻前提，却推翻不了由前提推出的定理；四项新证明说明去掉这四条规律后还剩下什么。
 - **哲学根基：** 绝大多数思想源自著名哲学家；本项目贡献是将其放进同一计算机框架共同检验并摊明前提。
+- **语言会改变结论吗？** 本研究规定了关键词的含义，但其中十个词还有别的日常含义，而且因语言而异。按每句话所用之词的全部含义来读，有三个结论发生变化：「应当蕴含能够」在七种语言中的五种里不再排除不可能的义务（西班牙语和中文仍然排除）；在西班牙语、加泰罗尼亚语和法语中，对一切「有意识」的存在者的自愿关爱，也会延及只遵守规范的存在者；互相冲突的「权威」名分不再使道德自相矛盾（在德语中，任何读法下都是如此）。在日常用法中，西班牙语的 *poder* 也表示许可，但西班牙皇家学院的词典没有为这个动词列出这一含义；如果把它算上，西班牙语就与另外五种语言一样（[v0.61](versiones/study_v61.md)）。
 - **普遍定理与简明示意模型：** 逻辑核心（[v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)）及若干结构证明（相互监督闭环、公地累积崩溃、过错与运气分离以及 [v0.53](versiones/estudio_v53.md)、[v0.54](versiones/estudio_v54.md)、[v0.55](versiones/study_v55.md)、[v0.56](versiones/study_v56.md)、[v0.57](versiones/study_v57.md)、[v0.58](versiones/study_v58.md)、[v0.59](versiones/study_v59.md) 与 [v0.60](versiones/study_v60.md) 的参数化条件）不依赖固定数字；相对地，部分制度设计模型（`v0.37`–`v0.52`）采用了简明示例或示意性条件清单，其简化之处已在 [v0.53](versiones/estudio_v53.md) 中逐一审计。
 - **开放文献：** v0.4–v0.42 主要依托欧美文献；自 [v0.43](versiones/estudio_v43.md) 起纳入中国、佛教与非洲传统的形式检验，向其他文化批评敞开。
 
 ## 验证情况
 
-- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 591 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 182 项主要结果。
-- **Python：** 57 个标准库脚本，逐例检验每个有限模型。
-- **运行记录：** 最近一次完整验证顺利通过全部 120 条命令（[验证日志](versiones/results_v60.txt)）。
+- **Lean 4：** Lean 4.19.0（锁定 Mathlib）完整证明 596 条定理，仅依赖标准逻辑公理（`propext`、`Classical.choice` 与 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集 187 项主要结果。
+- **Python：** 58 个标准库脚本，逐例检验每个有限模型。
+- **运行记录：** 最近一次完整验证顺利通过全部 122 条命令（[验证日志](versiones/results_v61.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 

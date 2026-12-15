@@ -1,8 +1,8 @@
 # Éthique vérifiable · Synthèse
 
-**v0.60** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Où finit la logique et où commence le choix. État après la v0.60, 14 décembre 2026.**
+**Où finit la logique et où commence le choix. État après la v0.61, 15 décembre 2026.**
 
 Miquel Rodríguez Gámez · [Crédits](README.fr.md#crédits)
 
@@ -284,6 +284,14 @@ Cette voie s'arrête lorsque davantage de monde laisse moins pour chacun. À par
 
 La page [Faut-il un État ?](STATE.fr.md) réunit ces trois parties en une réponse courte.
 
+**La langue change-t-elle les conclusions ? ([v0.61](versiones/study_v61.md)) :**
+- L'étude fixe ce que signifient ses mots clés. Dans les sept langues, dix d'entre eux ont aussi d'autres sens courants, et ce ne sont pas les mêmes dans chaque langue : le catalan *poder* signifie aussi « avoir la permission », l'allemand *Autorität* signifie prestige et non commandement, et l'espagnol *conciencia* signifie aussi conscience morale. Chaque résultat se lit avec le mot qu'emploie sa propre phrase dans chaque langue. Lu avec tous les sens de ce mot (la lecture large), trois résultats changent. Ce n'est pas la logique qui change, mais ce que dit la phrase.
+- En lecture large, « devoir implique pouvoir » n'exclut plus les devoirs impossibles dans cinq des sept langues, parce que le mot pour « pouvoir » signifie aussi « avoir la permission », ce que toute morale cohérente donne déjà. Les dictionnaires ne définissent l'espagnol *poder* et le chinois 能 que comme « être capable », et là le résultat tient. Dans l'usage courant, l'espagnol *poder* donne aussi la permission, mais la Real Academia ne donne pas ce sens au verbe ; si on le compte, l'espagnol rejoint les cinq autres. Ailleurs, « un être incapable de suivre des normes n'est pas un agent moral » ne s'ensuit que si « pouvoir » signifie « être capable ».
+- En espagnol, en catalan et en français, en lecture large, le soin volontaire envers tout être « doté de conscience » s'étend aussi à des êtres qui suivent des normes et ne ressentent rien.
+- Des titres opposés qui « donnent autorité » ne rendent une morale incohérente que si autorité signifie commandement. En lecture large, aussi comme prestige, ils ne le font pas, et l'allemand *Autorität* n'a aucun sens de commandement.
+- Deux autres résultats ne changeraient qu'avec une autre formulation ou une autre lecture d'une entrée. En lecture large, le silence vaudrait consentement en catalan et en français si l'étude y employait le mot pour consentement au lieu du mot pour acceptation. Et « pouvoir faire quelque chose ne donne pas le droit de le faire » serait fausse en catalan si *dret* signifiait aussi capacité. Là où les mots pour « pouvoir » et « droit » partagent un sens (dans toutes les langues sauf l'espagnol et le chinois), les lire tous deux dans ce sens rend cette phrase fausse.
+- Les autres résultats tiennent quel que soit le sens, parce que leurs preuves n'utilisent pas ce que signifie le mot. 209 lignes de sept dictionnaires appuient ces lectures, avec le numéro de chaque sens : cinq dictionnaires sont cités mot pour mot, la Real Academia et Merriam-Webster sont résumés.
+
 ## 9. L'intuition comme indice
 
 Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souvent là où cette vérité est vraie. Si elle ne jaillit que de l'évolution ou de la culture sans suivre la vérité, elle ne compte pas comme preuve quel que soit le nombre de personnes qui s'accordent. Elle ne sert que si son origine suit la vérité, si elle y répond indépendamment de son origine ou si des sources indépendantes coïncident — et rien de tout cela ne se vérifie en utilisant seulement davantage d'intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -307,6 +315,7 @@ Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souven
 - Quel poids initial accorder à chaque hypothèse sur Dieu et comment lire exactement « bon » face à « meilleur ».
 - Comment choisir entre plusieurs bonnes options à égalité ou qui ne se laissent pas comparer sur une seule échelle, et comment évaluer la proportionnalité d'un dommage collatéral sans mesure unique.
 - Comment justifier la règle-pont consistant à « ne pas contraindre qui n'a pas de devoir » et que faire dans des égalités symétriques lorsque ne pas agir a un coût.
+- Si une autre personne, d'autres dictionnaires (le Wikcionario, par exemple, donne bien à *poder* un sens de permission), les mots que le registre ne couvre pas encore (« acceptation », le verbe « forcer ») et les huit autres langues regrouperaient les sens autrement ([v0.61](versiones/study_v61.md)).
 - Quelle est la meilleure taille de l'État pour chaque but dans un pays réel, à quel point les fonctions publiques dépendent les unes des autres, comment mesurer ce que les règles coûtent aux gens, quel que soit celui qui paie, et comment essayer des tailles voisines sans nuire à personne ([v0.60](versiones/study_v60.md)).
 - Combien de personnes chaque type d'État laisse sans couverture, oblige à payer ou laisse sous un minimum ; combien représente la rareté naturelle et quelle part en est vraiment naturelle ; et quelle prémisse, s'il y en a une, permet de faire payer au-delà du plafond qui ne nuit à personne ([v0.59](versiones/study_v59.md)).
 - Comment mesurer les vides d'une société réelle avant de chercher à les combler, et si ce qui fonctionne dans un laboratoire, un marché ou une vallée fonctionne dans un pays ([v0.58](versiones/study_v58.md)).

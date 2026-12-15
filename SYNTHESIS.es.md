@@ -1,8 +1,8 @@
 # Ética comprobable · Síntesis
 
-**v0.60** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.61** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Dónde acaba la lógica y empieza la elección. Estado tras la v0.60, 14 de diciembre de 2026.**
+**Dónde acaba la lógica y empieza la elección. Estado tras la v0.61, 15 de diciembre de 2026.**
 
 Miquel Rodríguez Gámez · [Créditos](README.es.md#créditos)
 
@@ -284,6 +284,14 @@ Ese camino se detiene cuando más gente deja menos para cada uno. A partir de ah
 
 La página [¿Hace falta un Estado?](STATE.es.md) une estas tres partes en una respuesta corta.
 
+**¿Cambia el idioma las conclusiones? ([v0.61](versiones/study_v61.md)):**
+- El estudio fija qué significan sus palabras clave. En los siete idiomas, diez de ellas tienen además otros sentidos corrientes, y no son los mismos en cada idioma: el catalán *poder* también significa «tener permiso», el alemán *Autorität* significa prestigio y no mando, y el español *conciencia* también significa conciencia moral. Cada resultado se lee con la palabra que usa su propia frase en cada idioma. Leída con todos los sentidos de esa palabra (la lectura amplia), cambian tres resultados. No cambia la lógica, sino lo que dice la frase.
+- Con la lectura amplia, «deber implica poder» deja de descartar deberes imposibles en cinco de los siete idiomas, porque la palabra para «poder» también significa «tener permiso», y eso ya lo da cualquier moral coherente. Los diccionarios definen el español *poder* y el chino 能 solo como «ser capaz», y allí el resultado se mantiene. En el uso corriente, el español *poder* también da permiso («puedes salir»), pero la Real Academia no recoge ese sentido en el verbo; si se cuenta, el español se une a los otros cinco. En los demás, «un ser incapaz de seguir normas no es agente moral» solo se sigue cuando «poder» significa «ser capaz».
+- En español, catalán y francés, con la lectura amplia, el cuidado voluntario hacia todo ser «con conciencia» alcanza también a seres que siguen normas y no sienten nada.
+- Los títulos enfrentados que «dan autoridad» hacen incoherente una moral solo si autoridad significa mando. Con la lectura amplia, también como prestigio, no lo hacen, y el alemán *Autorität* no tiene ningún sentido de mando.
+- Otros dos resultados cambiarían solo con otra redacción u otra lectura de una entrada. Con la lectura amplia, el silencio contaría como consentimiento en catalán y francés si el estudio usara allí la palabra para consentimiento en vez de la palabra para aceptación. Y «poder hacer algo no da derecho a hacerlo» sería falsa en catalán si *dret* significara también capacidad. Donde las palabras para «poder» y «derecho» comparten un sentido (en todos los idiomas salvo el español y el chino), leer ambas con él hace falsa esa frase.
+- Los demás resultados se mantienen con cualquier sentido, porque sus pruebas no usan lo que la palabra significa. Respaldan estas lecturas 209 filas de siete diccionarios, con el número de cada sentido: cinco se citan literalmente, y la Real Academia y Merriam-Webster se resumen.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
@@ -307,6 +315,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
+- Si otra persona, otros diccionarios (el Wikcionario, por ejemplo, sí da a *poder* un sentido de permiso), las palabras que el registro aún no cubre («aceptación», el verbo «forzar») y los otros ocho idiomas agruparían los sentidos de otro modo ([v0.61](versiones/study_v61.md)).
 - Cuál es el mejor tamaño del Estado para cada fin en un país real, cuánto dependen unas funciones públicas de otras, cómo medir lo que las normas cuestan a la gente, pague quien pague, y cómo probar tamaños contiguos sin dañar a nadie ([v0.60](versiones/study_v60.md)).
 - Cuánta gente deja sin cubrir, obliga a pagar o deja por debajo de un mínimo cada tipo de Estado; cuánto suma la escasez natural y qué parte es natural de verdad; y qué premisa, si la hay, permite cobrar por encima del techo a quien no daña a nadie ([v0.59](versiones/study_v59.md)).
 - Cómo medir los huecos de una sociedad real antes de intentar cerrarlos, y si lo que funciona en un laboratorio, un mercado o un valle funciona en un país ([v0.58](versiones/study_v58.md)).

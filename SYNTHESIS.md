@@ -1,8 +1,8 @@
 # Machine-Verified Ethics · Synthesis
 
-**v0.60** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.61** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Where logic ends and choice begins. Status after v0.60, December 14, 2026.**
+**Where logic ends and choice begins. Status after v0.61, December 15, 2026.**
 
 Miquel Rodríguez Gámez · [Credits](README.md#credits)
 
@@ -284,6 +284,14 @@ That path stops when more people leave less for each person. Beyond that point, 
 
 The page [Do We Need a State?](STATE.md) joins these three parts into one short answer.
 
+**Does the language change the conclusions? ([v0.61](versiones/study_v61.md)):**
+- The study fixes what its key words mean. In the seven languages, ten of them also have other ordinary senses, and they are not the same in each language: the Catalan *poder* also means "to be allowed", the German *Autorität* means prestige and not command, and the Spanish *conciencia* also means moral conscience. Each result is read with the word its own sentence uses in each language. Read with every sense of that word (the broad reading), three results change. The logic does not change; what the sentence says does.
+- Read broadly, "ought implies can" no longer rules out impossible duties in five of the seven languages, because the word for "can" also means "to be allowed", which any coherent morality already gives. The dictionaries define the Spanish *poder* and the Chinese 能 only as "able", so there the result holds. In everyday Spanish *poder* also gives permission, but the Real Academia does not list that sense for the verb; counting it, Spanish would join the other five. Elsewhere, "a being unable to follow norms is not a moral agent" follows only when "can" means "able".
+- In Spanish, Catalan, and French, read broadly, voluntary care toward every being "with consciousness" also reaches beings that follow norms and feel nothing.
+- Clashing titles that "give authority" make a morality incoherent only when authority means command. Read broadly, as prestige too, they do not, and the German *Autorität* has no sense of command at all.
+- Two more results would change only with another wording or another reading of one entry. Read broadly, silence would count as consent in Catalan and French if the study used the word for consent there instead of the word for acceptance. And "being able to do something does not give a right to do it" would be false in Catalan if *dret* also meant ability. Where the words for "able" and "right" share a sense (in every language but Spanish and Chinese), reading both with it makes that sentence false.
+- The other results hold under every sense, because their proofs do not use what the word means. 209 rows from seven dictionaries back these readings, with the number of each sense: five dictionaries are quoted verbatim, and the Real Academia and Merriam-Webster are summarized.
+
 ## 9. Intuition as a clue
 
 An intuition serves as a clue to a truth only if it gets things right more often where that truth holds. If it springs solely from evolution or culture without tracking the truth, it does not count as evidence no matter how many people agree. It works only if its origin tracks the truth, if it responds to the truth apart from its origin, or if independent sources agree—and none of that is checked using only more intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -307,6 +315,7 @@ An intuition serves as a clue to a truth only if it gets things right more often
 - What prior weight to assign each hypothesis about God and how exactly to read "good" vs. "better."
 - How to choose among several good options that tie or cannot be compared on a single scale, and how to weigh the proportionality of collateral harm without a single measure.
 - How to justify the bridge rule "do not force someone who owes no duty" and what to do in symmetric ties when failing to act has a cost.
+- Whether a second reader, other dictionaries (Wiktionary, for instance, does give *poder* a sense of permission), the words the register does not cover yet ("acceptance", the verb "to force"), and the other eight languages would group the senses differently ([v0.61](versiones/study_v61.md)).
 - What the best size of the State is for each aim in a real country, how much public functions depend on one another, how to measure what rules cost people, whoever pays, and how to try neighboring sizes without harming anyone ([v0.60](versiones/study_v60.md)).
 - How many people each kind of State leaves uncovered, forces to pay, or leaves below a minimum; how much natural scarcity adds up to, and how much of it is really natural; and which premise, if any, allows charging whoever harms nobody above the ceiling ([v0.59](versiones/study_v59.md)).
 - How to measure the gaps of a real society before trying to close them, and whether what works in a laboratory, a market, or a valley works in a country ([v0.58](versiones/study_v58.md)).

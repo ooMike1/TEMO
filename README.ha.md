@@ -1,6 +1,6 @@
 # Ɗabi'u da Kwamfuta ke Tabbatarwa · Inda Mantiƙi Ya Ƙare, Zaɓi Ya Fara
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
 **Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare, inda aka bayyana kowane ginshiƙin hujja kuma kwamfuta ta duba shi.** Fara da taƙaitaccen sakamakon daƙiƙa 30 da ke ƙasa, sannan ka zurfafa yadda kake so ([ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
@@ -102,14 +102,15 @@ Hanyar ta fara ne daga sanin rai, wato ji, rayuwa mai kyau, jagorantar rayuwar k
 - **Inganci mai sharaɗi:** kowace ƙa'idar da aka tabbatar tana aiki ne ƙarƙashin ginshiƙai bayyanannu; kowane bincike yana faɗin su da abin da ke canzawa idan aka cire su.
 - **Gaskiyar ginshiƙan:** [v0.57](versiones/study_v57.md) tana kwatanta ginshiƙai 30 na zahiri da bayanan da aka wallafa: 10 sun tsaya, 16 sun tsaya wani ɓangare, kuma 4 sun gaza a matsayin ƙa'idodi na gaba ɗaya. Bayanai za su iya ƙaryata ginshiƙi, ba ƙa'idar da ke tsaye a kansa ba, kuma sababbin hujjoji huɗu suna nuna abin da ya rage ba tare da waɗannan ƙa'idodi huɗu ba.
 - **Tushen falsafa:** kusan dukkan ra'ayoyin sun fito ne daga sanannun masana falsafa; gudummawar aikin nan ita ce tabbatar da su tare da kwamfuta, kowane ginshiƙi a bayyane.
+- **Shin harshe yana canza sakamakon?** Wannan nazari yana ƙayyade ma'anar muhimman kalmominsa, amma goma daga cikinsu suna da wasu ma'anoni na yau da kullum da suke bambanta daga wani harshe zuwa wani. Idan aka karanta kowace jumla da dukan ma'anonin kalmarta, sakamako uku suna canzawa: "wajibi yana bukatar iyawa" ba ya ƙara hana wajiban da ba za a iya cikawa ba a cikin harsuna biyar daga cikin bakwai (banda Sifaniyanci da Sinanci), kulawa ta son rai ga kowace halitta "mai sani" a Sifaniyanci, Katalan da Faransanci tana kaiwa har ga halittun da ke bin ƙa'idoji kawai, kuma da'awowin "iko" masu karo da juna ba sa ƙara sa ɗabi'a ta saɓa wa kanta (a Jamusanci, ko ta yaya aka karanta). A maganar yau da kullum, kalmar Sifaniyanci *poder* tana nuna izini ma, amma ƙamus na Real Academia bai lissafa wannan ma'anar ga fi'ilin ba; idan aka ƙidaya ta, Sifaniyanci yana shiga cikin sauran biyar ([v0.61](versiones/study_v61.md)).
 - **Ƙa'idodi na gaba ɗaya da samfura masu sauƙi:** tushen mantiƙi ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) da hujjoji da dama na tsari (da'irar sa idon juna, rushewar albarkatun gama-gari ta hanyar taruwa, laifi da sa'a, da sharuɗɗan ma'auni na [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) da [v0.60](versiones/study_v60.md)) sakamako ne na gaba ɗaya ba tare da ƙayyadaddun lambobi ba; sabanin haka, wasu samfuran tsara al'umma (`v0.37`–`v0.52`) suna amfani da misalai masu sauƙi ko jerin sharuɗɗa na misali, kuma an binciki sauƙaƙawarsu a fili a [v0.53](versiones/estudio_v53.md).
 - **Buɗaɗɗun tushe:** v0.4–v0.42 sun dogara galibi kan rubuce-rubucen Turai da na Ingilishi; daga [v0.43](versiones/estudio_v43.md) an ƙara gwaje-gwaje na kai tsaye daga al'adun Sinawa, na addinin Buddha da na Afirka, kuma suna buɗe ga sukar sauran al'adu.
 
 ## Tabbatarwa
 
-- **Lean 4:** ƙa'idodi 591 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib), waɗanda suka dogara ne kawai kan ka'idojin mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 182.
-- **Python:** shirye-shirye 57 (da daidaitaccen ɗakin karatu kawai) da ke gwada kowane samfuri mai iyaka, ɗaya bayan ɗaya.
-- **Rajista:** tabbatarwa ta ƙarshe ta kammala dukkan umarni 120 cikin nasara ([rajista](versiones/results_v60.txt)).
+- **Lean 4:** ƙa'idodi 596 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib), waɗanda suka dogara ne kawai kan ka'idojin mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 187.
+- **Python:** shirye-shirye 58 (da daidaitaccen ɗakin karatu kawai) da ke gwada kowane samfuri mai iyaka, ɗaya bayan ɗaya.
+- **Rajista:** tabbatarwa ta ƙarshe ta kammala dukkan umarni 122 cikin nasara ([rajista](versiones/results_v61.txt)).
 
 Don maimaita ta, bayan shigar da [elan](https://lean-lang.org/install/manual/):
 

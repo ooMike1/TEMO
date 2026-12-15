@@ -1,6 +1,6 @@
 # Ética Verificada por Computador · Onde a Lógica Termina e a Escolha Começa
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Um caderno aberto e um mapa em linguagem simples sobre ética e convivência, com cada premissa à vista e verificada por computador.** Comece pela conclusão em 30 segundos abaixo e desça até a profundidade que quiser ([ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
 
@@ -102,14 +102,15 @@ O método parte da experiência consciente (sentir, viver bem, conduzir a própr
 - **Validade condicional:** cada teorema vale sob suas premissas explícitas; cada auditoria detalha quais são e o que muda ao retirá-las.
 - **Quanto há de verdade nas premissas:** a [v0.57](versiones/study_v57.md) confronta 30 premissas de fato com dados publicados: 10 se sustentam, 16 em parte e 4 falham como regra geral. Um dado pode refutar uma premissa, não o teorema que parte dela, e quatro provas novas mostram o que permanece de pé sem essas quatro regras.
 - **Raiz filosófica:** quase todas as ideias vêm de filósofos conhecidos; a contribuição própria é verificá-las juntas por computador, com cada premissa à vista.
+- **A língua muda as conclusões?** O estudo fixa o que suas palavras-chave significam, mas dez delas têm outros sentidos comuns que mudam de uma língua para outra. Lendo cada frase com todos os sentidos da sua palavra, três conclusões mudam: "dever implica poder" deixa de excluir deveres impossíveis em cinco das sete línguas (o espanhol e o chinês o mantêm), o cuidado voluntário com todo ser "com consciência" alcança também seres que apenas seguem normas em espanhol, catalão e francês, e títulos opostos de "autoridade" já não tornam uma moral incoerente (em alemão, seja qual for a leitura). No uso corrente, o espanhol *poder* também dá permissão, mas o dicionário da Real Academia não registra esse sentido no verbo; se for contado, o espanhol se junta às outras cinco ([v0.61](versiones/study_v61.md)).
 - **Teoremas gerais e modelos esquemáticos:** o núcleo lógico ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) e várias provas estruturais (vigilância recíproca, colapso por acúmulo, culpa diante do acaso e as condições paramétricas das [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) e [v0.60](versiones/study_v60.md)) são resultados gerais sem números fixos; por outro lado, vários modelos de desenho social (`v0.37`–`v0.52`) usam exemplos esquemáticos ou listas ilustrativas de critérios, cujas simplificações são auditadas explicitamente na [v0.53](versiones/estudio_v53.md).
 - **Fontes abertas:** as v0.4–v0.42 partem sobretudo de bibliografia europeia e de língua inglesa; a partir da [v0.43](versiones/estudio_v43.md) somam-se provas diretas das tradições chinesa, budista e africana, abertas à crítica de outras culturas.
 
 ## Verificação
 
-- **Lean 4:** 591 teoremas provados por completo em Lean 4.19.0 (Mathlib fixada), apoiados apenas nos axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 182 principais.
-- **Python:** 57 programas (apenas a biblioteca padrão) que examinam cada modelo finito caso a caso.
-- **Registro:** a última verificação concluiu com sucesso as 120 ordens ([registro](versiones/results_v60.txt)).
+- **Lean 4:** 596 teoremas provados por completo em Lean 4.19.0 (Mathlib fixada), apoiados apenas nos axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 187 principais.
+- **Python:** 58 programas (apenas a biblioteca padrão) que examinam cada modelo finito caso a caso.
+- **Registro:** a última verificação concluiu com sucesso as 122 ordens ([registro](versiones/results_v61.txt)).
 
 Para repeti-la, com o [elan](https://lean-lang.org/install/manual/) instalado:
 

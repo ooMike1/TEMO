@@ -1,8 +1,8 @@
 # Ètica comprovable · Síntesi
 
-**v0.60** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**On acaba la lògica i comença l'elecció. Estat després de la v0.60, 14 de desembre de 2026.**
+**On acaba la lògica i comença l'elecció. Estat després de la v0.61, 15 de desembre de 2026.**
 
 Miquel Rodríguez Gámez · [Crèdits](README.ca.md#crèdits)
 
@@ -284,6 +284,14 @@ Aquest camí s'atura quan més gent deixa menys per a cadascú. A partir d'aquí
 
 La pàgina [Cal un Estat?](STATE.ca.md) uneix aquestes tres parts en una resposta curta.
 
+**Canvia la llengua les conclusions? ([v0.61](versiones/study_v61.md)):**
+- L'estudi fixa què signifiquen les seves paraules clau. En les set llengües, deu d'elles tenen a més altres sentits corrents, i no són els mateixos en cada llengua: el català *poder* també vol dir «tenir permís», l'alemany *Autorität* vol dir prestigi i no comandament, i el castellà *conciencia* també vol dir consciència moral. Cada resultat es llegeix amb la paraula que fa servir la seva pròpia frase en cada llengua. Llegida amb tots els sentits d'aquesta paraula (la lectura àmplia), canvien tres resultats. No canvia la lògica, sinó el que diu la frase.
+- Amb la lectura àmplia, «deure implica poder» deixa de descartar deures impossibles en cinc de les set llengües, perquè la paraula per a «poder» també vol dir «tenir permís», i això ja ho dona qualsevol moral coherent. Els diccionaris defineixen el castellà *poder* i el xinès 能 només com a «ser capaç», i allà el resultat es manté. En l'ús corrent, el castellà *poder* també dona permís, però la Real Academia no recull aquest sentit en el verb; si es compta, el castellà s'afegeix a les altres cinc. En les altres, «un ésser incapaç de seguir normes no és agent moral» només se segueix quan «poder» vol dir «ser capaç».
+- En castellà, català i francès, amb la lectura àmplia, la cura voluntària envers tot ésser «amb consciència» abasta també éssers que segueixen normes i no senten res.
+- Els títols enfrontats que «donen autoritat» fan incoherent una moral només si autoritat vol dir comandament. Amb la lectura àmplia, també com a prestigi, no ho fan, i l'alemany *Autorität* no té cap sentit de comandament.
+- Dos resultats més canviarien només amb una altra redacció o una altra lectura d'una entrada. Amb la lectura àmplia, el silenci comptaria com a consentiment en català i francès si l'estudi hi fes servir la paraula per a consentiment en lloc de la paraula per a acceptació. I «poder fer alguna cosa no dona dret a fer-la» seria falsa en català si *dret* volgués dir també capacitat. On les paraules per a «poder» i «dret» comparteixen un sentit (en totes les llengües llevat del castellà i el xinès), llegir-les totes dues amb ell fa falsa aquesta frase.
+- Els altres resultats es mantenen amb qualsevol sentit, perquè les seves proves no fan servir el que vol dir la paraula. Avalen aquestes lectures 209 files de set diccionaris, amb el número de cada sentit: cinc se citen literalment, i la Real Academia i Merriam-Webster es resumeixen.
+
 ## 9. La intuïció com a indici
 
 Una intuïció només serveix com a pista d'una veritat si encerta més allà on aquesta veritat es compleix. Si brolla només de l'evolució o la cultura sense seguir la veritat, no compta com a prova per molta gent que coincideixi. Només serveix si el seu origen segueix la veritat, si hi respon a part del seu origen o si coincideixen fonts independents —i res d'això es comprova fent servir només més intuïcions ([v0.26](versiones/estudio_v26.md)).
@@ -307,6 +315,7 @@ Una intuïció només serveix com a pista d'una veritat si encerta més allà on
 - Quin pes inicial donar a cada hipòtesi sobre Déu i com llegir exactament «bo» davant «millor».
 - Com triar entre diverses opcions bones que empaten o no es deixen comparar en una sola escala, i com valorar la proporcionalitat d'un dany col·lateral sense una mesura única.
 - Com justificar la regla pont de «no forçar qui no té deure» i què fer en empats simètrics quan no actuar té cost.
+- Si una altra persona, altres diccionaris (el Wikcionario, per exemple, sí que dona a *poder* un sentit de permís), les paraules que el registre encara no cobreix («acceptació», el verb «forçar») i les altres vuit llengües agruparien els sentits d'una altra manera ([v0.61](versiones/study_v61.md)).
 - Quina és la millor mida de l'Estat per a cada fi en un país real, fins a quin punt les funcions públiques depenen les unes de les altres, com mesurar el que les normes costen a la gent, pagui qui pagui, i com provar mides contigües sense fer mal a ningú ([v0.60](versiones/study_v60.md)).
 - Quanta gent deixa sense cobrir, obliga a pagar o deixa per sota d'un mínim cada mena d'Estat; quant suma l'escassetat natural i quina part és natural de debò; i quina premissa, si n'hi ha cap, permet cobrar per sobre del sostre a qui no fa mal a ningú ([v0.59](versiones/study_v59.md)).
 - Com mesurar els buits d'una societat real abans d'intentar tancar-los, i si allò que funciona en un laboratori, un mercat o una vall funciona en un país ([v0.58](versiones/study_v58.md)).

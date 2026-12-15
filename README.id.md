@@ -1,6 +1,6 @@
 # Etika yang Diverifikasi Komputer · Di Mana Logika Berakhir dan Pilihan Dimulai
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama, dengan setiap premis diletakkan secara terbuka dan diperiksa oleh komputer.** Mulailah dari kesimpulan 30 detik di bawah, lalu turunlah sedalam yang Anda mau ([etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
 
@@ -102,14 +102,15 @@ Metodenya berangkat dari pengalaman sadar (merasa, hidup dengan baik, mengarahka
 - **Keberlakuan bersyarat:** setiap teorema berlaku di bawah premis-premisnya yang eksplisit; setiap audit menyebutkannya dan apa yang berubah bila premis itu dihapus.
 - **Seberapa benar premis-premisnya:** [v0.57](versiones/study_v57.md) membandingkan 30 premis faktual dengan data terbitan: 10 bertahan, 16 bertahan sebagian, dan 4 gagal sebagai aturan umum. Data dapat membantah sebuah premis, bukan teorema yang berdiri di atasnya, dan empat pembuktian baru menunjukkan apa yang tetap berdiri tanpa keempat aturan itu.
 - **Akar filsafat:** hampir semua gagasan berasal dari para filsuf yang dikenal; sumbangan proyek ini sendiri adalah memeriksanya bersama-sama dengan komputer sambil memperlihatkan setiap premis.
+- **Apakah bahasa mengubah kesimpulan?** Kajian ini menetapkan arti kata-kata kuncinya, tetapi sepuluh di antaranya juga punya arti sehari-hari lain yang berbeda dari satu bahasa ke bahasa lain. Jika setiap kalimat dibaca dengan semua arti katanya, tiga hasil berubah: "kewajiban mengandaikan kemampuan" tidak lagi menyingkirkan kewajiban yang mustahil dalam lima dari tujuh bahasa (bahasa Spanyol dan bahasa Tionghoa tetap menyingkirkannya), kepedulian sukarela terhadap setiap makhluk "yang berkesadaran" dalam bahasa Spanyol, Katalan, dan Prancis juga menjangkau makhluk yang hanya mengikuti norma, dan klaim "otoritas" yang saling bertentangan tidak lagi membuat suatu moral tidak koheren (dalam bahasa Jerman, bagaimanapun dibacanya). Dalam pemakaian sehari-hari, kata Spanyol *poder* juga menyatakan izin, tetapi kamus Real Academia tidak mencantumkan arti itu untuk kata kerjanya; jika arti itu dihitung, bahasa Spanyol bergabung dengan kelima bahasa lainnya ([v0.61](versiones/study_v61.md)).
 - **Teorema umum dan model skematis:** inti logikanya ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) dan beberapa pembuktian struktural (siklus pengawasan timbal balik, runtuhnya sumber daya bersama karena akumulasi, kesalahan dan kebetulan, serta syarat parametris dalam [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md), dan [v0.60](versiones/study_v60.md)) adalah hasil umum tanpa angka tetap; sebaliknya, beberapa model rancangan sosial (`v0.37`–`v0.52`) memakai contoh skematis atau daftar kriteria ilustratif yang penyederhanaannya diaudit secara eksplisit di [v0.53](versiones/estudio_v53.md).
 - **Sumber terbuka:** v0.4–v0.42 terutama bersandar pada literatur Eropa dan berbahasa Inggris; sejak [v0.43](versiones/estudio_v43.md) ditambahkan uji formal langsung dari tradisi Tionghoa, Buddhis, dan Afrika, yang terbuka bagi kritik dari budaya lain.
 
 ## Verifikasi
 
-- **Lean 4:** 591 teorema yang dibuktikan sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang dipatok), hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) menghimpun 182 hasil utama.
-- **Python:** 57 program (hanya pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
-- **Catatan:** verifikasi terakhir menyelesaikan seluruh 120 perintah dengan berhasil ([catatan](versiones/results_v60.txt)).
+- **Lean 4:** 596 teorema yang dibuktikan sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang dipatok), hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) menghimpun 187 hasil utama.
+- **Python:** 58 program (hanya pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
+- **Catatan:** verifikasi terakhir menyelesaikan seluruh 122 perintah dengan berhasil ([catatan](versiones/results_v61.txt)).
 
 Untuk mengulanginya, setelah memasang [elan](https://lean-lang.org/install/manual/):
 

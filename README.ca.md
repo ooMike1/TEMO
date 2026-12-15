@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -100,14 +100,15 @@ El mètode parteix de l'experiència conscient —sentir, viure bé, triar el pr
 - **Validesa condicional:** cada teorema val sota les seves premisses explícites; cada auditoria detalla quines són i què canvia en retirar-les.
 - **Quant hi ha de cert en les premisses:** la [v0.57](versiones/study_v57.md) contrasta 30 premisses de fet amb dades publicades: 10 se sostenen, 16 a mitges i 4 fallen com a regla general. Una dada pot refutar una premissa, no el teorema que en parteix, i quatre proves noves mostren què queda dempeus sense aquestes quatre regles.
 - **Arrel filosòfica:** gairebé totes les idees vénen de filòsofs coneguts; l'aportació pròpia és comprovar-les juntes per ordinador amb cada premissa a la vista.
+- **Canvia la llengua les conclusions?** L'estudi fixa què volen dir les seves paraules clau, però deu d'aquestes paraules tenen altres sentits corrents que canvien d'una llengua a una altra. Llegint cada frase amb tots els sentits de la seva paraula, canvien tres resultats: «deure implica poder» deixa de descartar deures impossibles en cinc de les set llengües (el castellà i el xinès el mantenen), la cura voluntària envers tot ésser «amb consciència» abasta també éssers que només segueixen normes en castellà, català i francès, i els títols enfrontats d'«autoritat» deixen de fer incoherent una moral (en alemany, amb qualsevol lectura). En l'ús corrent, el castellà *poder* també dona permís, però el diccionari de la Real Academia no recull aquest sentit en el verb; si es compta, el castellà s'afegeix a les altres cinc ([v0.61](versiones/study_v61.md)).
 - **Teoremes generals davant models esquemàtics:** el nucli lògic ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) i diverses proves estructurals (vigilància recíproca, col·lapse per acumulació, culpa davant atzar i les condicions paramètriques de [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) i [v0.60](versiones/study_v60.md)) són resultats generals sense números fixos; en canvi, diversos models de disseny social (`v0.37`–`v0.52`) usen exemples esquemàtics o llistes de criteris il·lustratius les simplificacions dels quals s'auditen explícitament a [v0.53](versiones/estudio_v53.md).
 - **Fonts obertes:** v0.4–v0.42 parteixen sobretot de bibliografia europea i anglosaxona; des de [v0.43](versiones/estudio_v43.md) sumen proves directes de tradicions xinesa, budista i africana, obertes a crítica d'altres cultures.
 
 ## Comprovació
 
-- **Lean 4:** 591 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 182 principals.
-- **Python:** 57 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
-- **Registre:** última comprovació completada amb èxit en 120 ordres ([registre](versiones/results_v60.txt)).
+- **Lean 4:** 596 teoremes demostrats per complet en Lean 4.19.0 (Mathlib fixada), basats únicament en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 187 principals.
+- **Python:** 58 programes (només biblioteca estàndard) que repassen cada model finit cas per cas.
+- **Registre:** última comprovació completada amb èxit en 122 ordres ([registre](versiones/results_v61.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 

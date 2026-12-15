@@ -7,8 +7,8 @@ authors:
   - family-names: "Rodríguez Gámez"
     given-names: "Miquel"
     alias: "ooMike1"
-version: "0.60"
-date-released: 2026-12-14
+version: "0.61"
+date-released: 2026-12-15
 url: "https://oomike1.github.io/etica-comprobable/"
 repository-code: "https://github.com/ooMike1/etica-comprobable"
 license:

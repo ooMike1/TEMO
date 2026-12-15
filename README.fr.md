@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -100,14 +100,15 @@ La méthode part de l'expérience consciente — ressentir, vivre bien, choisir 
 - **Validité conditionnelle :** chaque théorème vaut sous ses prémisses explicites ; chaque audit les précise ainsi que l'effet de leur retrait.
 - **Ce qu'il y a de vrai dans les prémisses :** la [v0.57](versiones/study_v57.md) confronte 30 prémisses factuelles à des données publiées : 10 tiennent, 16 en partie et 4 échouent comme règle générale. Une donnée peut réfuter une prémisse, pas le théorème qui en part, et quatre nouvelles preuves montrent ce qui subsiste sans ces quatre règles.
 - **Racines philosophiques :** presque toutes les idées viennent de philosophes connus ; l'apport propre est de les vérifier ensemble par ordinateur avec chaque prémisse visible.
+- **La langue change-t-elle les conclusions ?** L'étude fixe le sens de ses mots clés, mais dix d'entre eux ont d'autres sens courants qui varient d'une langue à l'autre. Si l'on lit chaque phrase avec tous les sens de son mot, trois résultats changent : « devoir implique pouvoir » n'exclut plus les devoirs impossibles dans cinq des sept langues (l'espagnol et le chinois le conservent), le soin volontaire envers tout être « doté de conscience » s'étend aussi à des êtres qui ne font que suivre des normes en espagnol, en catalan et en français, et des titres d'« autorité » opposés ne rendent plus une morale incohérente (en allemand, sous toute lecture). Dans l'usage courant, l'espagnol *poder* donne aussi la permission, mais le dictionnaire de la Real Academia ne donne pas ce sens au verbe ; si on le compte, l'espagnol rejoint les cinq autres ([v0.61](versiones/study_v61.md)).
 - **Théorèmes généraux et modèles schématiques :** le noyau logique ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) et plusieurs preuves structurelles (contrôle réciproque, effondrement cumulatif, faute face au hasard et conditions paramétriques de [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) et [v0.60](versiones/study_v60.md)) sont des résultats généraux sans chiffres figés ; en revanche, plusieurs modèles institutionnels (`v0.37`–`v0.52`) emploient des exemples schématiques ou des listes de critères illustratifs dont les simplifications sont auditées explicitement en [v0.53](versiones/estudio_v53.md).
 - **Sources ouvertes :** v0.4–v0.42 s'appuient surtout sur la littérature européenne et anglophone ; depuis [v0.43](versiones/estudio_v43.md) s'ajoutent des tests formels chinois, bouddhistes et africains, ouverts aux critiques d'autres cultures.
 
 ## Vérification
 
-- **Lean 4 :** 591 théorèmes intégralement démontrés en Lean 4.19.0 (Mathlib figée), reposant uniquement sur les axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 182 principaux.
-- **Python :** 57 programmes (bibliothèque standard uniquement) vérifiant chaque modèle fini cas par cas.
-- **Journal :** dernière vérification réussie sur les 120 commandes ([journal](versiones/results_v60.txt)).
+- **Lean 4 :** 596 théorèmes intégralement démontrés en Lean 4.19.0 (Mathlib figée), reposant uniquement sur les axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 187 principaux.
+- **Python :** 58 programmes (bibliothèque standard uniquement) vérifiant chaque modèle fini cas par cas.
+- **Journal :** dernière vérification réussie sur les 122 commandes ([journal](versiones/results_v61.txt)).
 
 Pour la reproduire, avec [elan](https://lean-lang.org/install/manual/) installé :
 

@@ -1,6 +1,6 @@
 # Maadili Yanayothibitishwa na Kompyuta · Mahali Mantiki Inapoishia na Uchaguzi Unapoanza
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Daftari wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja, ambapo kila dhana imewekwa wazi na kukaguliwa na kompyuta.** Anza na hitimisho la sekunde 30 hapa chini, kisha shuka hadi kina unachotaka ([maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
@@ -102,14 +102,15 @@ Mbinu inaanza na uzoefu wa ufahamu—kuhisi, kuishi vizuri, kuongoza maisha yako
 - **Uhalali wenye masharti:** kila nadharia iliyothibitishwa inasimama chini ya dhana zilizo wazi; kila ukaguzi unazitaja na kinachobadilika zinapoondolewa.
 - **Dhana zina ukweli kiasi gani:** [v0.57](versiones/study_v57.md) inalinganisha dhana 30 za ukweli na takwimu zilizochapishwa: 10 zinasimama, 16 zinasimama kwa sehemu, na 4 zinashindwa kama kanuni za jumla. Takwimu zinaweza kukanusha dhana, si nadharia inayoitegemea, na uthibitisho mpya manne unaonyesha kinachobaki bila kanuni hizo nne.
 - **Mizizi ya kifalsafa:** karibu mawazo yote yanatoka kwa wanafalsafa wanaojulikana; mchango wa mradi wenyewe ni kuyathibitisha pamoja kwa kompyuta huku kila dhana ikionekana.
+- **Je, lugha hubadilisha hitimisho?** Utafiti huu unaweka maana ya maneno yake muhimu, lakini kumi kati yake yana maana nyingine za kawaida zinazotofautiana kati ya lugha moja na nyingine. Kila sentensi ikisomwa kwa maana zote za neno lake, matokeo matatu hubadilika: "wajibu unahitaji uwezo" hauondoi tena wajibu usiowezekana katika lugha tano kati ya saba (si kwa Kihispania wala kwa Kichina), utunzaji wa hiari kwa kila kiumbe "chenye fahamu" kwa Kihispania, Kikatalani na Kifaransa unawafikia pia viumbe wanaofuata kanuni tu, na madai yanayopingana ya "mamlaka" hayafanyi tena maadili kujipinga (kwa Kijerumani, kwa usomaji wowote). Katika matumizi ya kila siku, neno la Kihispania *poder* hutoa pia ruhusa, lakini kamusi ya Real Academia haiorodheshi maana hiyo kwa kitenzi hicho; ikihesabiwa, Kihispania hujiunga na lugha nyingine tano ([v0.61](versiones/study_v61.md)).
 - **Nadharia za jumla dhidi ya vielelezo vya kimchoro:** kiini cha kimantiki ([v0.4](versiones/estudio_v04.md)–[v0.35](versiones/estudio_v35.md)) na uthibitisho kadhaa wa kimuundo (mizunguko ya usimamizi wa kuheshimiana, kuporomoka kwa rasilimali za pamoja kwa mrundikano, lawama dhidi ya bahati, na masharti ya vigezo ya [v0.53](versiones/estudio_v53.md), [v0.54](versiones/estudio_v54.md), [v0.55](versiones/study_v55.md), [v0.56](versiones/study_v56.md), [v0.57](versiones/study_v57.md), [v0.58](versiones/study_v58.md), [v0.59](versiones/study_v59.md) na [v0.60](versiones/study_v60.md)) ni matokeo ya jumla yasiyo na namba zilizowekwa; kinyume chake, vielelezo kadhaa vya muundo wa jamii (`v0.37`–`v0.52`) hutumia mifano ya kimchoro au orodha za vigezo vya kielelezo ambavyo kurahisishwa kwake kunakaguliwa waziwazi katika [v0.53](versiones/estudio_v53.md).
 - **Vyanzo vilivyo wazi:** v0.4–v0.42 zinategemea hasa maandiko ya Ulaya na ya Kiingereza; kuanzia [v0.43](versiones/estudio_v43.md) majaribio rasmi ya moja kwa moja kutoka mapokeo ya Kichina, ya Kibudha na ya Kiafrika yanaongezwa, yakiwa wazi kwa ukosoaji kutoka tamaduni nyingine.
 
 ## Uthibitishaji
 
-- **Lean 4:** nadharia 591 zilizothibitishwa kikamilifu katika Lean 4.19.0 (Mathlib ya toleo lililowekwa), zikitegemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 182.
-- **Python:** programu 57 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo kesi kwa kesi.
-- **Kumbukumbu:** uthibitishaji wa mwisho ulikamilisha amri zote 120 kwa mafanikio ([kumbukumbu](versiones/results_v60.txt)).
+- **Lean 4:** nadharia 596 zilizothibitishwa kikamilifu katika Lean 4.19.0 (Mathlib ya toleo lililowekwa), zikitegemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 187.
+- **Python:** programu 58 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo kesi kwa kesi.
+- **Kumbukumbu:** uthibitishaji wa mwisho ulikamilisha amri zote 122 kwa mafanikio ([kumbukumbu](versiones/results_v61.txt)).
 
 Ili kuurudia, ukiwa umesakinisha [elan](https://lean-lang.org/install/manual/):
 

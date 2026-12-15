@@ -1,8 +1,8 @@
 # Prüfbare Ethik · Synthese
 
-**v0.60** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
+**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
 
-**Wo Logik endet und Wahl beginnt. Stand nach v0.60, 14. Dezember 2026.**
+**Wo Logik endet und Wahl beginnt. Stand nach v0.61, 15. Dezember 2026.**
 
 Miquel Rodríguez Gámez · [Autorschaft und Dank](README.de.md#autorschaft-und-dank)
 
@@ -284,6 +284,14 @@ Dieser Weg stößt an seine Grenze, sobald mehr Menschen weniger für jeden einz
 
 Die Seite [Brauchen wir einen Staat?](STATE.de.md) fasst diese drei Teile in einer kurzen Antwort zusammen.
 
+**Ändert die Sprache die Schlussfolgerungen? ([v0.61](versiones/study_v61.md)):**
+- Die Studie legt fest, was ihre Schlüsselwörter bedeuten. In den sieben Sprachen haben zehn davon auch andere gewöhnliche Bedeutungen, und es sind nicht in jeder Sprache dieselben: Das katalanische *poder* bedeutet auch „dürfen“, das deutsche *Autorität* bedeutet Ansehen und nicht Befehlsgewalt, und das spanische *conciencia* bedeutet auch Gewissen. Jedes Ergebnis wird mit dem Wort gelesen, das sein eigener Satz in jeder Sprache verwendet. Liest man es mit allen Bedeutungen dieses Wortes (die weite Lesart), ändern sich drei Ergebnisse. Nicht die Logik ändert sich, sondern was der Satz sagt.
+- In der weiten Lesart schließt „Sollen setzt Können voraus“ in fünf der sieben Sprachen keine unmöglichen Pflichten mehr aus, weil das Wort für „können“ auch „dürfen“ bedeutet, und das liefert schon jede widerspruchsfreie Moral. Die Wörterbücher erklären das spanische *poder* und das chinesische 能 nur als „fähig sein“, und dort bleibt das Ergebnis bestehen. Im Alltag drückt das spanische *poder* auch eine Erlaubnis aus, doch die Real Academia führt diese Bedeutung beim Verb nicht auf; zählt man sie mit, schließt sich das Spanische den anderen fünf an. Sonst folgt „ein Wesen, das keine Normen befolgen kann, ist kein moralisch Handelnder“ nur, wenn „können“ „fähig sein“ bedeutet.
+- Im Spanischen, Katalanischen und Französischen reicht in der weiten Lesart die freiwillige Fürsorge gegenüber jedem Wesen „mit Bewusstsein“ auch zu Wesen, die Normen befolgen und nichts empfinden.
+- Gegensätzliche Titel, die „Autorität verleihen“, machen eine Moral nur dann widersprüchlich, wenn Autorität Befehlsgewalt bedeutet. In der weiten Lesart, auch als Ansehen, tun sie es nicht, und das deutsche *Autorität* hat gar keine Bedeutung von Befehlsgewalt.
+- Zwei weitere Ergebnisse würden sich nur bei anderer Formulierung oder anderer Lesart eines Eintrags ändern. In der weiten Lesart gälte Schweigen im Katalanischen und Französischen als Zustimmung, wenn die Studie dort das Wort für Zustimmung statt des Wortes für Annahme verwendete. Und „etwas tun zu können gibt kein Recht, es zu tun“ wäre im Katalanischen falsch, wenn *dret* auch Fähigkeit bedeutete. Wo die Wörter für „können“ und „Recht“ eine Bedeutung teilen (in allen Sprachen außer dem Spanischen und dem Chinesischen), wird dieser Satz falsch, wenn man beide in dieser Bedeutung liest.
+- Die übrigen Ergebnisse gelten in jeder Bedeutung, weil ihre Beweise nicht verwenden, was das Wort bedeutet. Diese Lesarten stützen sich auf 209 Zeilen aus sieben Wörterbüchern, jeweils mit der Nummer der Bedeutung: Fünf Wörterbücher werden wörtlich zitiert, die Real Academia und Merriam-Webster zusammengefasst.
+
 ## 9. Die Intuition als Hinweis
 
 Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häufiger trifft, wo diese Wahrheit gilt. Entspringt sie allein der Evolution oder Kultur, ohne der Wahrheit zu folgen, zählt sie nicht als Beleg, wie viele Menschen auch immer übereinstimmen mögen. Sie hilft nur dann weiter, wenn ihr Ursprung der Wahrheit folgt, wenn sie unabhängig von ihrem Ursprung auf die Wahrheit reagiert oder wenn unabhängige Quellen übereinstimmen — und nichts davon lässt sich allein mit weiteren Intuitionen prüfen ([v0.26](versiones/estudio_v26.md)).
@@ -307,6 +315,7 @@ Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häuf
 - Welches Ausgangsgewicht jeder Hypothese über Gott zu geben ist und wie genau „gut“ gegenüber „besser“ zu lesen ist.
 - Wie zwischen mehreren guten Optionen zu wählen ist, die gleichauf liegen oder sich nicht auf einer einzigen Skala vergleichen lassen, und wie die Verhältnismäßigkeit eines Begleitschadens ohne einheitliches Maß zu bewerten ist.
 - Wie sich die Brückenregel „niemanden zwingen, der keine Pflicht hat“ rechtfertigen lässt und was bei symmetrischen Gleichständen zu tun ist, wenn Nichthandeln Kosten verursacht.
+- Ob eine zweite Person, andere Wörterbücher (das Wikcionario etwa gibt *poder* durchaus eine Bedeutung der Erlaubnis), die Wörter, die das Register noch nicht erfasst (die Wörter für „Annahme“, das Verb „zwingen“), und die acht übrigen Sprachen die Bedeutungen anders gruppieren würden ([v0.61](versiones/study_v61.md)).
 - Welche Größe des Staates in einem realen Land für jedes Ziel die beste ist, wie stark öffentliche Aufgaben voneinander abhängen, wie sich messen lässt, was Regeln die Menschen kosten, gleich wer zahlt, und wie sich benachbarte Größen erproben lassen, ohne jemandem zu schaden ([v0.60](versiones/study_v60.md)).
 - Wie viele Menschen jede Art von Staat ungedeckt lässt, zum Zahlen zwingt oder unter einem Minimum lässt; wie viel die natürliche Knappheit ausmacht und wie viel davon wirklich natürlich ist; und welche Prämisse es, wenn überhaupt, erlaubt, oberhalb der Obergrenze jemanden zahlen zu lassen, der niemandem schadet ([v0.59](versiones/study_v59.md)).
 - Wie sich die Lücken einer realen Gesellschaft messen lassen, bevor man sie zu schließen versucht, und ob das, was in einem Labor, auf einem Markt oder in einem Tal funktioniert, auch in einem Land funktioniert ([v0.58](versiones/study_v58.md)).

@@ -1,6 +1,6 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.61** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SYNTHESIS.ja.md)・[国家は必要か](STATE.ja.md)・[倫理と宗教](RELIGION.ja.md)・[全バージョン](versiones/README.md)）。
 
@@ -100,14 +100,15 @@
 - **条件付き妥当性：** 各定理は明示前提のもとで成り立ち、各監査に前提と外した変化を記載。
 - **前提はどこまで正しいか：** [v0.57](versiones/study_v57.md) は事実に関する 30 の前提を公表データと照合しました。10 は成り立ち、16 は部分的に成り立ち、4 は一般則としては成り立ちません。データが退けられるのは前提であって、そこから導かれる定理ではありません。四つの新しい証明が、その四つの規則なしに何が残るかを示します。
 - **哲学の根幹：** 大半の着想は著名な哲学者に由来し、本プロジェクト独自の貢献は全前提を見える形で一体検証した点にあります。
+- **言語は結論を変えるか。** この研究は鍵となる語の意味を定めていますが、そのうち十語には言語ごとに異なる日常的な別の意味があります。それぞれの文が使う語のすべての意味で読むと、三つの結果が変わります。「べしはできるを含意する」は七つの言語のうち五つで不可能な義務を排除しなくなり（スペイン語と中国語では保たれます）、「意識をもつ」すべての存在への自発的な思いやりは、スペイン語、カタルーニャ語、フランス語では規範に従うだけの存在にも及び、対立する「権威」の資格はもはや道徳を矛盾させません（ドイツ語ではどの読みでも）。日常のスペイン語では *poder* は許可も表しますが、スペイン王立アカデミーの辞書は動詞のその意味を挙げていません。それを数えれば、スペイン語もほかの五言語と同じになります（[v0.61](versiones/study_v61.md)）。
 - **一般定理と図式モデル：** 論理の核（[v0.4](versiones/estudio_v04.md)〜[v0.35](versiones/estudio_v35.md)）といくつかの構造証明（相互監視の輪・累積崩壊・過失と偶然の分離・[v0.53](versiones/estudio_v53.md)・[v0.54](versiones/estudio_v54.md)・[v0.55](versiones/study_v55.md)・[v0.56](versiones/study_v56.md)・[v0.57](versiones/study_v57.md)・[v0.58](versiones/study_v58.md)・[v0.59](versiones/study_v59.md)・[v0.60](versiones/study_v60.md) のパラメータ条件）は固定数値に頼らない一般定理です。一方、制度設計の一部モデル（`v0.37`〜`v0.52`）は図式的な例や例示チェックリストを用いており、その簡略化は [v0.53](versiones/estudio_v53.md) で明示的に監査しています。
 - **開かれた文献：** v0.4〜v0.42 は主に欧州・英語圏文献に依拠し、[v0.43](versiones/estudio_v43.md) 以降に中国・仏教・アフリカ伝統の形式検証を取り入れ、他文化の批判にも開かれています。
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 591 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 182 件を集約。
-- **Python：** 標準ライブラリのみを使う 57 本で各有限モデルを全例確認。
-- **検証ログ：** 直近の一括検証で全 120 件のコマンドが成功（[ログ](versiones/results_v60.txt)）。
+- **Lean 4：** Lean 4.19.0（固定 Mathlib）で 596 件を完全証明し、標準論理公理（`propext`・`Classical.choice`・`Quot.sound`）のみに依存。[`lean/Estudio.lean`](lean/Estudio.lean) に主要 187 件を集約。
+- **Python：** 標準ライブラリのみを使う 58 本で各有限モデルを全例確認。
+- **検証ログ：** 直近の一括検証で全 122 件のコマンドが成功（[ログ](versiones/results_v61.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
