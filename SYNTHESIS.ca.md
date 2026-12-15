@@ -1,8 +1,8 @@
 # Ètica comprovable · Síntesi
 
-**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.62** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**On acaba la lògica i comença l'elecció. Estat després de la v0.61, 15 de desembre de 2026.**
+**On acaba la lògica i comença l'elecció. Estat després de la v0.62, 15 de desembre de 2026.**
 
 Miquel Rodríguez Gámez · [Crèdits](README.ca.md#crèdits)
 
@@ -21,7 +21,7 @@ Aquest document resumeix, en llenguatge clar, què ha comprovat aquesta recerca,
 
 **El bé.** Inclou continuar existint com a ésser conscient, estar bé, decidir el propi rumb i conservar la integritat. L'estudi no ho redueix tot a una sola xifra ni suma el bé d'unes persones per compensar el mal fet a unes altres.
 
-**La justícia.** Exigeix tracte imparcial i posa límit als mitjans. Que una cosa beneficiï la majoria, que algú ho necessiti o que en sàpiga més no li dona per si sol autoritat sobre un altre. Aquí es distingeixen coses que se solen barrejar:
+**La justícia.** Una societat és justa quan compleix quatre punts: ningú, tampoc qui mana, no imposa a un altre una càrrega sense una raó vàlida, la mateixa per a qualsevol en el seu lloc; el dany causat es repara; tots els seus membres tenen almenys un mínim acceptable d'oportunitats, sigui quin sigui el seu origen; i respecta les societats diferents de la pròpia, sense imposar-los la seva manera de viure. A partir d'aquí, cada societat decideix quantes oportunitats ofereix i què fa obligatori ([v0.62](versiones/study_v62.md)). Que una cosa beneficiï la majoria, que algú ho necessiti o que en sàpiga més no li dona per si sol autoritat sobre un altre. Aquí es distingeixen coses que se solen barrejar:
 - defensar-se i sotmetre un altre;
 - acceptar un acord de debò i cedir sense alternativa;
 - no danyar i estar obligat a ajudar;
@@ -292,6 +292,16 @@ La pàgina [Cal un Estat?](STATE.ca.md) uneix aquestes tres parts en una respost
 - Dos resultats més canviarien només amb una altra redacció o una altra lectura d'una entrada. Amb la lectura àmplia, el silenci comptaria com a consentiment en català i francès si l'estudi hi fes servir la paraula per a consentiment en lloc de la paraula per a acceptació. I «poder fer alguna cosa no dona dret a fer-la» seria falsa en català si *dret* volgués dir també capacitat. On les paraules per a «poder» i «dret» comparteixen un sentit (en totes les llengües llevat del castellà i el xinès), llegir-les totes dues amb ell fa falsa aquesta frase.
 - Els altres resultats es mantenen amb qualsevol sentit, perquè les seves proves no fan servir el que vol dir la paraula. Avalen aquestes lectures 209 files de set diccionaris, amb el número de cada sentit: cinc se citen literalment, i la Real Academia i Merriam-Webster es resumeixen.
 
+**Què fa justa una societat? ([v0.62](versiones/study_v62.md)):**
+- La definició de quatre punts de l'apartat 1 es pot complir, i cap punt no sobra: per a cadascun hi ha una societat que compleix els altres tres i hi falla. Els noms no compten: canviar qui és qui mai no canvia el veredicte.
+- Hi ha quatre raons vàlides per imposar una càrrega: la persona la va acceptar de debò; frena, dins d'uns límits, un dany que ella causa o amenaça de causar; repara, dins d'uns límits, un dany que va causar ella o una activitat que comparteix; o és una aportació comuna de la seva pròpia societat, que no passa del llindar fixat i li deixa el que és vital. Cuidar qui no pot decidir seria la cinquena, i aquí és només una hipòtesi.
+- Es compara amb altres idees en els mateixos 18 casos. Mirar només la suma accepta sacrificar una persona. Mirar només qui està pitjor prohibeix ajudar els teus amb els teus mitjans. Prohibir només la força accepta un «ho prens o et quedes sense el que és vital». Posar-se en el lloc de l'altre no frena el fanàtic que acceptaria també per a si mateix la càrrega que imposa. Els casos els va triar l'estudi, i quatre no es recolzen en les seves premisses: mostren si la definició encaixa, no si és la veritable.
+- «Acceptable» vol dir poder dir que no: qui rebutja una oferta en conserva una altra que paga el que és vital. Una part ja la demana la regla dels acords vàlids, i la resta és una premissa nova. Si cada societat pogués fixar el mínim en zero, no demanaria res. Si s'exigissin les mateixes oportunitats per a tothom, una família no podria ajudar els seus.
+- Qualsevol llindar del que és obligatori és compatible amb la justícia, i apujar-lo, amb les mateixes càrregues, mai no torna injusta una societat justa. Els quatre punts no en depenen.
+- Respectar altres societats és el primer punt aplicat als de fora. La definició està feta perquè es pugui exigir sempre, faci obligatori el que faci cadascuna a casa seva. Criticar es pot, i també frenar, dins d'uns límits, qui fa mal a altres.
+- De la societat model de la [v0.42](versiones/estudio_v42.md) es van poder comprovar dues peces: què cobra el fons comú i com es paga la víctima. Totes dues compleixen els punts 1, 2 i 4. De les oportunitats no en diu res, així que en aquesta part és justa si, i només si, els seus membres poden dir que no.
+- Una conseqüència incòmoda: segons aquesta definició, una societat que abandona una persona adulta que no es pot valer no és injusta, sinó poc solidària. El punt 3 demana oportunitats, i aquella persona no les pot fer servir. Qui ho trobi poc està demanant un cinquè punt.
+
 ## 9. La intuïció com a indici
 
 Una intuïció només serveix com a pista d'una veritat si encerta més allà on aquesta veritat es compleix. Si brolla només de l'evolució o la cultura sense seguir la veritat, no compta com a prova per molta gent que coincideixi. Només serveix si el seu origen segueix la veritat, si hi respon a part del seu origen o si coincideixen fonts independents —i res d'això es comprova fent servir només més intuïcions ([v0.26](versiones/estudio_v26.md)).
@@ -315,6 +325,7 @@ Una intuïció només serveix com a pista d'una veritat si encerta més allà on
 - Quin pes inicial donar a cada hipòtesi sobre Déu i com llegir exactament «bo» davant «millor».
 - Com triar entre diverses opcions bones que empaten o no es deixen comparar en una sola escala, i com valorar la proporcionalitat d'un dany col·lateral sense una mesura única.
 - Com justificar la regla pont de «no forçar qui no té deure» i què fer en empats simètrics quan no actuar té cost.
+- Si un culpable mereix res més que reparar el que va fer; qui fixa el llindar del que és obligatori, i com; qui jutja que un dany es frena «dins d'uns límits», sobretot entre societats; com mesurar una alternativa real en un país; i on comença i on acaba la cura de qui no pot decidir ([v0.62](versiones/study_v62.md)).
 - Si una altra persona, altres diccionaris (el Wikcionario, per exemple, sí que dona a *poder* un sentit de permís), les paraules que el registre encara no cobreix («acceptació», el verb «forçar») i les altres vuit llengües agruparien els sentits d'una altra manera ([v0.61](versiones/study_v61.md)).
 - Quina és la millor mida de l'Estat per a cada fi en un país real, fins a quin punt les funcions públiques depenen les unes de les altres, com mesurar el que les normes costen a la gent, pagui qui pagui, i com provar mides contigües sense fer mal a ningú ([v0.60](versiones/study_v60.md)).
 - Quanta gent deixa sense cobrir, obliga a pagar o deixa per sota d'un mínim cada mena d'Estat; quant suma l'escassetat natural i quina part és natural de debò; i quina premissa, si n'hi ha cap, permet cobrar per sobre del sostre a qui no fa mal a ningú ([v0.59](versiones/study_v59.md)).

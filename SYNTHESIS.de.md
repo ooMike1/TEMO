@@ -1,8 +1,8 @@
 # Prüfbare Ethik · Synthese
 
-**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
+**v0.62** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
 
-**Wo Logik endet und Wahl beginnt. Stand nach v0.61, 15. Dezember 2026.**
+**Wo Logik endet und Wahl beginnt. Stand nach v0.62, 15. Dezember 2026.**
 
 Miquel Rodríguez Gámez · [Autorschaft und Dank](README.de.md#autorschaft-und-dank)
 
@@ -21,7 +21,7 @@ Dieses Dokument fasst in klarer Sprache zusammen, was diese Untersuchung geprüf
 
 **Das Gute.** Es umfasst, als bewusstes Wesen weiterzuexistieren, dass es einem gut geht, den eigenen Weg zu bestimmen und die Unversehrtheit zu wahren. Die Untersuchung reduziert nicht alles auf eine einzige Zahl und verrechnet das Wohl der einen nicht gegen das Leid, das anderen zugefügt wird.
 
-**Die Gerechtigkeit.** Sie verlangt unparteiische Behandlung und setzt den Mitteln Grenzen. Dass etwas der Mehrheit nützt, jemand es braucht oder mehr weiß, gibt ihm allein noch keine Autorität über einen anderen. Hier werden Dinge unterschieden, die oft vermischt werden:
+**Die Gerechtigkeit.** Eine Gesellschaft ist gerecht, wenn sie vier Punkte erfüllt: Niemand, auch nicht wer regiert, legt einem anderen eine Last auf ohne einen gültigen Grund, der für alle an dessen Stelle derselbe ist; verursachter Schaden wird wiedergutgemacht; alle ihre Mitglieder haben wenigstens ein annehmbares Mindestmaß an Chancen, gleich welcher Herkunft; und sie achtet Gesellschaften, die anders sind als sie selbst, und zwingt ihnen ihre Lebensweise nicht auf. Darüber hinaus entscheidet jede Gesellschaft, wie viele Chancen sie bietet und was sie zur Pflicht macht ([v0.62](versiones/study_v62.md)). Dass etwas der Mehrheit nützt, jemand es braucht oder mehr weiß, gibt ihm allein noch keine Autorität über einen anderen. Hier werden Dinge unterschieden, die oft vermischt werden:
 - sich verteidigen und einen anderen unterwerfen;
 - einer Abmachung wirklich zustimmen und ohne Alternative nachgeben;
 - nicht schaden und zur Hilfe verpflichtet sein;
@@ -292,6 +292,16 @@ Die Seite [Brauchen wir einen Staat?](STATE.de.md) fasst diese drei Teile in ein
 - Zwei weitere Ergebnisse würden sich nur bei anderer Formulierung oder anderer Lesart eines Eintrags ändern. In der weiten Lesart gälte Schweigen im Katalanischen und Französischen als Zustimmung, wenn die Studie dort das Wort für Zustimmung statt des Wortes für Annahme verwendete. Und „etwas tun zu können gibt kein Recht, es zu tun“ wäre im Katalanischen falsch, wenn *dret* auch Fähigkeit bedeutete. Wo die Wörter für „können“ und „Recht“ eine Bedeutung teilen (in allen Sprachen außer dem Spanischen und dem Chinesischen), wird dieser Satz falsch, wenn man beide in dieser Bedeutung liest.
 - Die übrigen Ergebnisse gelten in jeder Bedeutung, weil ihre Beweise nicht verwenden, was das Wort bedeutet. Diese Lesarten stützen sich auf 209 Zeilen aus sieben Wörterbüchern, jeweils mit der Nummer der Bedeutung: Fünf Wörterbücher werden wörtlich zitiert, die Real Academia und Merriam-Webster zusammengefasst.
 
+**Was macht eine Gesellschaft gerecht? ([v0.62](versiones/study_v62.md)):**
+- Die Definition mit vier Punkten aus Abschnitt 1 lässt sich erfüllen, und kein Punkt ist überflüssig: Zu jedem gibt es eine Gesellschaft, die die drei anderen erfüllt und an ihm scheitert. Namen zählen nicht: Wer wer ist, lässt sich vertauschen, ohne dass sich das Urteil je ändert.
+- Es gibt vier gültige Gründe, jemandem eine Last aufzulegen: Die Person hat sie wirklich angenommen; die Last hält innerhalb von Grenzen einen Schaden auf, den die Person verursacht oder androht; sie macht innerhalb von Grenzen einen Schaden wieder gut, den die Person oder eine gemeinsame Tätigkeit verursacht hat; oder sie ist ein gemeinsamer Beitrag der eigenen Gesellschaft, der die gesetzte Schwelle nicht übersteigt und das Lebensnotwendige lässt. Die Sorge für den, der nicht entscheiden kann, wäre der fünfte; hier ist sie nur eine Hypothese.
+- Sie wird an denselben 18 Fällen mit anderen Ideen verglichen. Nur auf die Summe zu schauen lässt zu, dass ein Mensch geopfert wird. Nur auf den am schlechtesten Gestellten zu schauen verbietet, den eigenen Leuten mit eigenen Mitteln zu helfen. Nur Gewalt zu verbieten lässt ein „Nimm es, oder dir fehlt das Lebensnotwendige“ gelten. Sich in die Lage des anderen zu versetzen hält den Fanatiker nicht auf, der die Last, die er auferlegt, auch für sich annähme. Die Fälle hat die Studie ausgewählt, und vier stützen sich nicht auf ihre Prämissen: Sie zeigen, ob die Definition passt, nicht ob sie die wahre ist.
+- „Annehmbar“ heißt, Nein sagen zu können: Wer ein Angebot ablehnt, behält ein anderes, das das Lebensnotwendige deckt. Einen Teil davon verlangt schon die Regel der gültigen Abmachungen, der Rest ist eine neue Prämisse. Könnte jede Gesellschaft das Mindestmaß auf null setzen, verlangte es nichts. Verlangte man gleiche Chancen für alle, dürfte eine Familie den Ihren nicht helfen.
+- Jede Schwelle für das, was Pflicht ist, verträgt sich mit der Gerechtigkeit, und sie bei gleichen Lasten anzuheben macht eine gerechte Gesellschaft nie ungerecht. Die vier Punkte hängen nicht von ihr ab.
+- Andere Gesellschaften zu achten ist der erste Punkt, angewandt auf Außenstehende. Die Definition ist so gebaut, dass es sich immer verlangen lässt, was auch immer jede bei sich zur Pflicht macht. Kritik ist erlaubt, und ebenso, innerhalb von Grenzen den aufzuhalten, der anderen schadet.
+- Von der Modellgesellschaft der [v0.42](versiones/estudio_v42.md) ließen sich zwei Teile prüfen: was der gemeinsame Fonds verlangt und wie ein Opfer entschädigt wird. Beide erfüllen die Punkte 1, 2 und 4. Über Chancen sagt sie nichts; in diesem Teil ist sie also genau dann gerecht, wenn ihre Mitglieder Nein sagen können.
+- Eine unbequeme Folge: Nach dieser Definition ist eine Gesellschaft, die einen hilflosen Erwachsenen im Stich lässt, nicht ungerecht, sondern wenig solidarisch. Punkt 3 verlangt Chancen, und diese Person kann sie nicht nutzen. Wem das zu wenig ist, der verlangt einen fünften Punkt.
+
 ## 9. Die Intuition als Hinweis
 
 Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häufiger trifft, wo diese Wahrheit gilt. Entspringt sie allein der Evolution oder Kultur, ohne der Wahrheit zu folgen, zählt sie nicht als Beleg, wie viele Menschen auch immer übereinstimmen mögen. Sie hilft nur dann weiter, wenn ihr Ursprung der Wahrheit folgt, wenn sie unabhängig von ihrem Ursprung auf die Wahrheit reagiert oder wenn unabhängige Quellen übereinstimmen — und nichts davon lässt sich allein mit weiteren Intuitionen prüfen ([v0.26](versiones/estudio_v26.md)).
@@ -315,6 +325,7 @@ Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häuf
 - Welches Ausgangsgewicht jeder Hypothese über Gott zu geben ist und wie genau „gut“ gegenüber „besser“ zu lesen ist.
 - Wie zwischen mehreren guten Optionen zu wählen ist, die gleichauf liegen oder sich nicht auf einer einzigen Skala vergleichen lassen, und wie die Verhältnismäßigkeit eines Begleitschadens ohne einheitliches Maß zu bewerten ist.
 - Wie sich die Brückenregel „niemanden zwingen, der keine Pflicht hat“ rechtfertigen lässt und was bei symmetrischen Gleichständen zu tun ist, wenn Nichthandeln Kosten verursacht.
+- Ob ein Schuldiger mehr verdient, als wiedergutzumachen, was er getan hat; wer die Schwelle für das setzt, was Pflicht ist, und wie; wer beurteilt, ob ein Schaden „innerhalb von Grenzen“ aufgehalten wird, vor allem zwischen Gesellschaften; wie sich eine wirkliche Alternative in einem Land messen lässt; und wo die Sorge für den, der nicht entscheiden kann, beginnt und endet ([v0.62](versiones/study_v62.md)).
 - Ob eine zweite Person, andere Wörterbücher (das Wikcionario etwa gibt *poder* durchaus eine Bedeutung der Erlaubnis), die Wörter, die das Register noch nicht erfasst (die Wörter für „Annahme“, das Verb „zwingen“), und die acht übrigen Sprachen die Bedeutungen anders gruppieren würden ([v0.61](versiones/study_v61.md)).
 - Welche Größe des Staates in einem realen Land für jedes Ziel die beste ist, wie stark öffentliche Aufgaben voneinander abhängen, wie sich messen lässt, was Regeln die Menschen kosten, gleich wer zahlt, und wie sich benachbarte Größen erproben lassen, ohne jemandem zu schaden ([v0.60](versiones/study_v60.md)).
 - Wie viele Menschen jede Art von Staat ungedeckt lässt, zum Zahlen zwingt oder unter einem Minimum lässt; wie viel die natürliche Knappheit ausmacht und wie viel davon wirklich natürlich ist; und welche Prämisse es, wenn überhaupt, erlaubt, oberhalb der Obergrenze jemanden zahlen zu lassen, der niemandem schadet ([v0.59](versiones/study_v59.md)).

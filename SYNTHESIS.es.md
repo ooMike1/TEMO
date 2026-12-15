@@ -1,8 +1,8 @@
 # Ética comprobable · Síntesis
 
-**v0.61** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.62** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Dónde acaba la lógica y empieza la elección. Estado tras la v0.61, 15 de diciembre de 2026.**
+**Dónde acaba la lógica y empieza la elección. Estado tras la v0.62, 15 de diciembre de 2026.**
 
 Miquel Rodríguez Gámez · [Créditos](README.es.md#créditos)
 
@@ -21,7 +21,7 @@ Este documento resume, en lenguaje claro, qué ha comprobado esta investigación
 
 **El bien.** Incluye seguir existiendo como ser consciente, estar bien, decidir el propio rumbo y conservar la integridad. El estudio no reduce todo a una sola cifra ni suma el bien de unas personas para compensar el mal hecho a otras.
 
-**La justicia.** Exige trato imparcial y pone límite a los medios. Que algo beneficie a la mayoría, que alguien lo necesite o que sepa más no le da por sí solo autoridad sobre otro. Aquí se distinguen cosas que suelen mezclarse:
+**La justicia.** Una sociedad es justa cuando cumple cuatro puntos: nadie, tampoco quien manda, impone a otro una carga sin una razón válida, la misma para cualquiera en su lugar; el daño causado se repara; todos sus miembros tienen al menos un mínimo aceptable de oportunidades, sea cual sea su origen; y respeta a las sociedades distintas de la propia, sin imponerles su forma de vivir. A partir de ahí, cada sociedad decide cuántas oportunidades ofrece y qué hace obligatorio ([v0.62](versiones/study_v62.md)). Que algo beneficie a la mayoría, que alguien lo necesite o que sepa más no le da por sí solo autoridad sobre otro. Aquí se distinguen cosas que suelen mezclarse:
 - defenderse y someter a otro;
 - aceptar un acuerdo de verdad y ceder sin alternativa;
 - no dañar y estar obligado a ayudar;
@@ -292,6 +292,16 @@ La página [¿Hace falta un Estado?](STATE.es.md) une estas tres partes en una r
 - Otros dos resultados cambiarían solo con otra redacción u otra lectura de una entrada. Con la lectura amplia, el silencio contaría como consentimiento en catalán y francés si el estudio usara allí la palabra para consentimiento en vez de la palabra para aceptación. Y «poder hacer algo no da derecho a hacerlo» sería falsa en catalán si *dret* significara también capacidad. Donde las palabras para «poder» y «derecho» comparten un sentido (en todos los idiomas salvo el español y el chino), leer ambas con él hace falsa esa frase.
 - Los demás resultados se mantienen con cualquier sentido, porque sus pruebas no usan lo que la palabra significa. Respaldan estas lecturas 209 filas de siete diccionarios, con el número de cada sentido: cinco se citan literalmente, y la Real Academia y Merriam-Webster se resumen.
 
+**¿Qué hace justa a una sociedad? ([v0.62](versiones/study_v62.md)):**
+- La definición de cuatro puntos del apartado 1 se puede cumplir, y ningún punto sobra: para cada uno hay una sociedad que cumple los otros tres y falla en él. Los nombres no cuentan: cambiar quién es quién nunca cambia el veredicto.
+- Hay cuatro razones válidas para imponer una carga: la persona la aceptó de verdad; frena, dentro de límites, un daño que ella causa o amenaza con causar; repara, dentro de límites, un daño que causó ella o una actividad que comparte; o es una aportación común de su propia sociedad, que no pasa del umbral fijado y le deja lo vital. Cuidar de quien no puede decidir sería la quinta, y aquí es solo una hipótesis.
+- Se compara con otras ideas en los mismos 18 casos. Mirar solo la suma acepta sacrificar a una persona. Mirar solo a quien está peor prohíbe ayudar a los tuyos con tus medios. Prohibir solo la fuerza acepta un «lo tomas o te quedas sin lo vital». Ponerse en el lugar del otro no frena al fanático que aceptaría también para sí la carga que impone. Los casos los eligió el estudio, y cuatro no se apoyan en sus premisas: muestran si la definición encaja, no si es la verdadera.
+- «Aceptable» quiere decir poder decir que no: quien rechaza una oferta conserva otra que paga lo vital. Una parte ya la pide la regla de los acuerdos válidos, y el resto es una premisa nueva. Si cada sociedad pudiera fijar el mínimo en cero, no pediría nada. Si se exigieran las mismas oportunidades para todos, una familia no podría ayudar a los suyos.
+- Cualquier umbral de lo obligatorio es compatible con la justicia, y subirlo, con las mismas cargas, nunca vuelve injusta a una sociedad justa. Los cuatro puntos no dependen de él.
+- Respetar a otras sociedades es el primer punto aplicado a los de fuera. La definición está hecha para que se pueda exigir siempre, haga obligatorio lo que haga cada una en su casa. Criticar se puede, y también frenar, dentro de límites, a quien daña a otros.
+- De la sociedad modelo de la [v0.42](versiones/estudio_v42.md) se pudieron comprobar dos piezas: qué cobra el fondo común y cómo se paga a la víctima. Las dos cumplen los puntos 1, 2 y 4. De las oportunidades no dice nada, así que en esa parte es justa si, y solo si, sus miembros pueden decir que no.
+- Una consecuencia incómoda: según esta definición, una sociedad que abandona a una persona adulta que no puede valerse no es injusta, sino poco solidaria. El punto 3 pide oportunidades, y esa persona no puede usarlas. Quien lo vea poco está pidiendo un quinto punto.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
@@ -315,6 +325,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
+- Si un culpable merece algo más que reparar lo que hizo; quién fija el umbral de lo obligatorio, y cómo; quién juzga que un daño se frena «dentro de límites», sobre todo entre sociedades; cómo medir una alternativa real en un país; y dónde empieza y acaba el cuidado de quien no puede decidir ([v0.62](versiones/study_v62.md)).
 - Si otra persona, otros diccionarios (el Wikcionario, por ejemplo, sí da a *poder* un sentido de permiso), las palabras que el registro aún no cubre («aceptación», el verbo «forzar») y los otros ocho idiomas agruparían los sentidos de otro modo ([v0.61](versiones/study_v61.md)).
 - Cuál es el mejor tamaño del Estado para cada fin en un país real, cuánto dependen unas funciones públicas de otras, cómo medir lo que las normas cuestan a la gente, pague quien pague, y cómo probar tamaños contiguos sin dañar a nadie ([v0.60](versiones/study_v60.md)).
 - Cuánta gente deja sin cubrir, obliga a pagar o deja por debajo de un mínimo cada tipo de Estado; cuánto suma la escasez natural y qué parte es natural de verdad; y qué premisa, si la hay, permite cobrar por encima del techo a quien no daña a nadie ([v0.59](versiones/study_v59.md)).

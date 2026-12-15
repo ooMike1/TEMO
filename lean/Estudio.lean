@@ -54,6 +54,7 @@ import Estudio_v58
 import Estudio_v59
 import Estudio_v60
 import Estudio_v61
+import Estudio_v62
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -320,3 +321,11 @@ import Estudio_v61
 #print axioms Estudio61.conciencia_por_sentido
 #print axioms Estudio61.consentimiento_por_sentido
 #print axioms Estudio61.autoridad_por_sentido
+
+-- Una definición de sociedad justa, sus rivales, lo que decide cada sociedad y la sociedad modelo (v0.62)
+#print axioms Estudio62.cuatro_puntos
+#print axioms Estudio62.definiciones_y_casos
+#print axioms Estudio62.minimo_de_oportunidades
+#print axioms Estudio62.umbral_de_cada_sociedad
+#print axioms Estudio62.respeto_entre_sociedades
+#print axioms Estudio62.sociedad_modelo_y_justicia

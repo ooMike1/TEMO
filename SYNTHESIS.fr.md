@@ -1,8 +1,8 @@
 # Éthique vérifiable · Synthèse
 
-**v0.61** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.62** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Où finit la logique et où commence le choix. État après la v0.61, 15 décembre 2026.**
+**Où finit la logique et où commence le choix. État après la v0.62, 15 décembre 2026.**
 
 Miquel Rodríguez Gámez · [Crédits](README.fr.md#crédits)
 
@@ -21,7 +21,7 @@ Ce document résume, en langage clair, ce que cette recherche a vérifié, sous 
 
 **Le bien.** Il inclut le fait de continuer d'exister en tant qu'être conscient, d'aller bien, de décider de sa propre voie et de préserver son intégrité. L'étude ne réduit pas tout à un chiffre unique et n'additionne pas le bien de certaines personnes pour compenser le mal fait à d'autres.
 
-**La justice.** Elle exige un traitement impartial et pose une limite aux moyens. Qu'une chose profite à la majorité, que quelqu'un en ait besoin ou qu'il en sache davantage ne lui donne pas par soi seul autorité sur autrui. On distingue ici des choses que l'on mélange souvent :
+**La justice.** Une société est juste quand elle remplit quatre points : personne, pas même celui qui gouverne, n'impose une charge à autrui sans une raison valable, la même pour quiconque serait à sa place ; le dommage causé est réparé ; tous ses membres ont au moins un minimum acceptable d'opportunités, quelle que soit leur origine ; et elle respecte les sociétés différentes d'elle, sans leur imposer sa façon de vivre. À partir de là, chaque société décide combien d'opportunités elle offre et ce qu'elle rend obligatoire ([v0.62](versiones/study_v62.md)). Qu'une chose profite à la majorité, que quelqu'un en ait besoin ou qu'il en sache davantage ne suffit pas à lui donner autorité sur autrui. On distingue ici des choses que l'on mélange souvent :
 - se défendre et soumettre autrui ;
 - accepter un véritable accord et céder faute d'alternative ;
 - ne pas nuire et être obligé d'aider ;
@@ -292,6 +292,16 @@ La page [Faut-il un État ?](STATE.fr.md) réunit ces trois parties en une répo
 - Deux autres résultats ne changeraient qu'avec une autre formulation ou une autre lecture d'une entrée. En lecture large, le silence vaudrait consentement en catalan et en français si l'étude y employait le mot pour consentement au lieu du mot pour acceptation. Et « pouvoir faire quelque chose ne donne pas le droit de le faire » serait fausse en catalan si *dret* signifiait aussi capacité. Là où les mots pour « pouvoir » et « droit » partagent un sens (dans toutes les langues sauf l'espagnol et le chinois), les lire tous deux dans ce sens rend cette phrase fausse.
 - Les autres résultats tiennent quel que soit le sens, parce que leurs preuves n'utilisent pas ce que signifie le mot. 209 lignes de sept dictionnaires appuient ces lectures, avec le numéro de chaque sens : cinq dictionnaires sont cités mot pour mot, la Real Academia et Merriam-Webster sont résumés.
 
+**Qu'est-ce qui rend une société juste ? ([v0.62](versiones/study_v62.md)) :**
+- La définition en quatre points de la section 1 peut être remplie, et aucun point n'est de trop : pour chacun, il existe une société qui remplit les trois autres et y échoue. Les noms ne comptent pas : changer qui est qui ne change jamais le verdict.
+- Il y a quatre raisons valables d'imposer une charge à quelqu'un : la personne l'a vraiment acceptée ; la charge arrête, dans certaines limites, un dommage que cette personne cause ou menace de causer ; elle répare, dans certaines limites, un dommage causé par la personne ou par une activité qu'elle partage ; ou c'est une contribution commune de sa propre société, qui ne dépasse pas le seuil fixé et lui laisse l'essentiel pour vivre. Prendre soin de qui ne peut pas décider serait la cinquième ; ce n'est ici qu'une hypothèse.
+- Elle est comparée à d'autres idées sur les mêmes 18 cas. Ne regarder que la somme accepte de sacrifier une personne. Ne regarder que le plus mal loti interdit d'aider les siens avec ses propres moyens. N'interdire que la force accepte un « à prendre, ou tu restes sans l'essentiel ». Se mettre à la place de l'autre n'arrête pas le fanatique qui accepterait aussi pour lui-même la charge qu'il impose. C'est l'étude qui a choisi les cas, et quatre ne reposent pas sur ses prémisses : ils montrent si la définition s'accorde avec elles, pas si elle est la vraie.
+- « Acceptable » veut dire pouvoir dire non : qui refuse une offre en garde une autre qui paie l'essentiel. Une partie est déjà demandée par la règle des accords valables, et le reste est une prémisse nouvelle. Si chaque société pouvait fixer le minimum à zéro, elle ne demanderait rien. Si l'on exigeait les mêmes opportunités pour tous, une famille ne pourrait pas aider les siens.
+- Tout seuil de ce qui est obligatoire est compatible avec la justice, et le relever, à charges égales, ne rend jamais injuste une société juste. Les quatre points n'en dépendent pas.
+- Respecter les autres sociétés, c'est le premier point appliqué à ceux du dehors. La définition est faite pour qu'on puisse toujours l'exiger, quoi que chacune rende obligatoire chez elle. Critiquer est permis, et arrêter, dans certaines limites, qui nuit à autrui l'est aussi.
+- De la société modèle de la [v0.42](versiones/estudio_v42.md), deux pièces ont pu être vérifiées : ce que le fonds commun fait payer et la façon dont la victime est payée. Les deux remplissent les points 1, 2 et 4. Cette société ne dit rien des opportunités ; dans cette partie, elle est donc juste si, et seulement si, ses membres peuvent dire non.
+- Une conséquence gênante : selon cette définition, une société qui abandonne un adulte incapable de se débrouiller n'est pas injuste, mais peu solidaire. Le point 3 demande des opportunités, et cette personne ne peut pas les utiliser. Qui trouve cela insuffisant demande un cinquième point.
+
 ## 9. L'intuition comme indice
 
 Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souvent là où cette vérité est vraie. Si elle ne jaillit que de l'évolution ou de la culture sans suivre la vérité, elle ne compte pas comme preuve quel que soit le nombre de personnes qui s'accordent. Elle ne sert que si son origine suit la vérité, si elle y répond indépendamment de son origine ou si des sources indépendantes coïncident — et rien de tout cela ne se vérifie en utilisant seulement davantage d'intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -315,6 +325,7 @@ Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souven
 - Quel poids initial accorder à chaque hypothèse sur Dieu et comment lire exactement « bon » face à « meilleur ».
 - Comment choisir entre plusieurs bonnes options à égalité ou qui ne se laissent pas comparer sur une seule échelle, et comment évaluer la proportionnalité d'un dommage collatéral sans mesure unique.
 - Comment justifier la règle-pont consistant à « ne pas contraindre qui n'a pas de devoir » et que faire dans des égalités symétriques lorsque ne pas agir a un coût.
+- Si un coupable mérite autre chose que de réparer ce qu'il a fait ; qui fixe le seuil de ce qui est obligatoire, et comment ; qui juge qu'un dommage est arrêté « dans certaines limites », surtout entre sociétés ; comment mesurer une alternative réelle dans un pays ; et où commence et où finit le soin de qui ne peut pas décider ([v0.62](versiones/study_v62.md)).
 - Si une autre personne, d'autres dictionnaires (le Wikcionario, par exemple, donne bien à *poder* un sens de permission), les mots que le registre ne couvre pas encore (« acceptation », le verbe « forcer ») et les huit autres langues regrouperaient les sens autrement ([v0.61](versiones/study_v61.md)).
 - Quelle est la meilleure taille de l'État pour chaque but dans un pays réel, à quel point les fonctions publiques dépendent les unes des autres, comment mesurer ce que les règles coûtent aux gens, quel que soit celui qui paie, et comment essayer des tailles voisines sans nuire à personne ([v0.60](versiones/study_v60.md)).
 - Combien de personnes chaque type d'État laisse sans couverture, oblige à payer ou laisse sous un minimum ; combien représente la rareté naturelle et quelle part en est vraiment naturelle ; et quelle prémisse, s'il y en a une, permet de faire payer au-delà du plafond qui ne nuit à personne ([v0.59](versiones/study_v59.md)).

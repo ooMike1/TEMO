@@ -1,8 +1,8 @@
 # Machine-Verified Ethics · Synthesis
 
-**v0.61** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.62** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Where logic ends and choice begins. Status after v0.61, December 15, 2026.**
+**Where logic ends and choice begins. Status after v0.62, December 15, 2026.**
 
 Miquel Rodríguez Gámez · [Credits](README.md#credits)
 
@@ -21,7 +21,7 @@ This document summarizes, in plain language, what this research has verified, un
 
 **The good.** It includes continuing to exist as a conscious being, being well, deciding one's own path, and keeping one's integrity. The study does not reduce everything to a single number or add up some people's good to offset harm done to others.
 
-**Justice.** It demands impartial treatment and sets limits on means. That something benefits the majority, that someone needs it, or that someone knows more does not by itself grant authority over another. Here several things often mixed together are separated:
+**Justice.** A society is just when it meets four points: nobody, not even whoever rules, lays a burden on another without a valid reason, the same for anyone in their place; harm that is caused is repaired; all its members have at least an acceptable minimum of opportunities, whatever their origin; and it respects societies different from itself, without imposing its way of life on them. From there on, each society decides how many opportunities it offers and what it makes obligatory ([v0.62](versiones/study_v62.md)). That something benefits the majority, that someone needs it, or that someone knows more does not by itself grant authority over another. Here several things often mixed together are separated:
 - defending oneself and subjugating another;
 - genuinely accepting an agreement and giving in with no alternative;
 - not harming and being obliged to help;
@@ -292,6 +292,16 @@ The page [Do We Need a State?](STATE.md) joins these three parts into one short 
 - Two more results would change only with another wording or another reading of one entry. Read broadly, silence would count as consent in Catalan and French if the study used the word for consent there instead of the word for acceptance. And "being able to do something does not give a right to do it" would be false in Catalan if *dret* also meant ability. Where the words for "able" and "right" share a sense (in every language but Spanish and Chinese), reading both with it makes that sentence false.
 - The other results hold under every sense, because their proofs do not use what the word means. 209 rows from seven dictionaries back these readings, with the number of each sense: five dictionaries are quoted verbatim, and the Real Academia and Merriam-Webster are summarized.
 
+**What makes a society just? ([v0.62](versiones/study_v62.md)):**
+- The four-point definition in section 1 can be met, and no point is redundant: for each one there is a society that meets the other three and fails it. Names do not count: changing who is who never changes the verdict.
+- There are four valid reasons for laying a burden on someone: they really accepted it; it stops, within limits, a harm they are causing or threatening; it repairs, within limits, a harm caused by them or by an activity they share; or it is a common contribution of their own society, which does not exceed the threshold it has set and leaves them what is vital. Caring for whoever cannot decide would be the fifth, and here it is only a hypothesis.
+- It is compared with other ideas on the same 18 cases. Looking only at the sum accepts sacrificing one person. Looking only at whoever is worst off forbids helping your own with your own means. Forbidding only force accepts a "take it or be left without what is vital". Putting yourself in the other's place does not stop the fanatic who would also accept the burden they impose. The study chose the cases, and four of them do not rest on its premises: they show whether the definition fits, not whether it is the true one.
+- "Acceptable" means being able to say no: whoever turns down an offer keeps another that pays for what is vital. Part of this is already required by the rule of valid agreements, and the rest is a new premise. If each society could set the minimum at zero, it would ask for nothing. If the same opportunities were required for everyone, a family could not help its own.
+- Any threshold for what is obligatory is compatible with justice, and, with the same burdens, raising it never makes a just society unjust. The four points do not depend on it.
+- Respecting other societies is the first point applied to those outside. The definition is built so that it can always be demanded, whatever each one makes obligatory at home. Criticizing is allowed, and so is stopping, within limits, whoever harms others.
+- The model society of [v0.42](versiones/estudio_v42.md) could be checked in two pieces: what the shared fund charges and how a victim is paid. Both meet points 1, 2, and 4. It says nothing about opportunities, so in that part it is just if, and only if, its members can say no.
+- An uncomfortable consequence: by this definition, a society that abandons an adult who cannot cope is not unjust, only lacking in solidarity. Point 3 asks for opportunities, and that person cannot use them. Whoever finds that too little is asking for a fifth point.
+
 ## 9. Intuition as a clue
 
 An intuition serves as a clue to a truth only if it gets things right more often where that truth holds. If it springs solely from evolution or culture without tracking the truth, it does not count as evidence no matter how many people agree. It works only if its origin tracks the truth, if it responds to the truth apart from its origin, or if independent sources agree—and none of that is checked using only more intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -315,6 +325,7 @@ An intuition serves as a clue to a truth only if it gets things right more often
 - What prior weight to assign each hypothesis about God and how exactly to read "good" vs. "better."
 - How to choose among several good options that tie or cannot be compared on a single scale, and how to weigh the proportionality of collateral harm without a single measure.
 - How to justify the bridge rule "do not force someone who owes no duty" and what to do in symmetric ties when failing to act has a cost.
+- Whether a culprit deserves anything more than repairing what they did; who sets the threshold of what is obligatory, and how; who judges that a harm is being stopped "within limits", above all between societies; how to measure a real alternative in a country; and where care for whoever cannot decide begins and ends ([v0.62](versiones/study_v62.md)).
 - Whether a second reader, other dictionaries (Wiktionary, for instance, does give *poder* a sense of permission), the words the register does not cover yet ("acceptance", the verb "to force"), and the other eight languages would group the senses differently ([v0.61](versiones/study_v61.md)).
 - What the best size of the State is for each aim in a real country, how much public functions depend on one another, how to measure what rules cost people, whoever pays, and how to try neighboring sizes without harming anyone ([v0.60](versiones/study_v60.md)).
 - How many people each kind of State leaves uncovered, forces to pay, or leaves below a minimum; how much natural scarcity adds up to, and how much of it is really natural; and which premise, if any, allows charging whoever harms nobody above the ceiling ([v0.59](versiones/study_v59.md)).
