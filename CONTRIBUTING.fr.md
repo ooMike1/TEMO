@@ -9,7 +9,7 @@ Ce dépôt est une étude philosophique ouverte vérifiée par machine : chaque 
 1. **Objections et contre-modèles.** Une critique concrète qui désigne la prémisse exacte qu'elle rejette et, si possible, exhibe un contre-modèle qui satisfait les prémisses retenues et infirme la conclusion.
 2. **Nouvelles études.** Propositions de nouvelles versions. Ouvrez d'abord une issue de proposition ; les prémisses sont discutées avant toute formalisation.
 3. **Corrections.** Coquilles, liens cassés, erreurs de citation, erreurs de compilation et corrections de traduction. Celles-ci peuvent aller directement en pull request.
-4. **Traductions.** Les sept langues des fichiers [README](README.fr.md), [SYNTHESIS](SYNTHESIS.fr.md) et [STATE](STATE.fr.md). Le nouveau contenu d'étude est d'abord écrit en anglais ; les traductions suivent.
+4. **Traductions.** Les sept langues des fichiers [README](README.fr.md), [SYNTHESIS](SYNTHESIS.fr.md) et [STATE](STATE.fr.md). Le nouveau contenu d'étude est d'abord écrit en anglais ; les traductions suivent. Le [README](README.md) existe aussi en arabe, swahili, haoussa et amharique ; les relectures de locuteurs natifs sont particulièrement bienvenues.
 5. **Outillage et vérification.** Scripts, CI, modèles finis, et tout ce qui facilite l'exécution des vérifications.
 
 ## Règles de fond

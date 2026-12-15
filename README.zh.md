@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **一本公开的伦理与共处思考笔记和通俗导图，把每条前提摆在明处并交由计算机检验。** 先用半分钟读完最简结论，再按兴趣逐层深入细节（[完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -39,6 +39,14 @@
 - **客观区（不随喜好改变）：** 逻辑、防止命令冲突或不可能的边界（[v0.33](versiones/estudio_v33.md)、[v0.34](versiones/estudio_v34.md)），以及关于合作、风险、市场、权力监督、扩张刹车、面向不确定心智的无基质偏见预防准则、自然资源原始占有、数据能否裁定某条前提、何时需要强制权力、每种优先次序会通向哪种国家，以及可以排除哪些规模的国家的已证推论（[v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)）。
 - **共享重叠区（源于人与约定，却构成真实事实）：** 痛苦与福祉、承诺、信任、自愿结成的关系、活动基金，以及各社群在健康区间内选定的具体规则（[v0.22](versiones/estudio_v22.md)、[v0.24](versiones/estudio_v24.md)、[v0.25](versiones/estudio_v25.md)、[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主观区（逻辑之外的自由选择）：** 人生规划、不伤他人时用自身资源爱与优先照料谁、超出义务的慷慨，以及最初接受实质价值的决定（[v0.22](versiones/estudio_v22.md)、[v0.36](versiones/estudio_v36.md)、[v0.41](versiones/estudio_v41.md)）。
+
+## 不靠宗教的共同基础？
+
+这些知识能否在不需要宗教的情况下，成为更好社会的基础？作为共同生活的共同基础，可以；作为宗教的完整替代，不行。这是对本研究适用范围的解读，不是新定理。
+
+- **无需信仰便能提供的：** 一道最低底线（N1–N5）和对权力的制约。两者都不取决于肯定或否定上帝，而本研究既不肯定也不否定（[v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)）。信徒与非信徒都可以共享它。宗教团体只要自愿加入、可以自由退出、不强迫外人，并与公职分离，就能在其中容身（[v0.48](versiones/estudio_v48.md)）。
+- **无法给出的：** 第一，出发点。演绎能推出结论，但最初的前提不是演绎出来的（[v0.28](versiones/estudio_v28.md)）；所以 N1–N5 仍是每个人须自行选择的提议，而在这里，这一选择公开进行，也可以修正。第二，行善的意愿、群体、仪式、面对死亡的慰藉与人生的意义：它们超出逻辑所能裁定的范围，属于主观区（[v0.42](versiones/estudio_v42.md)）。第三，现成的药方：在 [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md) 中与已发表研究对照的 52 个事实问题里，有一半取决于条件。
+- **世俗教条的风险：** 没有共同的裁判，任何提议都不能用自己的尺子宣称自己最好（[v0.33](versiones/estudio_v33.md)）。因此这一共同基础始终可以修正。
 
 ## 无国家社会与定期精简的最小国家
 

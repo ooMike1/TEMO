@@ -16,6 +16,7 @@ gi.require_version("Pango", "1.0")
 gi.require_version("PangoCairo", "1.0")
 from gi.repository import Pango, PangoCairo  # noqa: E402
 
+ROOT = Path(__file__).resolve().parents[2]
 REPO_URL = "https://github.com/ooMike1/etica-comprobable"
 SITE_URL = "https://oomike1.github.io/etica-comprobable"
 
@@ -28,7 +29,12 @@ LANGS = [
     ("fr", "fr_FR", "fr"),
     ("de", "de_DE", "de"),
     ("ja", "ja_JP", "ja"),
+    ("ar", "ar_AR", "ar"),
+    ("sw", "sw_KE", "sw"),
+    ("ha", "ha_NG", "ha"),
+    ("am", "am_ET", "am"),
 ]
+RTL = {"ar"}
 # Source file, without its language, and folder where it is published.
 PAGES = [("README", ""), ("SYNTHESIS", "synthesis/"), ("STATE", "state/")]
 
@@ -37,8 +43,12 @@ def source(stem: str, lang: str) -> str:
     return f"{stem}.md" if lang == "en" else f"{stem}.{lang}.md"
 
 
+# Only the translations that exist are published; links to the others go to GitHub.
 PUBLISHED = {
-    source(stem, lang): f"{lang}/{folder}" for stem, folder in PAGES for lang, _, _ in LANGS
+    source(stem, lang): f"{lang}/{folder}"
+    for stem, folder in PAGES
+    for lang, _, _ in LANGS
+    if (ROOT / source(stem, lang)).exists()
 }
 
 CSS = """\
@@ -76,7 +86,7 @@ h2 {
 h3 { font-size: 1.08rem; margin: 1.5rem 0 0.5rem; }
 a { color: var(--link); text-underline-offset: 2px; }
 p, ul, ol { margin: 0 0 1rem; }
-ul, ol { padding-left: 1.45rem; }
+ul, ol { padding-inline-start: 1.45rem; }
 li { margin: 0.35rem 0; }
 li > ul { margin-top: 0.35rem; margin-bottom: 0.35rem; }
 code {
@@ -101,7 +111,7 @@ def strip_markdown(text: str) -> str:
 
 
 def first_sentence(text: str) -> str:
-    m = re.search(r"^(.*?(?:\.(?=\s|$)|。))", text)
+    m = re.search(r"^(.*?(?:\.(?=\s|$)|[。።]))", text)
     return m.group(1).strip() if m else text.strip()
 
 
@@ -419,6 +429,7 @@ def build_page(
     alternates = [
         f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/{folder}">'
         for c, _, _ in LANGS
+        if f"{c}/{folder}" in PUBLISHED.values()
     ]
     alternates.append(
         f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/{folder}">'
@@ -431,7 +442,7 @@ def build_page(
     img = esc_attr(image_url)
 
     doc = f"""<!doctype html>
-<html lang="{lang}">
+<html lang="{lang}" dir="{'rtl' if lang in RTL else 'ltr'}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -473,15 +484,16 @@ def build_page(
 
 
 def main() -> None:
-    repo_root = Path(__file__).resolve().parents[2]
-    out_root = Path(sys.argv[1]) if len(sys.argv) > 1 else repo_root / "_site"
+    out_root = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site"
     out_root.mkdir(parents=True, exist_ok=True)
     (out_root / ".nojekyll").write_text("", encoding="utf-8")
 
     for lang, locale, pango_lang in LANGS:
         for stem, folder in PAGES:
             filename = source(stem, lang)
-            md = (repo_root / filename).read_text(encoding="utf-8")
+            if filename not in PUBLISHED:
+                continue
+            md = (ROOT / filename).read_text(encoding="utf-8")
             h1, title, subtitle, version, summary = parse_meta(md)
             if not folder:
                 site_name = title

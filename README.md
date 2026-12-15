@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.60** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **An open notebook and plain-language map of ethics and living together, with every premise laid out and checked by computer.** Start with the 30-second conclusion below and read down to whatever depth you want ([full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [all releases](versiones/README.md)).
 
@@ -39,6 +39,14 @@ The study organizes all results into **three zones** ([v0.42](versiones/estudio_
 - **Objective zone (independent of taste):** logic, limits barring contradictory or impossible commands ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)), and proven consequences on cooperation, risks, markets, checking power, brakes on its growth, substrate-fair precaution for uncertain minds, bounded original claims over natural resources, what data can and cannot settle about a premise, when compulsory power is needed, which state each order of priorities leads to, and which sizes of state can be ruled out ([v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)).
 - **Shared zone (born in people and pacts, creating real facts):** suffering and well-being, promises, trust, accepted bonds, shared funds, and the specific rules each community picks inside the healthy band ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Subjective zone (free choice beyond logic):** life plans, whom to love and prioritize with your own means without harming others, generosity beyond duty, and the initial commitment to substantive values ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## A common ground without religion?
+
+Could this knowledge be the basis of a better society without needing a religion? As a common ground for living together, yes; as a full substitute for a religion, no. This is a reading of the study's scope, not a new theorem.
+
+- **What it offers without asking for faith:** a minimal floor (N1–N5) and brakes on power. Neither depends on affirming or denying God, and the study does neither ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Believers and non-believers can share it. Religious communities fit inside it when joining is voluntary, leaving is free, no one outside is coerced, and they stay apart from public office ([v0.48](versiones/estudio_v48.md)).
+- **What it cannot give:** first, the starting points. Deduction draws out consequences, but first premises are not deduced ([v0.28](versiones/estudio_v28.md)), so N1–N5 remain proposals that each person must choose to adopt; here that choice is made in the open and can be revised. Second, the will to do good, community, ritual, comfort in the face of death, and the meaning of a life: they lie beyond what logic decides, in the subjective zone ([v0.42](versiones/estudio_v42.md)). Third, closed recipes: of the 52 factual questions checked against published studies in [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), half depend on conditions.
+- **The risk of a secular dogma:** without a common judge, no proposal can declare itself the best by its own yardstick ([v0.33](versiones/estudio_v33.md)). This common ground therefore stays open to revision.
 
 ## Stateless societies vs. a periodically pruned minimal state
 

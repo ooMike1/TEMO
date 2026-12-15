@@ -9,7 +9,7 @@ Dieses Repository ist eine offene, maschinell verifizierte philosophische Studie
 1. **Einwände und Gegenmodelle.** Konkrete Kritik, die die genaue Prämisse benennt, die sie zurückweist, und nach Möglichkeit ein Gegenmodell vorlegt, das die beibehaltenen Prämissen erfüllt und die Schlussfolgerung falsifiziert.
 2. **Neue Studien.** Vorschläge für neue Fassungen. Zuerst einen Vorschlag als Issue öffnen; die Prämissen werden besprochen, bevor etwas formalisiert wird.
 3. **Korrekturen.** Tippfehler, defekte Links, Zitierfehler, Übersetzungsfehler und Kompilierungsfehler. Diese können direkt per Pull Request eingereicht werden.
-4. **Übersetzungen.** Die sieben Sprachen der [README](README.de.md)-, [SYNTHESIS](SYNTHESIS.de.md)- und [STATE](STATE.de.md)-Dateien. Neue Studieninhalte werden zuerst auf Englisch verfasst; Übersetzungen folgen.
+4. **Übersetzungen.** Die sieben Sprachen der [README](README.de.md)-, [SYNTHESIS](SYNTHESIS.de.md)- und [STATE](STATE.de.md)-Dateien. Neue Studieninhalte werden zuerst auf Englisch verfasst; Übersetzungen folgen. Die [README](README.md) gibt es auch auf Arabisch, Swahili, Hausa und Amharisch; Durchsichten durch Muttersprachler sind besonders willkommen.
 5. **Werkzeuge und Verifikation.** Skripte, CI, endliche Modelle und alles, was die Prüfungen erleichtert.
 
 ## Grundregeln

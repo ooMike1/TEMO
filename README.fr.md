@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune, avec chaque prémisse visible et vérifiée par ordinateur.** Commencez par la conclusion en 30 secondes, puis descendez jusqu'au niveau de détail souhaité ([synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -39,6 +39,14 @@ L'étude répartit l'ensemble en **trois zones** ([v0.42](versiones/estudio_v42.
 - **Zone objective (indépendante des goûts) :** la logique, les limites empêchant les ordres contradictoires ou impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) et les conséquences prouvées sur la coopération, les risques, les marchés, le contrôle du pouvoir, les freins à son expansion, la précaution sans biais de substrat face aux esprits incertains, les bornes à l'appropriation originelle des ressources naturelles, ce qu'une donnée peut ou non trancher sur une prémisse, les cas où un pouvoir contraignant est nécessaire, l'État auquel conduit chaque ordre de priorités et les tailles d'État que l'on peut écarter ([v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)).
 - **Zone partagée (née des personnes et accords, mais créant des faits réels) :** souffrance et bien-être, promesses, confiance, liens acceptés, fonds partagés et règles concrètes choisies par chaque communauté dans la bande saine ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zone subjective (libre choix au-delà de la logique) :** projets de vie, qui aimer et privilégier avec ses propres moyens sans nuire à autrui, générosité au-delà du devoir et adhésion initiale à des valeurs substantielles ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## Un socle commun sans religion ?
+
+Ce savoir peut-il fonder une société meilleure sans avoir besoin d'une religion ? Comme socle commun pour vivre ensemble, oui ; comme substitut complet d'une religion, non. C'est une lecture de la portée de l'étude, pas un nouveau théorème.
+
+- **Ce qu'il offre sans demander la foi :** un socle minimal (N1–N5) et des freins au pouvoir. Aucun des deux ne dépend d'affirmer ou de nier Dieu, et l'étude ne fait ni l'un ni l'autre ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Croyants et non-croyants peuvent le partager. Les communautés religieuses y ont leur place si l'on y entre de son plein gré, si l'on peut en sortir librement, si elles ne contraignent personne au-dehors et si elles restent séparées des fonctions publiques ([v0.48](versiones/estudio_v48.md)).
+- **Ce qu'il ne peut pas donner :** d'abord, les points de départ. Déduire tire des conséquences, mais les premières prémisses ne se déduisent pas ([v0.28](versiones/estudio_v28.md)) ; N1–N5 restent donc des propositions que chacun doit choisir, et ce choix se fait ici à découvert et peut être révisé. Ensuite, l'envie de bien agir, la communauté, les rites, la consolation face à la mort et le sens d'une vie : ils échappent à ce que tranche la logique et relèvent de la zone subjective ([v0.42](versiones/estudio_v42.md)). Enfin, des recettes toutes faites : sur les 52 questions de fait confrontées à des études publiées dans les [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), la moitié dépendent des conditions.
+- **Le risque d'un dogme laïque :** sans juge commun, aucune proposition ne peut se déclarer la meilleure à sa propre aune ([v0.33](versiones/estudio_v33.md)). Ce socle commun reste donc ouvert à la révision.
 
 ## Sociétés sans État face à un État minimal à élagage périodique
 

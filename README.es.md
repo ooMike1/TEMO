@@ -1,6 +1,6 @@
 # Ética comprobable · Dónde acaba la lógica y empieza la elección
 
-**v0.60** · [English](README.md) · **Español** · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · **Español** · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Cuaderno abierto y mapa en lenguaje claro sobre ética y convivencia, con los supuestos a la vista y comprobados por ordenador.** Empieza por la conclusión en medio minuto y baja hasta el nivel de detalle que quieras ([síntesis completa](SYNTHESIS.es.md) · [¿hace falta un Estado?](STATE.es.md) · [todas las entregas](versiones/README.md)).
 
@@ -39,6 +39,14 @@ Todo el estudio ordena estas reglas en **tres zonas** ([v0.42](versiones/estudio
 - **Zona objetiva (no depende del gusto):** la lógica, los límites que impiden órdenes contradictorias o imposibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) y las consecuencias comprobadas sobre cooperación, riesgos, mercados, control del poder, frenos a su crecimiento, precaución justa sin sesgo de sustrato ante mentes inciertas, límites a la apropiación originaria sobre recursos naturales, lo que un dato puede y no puede zanjar sobre una premisa, cuándo hace falta un poder obligatorio, a qué Estado lleva cada orden de prioridades y qué tamaños de Estado se pueden descartar ([v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)).
 - **Zona compartida (nace de personas y acuerdos, pero crea hechos reales):** el sufrimiento y el bienestar, las promesas, la confianza, los vínculos aceptados, los fondos compartidos y las reglas concretas que elige cada comunidad dentro de la franja sana ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zona subjetiva (libre elección más allá de la lógica):** proyectos de vida, a quién querer y priorizar con tus propios medios sin dañar a nadie, la generosidad por encima del deber y el compromiso inicial con valores con contenido ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## ¿Una base común sin religión?
+
+¿Puede este conocimiento ser la base de una sociedad mejor sin necesitar una religión? Como base común para convivir, sí; como sustituto completo de una religión, no. Es una lectura del alcance del estudio, no un teorema nuevo.
+
+- **Lo que ofrece sin pedir fe:** un suelo mínimo (N1–N5) y frenos al poder. Ninguno de los dos depende de afirmar o negar a Dios, y el estudio no hace ni lo uno ni lo otro ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Pueden compartirlo creyentes y no creyentes. Las comunidades religiosas caben dentro si se entra por voluntad propia, se puede salir libremente, no se obliga a nadie de fuera y se mantienen separadas de los cargos públicos ([v0.48](versiones/estudio_v48.md)).
+- **Lo que no puede dar:** primero, los puntos de partida. Deducir saca consecuencias, pero las primeras premisas no se deducen ([v0.28](versiones/estudio_v28.md)); por eso N1–N5 siguen siendo propuestas que cada cual debe elegir, y aquí esa elección se hace a la vista y se puede revisar. Segundo, las ganas de obrar bien, la comunidad, los ritos, el consuelo ante la muerte y el sentido de una vida: quedan fuera de lo que decide la lógica, en la zona subjetiva ([v0.42](versiones/estudio_v42.md)). Tercero, recetas cerradas: de las 52 preguntas de hecho contrastadas con estudios publicados en las [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), la mitad dependen de las condiciones.
+- **El riesgo de un dogma laico:** sin un juez común, ninguna propuesta puede declararse la mejor con su propia vara ([v0.33](versiones/estudio_v33.md)). Por eso esta base común sigue abierta a revisión.
 
 ## Sociedades sin Estado frente a un Estado mínimo con poda periódica
 

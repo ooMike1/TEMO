@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència, amb els supòsits a la vista i comprovats per ordinador.** Comença per la conclusió en mig minut i baixa fins al nivell de detall que vulguis ([síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -39,6 +39,14 @@ Tot l'estudi ordena aquestes regles en **tres zones** ([v0.42](versiones/estudio
 - **Zona objectiva (no depèn del gust):** la lògica, els límits que impedeixen ordres contradictòries o impossibles ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) i les conseqüències comprovades sobre cooperació, riscos, mercats, control del poder, frens al seu creixement, precaució justa sense biaix de substrat davant ments incertes, límits a l'apropiació originària sobre recursos naturals, allò que una dada pot i no pot resoldre sobre una premissa, quan cal un poder obligatori, a quin Estat porta cada ordre de prioritats i quines mides d'Estat es poden descartar ([v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)).
 - **Zona compartida (neix de persones i acords, però crea fets reals):** el sofriment i el benestar, les promeses, la confiança, els vincles acceptats, els fons compartits i les regles concretes que tria cada comunitat dins la franja sana ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Zona subjectiva (lliure elecció més enllà de la lògica):** projectes de vida, a qui estimar i prioritzar amb mitjans propis sense danyar ningú, la generositat per sobre del deure i el compromís inicial amb valors amb contingut ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## Una base comuna sense religió?
+
+Pot aquest coneixement ser la base d'una societat millor sense necessitar una religió? Com a base comuna per conviure, sí; com a substitut complet d'una religió, no. És una lectura de l'abast de l'estudi, no un teorema nou.
+
+- **El que ofereix sense demanar fe:** un sòl mínim (N1–N5) i frens al poder. Cap dels dos depèn d'afirmar o negar Déu, i l'estudi no fa ni una cosa ni l'altra ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). El poden compartir creients i no creients. Les comunitats religioses hi caben si s'hi entra per voluntat pròpia, se'n pot sortir lliurement, no s'obliga ningú de fora i es mantenen separades dels càrrecs públics ([v0.48](versiones/estudio_v48.md)).
+- **El que no pot donar:** primer, els punts de partida. Deduir en treu conseqüències, però les primeres premisses no es dedueixen ([v0.28](versiones/estudio_v28.md)); per això N1–N5 continuen sent propostes que cadascú ha de triar, i aquí aquesta tria es fa a la vista i es pot revisar. Segon, les ganes d'obrar bé, la comunitat, els ritus, el consol davant la mort i el sentit d'una vida: queden fora del que decideix la lògica, a la zona subjectiva ([v0.42](versiones/estudio_v42.md)). Tercer, receptes tancades: de les 52 preguntes de fet contrastades amb estudis publicats a les [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md), la meitat depenen de les condicions.
+- **El risc d'un dogma laic:** sense un jutge comú, cap proposta no es pot declarar la millor amb la seva pròpia vara de mesurar ([v0.33](versiones/estudio_v33.md)). Per això aquesta base comuna continua oberta a revisió.
 
 ## Societats sense Estat davant d'un Estat mínim amb poda periòdica
 

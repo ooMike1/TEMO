@@ -1,6 +1,6 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben, mit offen gelegten und rechnergeprüften Prämissen.** Beginnen Sie mit dem Fazit in 30 Sekunden und lesen Sie so tief weiter, wie Sie möchten ([Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [alle Versionen](versiones/README.md)).
 
@@ -39,6 +39,14 @@ Die Untersuchung ordnet alles in **drei Zonen** ([v0.42](versiones/estudio_v42.m
 - **Objektive Zone (geschmacksunabhängig):** Logik, Grenzen gegen widersprüchliche oder unmögliche Gebote ([v0.33](versiones/estudio_v33.md), [v0.34](versiones/estudio_v34.md)) sowie bewiesene Folgen zu Kooperation, Risiken, Märkten, Machtkontrolle, Bremsen gegen Machtwachstum, substratunabhängiger Vorsorge bei ungewissen Geistern, Grenzen ursprünglicher Aneignung natürlicher Ressourcen sowie dazu, was Daten über eine Prämisse entscheiden können und was nicht, wann Zwangsgewalt nötig ist, zu welchem Staat jede Rangfolge der Prioritäten führt und welche Größen des Staates sich ausschließen lassen ([v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)).
 - **Geteilte Zone (aus Personen und Abmachungen, doch reale Tatsachen):** Leid und Wohlergehen, Versprechen, Vertrauen, frei übernommene Bindungen, gemeinsame Fonds und die konkreten Regeln jeder Gemeinschaft innerhalb des gesunden Bandes ([v0.22](versiones/estudio_v22.md), [v0.24](versiones/estudio_v24.md), [v0.25](versiones/estudio_v25.md), [v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)).
 - **Subjektive Zone (freie Wahl jenseits der Logik):** Lebenspläne, wen man mit eigenen Mitteln ohne Schaden für andere liebt und vorzieht, Großzügigkeit über die Pflicht hinaus sowie das anfängliche Bekenntnis zu inhaltlichen Werten ([v0.22](versiones/estudio_v22.md), [v0.36](versiones/estudio_v36.md), [v0.41](versiones/estudio_v41.md)).
+
+## Eine gemeinsame Grundlage ohne Religion?
+
+Kann dieses Wissen die Grundlage einer besseren Gesellschaft sein, ohne eine Religion zu brauchen? Als gemeinsame Grundlage des Zusammenlebens ja; als vollständiger Ersatz für eine Religion nein. Das ist eine Lesart der Reichweite der Studie, kein neues Theorem.
+
+- **Was es ohne Glauben bietet:** ein schlankes Fundament (N1–N5) und Bremsen für die Macht. Keines von beiden hängt davon ab, Gott zu bejahen oder zu verneinen, und die Studie tut weder das eine noch das andere ([v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)). Gläubige und Nichtgläubige können es teilen. Religiöse Gemeinschaften haben darin Platz, wenn der Beitritt freiwillig ist, der Austritt frei bleibt, niemand außerhalb gezwungen wird und sie von öffentlichen Ämtern getrennt bleiben ([v0.48](versiones/estudio_v48.md)).
+- **Was es nicht geben kann:** erstens die Ausgangspunkte. Deduktion zieht Folgerungen, doch erste Prämissen werden nicht deduziert ([v0.28](versiones/estudio_v28.md)); N1–N5 bleiben daher Vorschläge, die jeder selbst wählen muss, und diese Wahl geschieht hier offen und lässt sich revidieren. Zweitens den Willen, Gutes zu tun, Gemeinschaft, Rituale, Trost angesichts des Todes und den Sinn eines Lebens: Sie liegen jenseits dessen, was die Logik entscheidet, in der subjektiven Zone ([v0.42](versiones/estudio_v42.md)). Drittens fertige Rezepte: Von den 52 Tatsachenfragen, die in [v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md) mit veröffentlichten Studien abgeglichen wurden, hängt die Hälfte von den Bedingungen ab.
+- **Die Gefahr eines säkularen Dogmas:** Ohne gemeinsamen Richter kann sich kein Vorschlag mit seinem eigenen Maßstab zum besten erklären ([v0.33](versiones/estudio_v33.md)). Diese gemeinsame Grundlage bleibt daher offen für Revision.
 
 ## Staatenlose Gesellschaften vs. ein regelmäßig verschlankter Minimalstaat
 

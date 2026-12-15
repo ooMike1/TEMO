@@ -9,7 +9,7 @@ Este repositorio es un estudio filosófico abierto comprobado por máquina: cada
 1. **Objeciones y contraejemplos.** Crítica concreta que señala la premisa exacta que rechaza y, cuando es posible, aporta un contraejemplo que cumple las premisas que se conservan y hace falsa la conclusión.
 2. **Estudios nuevos.** Propuestas de nuevas entregas. Abre primero una propuesta en un issue; las premisas se discuten antes de formalizar nada.
 3. **Correcciones.** Erratas, enlaces rotos, citas erróneas, errores de compilación y arreglos de traducción. Estas pueden ir directamente a una pull request.
-4. **Traducciones.** Los siete idiomas de los ficheros [README](README.es.md), [SYNTHESIS](SYNTHESIS.es.md) y [STATE](STATE.es.md). El contenido nuevo del estudio se escribe primero en inglés; las traducciones siguen después.
+4. **Traducciones.** Los siete idiomas de los ficheros [README](README.es.md), [SYNTHESIS](SYNTHESIS.es.md) y [STATE](STATE.es.md). El contenido nuevo del estudio se escribe primero en inglés; las traducciones siguen después. La [portada](README.md) también está en árabe, suajili, hausa y amárico; las revisiones de hablantes nativos son especialmente bienvenidas.
 5. **Herramientas y verificación.** Scripts, CI, modelos finitos y todo lo que facilite ejecutar las comprobaciones.
 
 ## Reglas de fondo

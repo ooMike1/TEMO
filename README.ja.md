@@ -1,6 +1,6 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+**v0.60** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **倫理と共生をめぐる開かれた思考ノート兼わかりやすい見取り図——前提をすべて表に出し、コンピュータで整合性を確かめています。** まず 30 秒で読める結論から始め、関心に応じて下へ掘り下げてください（[総合まとめ](SYNTHESIS.ja.md)・[国家は必要か](STATE.ja.md)・[全バージョン](versiones/README.md)）。
 
@@ -39,6 +39,14 @@
 - **客観領域（好みに左右されない）：** 論理、矛盾や不可能な命令を退ける限界（[v0.33](versiones/estudio_v33.md)・[v0.34](versiones/estudio_v34.md)）、協力・リスク・市場・権力監視・拡大への歯止め、不確かな心への基質に偏らない予防原則、天然資源の原始的領有の限界、データが前提について決められることと決められないこと、強制力が必要になる条件、優先順位ごとにどの国家へ行き着くか、および国家のどの大きさを除外できるかに関する証明結果（[v0.35](versiones/estudio_v35.md)–[v0.60](versiones/study_v60.md)）。
 - **共有・重複領域（人や合意から生まれ現実の事実を作る）：** 苦痛と幸福、約束、信頼、合意された絆、共同基金、そして健全帯の中で各共同体が選ぶ具体ルール（[v0.22](versiones/estudio_v22.md)・[v0.24](versiones/estudio_v24.md)・[v0.25](versiones/estudio_v25.md)・[v0.38](versiones/estudio_v38.md)–[v0.42](versiones/estudio_v42.md)）。
 - **主観領域（論理の外の自由選択）：** 人生計画、他者を傷つけず自分の資源で誰を愛し優先するか、義務を超えた寛大さ、内容ある価値を選ぶ最初の決断（[v0.22](versiones/estudio_v22.md)・[v0.36](versiones/estudio_v36.md)・[v0.41](versiones/estudio_v41.md)）。
+
+## 宗教に頼らない共通の土台？
+
+この知見は、宗教を必要とせずに、よりよい社会の土台になりうるでしょうか。共に生きるための共通の土台としてなら、はい。宗教の完全な代わりとしては、いいえ。これは研究の射程の読み方であり、新しい定理ではありません。
+
+- **信仰を求めずに差し出せるもの：** 最小基盤（N1–N5）と権力への歯止めです。どちらも神を肯定するか否定するかに左右されず、研究もそのどちらもしていません（[v0.27](versiones/estudio_v27.md)–[v0.29](versiones/estudio_v29.md)）。信じる人も信じない人も共有できます。宗教共同体は、自分の意思で加わり、自由に抜けられ、外の人を強制せず、公職から切り離されていれば、その中に収まります（[v0.48](versiones/estudio_v48.md)）。
+- **与えられないもの：** 第一に、出発点です。演繹は帰結を引き出しますが、最初の前提は演繹されません（[v0.28](versiones/estudio_v28.md)）。そのため N1–N5 は各自が選ぶべき提案のままであり、ここではその選択が公開で行われ、見直すことができます。第二に、善く行う意欲、共同体、儀礼、死を前にした慰め、人生の意味です。これらは論理が決める範囲の外、主観領域にあります（[v0.42](versiones/estudio_v42.md)）。第三に、出来合いの処方箋です。[v0.58](versiones/study_v58.md)–[v0.60](versiones/study_v60.md) で公刊研究と照合した 52 の事実の問いのうち、半分は条件次第でした。
+- **世俗の教条になる危険：** 共通の審判がいなければ、どの提案も自分の物差しで最善を名乗れません（[v0.33](versiones/estudio_v33.md)）。だからこの共通の土台は見直しに開かれたままです。
 
 ## 国家のない社会と、定期的に整理される最小国家
 
