@@ -7,7 +7,9 @@ on:
       - "README*.md"
       - "SYNTHESIS*.md"
       - "STATE*.md"
-      - ".github/scripts/build_pages.py"
+      - "CITATION.cff"
+      - ".github/scripts/*.py"
+      - ".github/site/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -25,6 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # each page's date of last change goes into the sitemap
       - name: Install rendering dependencies
         run: |
           sudo apt-get update
@@ -49,3 +53,11 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tell IndexNow search engines about the pages
+        run: python3 .github/scripts/indexnow.py

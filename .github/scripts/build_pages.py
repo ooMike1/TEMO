@@ -4,7 +4,10 @@
 from __future__ import annotations
 
 import html
+import json
 import re
+import shutil
+import subprocess
 import sys
 from collections import Counter
 from pathlib import Path
@@ -19,6 +22,15 @@ from gi.repository import Pango, PangoCairo  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 REPO_URL = "https://github.com/ooMike1/etica-comprobable"
 SITE_URL = "https://oomike1.github.io/etica-comprobable"
+CITATION = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+
+
+def cff(key: str) -> str:
+    return re.search(rf'^[\s-]*{key}:\s*"?([^"\n]+)"?', CITATION, re.M).group(1)
+
+
+AUTHOR = f"{cff('given-names')} {cff('family-names')}"
+RELEASED = cff("date-released")
 
 # Language code, Open Graph locale, and Pango language.
 LANGS = [
@@ -99,6 +111,48 @@ pre {
 }
 pre code { background: none; padding: 0; }
 """
+
+
+def hreflangs(folder: str) -> list[tuple[str, str]]:
+    """Language and URL of every published version of a page, then the default one."""
+    links = [
+        (c, f"{SITE_URL}/{c}/{folder}")
+        for c, _, _ in LANGS
+        if f"{c}/{folder}" in PUBLISHED.values()
+    ]
+    return links + [("x-default", f"{SITE_URL}/en/{folder}")]
+
+
+def last_modified(filename: str) -> str:
+    """Date of the last commit that changed a file, or the release date without history."""
+    try:
+        out = subprocess.run(
+            ["git", "log", "-1", "--format=%cs", "--", filename],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        out = ""
+    return out or RELEASED
+
+
+def write_sitemap(out_root: Path, pages: list[tuple[str, str, str]]) -> None:
+    entries = []
+    for page, folder, modified in pages:
+        alts = "".join(
+            f'\n    <xhtml:link rel="alternate" hreflang="{c}" href="{u}"/>'
+            for c, u in hreflangs(folder)
+        )
+        entries.append(
+            f"  <url>\n    <loc>{SITE_URL}/{page}</loc>\n    <lastmod>{modified}</lastmod>{alts}\n  </url>"
+        )
+    (out_root / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+        + "\n".join(entries)
+        + "\n</urlset>\n",
+        encoding="utf-8",
+    )
 
 
 def esc_attr(text: str) -> str:
@@ -425,15 +479,32 @@ def build_page(
     page_url: str,
     image_url: str,
     folder: str,
+    version: str,
+    modified: str,
 ) -> None:
     alternates = [
-        f'  <link rel="alternate" hreflang="{c}" href="{SITE_URL}/{c}/{folder}">'
-        for c, _, _ in LANGS
-        if f"{c}/{folder}" in PUBLISHED.values()
+        f'  <link rel="alternate" hreflang="{c}" href="{u}">' for c, u in hreflangs(folder)
     ]
-    alternates.append(
-        f'  <link rel="alternate" hreflang="x-default" href="{SITE_URL}/{folder}">'
-    )
+    # Structured data for search engines, and the tags Google Scholar reads.
+    ld = json.dumps(
+        {
+            "@context": "https://schema.org",
+            "@type": "ScholarlyArticle",
+            "headline": h1,
+            "description": summary,
+            "inLanguage": lang,
+            "url": page_url,
+            "image": image_url,
+            "version": version,
+            "author": {"@type": "Person", "name": AUTHOR, "url": REPO_URL.rsplit("/", 1)[0]},
+            "datePublished": RELEASED,
+            "dateModified": modified,
+            "license": "https://creativecommons.org/licenses/by/4.0/",
+            "isAccessibleForFree": True,
+            "isPartOf": {"@type": "WebSite", "name": site_name, "url": f"{SITE_URL}/en/"},
+        },
+        ensure_ascii=False,
+    ).replace("</", "<\\/")
     gh_url = REPO_URL if filename == "README.md" else f"{REPO_URL}/blob/main/{filename}"
     t = esc_attr(h1)
     d = esc_attr(summary)
@@ -450,6 +521,11 @@ def build_page(
   <meta name="description" content="{d}">
   <link rel="canonical" href="{u}">
 {chr(10).join(alternates)}
+  <meta name="citation_title" content="{t}">
+  <meta name="citation_author" content="{esc_attr(AUTHOR)}">
+  <meta name="citation_publication_date" content="{RELEASED.replace("-", "/")}">
+  <meta name="citation_language" content="{lang}">
+  <script type="application/ld+json">{ld}</script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{s}">
   <meta property="og:locale" content="{locale}">
@@ -487,6 +563,10 @@ def main() -> None:
     out_root = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "_site"
     out_root.mkdir(parents=True, exist_ok=True)
     (out_root / ".nojekyll").write_text("", encoding="utf-8")
+    # Files served as they are, such as search engine verification and IndexNow keys.
+    if (ROOT / ".github/site").is_dir():
+        shutil.copytree(ROOT / ".github/site", out_root, dirs_exist_ok=True)
+    sitemap: list[tuple[str, str, str]] = []
 
     for lang, locale, pango_lang in LANGS:
         for stem, folder in PAGES:
@@ -498,10 +578,12 @@ def main() -> None:
             if not folder:
                 site_name = title
             page = PUBLISHED[filename]
+            modified = last_modified(filename)
+            sitemap.append((page, folder, modified))
             render_card(
                 out_root / page / "card.png", title, subtitle, version, summary, pango_lang
             )
-            # English is also published at the root of the site.
+            # English is also published at the root of the site, with its canonical URL under en/.
             for path in (page, folder) if lang == "en" else (page,):
                 build_page(
                     out_root / path,
@@ -512,10 +594,13 @@ def main() -> None:
                     site_name,
                     summary,
                     render_markdown(md, "../" * path.count("/")),
-                    f"{SITE_URL}/{path}",
+                    f"{SITE_URL}/{page}",
                     f"{SITE_URL}/{page}card.png",
                     folder,
+                    version,
+                    modified,
                 )
+    write_sitemap(out_root, sitemap)
 
 
 if __name__ == "__main__":
