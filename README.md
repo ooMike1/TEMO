@@ -2,7 +2,7 @@
 
 **v0.62** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**An open notebook and plain-language map of ethics and living together: every premise is in plain sight, and a computer checks what follows from it.** Start with the 30-second conclusion below and read on as far as you like ([full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
+**An open notebook and plain-language map of ethics and living together: every premise is in plain sight, and a computer checks what follows from it.** Start with the 30-second conclusion below and read on as far as you like ([glossary](#glossary) · [full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
 
 ## Why this repository exists
 
@@ -182,12 +182,59 @@ Each point says what has been proved and the reason in a few words. Everything h
 - **The results are conditional:** each theorem holds only under its premises. Every release has an audit that lists them and says what changes when one is removed.
 - **How true the premises are:** the study compared 30 factual premises with published data: 10 hold, 16 hold in part, and 4 fail as a general rule. A fact can refute a premise, but not the theorem that starts from it. Four more proofs show what is left standing without those four rules.
 - **Philosophical roots:** almost all the ideas come from well-known philosophers. What the project adds is checking them together by computer, with every premise in plain sight.
-- **Does the language change the conclusions?** The study fixes what its key words mean, but ten of them also have other ordinary senses, which differ from one language to another. The study compares seven languages: English, Spanish, Catalan, French, German, Chinese, and Japanese. If each sentence is read with every sense that the dictionary gives its key word, three results change:
+- **Does the language change the conclusions?** The study fixes [what its key words mean](#glossary), but ten of them also have other ordinary senses, which differ from one language to another. The study compares seven languages: English, Spanish, Catalan, French, German, Chinese, and Japanese. If each sentence is read with every sense that the dictionary gives its key word, three results change:
   - "Ought implies can" no longer rules out impossible duties in five of the seven languages, because there the word for "can" also means "to be allowed". In Spanish and Chinese it still rules them out. In everyday Spanish *poder* also gives permission, but the Real Academia's dictionary does not list that sense for the verb; if it were counted, Spanish would join the other five.
   - In Spanish, Catalan, and French, voluntary care for every being "with consciousness" also reaches beings that follow norms and feel nothing, because the word also means moral conscience.
   - Clashing titles of "authority" no longer make a morality incoherent in any language, because the word also means prestige. In German they never do, because *Autorität* does not mean command.
 - **General theorems and simplified models:** the logical core and several later proofs are general, with no fixed numbers. Several models of society, instead, use simplified examples or lists of criteria. They serve to see that something is possible or when it fails, not to know which numbers a real country has.
 - **Sources from other cultures:** much of the study rests on European works and works in English. It also tests ideas from the Chinese, Buddhist, and African traditions, and stays open to criticism from other cultures.
+
+## Glossary
+
+This is what each word means in this study. Some also have other ordinary meanings, and with those the conclusions could change.
+
+### How the study reasons
+
+- **Premise:** a statement taken as a starting point, without proving it. Some say how things are, and can be compared with data. Others, such as N1–N5, say how things should be, and have to be chosen.
+- **Proved (theorem):** it follows from its premises, and the computer has checked it. That does not say whether the premises are true.
+- **Model:** a simplified drawing of a situation, with only what matters for the question.
+- **Countermodel:** an example where the premises hold and the conclusion does not. One is enough to show that the conclusion does not follow from them.
+- **Consistent morality:** a set of rules about what must, may, and must not be done that never orders anyone to do one thing and its opposite.
+- **Objective, shared, and subjective:** objective is what does not depend on anyone's taste. Shared is what comes from people but has real effects. Subjective is what each person chooses.
+
+### Who counts and what happens to them
+
+- **Whoever feels:** any being with consciousness, that is, able to live experiences. It does not have to be human, think about itself, or be able to answer for its acts.
+- **Suffering and well-being:** the bad side and the good side of what someone lives through. Well-being is more than not suffering.
+- **Harm:** a loss or suffering caused to someone, even if nobody is at fault.
+- **Fault or blame:** what can be held against someone, given what they controlled and could foresee. Whoever causes harm without fault deserves no blame, but the harm still has to be repaired.
+
+### What can be asked of others
+
+- **Duty:** what someone has to do. Nobody has a duty to do the impossible. And having a duty does not, by itself, allow others to force you to fulfill it.
+- **Right:** what a person can demand that others respect. Being able to do something does not give a right to do it.
+- **Authority:** a right to command, so that the other person has to obey. Strength, need, numbers, or knowledge do not give it by themselves. Here it does not mean prestige.
+- **Burden:** anything a person is made to bear, such as a payment, a ban, or an obligation.
+- **Valid reason:** one that justifies laying a burden on someone, whoever is in their place. The definition of a just society [lists four](#what-a-just-society-is).
+- **Equal treatment:** the same suffering counts the same, whoever feels it, and the same rule holds for anyone in the same place. It does not mean that everyone has the same.
+- **Subjecting someone:** using their life for other people's ends without a valid reason. That others gain from it is not enough.
+- **Free agreement:** one that each party understands, accepts by their own decision, and could refuse, and that harms no third party.
+- **Forcing:** making someone bear a burden they have not really accepted. With a valid reason, it can be just. When the text speaks of paying for the State, the meaning is narrower: charging someone more than what they owe and what the protection is worth to them, put together.
+- **Defense within limits:** stopping whoever harms or threatens to harm, only when there is evidence and it is necessary, and without going further than needed.
+
+### Living together
+
+- **Just society:** one that meets the [four points](#what-a-just-society-is) of its definition. A society can be just and still lack solidarity.
+- **Acceptable minimum of opportunities:** what it takes to be able to say no: whatever offer a person turns down, they still have another way to make a living.
+- **Open society:** one where people live together by voluntary agreements, any idea can be debated, and power is watched and has limits.
+- **Minimal floor:** the few common rules that protect third parties, the vulnerable, and shared resources, have harm repaired, keep markets open, and watch over those in power.
+- **Shared resource:** something many people use and that runs out if each takes just a little more, such as a river or a fishing ground.
+- **Shared fund:** money put in by those who share an activity, to repair the harm that is nobody's fault.
+- **State:** a power that claims two things: that it may compel even those who have not accepted it, and that nobody else may. A minimal State keeps to the minimal floor.
+- **The gap:** the cases where someone would gain by harming another and no voluntary means stops them: neither their own morality, nor the fear that others will stop dealing with them, nor the victim's defense.
+- **Size of the State:** its functions, its spending, and its laws. They do not always grow together.
+- **Healthy range:** each aim, such as safety, freedom, or equality, has its own ideal size; the range goes from the lowest of them to the highest. Outside it, every aim does worse.
+- **Pruning:** reviewing the laws every so often and letting those that nobody renews expire.
 
 ## Verification
 

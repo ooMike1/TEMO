@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Daftari lililo wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja: dhana zote zinaonekana, na kompyuta inakagua kinachofuata kutoka kwazo.** Anza na hitimisho la sekunde 30 hapa chini, kisha endelea kusoma kadiri unavyotaka ([maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
+**Daftari lililo wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja: dhana zote zinaonekana, na kompyuta inakagua kinachofuata kutoka kwazo.** Anza na hitimisho la sekunde 30 hapa chini, kisha endelea kusoma kadiri unavyotaka ([faharasa ya maneno](#faharasa-ya-maneno) · [maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
 *Tafsiri hii imefanywa kwa msaada wa akili bandia na bado haijakaguliwa na mzungumzaji asilia wa Kiswahili. Masahihisho yanakaribishwa ([jinsi ya kuchangia](CONTRIBUTING.md)).*
 
@@ -184,12 +184,59 @@ Kila kipengele kinasema nini kimethibitishwa na sababu yake kwa maneno machache.
 - **Matokeo yana masharti:** kila nadharia iliyothibitishwa inasimama chini ya dhana zake tu. Kila toleo lina ukaguzi unaoziorodhesha na kusema nini kinabadilika moja inapoondolewa.
 - **Dhana zina ukweli kiasi gani:** utafiti ulilinganisha dhana 30 za ukweli na takwimu zilizochapishwa: 10 zinasimama, 16 zinasimama kwa sehemu na 4 zinashindwa kama kanuni za jumla. Takwimu zinaweza kukanusha dhana, lakini si nadharia inayoanzia kwenye dhana hiyo. Uthibitisho mwingine manne unaonyesha kinachobaki bila kanuni hizo nne.
 - **Mizizi ya kifalsafa:** karibu mawazo yote yanatoka kwa wanafalsafa wanaojulikana. Kile ambacho mradi unaongeza ni kuyakagua pamoja kwa kompyuta, huku kila dhana ikionekana.
-- **Je, lugha hubadilisha hitimisho?** Utafiti unaweka maana ya maneno yake muhimu, lakini kumi kati yake yana pia maana nyingine za kawaida, zinazotofautiana kati ya lugha moja na nyingine. Utafiti unalinganisha lugha saba: Kiingereza, Kihispania, Kikatalani, Kifaransa, Kijerumani, Kichina na Kijapani. Kila sentensi ikisomwa kwa maana zote ambazo kamusi inalipa neno lake muhimu, matokeo matatu hubadilika:
+- **Je, lugha hubadilisha hitimisho?** Utafiti unaweka [maana ya maneno yake muhimu](#faharasa-ya-maneno), lakini kumi kati yake yana pia maana nyingine za kawaida, zinazotofautiana kati ya lugha moja na nyingine. Utafiti unalinganisha lugha saba: Kiingereza, Kihispania, Kikatalani, Kifaransa, Kijerumani, Kichina na Kijapani. Kila sentensi ikisomwa kwa maana zote ambazo kamusi inalipa neno lake muhimu, matokeo matatu hubadilika:
   - "Wajibu unahitaji uwezo" hauondoi tena wajibu usiowezekana katika lugha tano kati ya saba, kwa sababu humo neno la "kuweza" lina maana pia ya "kuruhusiwa". Kwa Kihispania na Kichina bado unauondoa. Katika Kihispania cha kila siku, *poder* hutoa pia ruhusa, lakini kamusi ya Real Academia haiorodheshi maana hiyo kwa kitenzi hicho; ikihesabiwa, Kihispania kingejiunga na nyingine tano.
   - Kwa Kihispania, Kikatalani na Kifaransa, utunzaji wa hiari kwa kila kiumbe "chenye fahamu" unawafikia pia viumbe wanaofuata kanuni na wasiohisi chochote, kwa sababu neno hilo lina maana pia ya dhamiri.
   - Madai ya "mamlaka" yanayogongana hayafanyi tena maadili kujipinga katika lugha zote hizi, kwa sababu neno hilo lina maana pia ya heshima na umaarufu. Kwa Kijerumani hayafanyi hivyo kwa usomaji wowote, kwa sababu *Autorität* haina maana ya uwezo wa kuamrisha.
 - **Nadharia za jumla na vielelezo vilivyorahisishwa:** kiini cha kimantiki na uthibitisho kadhaa wa baadaye ni vya jumla, bila namba zilizowekwa. Kinyume chake, vielelezo kadhaa vya jamii hutumia mifano iliyorahisishwa au orodha za vigezo. Vinasaidia kuona kwamba jambo linawezekana au lini linashindwa, si kujua nchi halisi ina namba gani.
 - **Vyanzo kutoka tamaduni nyingine:** sehemu kubwa ya utafiti inategemea kazi za Ulaya na za Kiingereza. Unapima pia mawazo kutoka mapokeo ya Kichina, ya Kibudha na ya Kiafrika, na unabaki wazi kwa ukosoaji kutoka tamaduni nyingine.
+
+## Faharasa ya maneno
+
+Hii ndiyo maana ya kila neno katika utafiti huu. Baadhi yana pia maana nyingine za kawaida, na kwa maana hizo hitimisho lingeweza kubadilika.
+
+### Jinsi utafiti unavyofikiri
+
+- **Dhana:** kauli inayochukuliwa kuwa mahali pa kuanzia bila kuithibitisha. Baadhi zinasema jinsi mambo yalivyo, na zinaweza kulinganishwa na data. Nyingine, kama N1–N5, zinasema jinsi mambo yanavyopaswa kuwa, na ni lazima zichaguliwe.
+- **Nadharia iliyothibitishwa:** kauli inayofuata kutoka kwa dhana zake, na kompyuta imekagua hilo. Hiyo haisemi kama dhana zenyewe ni za kweli.
+- **Kielelezo:** picha iliyorahisishwa ya hali fulani, yenye yale tu yaliyo muhimu kwa swali.
+- **Kielelezo pinzani:** mfano ambao dhana zinatimia lakini hitimisho halitimii. Mmoja unatosha kuonyesha kwamba hitimisho halifuati kutoka kwa dhana hizo.
+- **Maadili yasiyojipinga:** kanuni kuhusu yanayopaswa, yanayoruhusiwa na yasiyoruhusiwa kufanywa, ambazo kamwe hazimwamrishi mtu kufanya jambo na kinyume chake.
+- **Kiyakinifu, cha pamoja na cha kibinafsi:** cha kiyakinifu ni kile kisichotegemea ladha ya mtu yeyote. Cha pamoja ni kile kinachotokana na watu lakini kina athari halisi. Cha kibinafsi ni kile ambacho kila mtu anajichagulia.
+
+### Nani ni muhimu na nini kinampata
+
+- **Anayehisi:** kiumbe chochote chenye fahamu, yaani kinachoweza kuhisi yanayokipata. Si lazima kiwe binadamu, kijifikirie chenyewe wala kiweze kuwajibika kwa matendo yake.
+- **Mateso na ustawi:** upande mbaya na upande mzuri wa yale ambayo mtu anayapitia. Ustawi ni zaidi ya kutoteseka.
+- **Madhara:** hasara au mateso anayosababishiwa mtu, hata kama hakuna mwenye kosa.
+- **Kosa au lawama:** kile ambacho mtu anaweza kulaumiwa kwacho, kulingana na alichokidhibiti na alichoweza kukitabiri. Anayesababisha madhara bila kosa hastahili lawama, lakini madhara bado yanapaswa kurekebishwa.
+
+### Kinachoweza kudaiwa kwa wengine
+
+- **Wajibu:** jambo ambalo mtu anapaswa kulifanya. Hakuna anayewajibika kufanya lisilowezekana. Na kuwa na wajibu, peke yake, hakuwaruhusu wengine kukulazimisha kuutimiza.
+- **Haki ya mtu:** kile ambacho mtu anaweza kudai wengine wakiheshimu. Kuweza kufanya jambo hakumpi mtu haki ya kulifanya.
+- **Mamlaka juu ya mtu:** haki ya kumwamrisha, naye akapaswa kutii. Nguvu, uhitaji, wingi wa watu au ujuzi havitoi mamlaka hayo peke yake. Hapa neno hili halimaanishi heshima wala umaarufu.
+- **Mzigo:** chochote ambacho mtu anabebeshwa, kama vile malipo, katazo au wajibu.
+- **Sababu halali:** ile inayohalalisha kumtwika mtu mzigo, yeyote yule aliye mahali pake. Maana ya jamii ya haki [inataja nne](#jamii-ya-haki-ni-nini).
+- **Kutendewa kwa usawa:** mateso yaleyale yana uzito uleule, yawe ya nani, na kanuni ileile inamhusu yeyote aliye mahali palepale. Haimaanishi kwamba watu wote wana vitu sawa.
+- **Kumtiisha mtu:** kutumia maisha yake kwa malengo ya wengine bila sababu halali. Kwamba wengine wananufaika hakutoshi.
+- **Makubaliano huru:** yale ambayo kila upande unayaelewa, unayakubali kwa uamuzi wake wenyewe na ungeweza kuyakataa, na ambayo hayawadhuru watu wengine.
+- **Kulazimisha:** kumfanya mtu abebe mzigo ambao hakuukubali kweli. Kukiwa na sababu halali, kunaweza kuwa kwa haki. Tunapozungumzia kulipia dola, maana ni finyu zaidi: kumtoza mtu zaidi ya jumla ya anachodaiwa na thamani ya ulinzi kwake.
+- **Kujilinda ndani ya mipaka:** kumzuia anayedhuru au anayetishia kudhuru, pale tu palipo na ushahidi na inapobidi, bila kuzidi kinachohitajika.
+
+### Kuishi pamoja
+
+- **Jamii ya haki:** ile inayotimiza [mambo manne](#jamii-ya-haki-ni-nini) ya maana yake. Jamii inaweza kuwa ya haki na bado ikakosa mshikamano.
+- **Kiwango cha chini cha fursa kinachokubalika:** kinachohitajika ili mtu aweze kusema hapana: pendekezo lolote atakalolikataa, bado ana njia nyingine ya kuishi.
+- **Jamii huru:** ile ambamo watu huishi pamoja kwa makubaliano ya hiari, wazo lolote linaweza kujadiliwa, na mamlaka yanaangaliwa na yana mipaka.
+- **Kiwango cha chini cha kuishi pamoja:** kanuni chache za pamoja zinazowalinda watu wengine, walio dhaifu na rasilimali za pamoja, zinazofanya madhara yarekebishwe, zinazoweka masoko wazi na zinazowaangalia walio madarakani.
+- **Rasilimali ya pamoja:** kitu kinachotumiwa na wengi na ambacho huisha ikiwa kila mtu anachukua kidogo tu zaidi, kama vile mto au eneo la uvuvi.
+- **Mfuko wa pamoja:** fedha zinazotolewa na wale wanaoshiriki shughuli moja ili kurekebisha madhara ambayo si kosa la mtu yeyote.
+- **Dola:** mamlaka yanayodai mambo mawili: kwamba yanaweza kuwalazimisha hata wasioyakubali, na kwamba hakuna mwingine anayeruhusiwa kufanya hivyo. Dola ndogo haizidi kiwango cha chini cha kuishi pamoja.
+- **Pengo:** hali ambazo mtu angefaidika kwa kumdhuru mwingine na hakuna njia ya hiari inayomzuia: si maadili yake mwenyewe, si hofu kwamba watu wataacha kushughulika naye, wala si kujilinda kwa mwathirika.
+- **Ukubwa wa dola:** kazi zake, matumizi yake ya fedha na sheria zake. Havikui pamoja kila wakati.
+- **Ukanda wenye afya:** kila lengo, kama vile usalama, uhuru au usawa, lina ukubwa wake bora; ukanda huu unaanzia ule mdogo kabisa hadi ule mkubwa kabisa kati ya hizo. Nje yake, malengo yote hupata matokeo mabaya zaidi.
+- **Kupogoa:** kukagua sheria mara kwa mara na kuziacha zimalizike muda wake zile ambazo hakuna anayezifanya upya.
 
 ## Uthibitishaji
 

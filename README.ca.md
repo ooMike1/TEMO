@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Quadern obert i mapa en llenguatge clar sobre ètica i convivència: tots els supòsits són a la vista i un ordinador comprova què se'n segueix.** Comença per la conclusió en 30 segons i continua llegint fins on vulguis ([síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
+**Quadern obert i mapa en llenguatge clar sobre ètica i convivència: tots els supòsits són a la vista i un ordinador comprova què se'n segueix.** Comença per la conclusió en 30 segons i continua llegint fins on vulguis ([glossari](#glossari) · [síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
 ## Per a què existeix aquest repositori
 
@@ -182,12 +182,59 @@ Cada punt diu què s'ha demostrat i la raó en poques paraules. Tot val dins de 
 - **Els resultats són condicionals:** cada teorema val només sota les seves premisses. Cada lliurament porta una auditoria que les enumera i diu què canvia quan se'n treu una.
 - **Quant hi ha de cert en les premisses:** l'estudi va comparar 30 premisses de fet amb dades publicades: 10 se sostenen, 16 se sostenen a mitges i 4 fallen com a regla general. Una dada pot refutar una premissa, però no el teorema que en parteix. Quatre demostracions més mostren què queda dret sense aquestes quatre regles.
 - **Arrels filosòfiques:** gairebé totes les idees venen de filòsofs coneguts. El que aporta el projecte és comprovar-les juntes per ordinador, amb totes les premisses a la vista.
-- **Canvia la llengua les conclusions?** L'estudi fixa què volen dir les seves paraules clau, però deu d'elles tenen a més altres sentits corrents, que canvien d'una llengua a una altra. L'estudi compara set llengües: anglès, castellà, català, francès, alemany, xinès i japonès. Si cada frase es llegeix amb tots els sentits que el diccionari dona a la seva paraula clau, canvien tres resultats:
+- **Canvia la llengua les conclusions?** L'estudi fixa [què volen dir les seves paraules clau](#glossari), però deu d'elles tenen a més altres sentits corrents, que canvien d'una llengua a una altra. L'estudi compara set llengües: anglès, castellà, català, francès, alemany, xinès i japonès. Si cada frase es llegeix amb tots els sentits que el diccionari dona a la seva paraula clau, canvien tres resultats:
   - «Deure implica poder» deixa de descartar deures impossibles en cinc de les set llengües, perquè en aquestes la paraula per a «poder» vol dir també «tenir permís». En castellà i en xinès els continua descartant. És cert que en el castellà corrent *poder* també dona permís, però el diccionari de la Real Academia no recull aquest sentit en el verb; si es comptés, el castellà s'afegiria a les altres cinc.
   - En castellà, català i francès, la cura voluntària envers tot ésser «amb consciència» abasta també éssers que segueixen normes i no senten res, perquè la paraula vol dir també consciència moral.
   - Els títols d'«autoritat» que xoquen entre si deixen de fer incoherent una moral en totes les llengües, perquè la paraula vol dir també prestigi. En alemany no la fan incoherent amb cap lectura, perquè *Autorität* no vol dir comandament.
 - **Teoremes generals i models simplificats:** el nucli lògic i diverses demostracions posteriors són generals, sense nombres fixos. En canvi, diversos models de societat fan servir exemples simplificats o llistes de criteris. Serveixen per veure que una cosa és possible o quan falla, no per saber quins nombres té un país real.
 - **Fonts d'altres cultures:** bona part de l'estudi es recolza en obres europees i en llengua anglesa. També posa a prova idees de les tradicions xinesa, budista i africana, i continua obert a crítiques d'altres cultures.
+
+## Glossari
+
+Això és el que vol dir cada paraula en aquest estudi. Algunes tenen a més altres sentits corrents, i amb aquests sentits les conclusions podrien canviar.
+
+### Com raona l'estudi
+
+- **Premissa:** afirmació que es pren com a punt de partida, sense demostrar-la. Unes diuen com són les coses, i es poden comparar amb dades. D'altres, com N1–N5, diuen com haurien de ser, i cal triar-les.
+- **Demostrat (teorema):** que se segueix de les seves premisses, i l'ordinador ho ha comprovat. Això no diu si les premisses són certes.
+- **Model:** dibuix simplificat d'una situació, només amb el que importa per a la pregunta.
+- **Contraexemple:** cas en què es compleixen les premisses i la conclusió no. N'hi ha prou amb un per saber que la conclusió no se'n segueix.
+- **Moral coherent:** conjunt de regles sobre el que s'ha de fer, el que es permet i el que es prohibeix que mai no ordena a algú una cosa i la contrària.
+- **Objectiu, compartit i subjectiu:** objectiu és el que no depèn del gust de ningú. Compartit, el que neix de les persones però té efectes reals. Subjectiu, el que tria cadascú.
+
+### Qui compta i què li passa
+
+- **Qui sent:** qualsevol ésser amb consciència, és a dir, capaç de viure experiències. No cal que sigui humà, que pensi sobre si mateix ni que pugui respondre dels seus actes. Aquí «consciència» no és la consciència moral.
+- **Sofriment i benestar:** el costat dolent i el costat bo del que algú viu. El benestar és més que no patir.
+- **Dany:** pèrdua o sofriment que es causa a algú, encara que ningú no en tingui la culpa.
+- **Culpa:** el que es pot retreure a algú, segons el que controlava i podia preveure. Qui causa un dany sense culpa no mereix cap retret, però el dany continua pendent de reparar.
+
+### Què es pot demanar als altres
+
+- **Deure:** el que algú ha de fer. Ningú no té el deure de fer l'impossible. I tenir un deure no permet, per si sol, que d'altres et forcin a complir-lo.
+- **Dret:** el que una persona pot exigir que els altres li respectin. Poder fer una cosa no dona dret a fer-la.
+- **Autoritat:** dret a manar, de manera que l'altre ha d'obeir. La força, la necessitat, el nombre o el saber no la donen per si sols. Aquí no vol dir prestigi.
+- **Càrrega:** qualsevol cosa que es fa suportar a algú, com un pagament, una prohibició o una obligació.
+- **Raó vàlida:** la que justifica imposar una càrrega a algú, sigui qui sigui qui estigui en el seu lloc. La definició de societat justa [n'enumera quatre](#què-és-una-societat-justa).
+- **Tracte igual:** un mateix sofriment compta igual, el senti qui el senti, i la mateixa regla val per a qualsevol en el mateix lloc. No vol dir que tothom tingui el mateix.
+- **Sotmetre:** fer servir la vida d'algú per a fins aliens sense una raó vàlida. Que d'altres hi surtin guanyant no és prou.
+- **Acord lliure:** el que cada part entén, accepta per decisió pròpia i podria rebutjar, i que no fa mal a tercers.
+- **Forçar:** fer que algú suporti una càrrega que no ha acceptat de debò. Amb una raó vàlida pot ser just. Quan es parla de pagar l'Estat, el sentit és més estret: cobrar a algú més que la suma del que deu i del que la protecció val per a ell.
+- **Defensa dins d'uns límits:** frenar qui fa mal o amenaça de fer-ne, només si hi ha proves i cal, i sense anar més enllà del necessari.
+
+### La vida en comú
+
+- **Societat justa:** la que compleix els [quatre punts](#què-és-una-societat-justa) de la seva definició. Una societat pot ser justa i, tot i així, poc solidària.
+- **Mínim acceptable d'oportunitats:** el que cal per poder dir que no: sigui quina sigui l'oferta que algú rebutgi, li queda una altra sortida amb què viure.
+- **Societat oberta:** aquella en què la gent conviu per acords voluntaris, qualsevol idea es pot debatre i el poder està vigilat i té límits.
+- **Sòl mínim:** les poques regles comunes que protegeixen tercers, les persones vulnerables i els recursos compartits, fan que el dany es repari, mantenen oberts els mercats i vigilen qui mana.
+- **Recurs compartit:** una cosa que fan servir molts i que s'esgota si cadascú en pren només una mica més, com un riu o un banc de pesca.
+- **Fons comú:** diners que posen els qui comparteixen una activitat per reparar els danys de què ningú no té la culpa.
+- **Estat:** poder que reclama dues coses: que pot obligar fins i tot qui no l'ha acceptat i que ningú més no ho pot fer. Un Estat mínim es limita al sòl mínim.
+- **Buit:** els casos en què algú guanyaria fent mal a un altre i cap mitjà voluntari no el frena: ni la seva pròpia moral, ni la por que deixin de tractar amb ell, ni la defensa de la víctima.
+- **Mida de l'Estat:** les seves funcions, la seva despesa i les seves lleis. No sempre creixen alhora.
+- **Franja sana:** cada fi, com la seguretat, la llibertat o la igualtat, té la seva mida ideal; la franja va de la més baixa a la més alta. Fora d'ella, tots els fins en surten perdent.
+- **Poda:** revisar les lleis cada cert temps i deixar que caduquin les que ningú no renova.
 
 ## Comprovació
 

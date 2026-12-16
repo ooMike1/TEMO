@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama: semua premis diletakkan secara terbuka, dan komputer memeriksa apa yang mengikuti dari premis itu.** Mulailah dari kesimpulan 30 detik di bawah, lalu bacalah sejauh yang Anda mau ([etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
+**Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama: semua premis diletakkan secara terbuka, dan komputer memeriksa apa yang mengikuti dari premis itu.** Mulailah dari kesimpulan 30 detik di bawah, lalu bacalah sejauh yang Anda mau ([glosarium](#glosarium) · [etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
 
 *Terjemahan ini dibuat dengan bantuan kecerdasan buatan dan belum ditinjau oleh penutur asli. Koreksi sangat diterima ([cara berkontribusi](CONTRIBUTING.md)).*
 
@@ -184,12 +184,59 @@ Setiap pokok mengatakan apa yang telah dibuktikan dan alasannya dalam beberapa k
 - **Hasilnya bersyarat:** setiap teorema hanya berlaku di bawah premis-premisnya. Setiap versi memuat audit yang merincinya dan mengatakan apa yang berubah ketika satu premis dicabut.
 - **Seberapa benar premisnya:** studi ini membandingkan 30 premis faktual dengan data terbitan: 10 bertahan, 16 bertahan sebagian, dan 4 gagal sebagai aturan umum. Sebuah data bisa membantah premis, tetapi bukan teorema yang berangkat darinya. Empat pembuktian lain menunjukkan apa yang tetap berdiri tanpa keempat aturan itu.
 - **Akar filosofis:** hampir semua gagasan berasal dari filsuf yang dikenal. Yang ditambahkan proyek ini adalah memeriksanya bersama-sama dengan komputer, dengan semua premis terlihat.
-- **Apakah bahasa mengubah kesimpulan?** Studi ini menetapkan arti kata-kata kuncinya, tetapi sepuluh di antaranya juga memiliki arti umum lain, yang berbeda dari satu bahasa ke bahasa lain. Studi ini membandingkan tujuh bahasa: Inggris, Spanyol, Katalan, Prancis, Jerman, Tionghoa, dan Jepang. Jika setiap kalimat dibaca dengan semua arti yang diberikan kamus pada kata kuncinya, tiga hasil berubah:
+- **Apakah bahasa mengubah kesimpulan?** Studi ini menetapkan [arti kata-kata kuncinya](#glosarium), tetapi sepuluh di antaranya juga memiliki arti umum lain, yang berbeda dari satu bahasa ke bahasa lain. Studi ini membandingkan tujuh bahasa: Inggris, Spanyol, Katalan, Prancis, Jerman, Tionghoa, dan Jepang. Jika setiap kalimat dibaca dengan semua arti yang diberikan kamus pada kata kuncinya, tiga hasil berubah:
   - "Wajib berarti bisa" tidak lagi menyingkirkan kewajiban yang mustahil dalam lima dari tujuh bahasa itu, karena di sana kata untuk "bisa" juga berarti "diizinkan". Dalam bahasa Spanyol dan Tionghoa, prinsip itu tetap menyingkirkannya. Dalam bahasa Spanyol sehari-hari, *poder* juga memberi izin, tetapi kamus Real Academia tidak mencantumkan arti itu untuk kata kerjanya; jika arti itu dihitung, bahasa Spanyol akan bergabung dengan kelima bahasa lainnya.
   - Dalam bahasa Spanyol, Katalan, dan Prancis, kepedulian sukarela terhadap setiap makhluk "yang memiliki kesadaran" juga menjangkau makhluk yang mengikuti norma dan tidak merasakan apa pun, karena kata itu juga berarti hati nurani.
   - Klaim "wewenang" yang saling bertabrakan tidak lagi membuat suatu moral tidak konsisten dalam bahasa mana pun dari ketujuh itu, karena katanya juga berarti kewibawaan. Dalam bahasa Jerman hal itu tidak terjadi menurut pembacaan mana pun, karena *Autorität* tidak berarti kuasa memerintah.
 - **Teorema umum dan model yang disederhanakan:** inti logis dan beberapa pembuktian sesudahnya bersifat umum, tanpa angka tetap. Sebaliknya, beberapa model masyarakat memakai contoh yang disederhanakan atau daftar kriteria. Model itu berguna untuk melihat bahwa sesuatu mungkin atau kapan ia gagal, bukan untuk mengetahui angka sebuah negara nyata.
 - **Sumber dari budaya lain:** sebagian besar studi ini bersandar pada karya Eropa dan karya berbahasa Inggris. Ia juga menguji gagasan dari tradisi Tiongkok, Buddhis, dan Afrika, dan tetap terbuka bagi kritik dari budaya lain.
+
+## Glosarium
+
+Inilah arti setiap kata dalam studi ini. Beberapa juga punya arti umum lain, dan dengan arti itu kesimpulannya bisa berubah.
+
+### Bagaimana studi ini bernalar
+
+- **Premis:** pernyataan yang dijadikan titik tolak tanpa dibuktikan. Sebagian mengatakan bagaimana adanya sesuatu, dan bisa dibandingkan dengan data. Sebagian lain, seperti N1–N5, mengatakan bagaimana seharusnya, dan harus dipilih.
+- **Terbukti (teorema):** mengikuti dari premis-premisnya, dan komputer sudah memeriksanya. Itu tidak mengatakan apakah premisnya benar.
+- **Model:** gambar sederhana dari suatu keadaan, hanya dengan hal yang penting bagi pertanyaannya.
+- **Model tandingan:** contoh di mana premisnya terpenuhi tetapi kesimpulannya tidak. Satu saja cukup untuk menunjukkan bahwa kesimpulan itu tidak mengikuti dari premisnya.
+- **Moral yang konsisten:** kumpulan aturan tentang apa yang wajib, boleh, dan dilarang, yang tidak pernah memerintahkan seseorang melakukan suatu hal sekaligus kebalikannya.
+- **Objektif, bersama, dan subjektif:** objektif adalah yang tidak bergantung pada selera siapa pun. Bersama adalah yang lahir dari orang-orang tetapi berakibat nyata. Subjektif adalah yang dipilih masing-masing orang.
+
+### Siapa yang diperhitungkan dan apa yang menimpanya
+
+- **Siapa pun yang merasa:** setiap makhluk yang memiliki kesadaran, yaitu yang mampu mengalami sesuatu. Ia tidak harus manusia, tidak harus memikirkan dirinya sendiri, dan tidak harus mampu mempertanggungjawabkan perbuatannya.
+- **Penderitaan dan kesejahteraan:** sisi buruk dan sisi baik dari apa yang dialami seseorang. Kesejahteraan lebih dari sekadar tidak menderita.
+- **Kerugian:** kehilangan atau penderitaan yang ditimbulkan pada seseorang, walaupun tidak ada yang bersalah.
+- **Kesalahan:** apa yang bisa disalahkan pada seseorang, sesuai dengan apa yang ia kendalikan dan bisa ia duga. Orang yang menimbulkan kerugian tanpa kesalahan tidak patut dicela, tetapi kerugiannya tetap harus dipulihkan.
+
+### Apa yang bisa diminta dari orang lain
+
+- **Kewajiban:** apa yang harus dilakukan seseorang. Tidak seorang pun wajib melakukan hal yang mustahil. Dan adanya kewajiban tidak dengan sendirinya mengizinkan orang lain memaksa Anda memenuhinya.
+- **Hak:** apa yang bisa dituntut seseorang agar dihormati orang lain. Mampu melakukan sesuatu tidak memberi hak untuk melakukannya.
+- **Wewenang:** hak untuk memerintah, sehingga orang lain harus patuh. Kekuatan, kebutuhan, jumlah, atau pengetahuan tidak memberikannya dengan sendirinya. Di sini artinya bukan kewibawaan.
+- **Beban:** apa pun yang dibebankan kepada seseorang, misalnya pembayaran, larangan, atau keharusan.
+- **Alasan yang sah:** alasan yang membenarkan pembebanan sesuatu kepada seseorang, siapa pun yang berada di posisinya. Definisi masyarakat yang adil [menyebut empat](#apa-itu-masyarakat-yang-adil).
+- **Perlakuan setara:** penderitaan yang sama diperhitungkan sama, siapa pun yang merasakannya, dan aturan yang sama berlaku bagi siapa pun di posisi yang sama. Ini tidak berarti semua orang memiliki hal yang sama.
+- **Menundukkan seseorang:** memakai hidupnya untuk tujuan orang lain tanpa alasan yang sah. Bahwa orang lain diuntungkan tidaklah cukup.
+- **Kesepakatan bebas:** kesepakatan yang dipahami tiap pihak, diterima atas keputusannya sendiri, dan bisa ditolaknya, serta tidak merugikan pihak ketiga.
+- **Memaksa:** membuat seseorang menanggung beban yang tidak sungguh-sungguh ia terima. Dengan alasan yang sah, itu bisa adil. Ketika yang dibahas adalah membiayai negara, artinya lebih sempit: menagih seseorang lebih dari jumlah utangnya ditambah nilai perlindungan itu baginya.
+- **Pembelaan dalam batas tertentu:** menghentikan orang yang merugikan atau mengancam akan merugikan, hanya jika ada bukti dan memang perlu, tanpa melampaui yang dibutuhkan.
+
+### Hidup bersama
+
+- **Masyarakat yang adil:** masyarakat yang memenuhi [empat pokok](#apa-itu-masyarakat-yang-adil) dalam definisinya. Suatu masyarakat bisa adil tetapi tetap kurang solider.
+- **Kesempatan minimum yang layak:** apa yang diperlukan untuk bisa berkata tidak: tawaran mana pun yang ditolak seseorang, ia masih punya jalan lain untuk hidup.
+- **Masyarakat terbuka:** masyarakat tempat orang hidup bersama lewat kesepakatan sukarela, gagasan apa pun bisa diperdebatkan, dan kekuasaan diawasi serta dibatasi.
+- **Landasan minimum:** beberapa aturan bersama yang melindungi pihak ketiga, kelompok rentan, dan sumber daya bersama, memastikan kerugian dipulihkan, menjaga pasar tetap terbuka, dan mengawasi yang berkuasa.
+- **Sumber daya bersama:** sesuatu yang dipakai banyak orang dan habis jika setiap orang mengambil sedikit lebih banyak, misalnya sungai atau wilayah tangkapan ikan.
+- **Dana bersama:** uang yang dikumpulkan oleh mereka yang berbagi suatu kegiatan untuk memulihkan kerugian yang bukan kesalahan siapa pun.
+- **Negara:** kekuasaan yang mengklaim dua hal: bahwa ia boleh memaksa bahkan orang yang tidak menerimanya, dan bahwa tidak ada pihak lain yang boleh. Negara minimal membatasi diri pada landasan minimum.
+- **Celah:** kasus-kasus ketika seseorang akan untung dengan merugikan orang lain dan tidak ada cara sukarela yang menghentikannya: bukan moralnya sendiri, bukan rasa takut bahwa orang akan berhenti berurusan dengannya, bukan pula pembelaan korban.
+- **Ukuran negara:** fungsinya, belanjanya, dan undang-undangnya. Ketiganya tidak selalu tumbuh bersama.
+- **Rentang yang sehat:** setiap tujuan, seperti keamanan, kebebasan, atau kesetaraan, punya ukuran idealnya sendiri; rentang ini membentang dari yang terkecil sampai yang terbesar. Di luarnya, semua tujuan dirugikan.
+- **Pemangkasan:** meninjau undang-undang secara berkala dan membiarkan yang tidak diperbarui siapa pun kedaluwarsa.
 
 ## Verifikasi
 

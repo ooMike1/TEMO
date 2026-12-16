@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben: Alle Prämissen liegen offen, und ein Computer prüft, was aus ihnen folgt.** Am Anfang steht das Fazit in 30 Sekunden; von dort geht es so weit in die Tiefe, wie man möchte ([Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
+**Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben: Alle Prämissen liegen offen, und ein Computer prüft, was aus ihnen folgt.** Am Anfang steht das Fazit in 30 Sekunden; von dort geht es so weit in die Tiefe, wie man möchte ([Glossar](#glossar) · [Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
 
 ## Wozu dieses Repository dient
 
@@ -182,12 +182,59 @@ Jeder Punkt sagt, was bewiesen ist, und nennt in wenigen Worten den Grund. Alles
 - **Die Ergebnisse sind bedingt:** Jedes Theorem gilt nur unter seinen Prämissen. Jede Version enthält ein Audit, das sie aufzählt und sagt, was sich ändert, wenn man eine streicht.
 - **Wie wahr die Prämissen sind:** Die Studie hat 30 Tatsachenprämissen mit veröffentlichten Daten verglichen: 10 halten, 16 halten zum Teil, und 4 scheitern als allgemeine Regel. Ein Befund kann eine Prämisse widerlegen, aber nicht das Theorem, das von ihr ausgeht. Vier weitere Beweise zeigen, was ohne diese vier Regeln bestehen bleibt.
 - **Philosophische Wurzeln:** Fast alle Ideen stammen von bekannten Philosophen. Der Beitrag des Projekts ist, sie gemeinsam vom Computer prüfen zu lassen, mit allen Prämissen offen auf dem Tisch.
-- **Ändert die Sprache die Schlussfolgerungen?** Die Untersuchung legt fest, was ihre Schlüsselwörter bedeuten, doch zehn davon haben daneben andere gewöhnliche Bedeutungen, die sich von Sprache zu Sprache unterscheiden. Die Untersuchung vergleicht sieben Sprachen: Englisch, Spanisch, Katalanisch, Französisch, Deutsch, Chinesisch und Japanisch. Liest man jeden Satz mit allen Bedeutungen, die das Wörterbuch seinem Schlüsselwort gibt, ändern sich drei Ergebnisse:
+- **Ändert die Sprache die Schlussfolgerungen?** Die Untersuchung legt fest, [was ihre Schlüsselwörter bedeuten](#glossar), doch zehn davon haben daneben andere gewöhnliche Bedeutungen, die sich von Sprache zu Sprache unterscheiden. Die Untersuchung vergleicht sieben Sprachen: Englisch, Spanisch, Katalanisch, Französisch, Deutsch, Chinesisch und Japanisch. Liest man jeden Satz mit allen Bedeutungen, die das Wörterbuch seinem Schlüsselwort gibt, ändern sich drei Ergebnisse:
   - „Sollen setzt Können voraus“ schließt in fünf der sieben Sprachen keine unmöglichen Pflichten mehr aus, weil das Wort für „können“ dort auch „dürfen“ bedeutet. Im Spanischen und Chinesischen schließt es sie weiterhin aus. Im Alltag drückt das spanische *poder* auch eine Erlaubnis aus, doch das Wörterbuch der Real Academia führt diese Bedeutung beim Verb nicht auf; zählte man sie mit, käme das Spanische zu den anderen fünf hinzu.
   - Im Spanischen, Katalanischen und Französischen reicht die freiwillige Fürsorge für jedes Wesen „mit Bewusstsein“ auch zu Wesen, die Normen befolgen und nichts empfinden, weil das Wort dort auch das Gewissen bezeichnet.
   - Einander widersprechende Titel der „Autorität“ machen eine Moral in keiner Sprache mehr widersprüchlich, weil das Wort auch Ansehen bedeutet. Im Deutschen tun sie es in keiner Lesart, weil *Autorität* keine Befehlsgewalt bezeichnet.
 - **Allgemeine Theoreme und vereinfachte Modelle:** Der logische Kern und mehrere spätere Beweise sind allgemein, ohne feste Zahlen. Mehrere Gesellschaftsmodelle verwenden dagegen vereinfachte Beispiele oder Kriterienlisten. Sie zeigen, dass etwas möglich ist oder wann es scheitert, nicht welche Zahlen ein wirkliches Land hat.
 - **Quellen aus anderen Kulturen:** Ein großer Teil der Studie stützt sich auf europäische und englischsprachige Werke. Sie prüft auch Ideen aus chinesischen, buddhistischen und afrikanischen Traditionen und bleibt offen für Kritik aus anderen Kulturen.
+
+## Glossar
+
+Das bedeutet jedes Wort in dieser Untersuchung. Manche haben daneben andere gewöhnliche Bedeutungen, und mit diesen könnten sich die Schlussfolgerungen ändern.
+
+### Wie die Untersuchung schließt
+
+- **Prämisse:** eine Aussage, die man als Ausgangspunkt nimmt, ohne sie zu beweisen. Manche sagen, wie die Dinge sind, und lassen sich mit Daten vergleichen. Andere, wie N1–N5, sagen, wie sie sein sollten, und müssen gewählt werden.
+- **Bewiesen (Theorem):** Es folgt aus seinen Prämissen, und der Computer hat das geprüft. Das sagt nicht, ob die Prämissen wahr sind.
+- **Modell:** eine vereinfachte Zeichnung einer Situation, nur mit dem, was für die Frage zählt.
+- **Gegenmodell:** ein Beispiel, in dem die Prämissen erfüllt sind und die Schlussfolgerung nicht. Eines genügt, um zu zeigen, dass sie nicht daraus folgt.
+- **Widerspruchsfreie Moral:** eine Reihe von Regeln darüber, was geboten, erlaubt und verboten ist, die nie jemandem etwas und zugleich das Gegenteil befiehlt.
+- **Objektiv, gemeinsam und subjektiv:** Objektiv ist, was von niemandes Geschmack abhängt. Gemeinsam ist, was aus Menschen entsteht, aber wirkliche Folgen hat. Subjektiv ist, was jeder selbst wählt.
+
+### Wer zählt und was ihm geschieht
+
+- **Wer fühlt:** jedes Wesen mit Bewusstsein, das also etwas erleben kann. Es muss kein Mensch sein, nicht über sich selbst nachdenken und nicht für seine Taten einstehen können.
+- **Leid und Wohlergehen:** die schlechte und die gute Seite dessen, was jemand erlebt. Wohlergehen ist mehr, als nicht zu leiden.
+- **Schaden:** ein Verlust oder Leid, das jemandem zugefügt wird, auch wenn niemand schuld ist.
+- **Schuld:** was man jemandem vorwerfen kann, je nachdem, was er in der Hand hatte und voraussehen konnte. Wer ohne Schuld einen Schaden verursacht, verdient keinen Vorwurf, aber der Schaden muss trotzdem wiedergutgemacht werden.
+
+### Was man von anderen verlangen kann
+
+- **Pflicht:** was jemand tun muss. Niemand hat die Pflicht, Unmögliches zu tun. Und eine Pflicht zu haben erlaubt anderen nicht schon deshalb, dich zu ihrer Erfüllung zu zwingen.
+- **Recht:** was eine Person von anderen einfordern darf und was diese achten müssen. Etwas tun zu können gibt noch kein Recht, es zu tun.
+- **Autorität:** das Recht zu befehlen, sodass der andere gehorchen muss. Stärke, Bedürfnis, Zahl oder Wissen allein geben sie nicht. Bloßes Ansehen ist hier nicht gemeint.
+- **Last:** alles, was man jemanden tragen lässt, etwa eine Zahlung, ein Verbot oder eine Verpflichtung.
+- **Gültiger Grund:** einer, der es rechtfertigt, jemandem eine Last aufzulegen, wer auch immer an dessen Stelle ist. Die Definition der gerechten Gesellschaft [nennt vier](#was-eine-gerechte-gesellschaft-ist).
+- **Gleiche Behandlung:** Gleiches Leid zählt gleich viel, wer es auch fühlt, und dieselbe Regel gilt für jeden an derselben Stelle. Es heißt nicht, dass alle das Gleiche haben.
+- **Jemanden unterwerfen:** sein Leben ohne gültigen Grund für fremde Zwecke benutzen. Dass andere davon profitieren, genügt nicht.
+- **Freie Vereinbarung:** eine, die jede Seite versteht, aus eigener Entscheidung annimmt und ablehnen könnte und die keinem Dritten schadet.
+- **Zwingen:** jemanden eine Last tragen lassen, die er nicht wirklich angenommen hat. Mit einem gültigen Grund kann das gerecht sein. Geht es um die Bezahlung des Staates, ist die Bedeutung enger: jemandem mehr abzuverlangen als das, was er schuldet, und das, was der Schutz ihm wert ist, zusammen.
+- **Verteidigung innerhalb von Grenzen:** den aufhalten, der schadet oder damit droht, nur wenn es Beweise gibt und es nötig ist, und ohne weiter zu gehen als erforderlich.
+
+### Das Zusammenleben
+
+- **Gerechte Gesellschaft:** eine, die die [vier Punkte](#was-eine-gerechte-gesellschaft-ist) ihrer Definition erfüllt. Eine Gesellschaft kann gerecht und trotzdem wenig solidarisch sein.
+- **Annehmbares Mindestmaß an Chancen:** was es braucht, um Nein sagen zu können: Welches Angebot jemand auch ablehnt, es bleibt ihm ein anderer Weg, von dem er leben kann.
+- **Offene Gesellschaft:** eine, in der die Menschen durch freiwillige Vereinbarungen zusammenleben, über jede Idee gestritten werden darf und die Macht überwacht wird und Grenzen hat.
+- **Mindestfundament:** die wenigen gemeinsamen Regeln, die Dritte, Schutzbedürftige und gemeinsame Ressourcen schützen, für Wiedergutmachung sorgen, die Märkte offen halten und die Mächtigen überwachen.
+- **Gemeinsame Ressource:** etwas, das viele nutzen und das zur Neige geht, wenn jeder nur ein wenig mehr nimmt, etwa ein Fluss oder ein Fischgrund.
+- **Gemeinsamer Fonds:** Geld, das diejenigen einzahlen, die an einer Tätigkeit teilhaben, um Schäden wiedergutzumachen, an denen niemand schuld ist.
+- **Staat:** eine Macht, die zweierlei beansprucht: dass sie auch die zwingen darf, die sie nicht angenommen haben, und dass es sonst niemand darf. Ein Minimalstaat beschränkt sich auf das Mindestfundament.
+- **Lücke:** die Fälle, in denen jemand davon profitieren würde, einem anderen zu schaden, und kein freiwilliges Mittel ihn aufhält: weder die eigene Moral noch die Furcht, dass andere nichts mehr mit ihm zu tun haben wollen, noch die Verteidigung des Opfers.
+- **Größe des Staates:** seine Aufgaben, seine Ausgaben und seine Gesetze. Sie wachsen nicht immer zusammen.
+- **Gesunde Spanne:** Jedes Ziel, etwa Sicherheit, Freiheit oder Gleichheit, hat seine eigene ideale Größe; die Spanne reicht von der kleinsten bis zur größten davon. Außerhalb davon schneiden alle Ziele schlechter ab.
+- **Verschlankung:** die Gesetze von Zeit zu Zeit überprüfen und die auslaufen lassen, die niemand erneuert.
 
 ## Überprüfung
 

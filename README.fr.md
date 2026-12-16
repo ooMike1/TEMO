@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune : chaque prémisse est visible et un ordinateur vérifie ce qui en découle.** Commencez par la conclusion en 30 secondes, puis poursuivez la lecture aussi loin que vous le souhaitez ([synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
+**Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune : chaque prémisse est visible et un ordinateur vérifie ce qui en découle.** Commencez par la conclusion en 30 secondes, puis poursuivez la lecture aussi loin que vous le souhaitez ([glossaire](#glossaire) · [synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
 
 ## Pourquoi ce dépôt existe
 
@@ -182,12 +182,59 @@ Chaque point dit ce qui a été démontré et la raison en quelques mots. Tout v
 - **Les résultats sont conditionnels :** chaque théorème ne vaut que sous ses prémisses. Chaque version comporte un audit qui les énumère et dit ce qui change quand on en retire une.
 - **Ce qu'il y a de vrai dans les prémisses :** l'étude a comparé 30 prémisses de fait à des données publiées : 10 tiennent, 16 tiennent à moitié et 4 échouent comme règle générale. Une donnée peut réfuter une prémisse, mais pas le théorème qui en part. Quatre démonstrations de plus montrent ce qui reste debout sans ces quatre règles.
 - **Racines philosophiques :** presque toutes les idées viennent de philosophes connus. Ce que le projet apporte, c'est de les vérifier ensemble par ordinateur, avec toutes les prémisses en vue.
-- **La langue change-t-elle les conclusions ?** L'étude fixe le sens de ses mots clés, mais dix d'entre eux ont aussi d'autres sens courants, qui varient d'une langue à l'autre. L'étude compare sept langues : l'anglais, l'espagnol, le catalan, le français, l'allemand, le chinois et le japonais. Si l'on lit chaque phrase avec tous les sens que le dictionnaire donne à son mot clé, trois résultats changent :
+- **La langue change-t-elle les conclusions ?** L'étude fixe [le sens de ses mots clés](#glossaire), mais dix d'entre eux ont aussi d'autres sens courants, qui varient d'une langue à l'autre. L'étude compare sept langues : l'anglais, l'espagnol, le catalan, le français, l'allemand, le chinois et le japonais. Si l'on lit chaque phrase avec tous les sens que le dictionnaire donne à son mot clé, trois résultats changent :
   - « Devoir implique pouvoir » n'exclut plus les devoirs impossibles dans cinq des sept langues, parce que le mot pour « pouvoir » y signifie aussi « avoir la permission ». En espagnol et en chinois, il les exclut toujours. Dans l'usage courant, l'espagnol *poder* donne aussi la permission, mais le dictionnaire de la Real Academia ne donne pas ce sens au verbe ; si on le comptait, l'espagnol rejoindrait les cinq autres.
   - En espagnol, en catalan et en français, le soin volontaire envers tout être « doté de conscience » s'étend aussi à des êtres qui suivent des normes et ne ressentent rien, parce que le mot signifie aussi conscience morale.
   - Des titres d'« autorité » opposés ne rendent plus une morale incohérente, dans aucune langue, parce que le mot signifie aussi prestige. En allemand, ils ne la rendent incohérente sous aucune lecture, car *Autorität* ne signifie pas commandement.
 - **Théorèmes généraux et modèles simplifiés :** le noyau logique et plusieurs démonstrations ultérieures sont généraux, sans chiffres fixes. En revanche, plusieurs modèles de société emploient des exemples simplifiés ou des listes de critères. Ils servent à voir qu'une chose est possible ou quand elle échoue, pas à savoir quels chiffres a un pays réel.
 - **Sources d'autres cultures :** une bonne partie de l'étude s'appuie sur des œuvres européennes et en langue anglaise. Elle met aussi à l'épreuve des idées des traditions chinoise, bouddhiste et africaine, et reste ouverte aux critiques d'autres cultures.
+
+## Glossaire
+
+Voici ce que chaque mot veut dire dans cette étude. Certains ont aussi d'autres sens courants, et avec ceux-là les conclusions pourraient changer.
+
+### Comment l'étude raisonne
+
+- **Prémisse :** affirmation prise comme point de départ, sans la démontrer. Les unes disent comment sont les choses, et on peut les comparer à des données. Les autres, comme N1–N5, disent comment elles devraient être, et il faut les choisir.
+- **Démontré (théorème) :** qui découle de ses prémisses, et l'ordinateur l'a vérifié. Cela ne dit pas si les prémisses sont vraies.
+- **Modèle :** dessin simplifié d'une situation, avec seulement ce qui compte pour la question.
+- **Contre-modèle :** exemple où les prémisses sont remplies et où la conclusion ne l'est pas. Un seul suffit à montrer qu'elle n'en découle pas.
+- **Morale cohérente :** ensemble de règles sur ce qui est obligatoire, permis ou interdit, qui n'ordonne jamais à quelqu'un une chose et son contraire.
+- **Objectif, partagé et subjectif :** est objectif ce qui ne dépend du goût de personne. Est partagé ce qui naît des personnes mais a des effets réels. Est subjectif ce que chacun choisit.
+
+### Qui compte et ce qui lui arrive
+
+- **Celui qui ressent :** tout être doté de conscience, c'est-à-dire capable de vivre des expériences. Il n'a pas besoin d'être humain, de réfléchir sur lui-même ni de pouvoir répondre de ses actes. Ici, « conscience » ne désigne pas la conscience morale.
+- **Souffrance et bien-être :** le mauvais et le bon côté de ce que quelqu'un vit. Le bien-être est plus que l'absence de souffrance.
+- **Dommage :** perte ou souffrance causée à quelqu'un, même si personne n'est en faute.
+- **Faute :** ce que l'on peut reprocher à quelqu'un, selon ce qu'il maîtrisait et pouvait prévoir. Qui cause un dommage sans faute ne mérite pas de reproche, mais le dommage reste à réparer.
+
+### Ce que l'on peut demander aux autres
+
+- **Devoir :** ce que quelqu'un est tenu de faire. Personne n'a le devoir de faire l'impossible. Et avoir un devoir ne permet pas, à lui seul, que d'autres vous forcent à l'accomplir.
+- **Droit :** ce qu'une personne peut exiger que les autres respectent. Pouvoir faire une chose ne donne pas le droit de la faire.
+- **Autorité :** droit de commander, de sorte que l'autre doit obéir. La force, le besoin, le nombre ou le savoir ne la donnent pas à eux seuls. Ici, le mot ne veut pas dire prestige.
+- **Charge :** tout ce que l'on fait supporter à quelqu'un, comme un paiement, une interdiction ou une obligation.
+- **Raison valable :** celle qui justifie d'imposer une charge à quelqu'un, quelle que soit la personne à cette place. La définition de la société juste [en énumère quatre](#ce-quest-une-société-juste).
+- **Traitement égal :** une même souffrance compte autant, qui que ce soit qui la ressente, et la même règle vaut pour quiconque est à la même place. Cela ne veut pas dire que tout le monde a la même chose.
+- **Soumettre :** utiliser la vie de quelqu'un pour les fins d'autrui sans raison valable. Que d'autres y gagnent ne suffit pas.
+- **Accord libre :** celui que chaque partie comprend, accepte de sa propre décision et pourrait refuser, et qui ne nuit pas à un tiers.
+- **Forcer :** faire supporter à quelqu'un une charge qu'il n'a pas vraiment acceptée. Avec une raison valable, cela peut être juste. Quand il s'agit de payer l'État, le sens est plus étroit : faire payer à quelqu'un plus que la somme de ce qu'il doit et de ce que la protection vaut pour lui.
+- **Défense dans certaines limites :** arrêter qui nuit ou menace de nuire, seulement s'il y a des preuves et si c'est nécessaire, et sans aller plus loin qu'il ne faut.
+
+### La vie en commun
+
+- **Société juste :** celle qui remplit les [quatre points](#ce-quest-une-société-juste) de sa définition. Une société peut être juste et pourtant peu solidaire.
+- **Minimum acceptable d'opportunités :** ce qu'il faut pour pouvoir dire non : quelle que soit l'offre que l'on refuse, il reste une autre issue qui permet de vivre.
+- **Société ouverte :** celle où l'on vit ensemble par des accords volontaires, où toute idée peut être débattue et où le pouvoir est surveillé et limité.
+- **Socle minimal :** les quelques règles communes qui protègent les tiers, les personnes vulnérables et les ressources partagées, font réparer le dommage, gardent les marchés ouverts et surveillent ceux qui commandent.
+- **Ressource partagée :** une chose que beaucoup utilisent et qui s'épuise si chacun en prend juste un peu plus, comme une rivière ou une zone de pêche.
+- **Fonds commun :** argent versé par ceux qui partagent une activité pour réparer les dommages où personne n'est en faute.
+- **État :** pouvoir qui revendique deux choses : qu'il peut contraindre même ceux qui ne l'ont pas accepté, et que personne d'autre ne le peut. Un État minimal s'en tient au socle minimal.
+- **Vide :** les cas où quelqu'un gagnerait à nuire à autrui et où aucun moyen volontaire ne l'arrête : ni sa propre morale, ni la crainte qu'on cesse de traiter avec lui, ni la défense de la victime.
+- **Taille de l'État :** ses fonctions, ses dépenses et ses lois. Elles ne grandissent pas toujours ensemble.
+- **Plage saine :** chaque but, comme la sécurité, la liberté ou l'égalité, a sa taille idéale ; la plage va de la plus petite à la plus grande. En dehors, tous les buts y perdent.
+- **Élagage :** revoir les lois de temps en temps et laisser expirer celles que personne ne renouvelle.
 
 ## Vérification
 

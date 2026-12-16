@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
-**Um caderno aberto e um mapa em linguagem simples sobre ética e convivência: todas as premissas estão à vista, e um computador verifica o que decorre delas.** Comece pela conclusão em 30 segundos, logo abaixo, e continue lendo até onde quiser ([ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
+**Um caderno aberto e um mapa em linguagem simples sobre ética e convivência: todas as premissas estão à vista, e um computador verifica o que decorre delas.** Comece pela conclusão em 30 segundos, logo abaixo, e continue lendo até onde quiser ([glossário](#glossário) · [ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
 
 *Esta tradução foi feita com ajuda de inteligência artificial e ainda não foi revisada por um falante nativo. Correções são bem-vindas ([como colaborar](CONTRIBUTING.md)).*
 
@@ -184,12 +184,59 @@ Cada ponto diz o que foi provado e a razão em poucas palavras. Tudo vale dentro
 - **Os resultados são condicionais:** cada teorema vale só sob suas premissas. Cada versão traz uma auditoria que as enumera e diz o que muda quando se retira uma.
 - **Quanto há de verdade nas premissas:** o estudo comparou 30 premissas de fato com dados publicados: 10 se sustentam, 16 se sustentam em parte e 4 falham como regra geral. Um dado pode refutar uma premissa, mas não o teorema que parte dela. Outras quatro provas mostram o que fica de pé sem essas quatro regras.
 - **Raízes filosóficas:** quase todas as ideias vêm de filósofos conhecidos. O que o projeto acrescenta é verificá-las juntas por computador, com todas as premissas à vista.
-- **O idioma muda as conclusões?** O estudo fixa o que suas palavras-chave significam, mas dez delas têm também outros sentidos correntes, que mudam de um idioma para outro. O estudo compara sete idiomas: inglês, espanhol, catalão, francês, alemão, chinês e japonês. Se cada frase é lida com todos os sentidos que o dicionário dá à sua palavra-chave, três resultados mudam:
+- **O idioma muda as conclusões?** O estudo fixa [o que suas palavras-chave significam](#glossário), mas dez delas têm também outros sentidos correntes, que mudam de um idioma para outro. O estudo compara sete idiomas: inglês, espanhol, catalão, francês, alemão, chinês e japonês. Se cada frase é lida com todos os sentidos que o dicionário dá à sua palavra-chave, três resultados mudam:
   - "Dever implica poder" deixa de descartar deveres impossíveis em cinco dos sete idiomas, porque neles a palavra para "poder" também significa "ter permissão". Em espanhol e em chinês continua a descartá-los. No espanhol do dia a dia, *poder* também dá permissão, mas o dicionário da Real Academia não registra esse sentido no verbo; se ele fosse contado, o espanhol se juntaria aos outros cinco.
   - Em espanhol, catalão e francês, o cuidado voluntário com todo ser "com consciência" alcança também seres que seguem normas e não sentem nada, porque a palavra também significa consciência moral.
   - Títulos de "autoridade" que se chocam deixam de tornar uma moral incoerente em todos esses idiomas, porque a palavra também significa prestígio. Em alemão não a tornam incoerente em nenhuma leitura, porque *Autorität* não significa mando.
 - **Teoremas gerais e modelos simplificados:** o núcleo lógico e várias provas posteriores são gerais, sem números fixos. Já vários modelos de sociedade usam exemplos simplificados ou listas de critérios. Servem para ver que algo é possível ou quando falha, não para saber que números tem um país real.
 - **Fontes de outras culturas:** boa parte do estudo se apoia em obras europeias e em língua inglesa. Ele também põe à prova ideias das tradições chinesa, budista e africana, e continua aberto a críticas de outras culturas.
+
+## Glossário
+
+Isto é o que cada palavra significa neste estudo. Algumas têm também outros sentidos correntes, e com eles as conclusões poderiam mudar.
+
+### Como o estudo raciocina
+
+- **Premissa:** afirmação que se toma como ponto de partida, sem prová-la. Algumas dizem como as coisas são, e podem ser comparadas com dados. Outras, como N1–N5, dizem como deveriam ser, e é preciso escolhê-las.
+- **Provado (teorema):** que decorre de suas premissas, e o computador verificou isso. Isso não diz se as premissas são verdadeiras.
+- **Modelo:** desenho simplificado de uma situação, só com o que importa para a pergunta.
+- **Contraexemplo:** caso em que as premissas se cumprem e a conclusão não. Basta um para saber que a conclusão não decorre delas.
+- **Moral coerente:** conjunto de regras sobre o que se deve, o que se permite e o que se proíbe fazer que nunca ordena a alguém uma coisa e o seu contrário.
+- **Objetivo, compartilhado e subjetivo:** objetivo é o que não depende do gosto de ninguém. Compartilhado, o que nasce das pessoas mas tem efeitos reais. Subjetivo, o que cada um escolhe.
+
+### Quem conta e o que lhe acontece
+
+- **Quem sente:** qualquer ser com consciência, isto é, capaz de viver experiências. Não precisa ser humano, pensar sobre si mesmo nem poder responder por seus atos. Aqui, "consciência" não é a consciência moral.
+- **Sofrimento e bem-estar:** o lado ruim e o lado bom do que alguém vive. O bem-estar é mais do que não sofrer.
+- **Dano:** perda ou sofrimento que se causa a alguém, mesmo que ninguém tenha culpa.
+- **Culpa:** o que se pode censurar em alguém, conforme o que controlava e podia prever. Quem causa um dano sem culpa não merece censura, mas o dano ainda precisa ser reparado.
+
+### O que se pode pedir aos outros
+
+- **Dever:** o que alguém tem de fazer. Ninguém tem o dever de fazer o impossível. E ter um dever não permite, por si só, que outros forcem você a cumpri-lo.
+- **Direito:** o que uma pessoa pode exigir que os outros respeitem. Poder fazer algo não dá direito a fazê-lo.
+- **Autoridade:** direito de mandar, de modo que o outro tem de obedecer. A força, a necessidade, o número ou o saber não a dão por si sós. Aqui não significa prestígio.
+- **Carga:** qualquer coisa que se faz alguém suportar, como um pagamento, uma proibição ou uma obrigação.
+- **Razão válida:** a que justifica impor uma carga a alguém, seja quem for que esteja em seu lugar. A definição de sociedade justa [enumera quatro](#o-que-é-uma-sociedade-justa).
+- **Tratamento igual:** um mesmo sofrimento conta igual, seja quem for que o sinta, e a mesma regra vale para qualquer um no mesmo lugar. Não significa que todos tenham o mesmo.
+- **Submeter:** usar a vida de alguém para fins alheios sem uma razão válida. Que outros saiam ganhando não basta.
+- **Acordo livre:** aquele que cada parte entende, aceita por decisão própria e poderia recusar, e que não prejudica terceiros.
+- **Forçar:** fazer alguém suportar uma carga que não aceitou de verdade. Com uma razão válida, pode ser justo. Quando se fala em pagar o Estado, o sentido é mais estreito: cobrar de alguém mais do que a soma do que deve e do que a proteção vale para ele.
+- **Defesa dentro de limites:** frear quem causa dano ou ameaça causar, só quando há provas e é necessário, e sem ir além do preciso.
+
+### A vida em comum
+
+- **Sociedade justa:** a que cumpre os [quatro pontos](#o-que-é-uma-sociedade-justa) de sua definição. Uma sociedade pode ser justa e, mesmo assim, pouco solidária.
+- **Mínimo aceitável de oportunidades:** o que é preciso para poder dizer não: seja qual for a oferta que alguém recuse, resta-lhe outra saída com que viver.
+- **Sociedade aberta:** aquela em que as pessoas convivem por acordos voluntários, qualquer ideia pode ser debatida e o poder é vigiado e tem limites.
+- **Piso mínimo:** as poucas regras comuns que protegem terceiros, as pessoas vulneráveis e os recursos compartilhados, fazem com que o dano seja reparado, mantêm os mercados abertos e vigiam quem manda.
+- **Recurso compartilhado:** algo que muitos usam e que se esgota se cada um pega só um pouco mais, como um rio ou uma área de pesca.
+- **Fundo comum:** dinheiro que quem compartilha uma atividade junta para reparar os danos de que ninguém tem culpa.
+- **Estado:** poder que reivindica duas coisas: que pode obrigar até quem não o aceitou e que ninguém mais pode fazer isso. Um Estado mínimo se limita ao piso mínimo.
+- **Lacuna:** os casos em que alguém ganharia prejudicando outra pessoa e nenhum meio voluntário o freia: nem sua própria moral, nem o medo de que deixem de lidar com ele, nem a defesa da vítima.
+- **Tamanho do Estado:** suas funções, seu gasto e suas leis. Nem sempre crescem juntos.
+- **Faixa saudável:** cada fim, como a segurança, a liberdade ou a igualdade, tem seu tamanho ideal; a faixa vai do menor ao maior deles. Fora dela, todos os fins saem perdendo.
+- **Poda:** revisar as leis de tempos em tempos e deixar caducar as que ninguém renova.
 
 ## Verificação
 

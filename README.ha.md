@@ -2,7 +2,7 @@
 
 **v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
-**Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare: dukkan ginshiƙan a bayyane suke, kuma kwamfuta tana duba abin da ke biyo baya daga gare su.** Fara da sakamakon daƙiƙa 30 da ke ƙasa, sannan ka ci gaba da karatu yadda kake so ([ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
+**Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare: dukkan ginshiƙan a bayyane suke, kuma kwamfuta tana duba abin da ke biyo baya daga gare su.** Fara da sakamakon daƙiƙa 30 da ke ƙasa, sannan ka ci gaba da karatu yadda kake so ([ma'anonin kalmomi](#maanonin-kalmomi) · [ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
 *An yi wannan fassarar ne da taimakon ƙirƙirarriyar basira (AI), kuma har yanzu wani mai jin Hausa a matsayin harshen uwa bai duba ta ba. Ana maraba da gyare-gyare ([yadda ake bayar da gudummawa](CONTRIBUTING.md)).*
 
@@ -184,12 +184,59 @@ Kowane batu yana faɗin abin da aka tabbatar da dalilinsa a cikin 'yan kalmomi. 
 - **Sakamakon suna da sharaɗi:** kowace ƙa'idar da aka tabbatar tana tsaye ne a ƙarƙashin ginshiƙanta kawai. Kowace siga tana da binciken da ke lissafa su kuma yake faɗin abin da ke canzawa idan aka cire ɗaya.
 - **Yaya gaskiyar ginshiƙan take:** nazarin ya kwatanta ginshiƙai 30 na zahiri da bayanan da aka wallafa: 10 sun tsaya, 16 sun tsaya a wani ɓangare, 4 kuma sun gaza a matsayin ƙa'ida ta gaba ɗaya. Bayani zai iya ƙaryata ginshiƙi, amma ba ƙa'idar da ta fara daga gare shi ba. Wasu hujjoji huɗu suna nuna abin da ya rage a tsaye ba tare da waɗannan ƙa'idodi huɗu ba.
 - **Tushen falsafa:** kusan dukkan ra'ayoyin sun fito daga sanannun masana falsafa. Abin da aikin ya ƙara shi ne duba su tare da kwamfuta, tare da kowane ginshiƙi a bayyane.
-- **Shin harshe yana canza sakamakon?** Nazarin yana ƙayyade ma'anar muhimman kalmominsa, amma goma daga cikinsu suna da wasu ma'anoni na yau da kullum ma, waɗanda suke bambanta daga wani harshe zuwa wani. Nazarin yana kwatanta harsuna bakwai: Turanci, Sifaniyanci, Katalan, Faransanci, Jamusanci, Sinanci da Jafananci. Idan aka karanta kowace jumla da dukan ma'anonin da ƙamus ya ba wa muhimmiyar kalmarta, sakamako uku suna canzawa:
+- **Shin harshe yana canza sakamakon?** Nazarin yana ƙayyade [ma'anar muhimman kalmominsa](#maanonin-kalmomi), amma goma daga cikinsu suna da wasu ma'anoni na yau da kullum ma, waɗanda suke bambanta daga wani harshe zuwa wani. Nazarin yana kwatanta harsuna bakwai: Turanci, Sifaniyanci, Katalan, Faransanci, Jamusanci, Sinanci da Jafananci. Idan aka karanta kowace jumla da dukan ma'anonin da ƙamus ya ba wa muhimmiyar kalmarta, sakamako uku suna canzawa:
   - "Wajibi yana buƙatar iyawa" ba ya ƙara kawar da wajiban da ba za su yiwu ba a cikin harsuna biyar daga cikin bakwai, domin a cikinsu kalmar "iyawa" tana nufin "samun izini" ma. A Sifaniyanci da Sinanci har yanzu yana kawar da su. A Sifaniyanci na yau da kullum, *poder* tana ba da izini ma, amma ƙamus na Real Academia bai lissafa wannan ma'anar ga fi'ilin ba; da an ƙidaya ta, Sifaniyanci zai shiga cikin sauran biyar.
   - A Sifaniyanci, Katalan da Faransanci, kulawa ta son rai ga kowace halitta "mai sani" tana kaiwa har ga halittun da ke bin ƙa'idoji kuma ba sa jin komai, domin kalmar tana nufin lamiri ma.
   - Da'awowin "iko" masu karo da juna ba sa ƙara sa ɗabi'a ta saɓa wa kanta a cikin dukkan waɗannan harsuna, domin kalmar tana nufin kwarjini ma. A Jamusanci ba sa yin haka ko ta yaya aka karanta, domin *Autorität* ba ta nufin ikon ba da umarni.
 - **Ƙa'idodi na gaba ɗaya da samfura masu sauƙi:** tushen mantiƙi da hujjoji da dama na baya na gaba ɗaya ne, ba tare da ƙayyadaddun lambobi ba. Amma samfuran al'umma da dama suna amfani da misalai masu sauƙi ko jerin ma'auni. Suna taimakawa a ga cewa abu zai yiwu ko lokacin da yake gazawa, ba a san lambobin wata ƙasa ta gaske ba.
 - **Tushe daga wasu al'adu:** babban ɓangare na nazarin ya dogara da ayyukan Turai da na Turanci. Yana kuma gwada ra'ayoyi daga al'adun Sinawa, na addinin Buddha da na Afirka, kuma yana nan a buɗe ga suka daga wasu al'adu.
+
+## Ma'anonin kalmomi
+
+Ga abin da kowace kalma take nufi a cikin wannan nazari. Wasu suna da wasu ma'anoni na yau da kullum ma, kuma da waɗannan ma'anonin sakamakon zai iya canzawa.
+
+### Yadda nazarin yake tunani
+
+- **Ginshiƙi:** maganar da ake ɗauka a matsayin mafari ba tare da an tabbatar da ita ba. Wasu ginshiƙai suna faɗin yadda abubuwa suke, kuma ana iya kwatanta su da bayanai. Wasu, kamar N1–N5, suna faɗin yadda ya kamata abubuwa su kasance, kuma dole a zaɓe su.
+- **Ƙa'idar da aka tabbatar:** tana biyo baya daga ginshiƙanta, kuma kwamfuta ta duba hakan. Wannan ba ya faɗin ko ginshiƙan gaskiya ne.
+- **Samfuri:** sauƙaƙan zane na wani yanayi, mai ɗauke da abin da yake da muhimmanci ga tambayar kawai.
+- **Misali mai saɓawa:** misalin da ginshiƙan suka cika a cikinsa, amma sakamakon bai cika ba. Guda ɗaya ya isa ya nuna cewa sakamakon ba ya biyo baya daga gare su.
+- **Ɗabi'a da ba ta saɓa wa kanta:** tarin ƙa'idodi game da abin da ya zama dole, abin da aka yarda da shi da abin da aka hana, waɗanda ba sa taɓa umartar mutum ya yi abu kuma ya yi kishiyarsa.
+- **Na zahiri, na gama-gari da na kai:** na zahiri shi ne abin da ba ya dogara da ra'ayin kowa. Na gama-gari shi ne abin da yake tasowa daga mutane amma yana da tasiri na gaske. Na kai shi ne abin da kowa yake zaɓa wa kansa.
+
+### Wanda yake da muhimmanci da abin da yake samunsa
+
+- **Mai ji:** kowace halitta mai sani, wato wadda take iya jin abin da yake faruwa da ita. Ba dole ba ne ta zama mutum, ko ta yi tunani a kan kanta, ko ta iya ɗaukar alhakin ayyukanta.
+- **Wahala da walwala:** mummunan ɓangare da kyakkyawan ɓangare na abin da wani yake fuskanta. Walwala ta wuce rashin shan wahala kawai.
+- **Cutarwa:** asara ko wahala da aka jawo wa wani, ko da ba wanda yake da laifi.
+- **Laifi:** abin da za a iya zargin mutum a kansa, bisa ga abin da yake da iko a kansa da abin da zai iya hasashe. Wanda ya cutar ba tare da laifi ba bai cancanci zargi ba, amma har yanzu dole a gyara cutarwar.
+
+### Abin da za a iya nema daga wasu
+
+- **Wajibi:** abin da dole mutum ya yi. Ba wanda yake da wajibin yin abin da ba zai yiwu ba. Kuma kasancewar wajibi a kanka, shi kaɗai, ba ya ba wasu izinin tilasta maka ka cika shi.
+- **Haƙƙi:** abin da mutum zai iya neman wasu su mutunta masa. Iya yin wani abu ba ya ba da haƙƙin yin sa.
+- **Iko a kan wani:** haƙƙin ba shi umarni, har ya zama dole ya yi biyayya. Ƙarfi, buƙata, yawa ko sani ba sa ba da shi su kaɗai. A nan ba ya nufin kwarjini.
+- **Nauyi:** duk abin da aka ɗora wa mutum, kamar biyan kuɗi, hani ko wajibi.
+- **Dalili halattacce:** dalilin da ya halatta a ɗora wa mutum nauyi, ko wane ne yake a wurinsa. Ma'anar al'umma mai adalci [ta lissafa huɗu](#mece-ce-alumma-mai-adalci).
+- **Daidaito:** wahala iri ɗaya tana da nauyi iri ɗaya, ko wane ne yake jin ta, kuma ƙa'ida ɗaya ce ga duk wanda yake a wuri ɗaya. Ba yana nufin kowa yana da abu iri ɗaya ba.
+- **Mallakar wani:** amfani da rayuwarsa don manufofin wasu ba tare da dalili halattacce ba. Cewa wasu za su amfana bai isa ba.
+- **Yarjejeniya mai 'yanci:** wadda kowane ɓangare ya fahimta, ya yarda da ita da kansa, kuma zai iya ƙin ta, kuma ba ta cutar da wasu mutane.
+- **Tilastawa:** sa mutum ya ɗauki nauyin da bai yarda da shi da gaske ba. Idan akwai dalili halattacce, zai iya zama adalci. Idan ana maganar biyan kuɗin gwamnati, ma'anar ta fi ƙunci: karɓar kuɗi daga mutum fiye da jimlar abin da ake bin sa da darajar kariyar a gare shi.
+- **Kariya a cikin iyaka:** hana wanda yake cutarwa ko yake barazanar cutarwa, sai idan akwai shaida kuma ya zama dole, ba tare da wuce abin da ake buƙata ba.
+
+### Zaman tare
+
+- **Al'umma mai adalci:** wadda ta cika [abubuwa huɗu](#mece-ce-alumma-mai-adalci) na ma'anarta. Al'umma za ta iya zama mai adalci amma duk da haka ta rasa tausayin juna.
+- **Mafi ƙarancin damammaki da za a yarda da shi:** abin da ake buƙata domin mutum ya iya cewa a'a: ko wane irin tayi ya ƙi, yana da wata hanyar da zai rayu da ita.
+- **Buɗaɗɗiyar al'umma:** wadda mutane suke zama tare a cikinta ta yarjejeniyoyin son rai, ana iya muhawara a kan kowane ra'ayi, kuma ana sa ido kan iko kuma yana da iyaka.
+- **Ƙaramin tushe:** 'yan ƙa'idodin gama-gari da suke kare wasu mutane, masu rauni da albarkatun gama-gari, suke sa a gyara cutarwa, suke barin kasuwanni a buɗe, kuma suke sa ido kan masu mulki.
+- **Albarkatun gama-gari:** abin da mutane da yawa suke amfani da shi, wanda yake ƙarewa idan kowa ya ɗan ƙara ɗauka kaɗan, kamar kogi ko wurin kamun kifi.
+- **Asusun gama-gari:** kuɗin da waɗanda suke yin wani aiki tare suke bayarwa domin gyara cutarwar da ba laifin kowa ba ce.
+- **Gwamnati:** ikon da yake da'awar abubuwa biyu: cewa zai iya tilasta har ma wa waɗanda ba su yarda da shi ba, kuma cewa ba wani da aka yarda ya yi haka. Ƙaramar gwamnati tana tsayawa a kan ƙaramin tushe kawai.
+- **Giɓi:** al'amuran da wani zai amfana ta hanyar cutar da wani, kuma babu wata hanyar son rai da take hana shi: ba ɗabi'arsa ba, ba tsoron cewa mutane za su daina hulɗa da shi ba, ba kuma kariyar wanda ake cutarwa ba.
+- **Girman gwamnati:** ayyukanta, kuɗin da take kashewa da dokokinta. Ba kullum suke girma tare ba.
+- **Zango mai lafiya:** kowace manufa, kamar tsaro, 'yanci ko daidaito, tana da girmanta mafi dacewa; zangon yana tafiya daga mafi ƙanƙanta zuwa mafi girma a cikinsu. A wajensa, sakamakon kowace manufa yana muni.
+- **Ragewa:** duba dokoki lokaci-lokaci, da barin waɗanda ba wanda ya sabunta su ƙare.
 
 ## Tabbatarwa
 
