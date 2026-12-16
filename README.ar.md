@@ -1,6 +1,6 @@
 # أخلاق يتحقق منها الحاسوب · حيث ينتهي المنطق ويبدأ الاختيار
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · **العربية** · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · **العربية** · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **دفتر مفتوح وخريطة بلغة بسيطة عن الأخلاق والعيش المشترك: كل المقدمات ظاهرة للعيان، والحاسوب يتحقق مما يلزم عنها.** ابدأ بالخلاصة في ثلاثين ثانية أدناه، ثم واصل القراءة بقدر ما تشاء ([مسرد المصطلحات](#مسرد-المصطلحات) · [الأخلاق والدين](RELIGION.ar.md)؛ وبالإنجليزية: [الخلاصة الكاملة](SYNTHESIS.md) · [هل نحتاج إلى دولة؟](STATE.md) · [كل الإصدارات](versiones/README.md)).
 
@@ -178,6 +178,7 @@
 - **البلوك تشين والبيتكوين:** السجل الرقمي المفتوح يُغني عن الحَكَم الوحيد في القواعد الرقمية البحتة، لأن أي شخص يستطيع فحصها. لكنه لا يكفي للعالم المادي: فالسجل لا يرى هل وصلت البضاعة.
 - **الذكاء الاصطناعي المستقل:** أفضل قاعدة هي اشتراط مشغّل معروف الهوية وقادر على الدفع، وتحميل المطوّر المسؤولية عن العيوب التي كان يمكن توقعها وحدها. فلو كانت الآلة نفسها هي المسؤولة، لما دفع أحد ثمن الضرر. ولو كان المختبر مسؤولًا دائمًا، لتحمّل إساءات لم يكن يستطيع توقعها، ولما قدر على ذلك إلا الكبار جدًا.
 - **هل يمكن أن يشعر ذكاء اصطناعي؟** ألا نستطيع استبعاد ذلك ليس كأن تكون لدينا قرائن على أنه يشعر. وتنظر الدراسة إلى الكلام والسلوك والقرائن الداخلية، أيًّا كانت المادة التي صُنع منها الكائن. وتضع الذكاء الاصطناعي المعقد الحالي في منطقة شك نزيهة، وتدرّج العناية بحسب قوة القرائن، دون أن تعطي أي كائن درجة لقيمته الأخلاقية.
+- **هل يدلّ الكلام مثل إنسان على وجود الشعور؟** لا. في عام 1950 اقترح آلان تورينغ اختبارًا: تنجح الآلة إذا تعذّر تمييزها عن إنسان في محادثة مكتوبة. والنجاح لا يثبت أنها تشعر، لأن آلة تعلّمت الكلام من نصوص كتبها البشر قد تقول الشيء نفسه دون أن تشعر بشيء. والرسوب لا يثبت العكس أيضًا: فالرضيع سيرسب، وكذلك الكلب. أما مع البشر فلدينا قرائن أخرى غير المحادثة، مثل جسد ودماغ وأصل تشبه ما لدينا. لذلك لا يغيّر النجاح أو الرسوب وحده العناية الواجبة: فالمعتبر هو القرائن غير المقلَّدة.
 
 ## النطاق والحدود
 
@@ -240,9 +241,9 @@
 
 ## التحقق
 
-- **Lean 4:** ‏602 مبرهنة مثبتة بالكامل في Lean 4.19.0 (مع نسخة مثبّتة من Mathlib). وهي لا تعتمد إلا على المسلّمات المنطقية القياسية (`propext` و`Classical.choice` و`Quot.sound`). ويجمع [`lean/Estudio.lean`](lean/Estudio.lean) النتائج الرئيسية الـ193.
-- **Python:** ‏59 برنامجًا (بالمكتبة القياسية وحدها) تفحص كل نموذج محدود حالة بحالة.
-- **السجل:** في آخر تحقق، انتهت جميع الأوامر الـ124 دون أخطاء ([السجل](versiones/results_v62.txt)).
+- **Lean 4:** ‏605 مبرهنات مثبتة بالكامل في Lean 4.19.0 (مع نسخة مثبّتة من Mathlib). وهي لا تعتمد إلا على المسلّمات المنطقية القياسية (`propext` و`Classical.choice` و`Quot.sound`). ويجمع [`lean/Estudio.lean`](lean/Estudio.lean) النتائج الرئيسية الـ196.
+- **Python:** ‏60 برنامجًا (بالمكتبة القياسية وحدها) تفحص كل نموذج محدود حالة بحالة.
+- **السجل:** في آخر تحقق، انتهت جميع الأوامر الـ126 دون أخطاء ([السجل](versiones/results_v63.txt)).
 
 لإعادته، بعد تثبيت [elan](https://lean-lang.org/install/manual/):
 
@@ -388,6 +389,7 @@ lake build
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - أولبيان. *Digesta*، الكتاب 1، الباب 1، الفقرة 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

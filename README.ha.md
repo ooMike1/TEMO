@@ -1,6 +1,6 @@
 # Ɗabi'u da Kwamfuta ke Tabbatarwa · Inda Mantiƙi Ya Ƙare, Zaɓi Ya Fara
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
 **Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare: dukkan ginshiƙan a bayyane suke, kuma kwamfuta tana duba abin da ke biyo baya daga gare su.** Fara da sakamakon daƙiƙa 30 da ke ƙasa, sannan ka ci gaba da karatu yadda kake so ([ma'anonin kalmomi](#maanonin-kalmomi) · [ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
@@ -178,6 +178,7 @@ Kowane batu yana faɗin abin da aka tabbatar da dalilinsa a cikin 'yan kalmomi. 
 - **Blockchain da Bitcoin:** buɗaɗɗen rajistar dijital yana sa a daina buƙatar alƙali ɗaya ga ƙa'idodin dijital zalla, domin kowa zai iya duba su. Ga duniyar zahiri bai isa ba: rajistar ba ta ganin ko kayan sun iso.
 - **Ƙirƙirarriyar basira mai cin gashin kanta:** mafi kyawun ƙa'ida ita ce a buƙaci sanannen mai gudanarwa da zai iya biyan diyya, kuma a ɗora wa mai ƙirƙira alhakin kurakuran da za a iya hasashensu kawai. Da na'urar da kanta ce ke da alhaki, da ba wanda zai biya cutarwar. Da ɗakin gwaji ne ke da alhaki a kodayaushe, da ya ɗauki nauyin cin zarafin da ba zai iya hasashe ba, kuma manya ƙwarai ne kaɗai za su iya jurewa.
 - **Shin ƙirƙirarriyar basira za ta iya ji?** Rashin iya kawar da wannan ba ɗaya yake da samun alamun cewa tana ji ba. Nazarin yana duba magana, hali da alamomin ciki, ko daga me aka yi halittar. Yana sanya ƙirƙirarriyar basira mai sarƙaƙiya ta yau a cikin yankin shakka na gaskiya, kuma yana auna kulawa gwargwadon ƙarfin alamu, ba tare da ba wa kowace halitta maki na darajar ɗabi'a ba.
+- **Shin yin magana kamar mutum yana nuna cewa ana ji?** A'a. A shekarar 1950 Alan Turing ya gabatar da wani gwaji: na'ura tana cin gwajin idan, a hira ta rubutu, ba a iya bambanta ta da mutum. Cin gwajin ba ya tabbatar da cewa tana ji, domin na'urar da ta koyi magana daga rubuce-rubucen mutane za ta iya faɗin abu ɗaya ba tare da jin komai ba. Faɗuwa ma ba ta tabbatar da akasin haka ba: jariri ko kare zai faɗi gwajin. Game da mutane, muna da wasu alamu ban da hira, kamar jiki, ƙwaƙwalwa da asali irin namu. Saboda haka ci ko faɗuwa kaɗai ba ya canza kulawar da ta dace: abin da ake la'akari da shi shi ne alamun da ba na kwaikwayo ba.
 
 ## Iyaka da kasawa
 
@@ -240,9 +241,9 @@ Ga abin da kowace kalma take nufi a cikin wannan nazari. Wasu suna da wasu ma'an
 
 ## Tabbatarwa
 
-- **Lean 4:** ƙa'idodi 602 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 193.
-- **Python:** shirye-shirye 59 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
-- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 124 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v62.txt)).
+- **Lean 4:** ƙa'idodi 605 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 196.
+- **Python:** shirye-shirye 60 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
+- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 126 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v63.txt)).
 
 Don maimaita ta, bayan shigar da [elan](https://lean-lang.org/install/manual/):
 
@@ -388,6 +389,7 @@ Tushen da aka kwatanta da ginshiƙai da bayanai suna cikin sigoginsu: [70 game d
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpian. *Digesta*, littafi na 1, take na 1, yanki na 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

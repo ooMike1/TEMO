@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune : chaque prémisse est visible et un ordinateur vérifie ce qui en découle.** Commencez par la conclusion en 30 secondes, puis poursuivez la lecture aussi loin que vous le souhaitez ([glossaire](#glossaire) · [synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -176,6 +176,7 @@ Chaque point dit ce qui a été démontré et la raison en quelques mots. Tout v
 - **Blockchain et Bitcoin :** un registre numérique ouvert rend inutile un arbitre unique pour des règles purement numériques, car chacun peut les vérifier. Pour le monde physique, cela ne suffit pas : le registre ne voit pas si le colis est arrivé.
 - **IA autonome :** la meilleure règle est d'exiger un opérateur identifiable et solvable, et de ne tenir son créateur pour responsable que des défauts prévisibles. Si la machine elle-même répondait, personne ne paierait le dommage. Si le laboratoire répondait toujours, il porterait des abus qu'il ne pouvait pas prévoir, et seuls les plus grands pourraient se le permettre.
 - **Une IA peut-elle ressentir ?** Ne pas pouvoir l'écarter n'est pas la même chose qu'avoir des signes qu'elle ressent. L'étude regarde la parole, la conduite et les signes internes, quelle que soit la matière dont l'être est fait. Elle place l'IA complexe actuelle dans une zone honnête de doute et gradue le soin selon la force des indices, sans donner à aucun être une note de valeur morale.
+- **Parler comme une personne montre-t-il que l'on ressent ?** Non. En 1950, Alan Turing a proposé un test : une machine le réussit si, dans une conversation écrite, on ne peut pas la distinguer d'une personne. Le réussir ne prouve pas qu'elle ressente, car une machine qui a appris à parler à partir de textes humains pourrait dire la même chose sans rien ressentir. Y échouer ne prouve pas non plus le contraire : un bébé ou un chien échoueraient. Avec les personnes, nous avons d'autres signes que la conversation, comme un corps, un cerveau et une origine semblables aux nôtres. C'est pourquoi réussir ou échouer ne change pas, à soi seul, le soin qui est dû : ce qui compte, ce sont les signes qui ne sont pas imités.
 
 ## Portée et limites
 
@@ -238,9 +239,9 @@ Voici ce que chaque mot veut dire dans cette étude. Certains ont aussi d'autres
 
 ## Vérification
 
-- **Lean 4 :** 602 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 193 résultats principaux.
-- **Python :** 59 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
-- **Journal :** lors de la dernière vérification, les 124 commandes se sont terminées sans erreur ([journal](versiones/results_v62.txt)).
+- **Lean 4 :** 605 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 196 résultats principaux.
+- **Python :** 60 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
+- **Journal :** lors de la dernière vérification, les 126 commandes se sont terminées sans erreur ([journal](versiones/results_v63.txt)).
 
 Pour la reproduire, avec [elan](https://lean-lang.org/install/manual/) installé :
 
@@ -386,6 +387,7 @@ Les sources auxquelles sont comparées les prémisses et les données se trouven
 - Tiebout, C. M. (1956). « A Pure Theory of Local Expenditures ». *Journal of Political Economy* 64 (5) : 416–424.
 - Ulpien. *Digeste*, livre 1, titre 1, fragment 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). « Saints and Heroes ». Dans A. I. Melden (dir.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). « Computing Machinery and Intelligence ». *Mind* 59 (236) : 433–460.
 - Vallentyne, P. et van der Vossen, B. (2023 [2002]). « Libertarianism ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). « Neoliberalism ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). « Mencius ». *Stanford Encyclopedia of Philosophy*. [Notice](https://plato.stanford.edu/entries/mencius/)

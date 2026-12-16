@@ -1,8 +1,8 @@
 # Machine-Verified Ethics · Synthesis
 
-**v0.62** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.63** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Where logic ends and choice begins. Status after v0.62, December 15, 2026.**
+**Where logic ends and choice begins. Status after v0.63, December 16, 2026.**
 
 Miquel Rodríguez Gámez · [Credits](README.md#credits)
 
@@ -302,6 +302,12 @@ The page [Do We Need a State?](STATE.md) joins these three parts into one short 
 - The model society of [v0.42](versiones/estudio_v42.md) could be checked in two pieces: what the shared fund charges and how a victim is paid. Both meet points 1, 2, and 4. It says nothing about opportunities, so in that part it is just if, and only if, its members can say no.
 - An uncomfortable consequence: by this definition, a society that abandons an adult who cannot cope is not unjust, only lacking in solidarity. Point 3 asks for opportunities, and that person cannot use them. Whoever finds that too little is asking for a fifth point.
 
+**Does talking like a person show that one feels? The Turing test ([v0.63](versiones/study_v63.md)):**
+- Passing the test proves that one feels only if nobody could pass without feeling, and failing proves the opposite only if nobody who feels could fail. A baby and a dog would fail. That something could pass without feeling is an assumption: whoever holds that feeling is just behaving in that way rejects it.
+- Passing is not always a clue either. In one group, if passing counts in favor, failing counts against. Where everybody passes, or everybody fails, the test says nothing.
+- When people are judged together with machines that learned to talk by imitation, passing counts in favor only if people pass more often than the machines that do not feel, and against if they pass less often. What the test then helps to guess is who is a person. The better the imitation, the less it says in favor.
+- Passing or failing does not, by itself, change the care that is owed. Caution toward today's AI comes from not being able to rule out that it feels, not from its talking well. Speech that was not learned from those who feel would count as a sign.
+
 ## 9. Intuition as a clue
 
 An intuition serves as a clue to a truth only if it gets things right more often where that truth holds. If it springs solely from evolution or culture without tracking the truth, it does not count as evidence no matter how many people agree. It works only if its origin tracks the truth, if it responds to the truth apart from its origin, or if independent sources agree—and none of that is checked using only more intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -325,6 +331,7 @@ An intuition serves as a clue to a truth only if it gets things right more often
 - What prior weight to assign each hypothesis about God and how exactly to read "good" vs. "better."
 - How to choose among several good options that tie or cannot be compared on a single scale, and how to weigh the proportionality of collateral harm without a single measure.
 - How to justify the bridge rule "do not force someone who owes no duty" and what to do in symmetric ties when failing to act has a cost.
+- Whether a machine can talk of what it feels without having learned it from those who feel, how to check it, and whether feeling is more than behaving in a certain way ([v0.63](versiones/study_v63.md)).
 - Whether a culprit deserves anything more than repairing what they did; who sets the threshold of what is obligatory, and how; who judges that a harm is being stopped "within limits", above all between societies; how to measure a real alternative in a country; and where care for whoever cannot decide begins and ends ([v0.62](versiones/study_v62.md)).
 - Whether a second reader, other dictionaries (Wiktionary, for instance, does give *poder* a sense of permission), the words the register does not cover yet ("acceptance", the verb "to force"), and the other eight languages would group the senses differently ([v0.61](versiones/study_v61.md)).
 - What the best size of the State is for each aim in a real country, how much public functions depend on one another, how to measure what rules cost people, whoever pays, and how to try neighboring sizes without harming anyone ([v0.60](versiones/study_v60.md)).

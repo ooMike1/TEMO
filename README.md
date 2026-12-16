@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.62** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **An open notebook and plain-language map of ethics and living together: every premise is in plain sight, and a computer checks what follows from it.** Start with the 30-second conclusion below and read on as far as you like ([glossary](#glossary) · [full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
 
@@ -176,6 +176,7 @@ Each point says what has been proved and the reason in a few words. Everything h
 - **Blockchain and Bitcoin:** an open digital record makes a single referee unnecessary for purely digital rules, because anyone can check them. For the physical world it is not enough: the record cannot see whether the package arrived.
 - **Autonomous AI:** the best rule is to require an identifiable and solvent operator and to hold its creator liable only for foreseeable faults. If the machine itself were liable, nobody would pay for the harm. If the laboratory were always liable, it would answer for abuses it could not foresee, and only the largest could afford it.
 - **Can an AI feel?** Not being able to rule it out is not the same as having signs that it feels. The study looks at speech, behavior, and internal signs, whatever the being is made of. It places today's complex AI in an honest zone of doubt and grades care by the strength of the evidence, without giving any being a score of moral worth.
+- **Does talking like a person show that one feels?** No. In 1950 Alan Turing proposed a test: a machine passes if, in a written conversation, it cannot be told apart from a person. Passing does not prove that it feels, because a machine that learned to talk from people's texts could say the same things without feeling anything. Failing does not prove the opposite either: a baby or a dog would fail. With people we have other signs besides conversation, such as a body, a brain, and an origin like our own. That is why passing or failing does not, by itself, change the care that is owed: what counts is signs that are not imitated.
 
 ## Scope and limits
 
@@ -238,9 +239,9 @@ This is what each word means in this study. Some also have other ordinary meanin
 
 ## Verification
 
-- **Lean 4:** 602 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 193 main results.
-- **Python:** 59 programs (standard library only) that check each finite model case by case.
-- **Log:** in the last check, all 124 commands finished without errors ([log](versiones/results_v62.txt)).
+- **Lean 4:** 605 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 196 main results.
+- **Python:** 60 programs (standard library only) that check each finite model case by case.
+- **Log:** in the last check, all 126 commands finished without errors ([log](versiones/results_v63.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 
@@ -386,6 +387,7 @@ The sources used to compare the premises and the data are in their releases: [70
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpian. *Digest*, book 1, title 1, fragment 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

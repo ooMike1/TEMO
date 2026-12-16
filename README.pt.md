@@ -1,6 +1,6 @@
 # Ética Verificada por Computador · Onde a Lógica Termina e a Escolha Começa
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Um caderno aberto e um mapa em linguagem simples sobre ética e convivência: todas as premissas estão à vista, e um computador verifica o que decorre delas.** Comece pela conclusão em 30 segundos, logo abaixo, e continue lendo até onde quiser ([glossário](#glossário) · [ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
 
@@ -178,6 +178,7 @@ Cada ponto diz o que foi provado e a razão em poucas palavras. Tudo vale dentro
 - **Blockchain e Bitcoin:** um registro digital aberto torna desnecessário um árbitro único para regras puramente digitais, porque qualquer um pode verificá-las. Para o mundo físico não basta: o registro não vê se o pacote chegou.
 - **IA autônoma:** a melhor regra é exigir um operador identificável e solvente, e que seu criador responda só pelas falhas previsíveis. Se a própria máquina respondesse, ninguém pagaria o dano. Se o laboratório respondesse sempre, arcaria com abusos que não podia prever, e só os maiores poderiam se dar a esse luxo.
 - **Uma IA pode sentir?** Não poder descartar isso não é o mesmo que ter sinais de que ela sente. O estudo olha a fala, a conduta e os sinais internos, seja o ser feito do que for. Situa a IA complexa atual em uma zona honesta de dúvida e gradua o cuidado conforme a força dos indícios, sem dar a nenhum ser uma nota de valor moral.
+- **Falar como uma pessoa mostra que alguém sente?** Não. Em 1950, Alan Turing propôs um teste: uma máquina passa se, em uma conversa por escrito, não for possível distingui-la de uma pessoa. Passar não prova que ela sente, porque uma máquina que aprendeu a falar com textos de pessoas poderia dizer o mesmo sem sentir nada. Não passar também não prova o contrário: um bebê ou um cachorro não passariam. Com as pessoas temos outros sinais além da conversa, como um corpo, um cérebro e uma origem como os nossos. Por isso, passar ou não passar não muda, por si só, o cuidado devido: o que conta são os sinais que não são imitados.
 
 ## Alcance e limites
 
@@ -240,9 +241,9 @@ Isto é o que cada palavra significa neste estudo. Algumas têm também outros s
 
 ## Verificação
 
-- **Lean 4:** 602 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 193 resultados principais.
-- **Python:** 59 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
-- **Registro:** na última verificação, os 124 comandos terminaram sem erros ([registro](versiones/results_v62.txt)).
+- **Lean 4:** 605 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 196 resultados principais.
+- **Python:** 60 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
+- **Registro:** na última verificação, os 126 comandos terminaram sem erros ([registro](versiones/results_v63.txt)).
 
 Para repeti-la, com o [elan](https://lean-lang.org/install/manual/) instalado:
 
@@ -388,6 +389,7 @@ As fontes com que se comparam as premissas e os dados estão em suas versões: [
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpiano. *Digesto*, livro 1, título 1, fragmento 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

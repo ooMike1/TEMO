@@ -1,6 +1,6 @@
 # कंप्यूटर से जाँची गई नैतिकता · जहाँ तर्क ख़त्म होता है और चुनाव शुरू होता है
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **हिन्दी** · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · **हिन्दी** · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **नैतिकता और साथ रहने के बारे में एक खुली नोटबुक और सरल भाषा का नक़्शा: हर आधार-वाक्य सामने रखा है, और कंप्यूटर जाँचता है कि उनसे क्या निकलता है।** नीचे दिए 30 सेकंड के निष्कर्ष से शुरू करें और जहाँ तक चाहें पढ़ते जाएँ ([शब्दावली](#शब्दावली) · [नैतिकता और धर्म](RELIGION.hi.md); अंग्रेज़ी में: [पूरा सार](SYNTHESIS.md) · [क्या हमें राज्य की ज़रूरत है?](STATE.md) · [सभी संस्करण](versiones/README.md))।
 
@@ -178,6 +178,7 @@
 - **ब्लॉकचेन और बिटकॉइन:** शुद्ध डिजिटल नियमों के लिए एक खुला डिजिटल बहीखाता किसी एक निर्णायक की ज़रूरत ख़त्म कर देता है, क्योंकि उन्हें कोई भी जाँच सकता है। भौतिक दुनिया के लिए वह काफ़ी नहीं है: बहीखाता यह नहीं देख सकता कि सामान पहुँचा या नहीं।
 - **स्वायत्त AI:** सबसे अच्छा नियम यह है कि ऐसे संचालक की माँग की जाए जिसकी पहचान हो सके और जो हर्जाना चुका सके, और निर्माता को केवल उन ख़ामियों के लिए ज़िम्मेदार ठहराया जाए जिन्हें पहले से देखा जा सकता था। अगर मशीन ख़ुद ज़िम्मेदार होती, तो नुकसान का भुगतान कोई न करता। अगर प्रयोगशाला हमेशा ज़िम्मेदार होती, तो वह ऐसे दुरुपयोगों का बोझ उठाती जिन्हें वह पहले से देख नहीं सकती थी, और यह केवल बहुत बड़े ही झेल पाते।
 - **क्या AI महसूस कर सकता है?** इसे ख़ारिज न कर पाना और इस बात के संकेत होना कि वह महसूस करता है, एक ही बात नहीं है। अध्ययन भाषा, व्यवहार और भीतरी संकेतों को देखता है, चाहे वह प्राणी किसी भी चीज़ से बना हो। वह आज की जटिल AI को संदेह के एक ईमानदार क्षेत्र में रखता है और संकेतों की ताक़त के हिसाब से सावधानी तय करता है, किसी भी प्राणी को उसके नैतिक मूल्य का अंक दिए बिना।
+- **क्या इंसान की तरह बोलना यह दिखाता है कि कोई महसूस करता है?** नहीं। 1950 में एलन ट्यूरिंग ने एक परीक्षा सुझाई: अगर लिखित बातचीत में किसी मशीन को इंसान से अलग न पहचाना जा सके, तो वह पास हो जाती है। पास होना यह साबित नहीं करता कि वह महसूस करती है, क्योंकि जिस मशीन ने लोगों के लिखे पाठों से बोलना सीखा है, वह कुछ भी महसूस किए बिना वही बातें कह सकती है। फ़ेल होना भी उलटी बात साबित नहीं करता: कोई शिशु या कुत्ता फ़ेल हो जाएगा। लोगों के मामले में बातचीत के अलावा हमारे पास और भी संकेत होते हैं, जैसे हमारे जैसा शरीर, दिमाग़ और उद्गम। इसलिए सिर्फ़ पास या फ़ेल होने से यह नहीं बदलता कि कितनी सावधानी ज़रूरी है: मायने वे संकेत रखते हैं जो नक़ल नहीं हैं।
 
 ## दायरा और सीमाएँ
 
@@ -240,9 +241,9 @@
 
 ## सत्यापन
 
-- **Lean 4:** Lean 4.19.0 में (Mathlib के एक तय संस्करण के साथ) पूरी तरह सिद्ध 602 प्रमेय। वे केवल मानक तार्किक स्वयंसिद्धों (`propext`, `Classical.choice` और `Quot.sound`) पर टिके हैं। [`lean/Estudio.lean`](lean/Estudio.lean) 193 मुख्य परिणामों को इकट्ठा करता है।
-- **Python:** 59 प्रोग्राम (केवल मानक लाइब्रेरी) जो हर सीमित मॉडल को एक-एक मामले से जाँचते हैं।
-- **लॉग:** पिछली जाँच में सभी 124 आदेश बिना त्रुटि के पूरे हुए ([लॉग](versiones/results_v62.txt))।
+- **Lean 4:** Lean 4.19.0 में (Mathlib के एक तय संस्करण के साथ) पूरी तरह सिद्ध 605 प्रमेय। वे केवल मानक तार्किक स्वयंसिद्धों (`propext`, `Classical.choice` और `Quot.sound`) पर टिके हैं। [`lean/Estudio.lean`](lean/Estudio.lean) 196 मुख्य परिणामों को इकट्ठा करता है।
+- **Python:** 60 प्रोग्राम (केवल मानक लाइब्रेरी) जो हर सीमित मॉडल को एक-एक मामले से जाँचते हैं।
+- **लॉग:** पिछली जाँच में सभी 126 आदेश बिना त्रुटि के पूरे हुए ([लॉग](versiones/results_v63.txt))।
 
 इसे दोहराने के लिए, [elan](https://lean-lang.org/install/manual/) स्थापित करने के बाद:
 
@@ -388,6 +389,7 @@ Miquel Rodríguez Gámez (`ooMike1`) का शोध। यह काम कृ
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - उल्पियन। *Digesta*, पुस्तक 1, शीर्षक 1, अंश 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

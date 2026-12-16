@@ -55,6 +55,7 @@ import Estudio_v59
 import Estudio_v60
 import Estudio_v61
 import Estudio_v62
+import Estudio_v63
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -329,3 +330,8 @@ import Estudio_v62
 #print axioms Estudio62.umbral_de_cada_sociedad
 #print axioms Estudio62.respeto_entre_sociedades
 #print axioms Estudio62.sociedad_modelo_y_justicia
+
+-- El test de Turing y la conciencia: ni prueba ni descarta, cuándo es indicio y qué cuidado cambia (v0.63)
+#print axioms Estudio63.superar_no_es_sentir
+#print axioms Estudio63.cuando_es_indicio
+#print axioms Estudio63.el_test_y_el_cuidado

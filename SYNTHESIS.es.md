@@ -1,8 +1,8 @@
 # Ética comprobable · Síntesis
 
-**v0.62** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.63** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Dónde acaba la lógica y empieza la elección. Estado tras la v0.62, 15 de diciembre de 2026.**
+**Dónde acaba la lógica y empieza la elección. Estado tras la v0.63, 16 de diciembre de 2026.**
 
 Miquel Rodríguez Gámez · [Créditos](README.es.md#créditos)
 
@@ -302,6 +302,12 @@ La página [¿Hace falta un Estado?](STATE.es.md) une estas tres partes en una r
 - De la sociedad modelo de la [v0.42](versiones/estudio_v42.md) se pudieron comprobar dos piezas: qué cobra el fondo común y cómo se paga a la víctima. Las dos cumplen los puntos 1, 2 y 4. De las oportunidades no dice nada, así que en esa parte es justa si, y solo si, sus miembros pueden decir que no.
 - Una consecuencia incómoda: según esta definición, una sociedad que abandona a una persona adulta que no puede valerse no es injusta, sino poco solidaria. El punto 3 pide oportunidades, y esa persona no puede usarlas. Quien lo vea poco está pidiendo un quinto punto.
 
+**¿Hablar como una persona demuestra que se siente? El test de Turing ([v0.63](versiones/study_v63.md)):**
+- Superar la prueba demuestra que se siente solo si nadie puede superarla sin sentir, y suspenderla demuestra lo contrario solo si nadie que sienta puede suspenderla. Un bebé y un perro suspenderían. Que algo pueda superarla sin sentir es un supuesto: lo rechaza quien sostiene que sentir es simplemente comportarse así.
+- Superarla tampoco es siempre un indicio. Dentro de un mismo grupo, si superarla cuenta a favor, suspenderla cuenta en contra. Donde todos la superan, o todos la suspenden, la prueba no dice nada.
+- Si se juzga a la vez a personas y a máquinas que aprendieron a hablar por imitación, superarla cuenta a favor solo si las personas la superan más a menudo que las máquinas que no sienten, y en contra si la superan menos. Lo que entonces ayuda a adivinar es quién es una persona. Cuanto mejor es la imitación, menos dice a favor.
+- Superarla o suspenderla no cambia, por sí solo, el cuidado que se debe. La prudencia ante la IA actual viene de no poder descartar que sienta, no de que hable bien. Un habla que no se hubiera aprendido de quienes sienten sí contaría como señal.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
@@ -325,6 +331,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
+- Si una máquina puede hablar de lo que siente sin haberlo aprendido de quienes sienten, cómo comprobarlo, y si sentir es algo más que comportarse de cierta manera ([v0.63](versiones/study_v63.md)).
 - Si un culpable merece algo más que reparar lo que hizo; quién fija el umbral de lo obligatorio, y cómo; quién juzga que un daño se frena «dentro de límites», sobre todo entre sociedades; cómo medir una alternativa real en un país; y dónde empieza y acaba el cuidado de quien no puede decidir ([v0.62](versiones/study_v62.md)).
 - Si otra persona, otros diccionarios (el Wikcionario, por ejemplo, sí da a *poder* un sentido de permiso), las palabras que el registro aún no cubre («aceptación», el verbo «forzar») y los otros ocho idiomas agruparían los sentidos de otro modo ([v0.61](versiones/study_v61.md)).
 - Cuál es el mejor tamaño del Estado para cada fin en un país real, cuánto dependen unas funciones públicas de otras, cómo medir lo que las normas cuestan a la gente, pague quien pague, y cómo probar tamaños contiguos sin dañar a nadie ([v0.60](versiones/study_v60.md)).

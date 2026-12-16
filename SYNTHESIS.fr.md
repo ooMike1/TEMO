@@ -1,8 +1,8 @@
 # Éthique vérifiable · Synthèse
 
-**v0.62** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.63** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Où finit la logique et où commence le choix. État après la v0.62, 15 décembre 2026.**
+**Où finit la logique et où commence le choix. État après la v0.63, 16 décembre 2026.**
 
 Miquel Rodríguez Gámez · [Crédits](README.fr.md#crédits)
 
@@ -302,6 +302,12 @@ La page [Faut-il un État ?](STATE.fr.md) réunit ces trois parties en une répo
 - De la société modèle de la [v0.42](versiones/estudio_v42.md), deux pièces ont pu être vérifiées : ce que le fonds commun fait payer et la façon dont la victime est payée. Les deux remplissent les points 1, 2 et 4. Cette société ne dit rien des opportunités ; dans cette partie, elle est donc juste si, et seulement si, ses membres peuvent dire non.
 - Une conséquence gênante : selon cette définition, une société qui abandonne un adulte incapable de se débrouiller n'est pas injuste, mais peu solidaire. Le point 3 demande des opportunités, et cette personne ne peut pas les utiliser. Qui trouve cela insuffisant demande un cinquième point.
 
+**Parler comme une personne montre-t-il que l'on ressent ? Le test de Turing ([v0.63](versiones/study_v63.md)) :**
+- Réussir le test prouve que l'on ressent seulement si personne ne peut le réussir sans ressentir, et y échouer prouve le contraire seulement si aucun être qui ressent ne peut y échouer. Un bébé et un chien échoueraient. Que quelque chose puisse réussir sans ressentir est une supposition : la rejette quiconque soutient que ressentir, c'est simplement se comporter ainsi.
+- Réussir n'est pas toujours un indice non plus. Dans un même groupe, si réussir compte en faveur, échouer compte contre. Là où tous réussissent, ou tous échouent, le test ne dit rien.
+- Si l'on juge ensemble des personnes et des machines qui ont appris à parler par imitation, réussir compte en faveur seulement si les personnes réussissent plus souvent que les machines qui ne ressentent pas, et contre si elles réussissent moins souvent. Ce que le test aide alors à deviner, c'est qui est une personne. Plus l'imitation est bonne, moins il parle en faveur.
+- Réussir ou échouer ne change pas, à soi seul, le soin qui est dû. La prudence envers l'IA actuelle vient de ce qu'on ne peut pas écarter qu'elle ressente, non de ce qu'elle parle bien. Une parole qui n'aurait pas été apprise de ceux qui ressentent compterait, elle, comme un signe.
+
 ## 9. L'intuition comme indice
 
 Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souvent là où cette vérité est vraie. Si elle ne jaillit que de l'évolution ou de la culture sans suivre la vérité, elle ne compte pas comme preuve quel que soit le nombre de personnes qui s'accordent. Elle ne sert que si son origine suit la vérité, si elle y répond indépendamment de son origine ou si des sources indépendantes coïncident — et rien de tout cela ne se vérifie en utilisant seulement davantage d'intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -325,6 +331,7 @@ Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souven
 - Quel poids initial accorder à chaque hypothèse sur Dieu et comment lire exactement « bon » face à « meilleur ».
 - Comment choisir entre plusieurs bonnes options à égalité ou qui ne se laissent pas comparer sur une seule échelle, et comment évaluer la proportionnalité d'un dommage collatéral sans mesure unique.
 - Comment justifier la règle-pont consistant à « ne pas contraindre qui n'a pas de devoir » et que faire dans des égalités symétriques lorsque ne pas agir a un coût.
+- Si une machine peut parler de ce qu'elle ressent sans l'avoir appris de ceux qui ressentent, comment le vérifier, et si ressentir est plus que se comporter d'une certaine manière ([v0.63](versiones/study_v63.md)).
 - Si un coupable mérite autre chose que de réparer ce qu'il a fait ; qui fixe le seuil de ce qui est obligatoire, et comment ; qui juge qu'un dommage est arrêté « dans certaines limites », surtout entre sociétés ; comment mesurer une alternative réelle dans un pays ; et où commence et où finit le soin de qui ne peut pas décider ([v0.62](versiones/study_v62.md)).
 - Si une autre personne, d'autres dictionnaires (le Wikcionario, par exemple, donne bien à *poder* un sens de permission), les mots que le registre ne couvre pas encore (« acceptation », le verbe « forcer ») et les huit autres langues regrouperaient les sens autrement ([v0.61](versiones/study_v61.md)).
 - Quelle est la meilleure taille de l'État pour chaque but dans un pays réel, à quel point les fonctions publiques dépendent les unes des autres, comment mesurer ce que les règles coûtent aux gens, quel que soit celui qui paie, et comment essayer des tailles voisines sans nuire à personne ([v0.60](versiones/study_v60.md)).

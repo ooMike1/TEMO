@@ -1,6 +1,6 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben: Alle Prämissen liegen offen, und ein Computer prüft, was aus ihnen folgt.** Am Anfang steht das Fazit in 30 Sekunden; von dort geht es so weit in die Tiefe, wie man möchte ([Glossar](#glossar) · [Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
 
@@ -176,6 +176,7 @@ Jeder Punkt sagt, was bewiesen ist, und nennt in wenigen Worten den Grund. Alles
 - **Blockchain und Bitcoin:** Ein offenes digitales Register macht für rein digitale Regeln einen einzigen Schiedsrichter überflüssig, denn alle können sie prüfen. Für die physische Welt genügt das nicht: Das Register sieht nicht, ob das Paket angekommen ist.
 - **Autonome KI:** Die beste Regel ist, einen benennbaren und zahlungsfähigen Betreiber zu verlangen und den Entwickler nur für vorhersehbare Fehler haften zu lassen. Haftete die Maschine selbst, zahlte niemand den Schaden. Haftete immer das Labor, stünde es für Missbrauch ein, den es nicht voraussehen konnte, und nur die größten könnten sich das leisten.
 - **Kann eine KI fühlen?** Es nicht ausschließen zu können ist nicht dasselbe, wie Anzeichen dafür zu haben. Die Studie betrachtet Sprache, Verhalten und innere Anzeichen, woraus das Wesen auch bestehen mag. Sie ordnet die heutige komplexe KI in eine ehrliche Zone des Zweifels ein und stuft die Sorgfalt nach der Stärke der Hinweise ab, ohne irgendeinem Wesen eine Note für seinen moralischen Wert zu geben.
+- **Wer wie ein Mensch spricht, fühlt der auch?** Das folgt daraus nicht. 1950 schlug Alan Turing einen Test vor: Eine Maschine besteht ihn, wenn man sie in einem schriftlichen Gespräch nicht von einem Menschen unterscheiden kann. Ihn zu bestehen beweist nicht, dass sie fühlt, denn eine Maschine, die das Sprechen aus Texten von Menschen gelernt hat, könnte dasselbe sagen, ohne etwas zu fühlen. Durchzufallen beweist auch nicht das Gegenteil: Ein Säugling oder ein Hund würde durchfallen. Bei Menschen haben wir neben dem Gespräch weitere Anzeichen, etwa einen Körper, ein Gehirn und eine Herkunft wie unsere eigenen. Darum ändert Bestehen oder Durchfallen allein nichts daran, wie viel Sorgfalt geboten ist: Es zählen die Anzeichen, die nicht nachgeahmt sind.
 
 ## Reichweite und Grenzen
 
@@ -238,9 +239,9 @@ Das bedeutet jedes Wort in dieser Untersuchung. Manche haben daneben andere gew�
 
 ## Überprüfung
 
-- **Lean 4:** 602 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 193 Hauptergebnisse.
-- **Python:** 59 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
-- **Protokoll:** Bei der letzten Prüfung liefen alle 124 Befehle ohne Fehler durch ([Protokoll](versiones/results_v62.txt)).
+- **Lean 4:** 605 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 196 Hauptergebnisse.
+- **Python:** 60 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
+- **Protokoll:** Bei der letzten Prüfung liefen alle 126 Befehle ohne Fehler durch ([Protokoll](versiones/results_v63.txt)).
 
 Zum Nachvollziehen mit installiertem [elan](https://lean-lang.org/install/manual/):
 
@@ -386,6 +387,7 @@ Die Quellen, mit denen Prämissen und Daten verglichen werden, stehen in ihren V
 - Tiebout, C. M. (1956). „A Pure Theory of Local Expenditures“. *Journal of Political Economy* 64 (5): 416–424.
 - Ulpian. *Digesten*, Buch 1, Titel 1, Fragment 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). „Saints and Heroes“. In A. I. Melden (Hrsg.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). „Computing Machinery and Intelligence“. *Mind* 59 (236): 433–460.
 - Vallentyne, P. und van der Vossen, B. (2023 [2002]). „Libertarianism“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). „Neoliberalism“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). „Mencius“. *Stanford Encyclopedia of Philosophy*. [Eintrag](https://plato.stanford.edu/entries/mencius/)

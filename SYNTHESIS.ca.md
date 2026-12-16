@@ -1,8 +1,8 @@
 # Ètica comprovable · Síntesi
 
-**v0.62** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.63** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**On acaba la lògica i comença l'elecció. Estat després de la v0.62, 15 de desembre de 2026.**
+**On acaba la lògica i comença l'elecció. Estat després de la v0.63, 16 de desembre de 2026.**
 
 Miquel Rodríguez Gámez · [Crèdits](README.ca.md#crèdits)
 
@@ -302,6 +302,12 @@ La pàgina [Cal un Estat?](STATE.ca.md) uneix aquestes tres parts en una respost
 - De la societat model de la [v0.42](versiones/estudio_v42.md) es van poder comprovar dues peces: què cobra el fons comú i com es paga la víctima. Totes dues compleixen els punts 1, 2 i 4. De les oportunitats no en diu res, així que en aquesta part és justa si, i només si, els seus membres poden dir que no.
 - Una conseqüència incòmoda: segons aquesta definició, una societat que abandona una persona adulta que no es pot valer no és injusta, sinó poc solidària. El punt 3 demana oportunitats, i aquella persona no les pot fer servir. Qui ho trobi poc està demanant un cinquè punt.
 
+**Parlar com una persona demostra que se sent? El test de Turing ([v0.63](versiones/study_v63.md)):**
+- Superar la prova demostra que se sent només si ningú no pot superar-la sense sentir, i suspendre-la demostra el contrari només si ningú que senti no pot suspendre-la. Un nadó i un gos suspendrien. Que alguna cosa pugui superar-la sense sentir és un supòsit: el rebutja qui sosté que sentir és simplement comportar-se així.
+- Superar-la tampoc no és sempre un indici. Dins d'un mateix grup, si superar-la compta a favor, suspendre-la compta en contra. On tothom la supera, o tothom la suspèn, la prova no diu res.
+- Si es jutgen alhora persones i màquines que van aprendre a parlar per imitació, superar-la compta a favor només si les persones la superen més sovint que les màquines que no senten, i en contra si la superen menys. El que aleshores ajuda a endevinar és qui és una persona. Com millor és la imitació, menys diu a favor.
+- Superar-la o suspendre-la no canvia, per si sol, la cura que es deu. La prudència davant la IA actual ve de no poder descartar que senti, no de que parli bé. Una parla que no s'hagués après dels qui senten sí que comptaria com a senyal.
+
 ## 9. La intuïció com a indici
 
 Una intuïció només serveix com a pista d'una veritat si encerta més allà on aquesta veritat es compleix. Si brolla només de l'evolució o la cultura sense seguir la veritat, no compta com a prova per molta gent que coincideixi. Només serveix si el seu origen segueix la veritat, si hi respon a part del seu origen o si coincideixen fonts independents —i res d'això es comprova fent servir només més intuïcions ([v0.26](versiones/estudio_v26.md)).
@@ -325,6 +331,7 @@ Una intuïció només serveix com a pista d'una veritat si encerta més allà on
 - Quin pes inicial donar a cada hipòtesi sobre Déu i com llegir exactament «bo» davant «millor».
 - Com triar entre diverses opcions bones que empaten o no es deixen comparar en una sola escala, i com valorar la proporcionalitat d'un dany col·lateral sense una mesura única.
 - Com justificar la regla pont de «no forçar qui no té deure» i què fer en empats simètrics quan no actuar té cost.
+- Si una màquina pot parlar del que sent sense haver-ho après dels qui senten, com comprovar-ho, i si sentir és alguna cosa més que comportar-se d'una certa manera ([v0.63](versiones/study_v63.md)).
 - Si un culpable mereix res més que reparar el que va fer; qui fixa el llindar del que és obligatori, i com; qui jutja que un dany es frena «dins d'uns límits», sobretot entre societats; com mesurar una alternativa real en un país; i on comença i on acaba la cura de qui no pot decidir ([v0.62](versiones/study_v62.md)).
 - Si una altra persona, altres diccionaris (el Wikcionario, per exemple, sí que dona a *poder* un sentit de permís), les paraules que el registre encara no cobreix («acceptació», el verb «forçar») i les altres vuit llengües agruparien els sentits d'una altra manera ([v0.61](versiones/study_v61.md)).
 - Quina és la millor mida de l'Estat per a cada fi en un país real, fins a quin punt les funcions públiques depenen les unes de les altres, com mesurar el que les normes costen a la gent, pagui qui pagui, i com provar mides contigües sense fer mal a ningú ([v0.60](versiones/study_v60.md)).

@@ -1,6 +1,6 @@
 # Etika yang Diverifikasi Komputer · Di Mana Logika Berakhir dan Pilihan Dimulai
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama: semua premis diletakkan secara terbuka, dan komputer memeriksa apa yang mengikuti dari premis itu.** Mulailah dari kesimpulan 30 detik di bawah, lalu bacalah sejauh yang Anda mau ([glosarium](#glosarium) · [etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
 
@@ -178,6 +178,7 @@ Setiap pokok mengatakan apa yang telah dibuktikan dan alasannya dalam beberapa k
 - **Blockchain dan Bitcoin:** catatan digital terbuka membuat wasit tunggal tidak diperlukan untuk aturan yang murni digital, karena siapa pun bisa memeriksanya. Untuk dunia fisik itu tidak cukup: catatan itu tidak melihat apakah paketnya sudah sampai.
 - **AI otonom:** aturan terbaik adalah menuntut operator yang dapat dikenali dan mampu membayar, dan meminta pertanggungjawaban pembuatnya hanya atas cacat yang dapat diduga. Jika mesin itu sendiri yang bertanggung jawab, tidak ada yang akan membayar kerugiannya. Jika laboratorium selalu bertanggung jawab, ia akan menanggung penyalahgunaan yang tidak bisa diduganya, dan hanya yang terbesar yang sanggup.
 - **Bisakah AI merasa?** Tidak bisa menyingkirkan kemungkinan itu tidak sama dengan punya tanda bahwa ia merasa. Studi ini melihat ucapan, perilaku, dan tanda-tanda internal, dari bahan apa pun makhluk itu dibuat. Ia menempatkan AI kompleks masa kini di zona keraguan yang jujur dan menyesuaikan tingkat kehati-hatian dengan kuatnya petunjuk, tanpa memberi makhluk mana pun nilai angka atas harga moralnya.
+- **Apakah berbicara seperti manusia menunjukkan bahwa sesuatu merasa?** Tidak. Pada 1950 Alan Turing mengusulkan sebuah tes: sebuah mesin lulus jika, dalam percakapan tertulis, ia tidak bisa dibedakan dari manusia. Lulus tidak membuktikan bahwa ia merasa, karena mesin yang belajar berbicara dari teks buatan manusia bisa saja mengatakan hal yang sama tanpa merasakan apa pun. Gagal juga tidak membuktikan sebaliknya: bayi atau anjing akan gagal. Pada manusia, kita punya tanda-tanda lain selain percakapan, seperti tubuh, otak, dan asal-usul yang serupa dengan kita. Karena itu, lulus atau gagal saja tidak mengubah kehati-hatian yang semestinya: yang diperhitungkan adalah tanda-tanda yang bukan tiruan.
 
 ## Cakupan dan batas
 
@@ -240,9 +241,9 @@ Inilah arti setiap kata dalam studi ini. Beberapa juga punya arti umum lain, dan
 
 ## Verifikasi
 
-- **Lean 4:** 602 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 193 hasil utama.
-- **Python:** 59 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
-- **Catatan:** dalam pemeriksaan terakhir, ke-124 perintah selesai tanpa galat ([catatan](versiones/results_v62.txt)).
+- **Lean 4:** 605 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 196 hasil utama.
+- **Python:** 60 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
+- **Catatan:** dalam pemeriksaan terakhir, ke-126 perintah selesai tanpa galat ([catatan](versiones/results_v63.txt)).
 
 Untuk mengulanginya, setelah memasang [elan](https://lean-lang.org/install/manual/):
 
@@ -388,6 +389,7 @@ Sumber yang dibandingkan dengan premis dan data ada dalam versinya masing-masing
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpianus. *Digesta*, buku 1, judul 1, fragmen 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

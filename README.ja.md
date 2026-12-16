@@ -1,6 +1,6 @@
 # 検証可能な倫理学 · 論理の果てと選択の起点
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **倫理と共に生きることについての、開かれたノートであり、やさしい言葉で書いた地図です。前提はすべて見えるところに置き、そこから何が導かれるかをコンピュータが確かめます。** まず下の「30 秒でわかる結論」を読み、あとは好きなところまで読み進めてください（[用語集](#用語集)・[総合まとめ](SYNTHESIS.ja.md)・[国家は必要か](STATE.ja.md)・[倫理と宗教](RELIGION.ja.md)・[全バージョン](versiones/README.md)）。
 
@@ -176,6 +176,7 @@
 - **ブロックチェーンとビットコイン：** 開かれたデジタルの記録があれば、純粋にデジタルな規則には、ただ一人の審判はいりません。だれでも確かめられるからです。物の世界では、それでは足りません。荷物が届いたかどうかは、記録には見えません。
 - **自律 AI：** 最もよい規則は、身元が明らかで支払い能力のある運用者を求め、開発者には予見できた欠陥についてだけ責任を負わせることです。機械そのものが責任を負うなら、だれも害を償いません。いつも研究所が責任を負うなら、予見できなかった悪用まで背負うことになり、最も大きな研究所しか耐えられません。
 - **AI は感じることができるか：** 否定しきれないことは、感じている兆しがあることと同じではありません。本研究は、何でできていようと、言葉、ふるまい、内部の兆しを見ます。いまの複雑な AI を正直な「わからない」領域に置き、兆しの強さに応じて配慮の度合いを変えます。どんな存在にも、道徳的な価値の点数はつけません。
+- **人のように話せば、感じていることになるか：** なりません。1950 年、アラン・チューリングは一つのテストを提案しました。文字での会話で人と見分けがつかなければ、その機械は合格です。合格しても、感じている証明にはなりません。人の書いた文章から話し方を学んだ機械は、何も感じずに同じことを言えるかもしれないからです。不合格でも、感じていない証明にはなりません。赤ちゃんや犬は不合格になるでしょう。人については、会話のほかにも、自分と同じような体、脳、成り立ちといった兆しがあります。ですから、合格か不合格かだけでは、払うべき配慮は変わりません。意味をもつのは、まねではない兆しです。
 
 ## 射程と限界
 
@@ -238,9 +239,9 @@
 
 ## 検証状況
 
-- **Lean 4：** Lean 4.19.0 で完全に証明された 602 の定理（Mathlib は固定バージョン）。依拠するのは標準的な論理の公理（`propext`、`Classical.choice`、`Quot.sound`）だけです。[`lean/Estudio.lean`](lean/Estudio.lean) に 193 の主要な結果を集めています。
-- **Python：** 有限のモデルを一つずつ場合ごとに確かめる 59 のプログラム（標準ライブラリのみ）。
-- **記録：** 最新の検証では、124 のコマンドがすべてエラーなく終わりました（[記録](versiones/results_v62.txt)）。
+- **Lean 4：** Lean 4.19.0 で完全に証明された 605 の定理（Mathlib は固定バージョン）。依拠するのは標準的な論理の公理（`propext`、`Classical.choice`、`Quot.sound`）だけです。[`lean/Estudio.lean`](lean/Estudio.lean) に 196 の主要な結果を集めています。
+- **Python：** 有限のモデルを一つずつ場合ごとに確かめる 60 のプログラム（標準ライブラリのみ）。
+- **記録：** 最新の検証では、126 のコマンドがすべてエラーなく終わりました（[記録](versiones/results_v63.txt)）。
 
 [elan](https://lean-lang.org/install/manual/) が入っていれば、次の手順で再現できます。
 
@@ -386,6 +387,7 @@ Miquel Rodríguez Gámez（`ooMike1`）による研究です。この取り組�
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpianus（ウルピアヌス）『学説彙纂』（*Digesta*）第 1 巻第 1 章第 10 法文。[The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., & van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [項目](https://plato.stanford.edu/entries/mencius/)

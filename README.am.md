@@ -1,6 +1,6 @@
 # በኮምፒውተር የተረጋገጠ ሥነ ምግባር · ሎጂክ የሚያበቃበትና ምርጫ የሚጀምርበት
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · **አማርኛ**
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · **አማርኛ**
 
 **ስለ ሥነ ምግባርና ስለ አብሮ መኖር በቀላል ቋንቋ የተጻፈ ክፍት ማስታወሻና ካርታ፦ ሁሉም መነሻ ሐሳቦች በግልጽ ይታያሉ፤ ከእነሱ ምን እንደሚከተልም ኮምፒውተር ይፈትሻል።** ከታች ባለው የ30 ሰከንድ መደምደሚያ ጀምረው የሚፈልጉትን ያህል ያንብቡ ([የቃላት መፍቻ](#የቃላት-መፍቻ) · [ሥነ ምግባርና ሃይማኖት](RELIGION.am.md)፤ በእንግሊዝኛ፦ [ሙሉ ማጠቃለያ](SYNTHESIS.md) · [መንግሥት ያስፈልገናል?](STATE.md) · [ሁሉም እትሞች](versiones/README.md))።
 
@@ -178,6 +178,7 @@
 - **ብሎክቼይንና ቢትኮይን፦** ክፍት ዲጂታል መዝገብ ለንጹሕ ዲጂታል ደንቦች አንድ ብቸኛ ዳኛን አላስፈላጊ ያደርገዋል፤ ምክንያቱም ማንም ሊፈትሻቸው ይችላል። ለግዑዙ ዓለም ግን አይበቃም፦ መዝገቡ ዕቃው መድረሱን አያይም።
 - **ራሱን የቻለ ሰው ሠራሽ አስተውሎት፦** ምርጡ ደንብ ማንነቱ የታወቀና መክፈል የሚችል ኦፕሬተርን መጠየቅ፣ ፈጣሪውንም አስቀድመው ሊታወቁ ለሚችሉ ጉድለቶች ብቻ ተጠያቂ ማድረግ ነው። ማሽኑ ራሱ ተጠያቂ ቢሆን ኖሮ ጉዳቱን የሚከፍል አይኖርም ነበር። ላቦራቶሪው ሁልጊዜ ተጠያቂ ቢሆን ኖሮ አስቀድሞ ሊያውቃቸው ያልቻላቸውን አላግባብ አጠቃቀሞች ይሸከም ነበር፤ ይህንንም በጣም ትልልቆቹ ብቻ ይችሉት ነበር።
 - **ሰው ሠራሽ አስተውሎት ስሜት ሊኖረው ይችላል?** ይህን ማስወገድ አለመቻል ስሜት እንዳለው የሚያሳዩ ፍንጮች ከመኖራቸው ጋር አንድ አይደለም። ጥናቱ ፍጡሩ ከምንም ቢሠራ ንግግርን፣ ባህሪንና ውስጣዊ ፍንጮችን ይመለከታል። የአሁኑን ውስብስብ ሰው ሠራሽ አስተውሎት በታማኝ የጥርጣሬ ቀጠና ውስጥ ያስቀምጣል፤ ለማንኛውም ፍጡር የሞራል ዋጋ ነጥብ ሳይሰጥም ጥንቃቄን በፍንጮቹ ጥንካሬ መጠን ይወስናል።
+- **እንደ ሰው መናገር ስሜት መኖሩን ያሳያል?** አያሳይም። እ.ኤ.አ. በ1950 አለን ቱሪንግ አንድ ፈተና አቀረበ፦ በጽሑፍ በሚደረግ ውይይት አንድን ማሽን ከሰው መለየት ካልተቻለ ፈተናውን ያልፋል። ማለፉ ስሜት እንዳለው አያረጋግጥም፤ ምክንያቱም ከሰዎች ጽሑፎች መናገር የተማረ ማሽን ምንም ሳይሰማው ያንኑ ነገር ሊናገር ይችላል። መውደቁም ተቃራኒውን አያረጋግጥም፦ ሕፃን ወይም ውሻ ፈተናውን ይወድቃል። ስለ ሰዎች ከውይይት ሌላ ተጨማሪ ፍንጮች አሉን፤ ለምሳሌ እንደ እኛ ያለ አካል፣ አንጎልና አመጣጥ። ስለዚህ ማለፍ ወይም መውደቅ ብቻውን የሚገባውን ጥንቃቄ አይለውጥም፦ ዋጋ ያላቸው ያልተቀዱ ፍንጮች ናቸው።
 
 ## ወሰንና ገደቦች
 
@@ -240,9 +241,9 @@
 
 ## ማረጋገጫ
 
-- **Lean 4፦** በLean 4.19.0 (ስሪቱ በተወሰነ Mathlib) ሙሉ በሙሉ የተረጋገጡ 602 ቲዎረሞች። የሚመሠረቱት በመደበኛ የሎጂክ አክሲዮሞች ብቻ ነው (`propext`፣ `Classical.choice` እና `Quot.sound`)። [`lean/Estudio.lean`](lean/Estudio.lean) 193 ዋና ዋና ውጤቶችን ይሰበስባል።
-- **Python፦** እያንዳንዱን ውስን ሞዴል ሁኔታ በሁኔታ የሚፈትሹ 59 ፕሮግራሞች (መደበኛ ቤተ መጻሕፍት ብቻ)።
-- **መዝገብ፦** በመጨረሻው ፍተሻ 124ቱም ትእዛዞች ያለ ስህተት ተጠናቀዋል ([መዝገብ](versiones/results_v62.txt))።
+- **Lean 4፦** በLean 4.19.0 (ስሪቱ በተወሰነ Mathlib) ሙሉ በሙሉ የተረጋገጡ 605 ቲዎረሞች። የሚመሠረቱት በመደበኛ የሎጂክ አክሲዮሞች ብቻ ነው (`propext`፣ `Classical.choice` እና `Quot.sound`)። [`lean/Estudio.lean`](lean/Estudio.lean) 196 ዋና ዋና ውጤቶችን ይሰበስባል።
+- **Python፦** እያንዳንዱን ውስን ሞዴል ሁኔታ በሁኔታ የሚፈትሹ 60 ፕሮግራሞች (መደበኛ ቤተ መጻሕፍት ብቻ)።
+- **መዝገብ፦** በመጨረሻው ፍተሻ 126ቱም ትእዛዞች ያለ ስህተት ተጠናቀዋል ([መዝገብ](versiones/results_v63.txt))።
 
 ለመድገም፣ [elan](https://lean-lang.org/install/manual/) ከተጫነ በኋላ፦
 
@@ -388,6 +389,7 @@ lake build
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - ኡልፒያን። *Digesta*፣ መጽሐፍ 1፣ ርዕስ 1፣ ክፍል 10። [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)

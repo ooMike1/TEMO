@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència: tots els supòsits són a la vista i un ordinador comprova què se'n segueix.** Comença per la conclusió en 30 segons i continua llegint fins on vulguis ([glossari](#glossari) · [síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -176,6 +176,7 @@ Cada punt diu què s'ha demostrat i la raó en poques paraules. Tot val dins de 
 - **Blockchain i Bitcoin:** un registre digital obert fa innecessari un àrbitre únic per a regles purament digitals, perquè qualsevol les pot comprovar. Amb el món físic no n'hi ha prou: el registre no veu si el paquet va arribar.
 - **IA autònoma:** la millor regla és exigir un operador identificable i solvent, i que el seu creador respongui només de les fallades previsibles. Si respongués la mateixa màquina, ningú no pagaria el dany. Si respongués sempre el laboratori, carregaria amb abusos que no podia preveure, i només els més grans s'ho podrien permetre.
 - **Pot sentir una IA?** No poder-ho descartar no és el mateix que tenir senyals que sent. L'estudi mira la parla, la conducta i els senyals interns, estigui fet l'ésser del que estigui fet. Situa la IA complexa actual en una zona honesta de dubte i gradua la cura segons la força dels indicis, sense posar a cap ésser una nota de valor moral.
+- **Parlar com una persona demostra que se sent?** No. El 1950 Alan Turing va proposar una prova: una màquina la supera si, en una conversa per escrit, no se la distingeix d'una persona. Superar-la no demostra que senti, perquè una màquina que va aprendre a parlar amb textos de persones podria dir el mateix sense sentir res. Suspendre-la tampoc no demostra el contrari: un nadó o un gos suspendrien. Amb les persones tenim altres senyals a més de la conversa, com un cos, un cervell i un origen com els nostres. Per això superar-la o suspendre-la no canvia, per si sol, la cura que es deu: el que compta són els senyals que no són imitats.
 
 ## Abast i límits
 
@@ -238,9 +239,9 @@ Això és el que vol dir cada paraula en aquest estudi. Algunes tenen a més alt
 
 ## Comprovació
 
-- **Lean 4:** 602 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 193 resultats principals.
-- **Python:** 59 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
-- **Registre:** en l'última comprovació, les 124 ordres van acabar sense errors ([registre](versiones/results_v62.txt)).
+- **Lean 4:** 605 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 196 resultats principals.
+- **Python:** 60 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
+- **Registre:** en l'última comprovació, les 126 ordres van acabar sense errors ([registre](versiones/results_v63.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 
@@ -386,6 +387,7 @@ Les fonts amb què es comparen les premisses i les dades són als seus lliuramen
 - Tiebout, C. M. (1956). «A Pure Theory of Local Expenditures». *Journal of Political Economy* 64 (5): 416–424.
 - Ulpià. *Digest*, llibre 1, títol 1, fragment 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). «Saints and Heroes». A A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). «Computing Machinery and Intelligence». *Mind* 59 (236): 433–460.
 - Vallentyne, P. i van der Vossen, B. (2023 [2002]). «Libertarianism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). «Neoliberalism». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [Entrada](https://plato.stanford.edu/entries/mencius/)

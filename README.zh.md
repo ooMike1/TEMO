@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **一本公开的笔记，也是一张用日常语言写成的地图，讨论伦理与共同生活：所有前提都摆在明处，由计算机检查从中能推出什么。** 先看下面的 30 秒结论，再按兴趣往下读（[词汇表](#词汇表) · [完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [伦理与宗教](RELIGION.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -176,6 +176,7 @@
 - **区块链与比特币：** 对于纯数字的规则，公开的数字账本让唯一的裁判变得没有必要，因为谁都可以核对。对于物理世界，这还不够：账本看不见包裹有没有送到。
 - **自主人工智能：** 最好的规则是要求有身份明确、有能力赔付的运营者，并且只让开发者对可以预见的缺陷负责。如果由机器自己负责，就没有人赔偿伤害。如果总是由实验室负责，它就要承担自己无法预见的滥用，而只有最大的实验室才负担得起。
 - **人工智能能有感受吗？** 无法排除，并不等于有迹象表明它有感受。本研究观察言语、行为和内部迹象，不论这个存在者由什么构成。它把今天的复杂人工智能放在一个诚实的存疑区，并按照迹象的强弱来调整谨慎的程度，而不给任何存在者打道德价值的分数。
+- **说话像人，就说明有感受吗？** 不能说明。1950 年，艾伦·图灵提出了一个测试：如果在书面对话中无法把一台机器和人区分开，它就算通过。通过测试并不证明它有感受，因为一台从人写的文字中学会说话的机器，可以说出同样的话而毫无感受。没有通过也不证明相反的结论：婴儿或狗都通不过。对于人，除了对话，我们还有别的迹象，比如和我们一样的身体、大脑和来历。所以，通过与否本身并不改变应有的照顾：算数的是那些不是模仿来的迹象。
 
 ## 研究范围与边界
 
@@ -238,9 +239,9 @@
 
 ## 验证情况
 
-- **Lean 4：** 602 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 193 个主要结果。
-- **Python：** 59 个程序（只用标准库），逐一检查每个有限模型的各种情形。
-- **日志：** 在最近一次检查中，全部 124 条命令都顺利完成，没有错误（[日志](versiones/results_v62.txt)）。
+- **Lean 4：** 605 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 196 个主要结果。
+- **Python：** 60 个程序（只用标准库），逐一检查每个有限模型的各种情形。
+- **日志：** 在最近一次检查中，全部 126 条命令都顺利完成，没有错误（[日志](versiones/results_v63.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
@@ -386,6 +387,7 @@ lake build
 - Tiebout, C. M. (1956). «A Pure Theory of Local Expenditures». *Journal of Political Economy* 64 (5): 416–424.
 - Ulpian（乌尔比安）. 《学说汇纂》（*Digest*），第 1 卷第 1 题第 10 段。[The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). «Saints and Heroes». 载于 A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). «Computing Machinery and Intelligence». *Mind* 59 (236): 433–460.
 - Vallentyne, P. & van der Vossen, B. (2023 [2002]). «Libertarianism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). «Neoliberalism». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). «Mencius». *Stanford Encyclopedia of Philosophy*. [词条](https://plato.stanford.edu/entries/mencius/)

@@ -1,6 +1,6 @@
 # Maadili Yanayothibitishwa na Kompyuta · Mahali Mantiki Inapoishia na Uchaguzi Unapoanza
 
-**v0.62** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Daftari lililo wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja: dhana zote zinaonekana, na kompyuta inakagua kinachofuata kutoka kwazo.** Anza na hitimisho la sekunde 30 hapa chini, kisha endelea kusoma kadiri unavyotaka ([faharasa ya maneno](#faharasa-ya-maneno) · [maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
@@ -178,6 +178,7 @@ Kila kipengele kinasema nini kimethibitishwa na sababu yake kwa maneno machache.
 - **Blockchain na Bitcoin:** daftari la kidijitali lililo wazi humfanya mwamuzi mmoja asihitajike kwa kanuni za kidijitali pekee, kwa sababu mtu yeyote anaweza kuzikagua. Kwa ulimwengu wa kimwili halitoshi: daftari halioni kama mzigo umefika.
 - **Akili bandia inayojiendesha:** kanuni bora ni kudai mwendeshaji anayetambulika na mwenye uwezo wa kulipa, na kumwajibisha muundaji kwa kasoro zilizoweza kutabiriwa pekee. Kama mashine yenyewe ingewajibika, hakuna ambaye angelipa madhara. Kama maabara ingewajibika daima, ingebeba matumizi mabaya ambayo haikuweza kuyatabiri, na ni zile kubwa kabisa tu ambazo zingemudu.
 - **Je, akili bandia inaweza kuhisi?** Kutoweza kukataa hilo si sawa na kuwa na dalili kwamba inahisi. Utafiti unaangalia usemi, tabia na dalili za ndani, bila kujali kiumbe kimeundwa na nini. Unaiweka akili bandia tata ya sasa katika eneo la shaka la uaminifu, na unapima uangalifu kwa nguvu ya dalili, bila kumpa kiumbe chochote alama ya thamani yake ya kimaadili.
+- **Je, kuzungumza kama mtu kunaonyesha kwamba kiumbe kinahisi?** Hapana. Mwaka 1950 Alan Turing alipendekeza jaribio: mashine inafaulu ikiwa, katika mazungumzo ya maandishi, haiwezi kutofautishwa na mtu. Kufaulu hakuthibitishi kwamba inahisi, kwa sababu mashine iliyojifunza kuzungumza kutoka kwa maandishi ya watu inaweza kusema mambo yaleyale bila kuhisi chochote. Kushindwa pia hakuthibitishi kinyume chake: mtoto mchanga au mbwa angeshindwa. Kwa watu tuna dalili nyingine zaidi ya mazungumzo, kama mwili, ubongo na asili kama yetu. Kwa hiyo kufaulu au kushindwa peke yake hakubadilishi uangalifu unaostahili: kinachohesabika ni dalili ambazo hazikuigwa.
 
 ## Upeo na mipaka
 
@@ -240,9 +241,9 @@ Hii ndiyo maana ya kila neno katika utafiti huu. Baadhi yana pia maana nyingine 
 
 ## Uthibitishaji
 
-- **Lean 4:** nadharia 602 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 193.
-- **Python:** programu 59 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
-- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 124 zilikamilika bila makosa ([kumbukumbu](versiones/results_v62.txt)).
+- **Lean 4:** nadharia 605 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 196.
+- **Python:** programu 60 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
+- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 126 zilikamilika bila makosa ([kumbukumbu](versiones/results_v63.txt)).
 
 Ili kuurudia, ukiwa umesakinisha [elan](https://lean-lang.org/install/manual/):
 
@@ -388,6 +389,7 @@ Vyanzo vilivyolinganishwa na dhana na takwimu viko katika matoleo yake: [70 kuhu
 - Tiebout, C. M. (1956). "A Pure Theory of Local Expenditures." *Journal of Political Economy* 64 (5): 416–424.
 - Ulpiano. *Digesta*, kitabu cha 1, sura ya 1, kipande cha 10. [The Latin Library](https://www.thelatinlibrary.com/justinian/digest1.shtml)
 - Urmson, J. O. (1958). "Saints and Heroes." In A. I. Melden (ed.), *Essays in Moral Philosophy*. University of Washington Press.
+- Turing, A. M. (1950). "Computing Machinery and Intelligence." *Mind* 59 (236): 433–460.
 - Vallentyne, P., and van der Vossen, B. (2023 [2002]). "Libertarianism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/libertarianism/)
 - Vallier, K. (2026 [2021]). "Neoliberalism." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/neoliberalism/)
 - Van Norden, B. (2024 [2004]). "Mencius." *Stanford Encyclopedia of Philosophy*. [Entry](https://plato.stanford.edu/entries/mencius/)
